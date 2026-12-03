@@ -379,6 +379,33 @@ html, body {
   margin-bottom: 0;
 }
 
+.scene-block {
+  margin: 0 0 1.15em 0;
+}
+
+.scene-block.stanza-cont {
+  margin-top: -0.45em;
+}
+
+.scene-block:last-child {
+  margin-bottom: 0;
+}
+
+.scene-figure {
+  margin: 0 0 0.72em 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 16px rgba(24, 20, 14, 0.09);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.scene-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .verse-line {
   display: block;
   padding-left: calc(var(--indent, 0) * var(--indent-unit));

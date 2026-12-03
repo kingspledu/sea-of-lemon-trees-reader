@@ -66,6 +66,15 @@
         <button class="mode-btn" id="modeScroll" data-mode="scroll" title="전체 연속 스크롤 보기">스크롤</button>
       </div>
 
+      <button class="icon-btn active" id="btnIllust" title="장면 삽화 표시 토글" aria-label="삽화 표시 토글">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <circle cx="8.5" cy="8.5" r="1.5" />
+          <polyline points="21 15 16 10 5 21" />
+        </svg>
+        <span class="btn-label">삽화</span>
+      </button>
+
       <button class="icon-btn" id="btnCompare" title="원본 스캔 이미지와 나란히 대조" aria-label="원본 스캔 비교 토글">
         <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <rect x="3" y="4" width="18" height="16" rx="2" />
@@ -244,6 +253,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data/book_data.js"></script>
+  <script src="data/scenes_data.js"></script>
+  <script src="data/illustrations_manifest.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

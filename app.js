@@ -19,6 +19,7 @@
     currentPage: 1, // printed_page (1..101)
     mode: 'page',   // 'page' | 'scroll'
     comparing: false,
+    showIllustrations: true,
     theme: 'paper',
     fontSize: 20,
     lineHeight: 1.65,
@@ -66,6 +67,7 @@
     bookBrand: document.getElementById('bookBrand'),
     btnToc: document.getElementById('btnToc'),
     btnSearch: document.getElementById('btnSearch'),
+    btnIllust: document.getElementById('btnIllust'),
     btnCompare: document.getElementById('btnCompare'),
     btnSettings: document.getElementById('btnSettings'),
     modePage: document.getElementById('modePage'),
@@ -132,22 +134,38 @@
     toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2100);
   }
 
-  // Render verse HTML for a page object
-  function buildVerseHTML(page) {
-    return page.stanzas.map(stanza => {
-      const lines = stanza.map(line => {
-        const classes = ['verse-line'];
-        if (line.is_opening) classes.push('is-opening');
-        if (line.is_heading) classes.push('is-heading');
-        if (line.spaced) classes.push('is-spaced');
-        if (line.align === 'center') classes.push('align-center');
-        if (line.align === 'right') classes.push('align-right');
-        const indentVal = typeof line.indent === 'number' ? line.indent : 0;
-        const styleAttr = indentVal > 0 ? ` style="--indent:${indentVal}"` : '';
-        return `<span class="${classes.join(' ')}"${styleAttr}>${line.html}</span>`;
-      }).join('');
-      return `<div class="stanza">${lines}</div>`;
+  // Render verse HTML for a page object (Illustration -> Scene Verse Text)
+  function renderLinesHtml(linesArr) {
+    return linesArr.map(line => {
+      const classes = ['verse-line'];
+      if (line.is_opening) classes.push('is-opening');
+      if (line.is_heading) classes.push('is-heading');
+      if (line.spaced) classes.push('is-spaced');
+      if (line.align === 'center') classes.push('align-center');
+      if (line.align === 'right') classes.push('align-right');
+      const indentVal = typeof line.indent === 'number' ? line.indent : 0;
+      const styleAttr = indentVal > 0 ? ` style="--indent:${indentVal}"` : '';
+      return `<span class="${classes.join(' ')}"${styleAttr}>${line.html}</span>`;
     }).join('');
+  }
+
+  function buildVerseHTML(page) {
+    const scenesByPage = window.SCENES_BY_PAGE;
+    const genMap = window.GENERATED_SCENES || {};
+    const pageScenes = scenesByPage && scenesByPage[String(page.printed_page)];
+
+    if (pageScenes && pageScenes.length) {
+      return pageScenes.map(sc => {
+        const hasImg = state.showIllustrations && !!genMap[sc.scene_id];
+        const fig = hasImg
+          ? `<figure class="scene-figure"><img src="${sc.image_path}" alt="Scene ${sc.scene_id}" loading="lazy" /></figure>`
+          : '';
+        const contClass = (!sc.is_stanza_start && !hasImg) ? ' stanza-cont' : '';
+        return `<div class="scene-block${contClass}">${fig}<div class="scene-text">${renderLinesHtml(sc.lines)}</div></div>`;
+      }).join('');
+    }
+
+    return page.stanzas.map(stanza => `<div class="stanza">${renderLinesHtml(stanza)}</div>`).join('');
   }
 
   // Plain text of a page for copy
@@ -520,6 +538,18 @@
 
   el.modePage.addEventListener('click', () => setMode('page'));
   el.modeScroll.addEventListener('click', () => setMode('scroll'));
+
+  if (el.btnIllust) {
+    el.btnIllust.addEventListener('click', () => {
+      state.showIllustrations = !state.showIllustrations;
+      el.btnIllust.classList.toggle('active', state.showIllustrations);
+      state.scrollRendered = false;
+      el.scrollStage.innerHTML = '';
+      if (state.mode === 'page') renderCurrentPage();
+      else setMode('scroll');
+      showToast(state.showIllustrations ? '장면 삽화를 표시합니다.' : '원문만 표시합니다.');
+    });
+  }
 
   el.btnCompare.addEventListener('click', () => {
     state.comparing = !state.comparing;
