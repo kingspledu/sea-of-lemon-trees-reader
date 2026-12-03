@@ -126,6 +126,8 @@
     spreadInput: document.getElementById('spreadInput'),
     spreadSlider: document.getElementById('spreadSlider'),
     btnFullscreen: document.getElementById('btnFullscreen'),
+    btnFsMenu: document.getElementById('btnFsMenu'),
+    fsMenuLabel: document.getElementById('fsMenuLabel'),
 
     drawerBackdrop: document.getElementById('drawerBackdrop'),
     tocDrawer: document.getElementById('tocDrawer'),
@@ -511,17 +513,9 @@
     el.spreadPageBadge.textContent = `Page ${sc.printed_page}`;
     el.spreadFolio.textContent = sc.printed_page;
     el.spreadVerse.innerHTML = renderLinesHtml(sc.lines);
-
-    // Compact vocabulary chips for this scene
-    if (state.showVocab && VOCAB) {
-      const keys = extractSceneVocabKeys(sc.lines).slice(0, 6);
-      el.spreadVocabChips.innerHTML = keys.map(k => {
-        const v = VOCAB_DICT[k];
-        return `<button class="sv-chip vocab-word" data-v="${k}" data-lvl="${v.level}" title="${escapeHtml(v.en)}"><span class="sv-chip-w">${escapeHtml(v.display)}</span><span class="sv-chip-ko">${escapeHtml(v.ko)}</span></button>`;
-      }).join('');
-    } else {
-      el.spreadVocabChips.innerHTML = '';
-    }
+    // Reset right text panel scroll to top on scene change
+    const verseWrap = el.spreadVerse.parentElement;
+    if (verseWrap) verseWrap.scrollTop = 0;
 
     el.spreadBookmark.classList.toggle('bookmarked', state.bookmarks.includes(sc.printed_page));
     el.spreadPrev.disabled = idx <= 0;
@@ -560,6 +554,7 @@
     if (el.btnIllust) el.btnIllust.classList.toggle('hidden', mode === 'spread');
 
     if (mode === 'page') {
+      if (typeof setFullscreenState === 'function' && isImmersiveFs) setFullscreenState(false);
       renderCurrentPage();
       window.scrollTo({ top: 0, behavior: 'instant' });
     } else if (mode === 'spread') {
@@ -573,6 +568,7 @@
       renderSpreadScene(0);
       window.scrollTo({ top: 0, behavior: 'instant' });
     } else {
+      if (typeof setFullscreenState === 'function' && isImmersiveFs) setFullscreenState(false);
       renderScrollView();
       const target = document.getElementById(`scroll-p-${state.currentPage}`);
       if (target) target.scrollIntoView({ behavior: 'instant' });
@@ -592,6 +588,7 @@
       }
       renderSpreadScene(0);
     } else {
+      if (typeof setFullscreenState === 'function' && isImmersiveFs) setFullscreenState(false);
       renderScrollView();
       const target = document.getElementById(`scroll-p-${clamped}`);
       if (target) target.scrollIntoView({ behavior: smoothScroll ? 'smooth' : 'instant' });
@@ -871,15 +868,48 @@
       }
     });
   }
+  let isImmersiveFs = false;
+  function setFullscreenState(active) {
+    isImmersiveFs = active;
+    document.body.classList.toggle('is-fullscreen', active);
+    if (!active) {
+      document.body.classList.remove('fs-menu-open');
+    }
+    if (el.btnFsMenu) {
+      el.btnFsMenu.classList.toggle('hidden', !active);
+    }
+    if (el.fsMenuLabel) el.fsMenuLabel.textContent = '메뉴';
+    if (el.btnFullscreen) {
+      el.btnFullscreen.textContent = active ? '전체화면 종료' : '전체화면';
+    }
+  }
+
   if (el.btnFullscreen) {
     el.btnFullscreen.addEventListener('click', () => {
-      if (!document.fullscreenElement) {
+      if (!isImmersiveFs) {
+        setFullscreenState(true);
         document.documentElement.requestFullscreen?.().catch(() => {});
-        el.btnFullscreen.textContent = '전체화면 종료';
       } else {
-        document.exitFullscreen?.().catch(() => {});
-        el.btnFullscreen.textContent = '전체화면';
+        setFullscreenState(false);
+        if (document.fullscreenElement) {
+          document.exitFullscreen?.().catch(() => {});
+        }
       }
+    });
+  }
+
+  document.addEventListener('fullscreenchange', () => {
+    const nativeFs = !!document.fullscreenElement;
+    if (!nativeFs && isImmersiveFs) {
+      setFullscreenState(false);
+    }
+  });
+
+  if (el.btnFsMenu) {
+    el.btnFsMenu.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = document.body.classList.toggle('fs-menu-open');
+      if (el.fsMenuLabel) el.fsMenuLabel.textContent = open ? '접기' : '메뉴';
     });
   }
   if (el.spreadBook) {
@@ -1045,6 +1075,12 @@
       closeDrawer();
       hideVocabPopover();
       el.settingsPopover.classList.add('hidden');
+      if (document.body.classList.contains('fs-menu-open')) {
+        document.body.classList.remove('fs-menu-open');
+        if (el.fsMenuLabel) el.fsMenuLabel.textContent = '메뉴';
+      } else if (typeof setFullscreenState === 'function' && isImmersiveFs) {
+        setFullscreenState(false);
+      }
       return;
     }
 

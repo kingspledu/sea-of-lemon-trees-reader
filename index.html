@@ -15,6 +15,16 @@
     <div class="progress-fill" id="progressFill"></div>
   </div>
 
+  <!-- Floating Fullscreen Menu Toggle (visible only in fullscreen) -->
+  <button class="fs-menu-fab hidden" id="btnFsMenu" title="메뉴 펼치기 / 접기" aria-label="전체화면 메뉴 토글">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="6" x2="21" y2="6" />
+      <line x1="3" y1="12" x2="21" y2="12" />
+      <line x1="3" y1="18" x2="21" y2="18" />
+    </svg>
+    <span id="fsMenuLabel">메뉴</span>
+  </button>
+
   <!-- Header -->
   <header class="topbar" id="topbar">
     <div class="topbar-left">
@@ -259,21 +269,6 @@
           </svg>
         </button>
       </nav>
-
-      <!-- Current Page Vocabulary Panel -->
-      <section class="page-vocab-section" id="pageVocabSection" aria-label="이 페이지의 단어 정리">
-        <div class="page-vocab-head">
-          <div class="page-vocab-title-wrap">
-            <h2 class="page-vocab-title" id="pageVocabTitle">이 페이지의 단어 정리</h2>
-            <span class="count-pill" id="pageVocabCount">0</span>
-          </div>
-          <div class="page-vocab-actions">
-            <a class="mini-text-link" href="vocabulary.html">전체 단어장 (1,368) →</a>
-            <button class="mini-text-btn" id="togglePageVocab">접기</button>
-          </div>
-        </div>
-        <div class="page-vocab-grid" id="pageVocabGrid"></div>
-      </section>
     </section>
 
     <!-- Landscape Picture-Book Spread View -->
@@ -321,7 +316,7 @@
             </div>
 
             <div class="spread-right-foot">
-              <div class="spread-vocab-chips" id="spreadVocabChips"></div>
+              <span class="spread-foot-hint">단어를 클릭하면 뜻과 발음이 표시됩니다</span>
               <div class="spread-folio" id="spreadFolio">1</div>
             </div>
           </div>
