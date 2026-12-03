@@ -971,6 +971,226 @@ mark {
   transform: translateX(-50%) translateY(0);
 }
 
+/* ============================================================
+   Vocabulary Assistance: Inline Highlights, Popover & Page List
+   ============================================================ */
+body.vocab-on .vocab-word {
+  cursor: pointer;
+  border-bottom: 1.5px dotted rgba(182, 138, 30, 0.55);
+  border-radius: 3px;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+body.vocab-on .vocab-word:hover,
+body.vocab-on .vocab-word.active-word {
+  background-color: var(--bg-active);
+  border-bottom-color: var(--accent);
+}
+
+body.vocab-on .vocab-word[data-lvl="ES"] {
+  border-bottom-color: rgba(74, 106, 66, 0.72);
+}
+
+body.vocab-on .vocab-word[data-lvl="PN"] {
+  border-bottom-color: rgba(110, 128, 168, 0.62);
+}
+
+.vocab-popover {
+  position: fixed;
+  z-index: 460;
+  width: min(340px, 92vw);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-pop);
+  padding: 14px 16px;
+  font-family: var(--font-ui);
+}
+
+.vp-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.vp-word-group {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.vp-word {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.vp-lemma {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.vp-pos {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.vp-pron {
+  display: inline-block;
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-leaf);
+  background: rgba(74, 106, 66, 0.11);
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.vp-ko {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 0 0 5px;
+  line-height: 1.4;
+}
+
+.vp-en {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.45;
+}
+
+.lvl-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+}
+.lvl-L1 { background: rgba(74, 106, 66, 0.14); color: var(--accent-leaf); }
+.lvl-L2 { background: rgba(182, 138, 30, 0.18); color: var(--accent); }
+.lvl-L3 { background: rgba(185, 76, 56, 0.15); color: #B44835; }
+.lvl-ES { background: rgba(154, 96, 38, 0.18); color: #9A5518; }
+.lvl-PN { background: rgba(72, 104, 152, 0.16); color: #3E6094; }
+
+[data-theme="night"] .lvl-L3 { color: #F08A78; }
+[data-theme="night"] .lvl-ES { color: #F0B678; }
+[data-theme="night"] .lvl-PN { color: #8FB4E8; }
+
+/* Page Vocabulary Panel below sheet */
+.page-vocab-section {
+  width: 100%;
+  max-width: 680px;
+  background: var(--bg-sheet);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sheet);
+  padding: 18px 22px 20px;
+}
+
+.page-vocab-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.page-vocab-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-vocab-title {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.page-vocab-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mini-text-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+.mini-text-link:hover { text-decoration: underline; }
+
+.mini-text-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-app);
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 4px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.page-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.pv-card {
+  background: var(--bg-app);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pv-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.pv-word {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.pv-pron {
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-leaf);
+}
+
+.pv-ko {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.pv-en {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .book-spread.comparing {

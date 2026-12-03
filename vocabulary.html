@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>단어장 (Lexile 150+) — A Sea of Lemon Trees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .vocab-main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 26px 20px 72px;
+    }
+
+    .vocab-hero {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sheet);
+      padding: 24px 28px;
+      margin-bottom: 18px;
+    }
+
+    .vocab-hero h1 {
+      margin: 0 0 6px;
+      font-family: var(--font-serif);
+      font-size: 27px;
+      font-weight: 700;
+    }
+
+    .vocab-hero p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .vocab-toolbar {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sheet);
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .vt-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .vt-search {
+      flex: 1;
+      min-width: 240px;
+      padding: 9px 13px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--bg-app);
+      color: var(--text-main);
+      font-family: var(--font-ui);
+      font-size: 13.5px;
+    }
+
+    .vt-select {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--bg-app);
+      color: var(--text-main);
+      font-family: var(--font-ui);
+      font-size: 13px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-app);
+      color: var(--text-muted);
+      font-family: var(--font-ui);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--bg-active);
+      border-color: var(--accent);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .vocab-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 13px;
+    }
+
+    .v-card {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      box-shadow: var(--shadow-sheet);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: transform 0.12s ease;
+    }
+
+    .v-card.study-hidden {
+      cursor: pointer;
+    }
+
+    .v-card.study-hidden .v-meaning-box {
+      filter: blur(7px);
+      user-select: none;
+      transition: filter 0.18s ease;
+    }
+
+    .v-card.study-hidden.revealed .v-meaning-box {
+      filter: none;
+      user-select: auto;
+    }
+
+    .v-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .v-word-wrap {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .v-word {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .v-pos {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .v-lemma {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .v-pron {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 11.8px;
+      font-weight: 600;
+      color: var(--accent-leaf);
+      background: rgba(74, 106, 66, 0.11);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .v-ko {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 2px 0 3px;
+    }
+
+    .v-en {
+      font-size: 12.6px;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    .v-pages {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .page-chip {
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .page-chip:hover {
+      background: var(--bg-active);
+      border-color: var(--accent);
+      color: var(--text-main);
+    }
+
+    .nav-link-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+    }
+    .nav-link-btn:hover { background: var(--bg-hover); }
+
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="nav-link-btn" href="index.html">← 원문 읽기</a>
+      <a class="nav-link-btn" href="characters.html">캐릭터</a>
+      <a class="nav-link-btn" href="backgrounds.html">배경</a>
+    </div>
+    <div class="topbar-center">
+      <div class="book-brand" onclick="location.href='index.html'">
+        <span class="lemon-dot" aria-hidden="true">🍋</span>
+        <span class="brand-title">A Sea of Lemon Trees</span>
+        <span class="brand-range">단어장 (Lexile 150+)</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <button class="icon-btn" id="btnStudyMode" title="뜻을 가리고 카드를 눌러 확인하는 암기 모드">
+        <span>암기 모드 (뜻 가리기)</span>
+      </button>
+      <div class="mode-switch" role="group" aria-label="테마">
+        <button class="mode-btn" data-theme-set="paper">페이퍼</button>
+        <button class="mode-btn" data-theme-set="sepia">세피아</button>
+        <button class="mode-btn" data-theme-set="night">다크</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="vocab-main">
+    <section class="vocab-hero">
+      <h1>Vocabulary &amp; Pronunciation Guide (Lexile 150+ · pp. 1–101)</h1>
+      <p>
+        어휘력과 문해력이 아직 높지 않은 학생도 원문을 스스로 읽고 이해할 수 있도록, 1–101쪽의 <strong>Lexile 150+ 전수 어휘 1,368개와 핵심 표현 14개</strong>를 문맥에 맞춘 짧은 한국어 뜻과 쉬운 영어 definition으로 정리했습니다.
+        발음이 까다로운 영단어, 모든 고유명사, 모든 스페인어에는 <strong>대문자(강세)·소문자·대시(`-`) 발음표기</strong>(총 1,090개)가 포함되어 있습니다.
+      </p>
+    </section>
+
+    <section class="vocab-toolbar">
+      <div class="vt-row">
+        <input type="text" class="vt-search" id="vSearch" placeholder="단어, 한국어 뜻, 영어 풀이, 또는 페이지 번호(예: p.100) 검색..." autocomplete="off" />
+        <select class="vt-select" id="vPageFilter" aria-label="페이지 필터">
+          <option value="all">전체 페이지 (pp. 1–101)</option>
+        </select>
+        <select class="vt-select" id="vSort" aria-label="정렬 기준">
+          <option value="page">등장 페이지순</option>
+          <option value="alpha">알파벳순 (A–Z)</option>
+        </select>
+      </div>
+      <div class="filter-pills" id="vFilterPills">
+        <button class="filter-pill active" data-lvl="all">전체</button>
+        <button class="filter-pill" data-lvl="PHRASE">핵심 표현 (14)</button>
+        <button class="filter-pill" data-lvl="ES">스페인어 (ES)</button>
+        <button class="filter-pill" data-lvl="PN">고유명사 (PN)</button>
+        <button class="filter-pill" data-lvl="L3">L3 심화</button>
+        <button class="filter-pill" data-lvl="L2">L2 핵심</button>
+        <button class="filter-pill" data-lvl="L1">L1 기초</button>
+        <button class="filter-pill" data-lvl="PRON">발음표기 있음</button>
+      </div>
+    </section>
+
+    <div class="vocab-status-bar">
+      <span id="vStatus">불러오는 중...</span>
+      <span id="vStudyHint" class="hidden">암기 모드: 각 카드를 클릭하면 뜻이 나타납니다.</span>
+    </div>
+
+    <section class="vocab-grid" id="vocabGrid"></section>
+    <div class="load-more-wrap hidden" id="loadMoreWrap">
+      <button class="nav-btn" id="btnLoadMore">더 보기 (+120)</button>
+    </div>
+  </main>
+
+  <script src="data/vocab_data.js"></script>
+  <script>
+    (() => {
+      const DATA = window.VOCAB_DATA;
+      if (!DATA) return;
+
+      const STORAGE_KEY = 'lemon_trees_reader_v1';
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (_) {}
+      const initTheme = ['paper', 'sepia', 'night'].includes(saved.theme) ? saved.theme : 'paper';
+
+      function setTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        document.querySelectorAll('[data-theme-set]').forEach(b => b.classList.toggle('active', b.dataset.themeSet === t));
+        saved.theme = t;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (_) {}
+      }
+      setTheme(initTheme);
+      document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.themeSet)));
+
+      const LEVEL_LABELS = { L1: 'L1 기초', L2: 'L2 핵심', L3: 'L3 심화', ES: '스페인어', PN: '고유명사' };
+      const allWords = Object.values(DATA.dict);
+      const allPhrases = DATA.phrases.map(ph => ({
+        w: ph.phrase.toLowerCase(),
+        display: ph.phrase,
+        lemma: '',
+        pos: 'phr.',
+        level: ph.level,
+        pron: ph.pron || '',
+        ko: ph.ko,
+        en: ph.en,
+        pages: ph.pages,
+        isPhrase: true
+      }));
+
+      // Populate page select
+      const vPageFilter = document.getElementById('vPageFilter');
+      for (let p = 1; p <= 101; p++) {
+        const opt = document.createElement('option');
+        opt.value = String(p);
+        opt.textContent = `Page ${p}`;
+        vPageFilter.appendChild(opt);
+      }
+
+      let curLevel = 'all';
+      let curPage = 'all';
+      let curSort = 'page';
+      let curQuery = '';
+      let studyMode = false;
+      let visibleLimit = 120;
+
+      const grid = document.getElementById('vocabGrid');
+      const statusEl = document.getElementById('vStatus');
+      const loadMoreWrap = document.getElementById('loadMoreWrap');
+      const btnStudyMode = document.getElementById('btnStudyMode');
+      const vStudyHint = document.getElementById('vStudyHint');
+
+      function esc(s) {
+        return String(s || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+      }
+
+      function getFiltered() {
+        let list = curLevel === 'PHRASE' ? [...allPhrases] : [...allWords];
+        if (curLevel !== 'all' && curLevel !== 'PHRASE') {
+          if (curLevel === 'PRON') list = list.filter(x => !!x.pron);
+          else list = list.filter(x => x.level === curLevel);
+        }
+        if (curPage !== 'all') {
+          const pn = Number(curPage);
+          list = list.filter(x => x.pages.includes(pn));
+        }
+        const q = curQuery.trim().toLowerCase();
+        if (q) {
+          const pMatch = q.match(/^p\.?\s*(\d+)$/);
+          if (pMatch) {
+            const pn = Number(pMatch[1]);
+            list = list.filter(x => x.pages.includes(pn));
+          } else {
+            list = list.filter(x =>
+              x.display.toLowerCase().includes(q) ||
+              x.ko.toLowerCase().includes(q) ||
+              x.en.toLowerCase().includes(q) ||
+              (x.pron && x.pron.toLowerCase().includes(q)) ||
+              (x.lemma && x.lemma.toLowerCase().includes(q))
+            );
+          }
+        }
+        if (curSort === 'page') {
+          list.sort((a, b) => (a.pages[0] - b.pages[0]) || a.display.localeCompare(b.display));
+        } else {
+          list.sort((a, b) => a.display.localeCompare(b.display));
+        }
+        return list;
+      }
+
+      function render() {
+        const list = getFiltered();
+        const slice = list.slice(0, visibleLimit);
+        statusEl.textContent = `검색 결과: ${list.length.toLocaleString()}개 표시 중 (${slice.length}개 로드됨)`;
+
+        if (!slice.length) {
+          grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1;">일치하는 단어가 없습니다.</div>';
+          loadMoreWrap.classList.add('hidden');
+          return;
+        }
+
+        grid.innerHTML = slice.map(v => {
+          const lemmaHtml = v.lemma ? `<span class="v-lemma">(${esc(v.lemma)})</span>` : '';
+          const pronHtml = v.pron ? `<div class="v-pron">[${esc(v.pron)}]</div>` : '';
+          const pagesHtml = v.pages.slice(0, 8).map(p => `<a class="page-chip" href="index.html#page=${p}">p. ${p}</a>`).join('')
+            + (v.pages.length > 8 ? `<span class="page-chip">+${v.pages.length - 8}</span>` : '');
+          return `
+            <article class="v-card${studyMode ? ' study-hidden' : ''}">
+              <div class="v-card-head">
+                <div class="v-word-wrap">
+                  <span class="v-word">${esc(v.display)}</span>
+                  <span class="v-pos">${esc(v.pos)}</span>
+                  ${lemmaHtml}
+                </div>
+                <span class="lvl-badge lvl-${v.level}">${LEVEL_LABELS[v.level] || v.level}</span>
+              </div>
+              ${pronHtml}
+              <div class="v-meaning-box">
+                <div class="v-ko">${esc(v.ko)}</div>
+                <p class="v-en">${esc(v.en)}</p>
+              </div>
+              <div class="v-pages">${pagesHtml}</div>
+            </article>
+          `;
+        }).join('');
+
+        loadMoreWrap.classList.toggle('hidden', list.length <= visibleLimit);
+      }
+
+      document.querySelectorAll('#vFilterPills .filter-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#vFilterPills .filter-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          curLevel = btn.dataset.lvl;
+          visibleLimit = 120;
+          render();
+        });
+      });
+
+      document.getElementById('vSearch').addEventListener('input', e => {
+        curQuery = e.target.value;
+        visibleLimit = 120;
+        render();
+      });
+
+      vPageFilter.addEventListener('change', e => {
+        curPage = e.target.value;
+        visibleLimit = 120;
+        render();
+      });
+
+      document.getElementById('vSort').addEventListener('change', e => {
+        curSort = e.target.value;
+        render();
+      });
+
+      document.getElementById('btnLoadMore').addEventListener('click', () => {
+        visibleLimit += 120;
+        render();
+      });
+
+      btnStudyMode.addEventListener('click', () => {
+        studyMode = !studyMode;
+        btnStudyMode.classList.toggle('active', studyMode);
+        vStudyHint.classList.toggle('hidden', !studyMode);
+        render();
+      });
+
+      grid.addEventListener('click', e => {
+        if (!studyMode) return;
+        if (e.target.closest('a')) return;
+        const card = e.target.closest('.v-card');
+        if (card) card.classList.toggle('revealed');
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

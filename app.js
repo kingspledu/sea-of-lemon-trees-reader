@@ -20,6 +20,8 @@
     mode: 'page',   // 'page' | 'scroll'
     comparing: false,
     showIllustrations: true,
+    showVocab: true,
+    pageVocabOpen: true,
     theme: 'paper',
     fontSize: 20,
     lineHeight: 1.65,
@@ -68,7 +70,14 @@
     btnToc: document.getElementById('btnToc'),
     btnSearch: document.getElementById('btnSearch'),
     btnIllust: document.getElementById('btnIllust'),
+    btnVocab: document.getElementById('btnVocab'),
     btnCompare: document.getElementById('btnCompare'),
+    vocabPopover: document.getElementById('vocabPopover'),
+    pageVocabSection: document.getElementById('pageVocabSection'),
+    pageVocabTitle: document.getElementById('pageVocabTitle'),
+    pageVocabCount: document.getElementById('pageVocabCount'),
+    pageVocabGrid: document.getElementById('pageVocabGrid'),
+    togglePageVocab: document.getElementById('togglePageVocab'),
     btnSettings: document.getElementById('btnSettings'),
     modePage: document.getElementById('modePage'),
     modeScroll: document.getElementById('modeScroll'),
@@ -134,6 +143,29 @@
     toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2100);
   }
 
+  // Safe HTML-preserving inline vocabulary annotator
+  const VOCAB = window.VOCAB_DATA || null;
+  const VOCAB_DICT = VOCAB ? VOCAB.dict : {};
+  const WORD_TOKEN_RE = /([A-Za-zÁÉÍÓÚÑáéíóúñüÜ]+(?:['’-][A-Za-zÁÉÍÓÚÑáéíóúñüÜ]+)*)/g;
+  const LEVEL_LABELS = { L1: 'L1 기초', L2: 'L2 핵심', L3: 'L3 심화', ES: '스페인어', PN: '고유명사' };
+
+  function annotateLineHtml(htmlStr) {
+    if (!VOCAB) return htmlStr;
+    // Split on HTML tags and entities so we only wrap plain text words
+    return htmlStr.split(/(<[^>]+>|&[a-zA-Z0-9#]+;)/g).map(part => {
+      if (!part || part.startsWith('<') || (part.startsWith('&') && part.endsWith(';'))) return part;
+      return part.replace(WORD_TOKEN_RE, (raw) => {
+        let norm = raw.toLowerCase().replace(/’/g, "'");
+        if (norm.endsWith("'s") && VOCAB_DICT[norm.slice(0, -2)]) {
+          norm = norm.slice(0, -2);
+        }
+        const entry = VOCAB_DICT[norm];
+        if (!entry) return raw;
+        return `<span class="vocab-word" data-v="${norm}" data-lvl="${entry.level}">${raw}</span>`;
+      });
+    }).join('');
+  }
+
   // Render verse HTML for a page object (Illustration -> Scene Verse Text)
   function renderLinesHtml(linesArr) {
     return linesArr.map(line => {
@@ -145,8 +177,104 @@
       if (line.align === 'right') classes.push('align-right');
       const indentVal = typeof line.indent === 'number' ? line.indent : 0;
       const styleAttr = indentVal > 0 ? ` style="--indent:${indentVal}"` : '';
-      return `<span class="${classes.join(' ')}"${styleAttr}>${line.html}</span>`;
+      const annotated = line.spaced ? line.html : annotateLineHtml(line.html);
+      return `<span class="${classes.join(' ')}"${styleAttr}>${annotated}</span>`;
     }).join('');
+  }
+
+  function renderPageVocab(printedPage) {
+    if (!VOCAB || !el.pageVocabSection) return;
+    const keys = (VOCAB.byPage && VOCAB.byPage[String(printedPage)]) || [];
+    const pagePhrases = (VOCAB.phrases || []).filter(ph => ph.pages.includes(printedPage));
+    const total = keys.length + pagePhrases.length;
+
+    el.pageVocabTitle.textContent = `Page ${printedPage} 단어 정리`;
+    el.pageVocabCount.textContent = total;
+    el.pageVocabSection.classList.toggle('hidden', !state.showVocab || total === 0);
+
+    if (!state.pageVocabOpen) {
+      el.pageVocabGrid.classList.add('hidden');
+      el.togglePageVocab.textContent = '펼치기';
+      return;
+    }
+    el.pageVocabGrid.classList.remove('hidden');
+    el.togglePageVocab.textContent = '접기';
+
+    const phraseCards = pagePhrases.map(ph => `
+      <div class="pv-card">
+        <div class="pv-head">
+          <span class="pv-word">${escapeHtml(ph.phrase)}</span>
+          <span class="lvl-badge lvl-${ph.level}">${LEVEL_LABELS[ph.level] || ph.level}</span>
+        </div>
+        ${ph.pron ? `<div class="pv-pron">[${escapeHtml(ph.pron)}]</div>` : ''}
+        <div class="pv-ko">${escapeHtml(ph.ko)}</div>
+        <div class="pv-en">${escapeHtml(ph.en)}</div>
+      </div>
+    `).join('');
+
+    const wordCards = keys.map(k => {
+      const v = VOCAB_DICT[k];
+      if (!v) return '';
+      const lemmaTxt = v.lemma ? ` <span class="vp-lemma">(${escapeHtml(v.lemma)})</span>` : '';
+      return `
+        <div class="pv-card">
+          <div class="pv-head">
+            <span class="pv-word">${escapeHtml(v.display)}${lemmaTxt}</span>
+            <span class="lvl-badge lvl-${v.level}">${LEVEL_LABELS[v.level] || v.level}</span>
+          </div>
+          ${v.pron ? `<div class="pv-pron">[${escapeHtml(v.pron)}]</div>` : ''}
+          <div class="pv-ko">${escapeHtml(v.ko)}</div>
+          <div class="pv-en">${escapeHtml(v.en)}</div>
+        </div>
+      `;
+    }).join('');
+
+    el.pageVocabGrid.innerHTML = phraseCards + wordCards;
+  }
+
+  let activeWordEl = null;
+  function hideVocabPopover() {
+    if (el.vocabPopover) el.vocabPopover.classList.add('hidden');
+    if (activeWordEl) {
+      activeWordEl.classList.remove('active-word');
+      activeWordEl = null;
+    }
+  }
+
+  function showVocabPopover(targetEl, key) {
+    const v = VOCAB_DICT[key];
+    if (!v || !el.vocabPopover) return;
+    if (activeWordEl) activeWordEl.classList.remove('active-word');
+    activeWordEl = targetEl;
+    activeWordEl.classList.add('active-word');
+
+    const lemmaPart = v.lemma ? `<span class="vp-lemma">원형: ${escapeHtml(v.lemma)}</span>` : '';
+    const pronPart = v.pron ? `<div class="vp-pron">[${escapeHtml(v.pron)}]</div>` : '';
+    el.vocabPopover.innerHTML = `
+      <div class="vp-top">
+        <div class="vp-word-group">
+          <span class="vp-word">${escapeHtml(v.display)}</span>
+          <span class="vp-pos">${escapeHtml(v.pos)}</span>
+          ${lemmaPart}
+        </div>
+        <span class="lvl-badge lvl-${v.level}">${LEVEL_LABELS[v.level] || v.level}</span>
+      </div>
+      ${pronPart}
+      <p class="vp-ko">${escapeHtml(v.ko)}</p>
+      <p class="vp-en">${escapeHtml(v.en)}</p>
+    `;
+    el.vocabPopover.classList.remove('hidden');
+
+    const rect = targetEl.getBoundingClientRect();
+    const popRect = el.vocabPopover.getBoundingClientRect();
+    let top = rect.bottom + 8;
+    if (top + popRect.height > window.innerHeight - 12) {
+      top = Math.max(12, rect.top - popRect.height - 8);
+    }
+    let left = rect.left + (rect.width / 2) - (popRect.width / 2);
+    left = Math.max(12, Math.min(window.innerWidth - popRect.width - 12, left));
+    el.vocabPopover.style.top = `${top}px`;
+    el.vocabPopover.style.left = `${left}px`;
   }
 
   function buildVerseHTML(page) {
@@ -239,6 +367,10 @@
     // Progress bar
     const pct = (state.currentPage / TOTAL) * 100;
     el.progressFill.style.width = `${pct}%`;
+
+    // Render current page vocabulary list
+    renderPageVocab(page.printed_page);
+    hideVocabPopover();
 
     // Highlight active TOC item
     updateTocActive();
@@ -551,6 +683,41 @@
     });
   }
 
+  function applyVocabMode() {
+    document.body.classList.toggle('vocab-on', state.showVocab);
+    if (el.btnVocab) el.btnVocab.classList.toggle('active', state.showVocab);
+    if (!state.showVocab) hideVocabPopover();
+    renderPageVocab(state.currentPage);
+  }
+
+  if (el.btnVocab) {
+    el.btnVocab.addEventListener('click', () => {
+      state.showVocab = !state.showVocab;
+      applyVocabMode();
+      showToast(state.showVocab ? '단어 도움(클릭 뜻풀이·발음)을 켰습니다.' : '단어 도움을 껐습니다.');
+    });
+  }
+
+  if (el.togglePageVocab) {
+    el.togglePageVocab.addEventListener('click', () => {
+      state.pageVocabOpen = !state.pageVocabOpen;
+      renderPageVocab(state.currentPage);
+    });
+  }
+
+  // Click on any highlighted vocab word in page or scroll view
+  document.addEventListener('click', e => {
+    const vw = e.target.closest('.vocab-word');
+    if (vw && state.showVocab) {
+      e.stopPropagation();
+      showVocabPopover(vw, vw.dataset.v);
+      return;
+    }
+    if (el.vocabPopover && !el.vocabPopover.contains(e.target)) {
+      hideVocabPopover();
+    }
+  });
+
   el.btnCompare.addEventListener('click', () => {
     state.comparing = !state.comparing;
     renderCurrentPage();
@@ -646,6 +813,7 @@
     if (e.key === 'Escape') {
       closeSearch();
       closeDrawer();
+      hideVocabPopover();
       el.settingsPopover.classList.add('hidden');
       return;
     }
@@ -681,5 +849,6 @@
   renderToc();
   renderBookmarks();
   applyVisualSettings();
+  applyVocabMode();
   setMode(state.mode);
 })();
