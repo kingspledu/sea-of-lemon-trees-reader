@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>캐릭터 일관성 시트 — A Sea of Lemon Trees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .char-page-main {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 28px 22px 72px;
+    }
+
+    .char-hero {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sheet);
+      padding: 26px 32px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .char-hero h1 {
+      margin: 0 0 6px;
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .char-hero p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      max-width: 680px;
+    }
+
+    .char-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-sheet);
+      color: var(--text-muted);
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      background: var(--bg-hover);
+      color: var(--text-main);
+    }
+
+    .filter-pill.active {
+      background: var(--bg-active);
+      border-color: var(--accent);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .char-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(520px, 1fr));
+      gap: 24px;
+    }
+
+    @media (max-width: 600px) {
+      .char-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .char-card {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      box-shadow: var(--shadow-sheet);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .char-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .char-portrait-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #7f8285;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .char-portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .char-portrait-wrap:hover img {
+      transform: scale(1.03);
+    }
+
+    .char-group-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(24, 20, 15, 0.72);
+      color: #FAF6EE;
+      backdrop-filter: blur(4px);
+    }
+
+    .char-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .char-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .char-name {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .char-role {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-leaf);
+    }
+
+    .char-desc {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-main);
+    }
+
+    .char-evidence {
+      margin: 0;
+      font-size: 12.2px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      padding-left: 10px;
+      border-left: 2px solid var(--accent);
+    }
+
+    .char-pages {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+
+    .page-chip {
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      transition: all 0.14s ease;
+    }
+
+    .page-chip:hover {
+      background: var(--bg-active);
+      border-color: var(--accent);
+      color: var(--text-main);
+    }
+
+    .char-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .copy-prompt-btn {
+      font-family: var(--font-ui);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-app);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .copy-prompt-btn:hover {
+      background: var(--bg-hover);
+      color: var(--text-main);
+    }
+
+    /* Raw 2x2 Sheet View */
+    .sheets-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .sheet-card {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      box-shadow: var(--shadow-sheet);
+      padding: 18px 22px 22px;
+    }
+
+    .sheet-card h3 {
+      margin: 0 0 12px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .sheet-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .sheet-lineup-legend {
+      margin: 12px 0 0;
+      font-size: 12.8px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      padding: 10px 14px;
+      background: var(--bg-app);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .height-scale-card {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      box-shadow: var(--shadow-sheet);
+      padding: 20px 24px 24px;
+    }
+
+    .height-scale-card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .height-scale-card .scale-sub {
+      margin: 0 0 18px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .height-bars {
+      display: grid;
+      grid-template-columns: repeat(20, minmax(46px, 1fr));
+      gap: 6px;
+      align-items: end;
+      height: 260px;
+      padding: 18px 8px 8px;
+      overflow-x: auto;
+      background:
+        repeating-linear-gradient(
+          to top,
+          transparent 0,
+          transparent 39px,
+          var(--border) 39px,
+          var(--border) 40px
+        );
+      border-bottom: 2px solid var(--border);
+    }
+
+    .h-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      height: 100%;
+      gap: 4px;
+    }
+
+    .h-val {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .h-bar {
+      width: 28px;
+      border-radius: 6px 6px 2px 2px;
+      background: linear-gradient(180deg, var(--accent), var(--accent-leaf));
+      transition: opacity 0.15s ease;
+    }
+
+    .h-bar:hover {
+      opacity: 0.85;
+    }
+
+    .h-name {
+      font-size: 10.5px;
+      font-weight: 600;
+      text-align: center;
+      color: var(--text-main);
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      max-height: 82px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      margin-top: 6px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 10, 8, 0.82);
+      backdrop-filter: blur(5px);
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-inner {
+      max-width: 1120px;
+      width: 100%;
+      background: var(--bg-elevated);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-pop);
+    }
+
+    .lightbox-inner img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .lightbox-caption {
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lightbox-caption h4 {
+      margin: 0 0 4px;
+      font-family: var(--font-serif);
+      font-size: 22px;
+    }
+
+    .lightbox-caption p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .nav-link-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      transition: background 0.15s ease;
+    }
+
+    .nav-link-btn:hover {
+      background: var(--bg-hover);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="nav-link-btn" href="index.html">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+        <span>원문 읽기</span>
+      </a>
+    </div>
+
+    <div class="topbar-center">
+      <div class="book-brand" onclick="location.href='index.html'">
+        <span class="lemon-dot" aria-hidden="true">🍋</span>
+        <span class="brand-title">A Sea of Lemon Trees</span>
+        <span class="brand-range">캐릭터 일관성 시트</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="mode-switch" role="group" aria-label="보기 방식">
+        <button class="mode-btn active" id="viewCards">인물별 시트 (20)</button>
+        <button class="mode-btn" id="viewHeight">키 비교 시트 (3)</button>
+        <button class="mode-btn" id="viewSheets">2×2 요약 (5)</button>
+      </div>
+      <div class="mode-switch" role="group" aria-label="테마">
+        <button class="mode-btn" data-theme-set="paper">페이퍼</button>
+        <button class="mode-btn" data-theme-set="sepia">세피아</button>
+        <button class="mode-btn" data-theme-set="night">다크</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="char-page-main">
+    <section class="char-hero">
+      <div>
+        <h1>Character Consistency Sheet (실사풍 · 1930s)</h1>
+        <p>
+          원문 1–101쪽의 실제 묘사(Mr. Green의 푸른 눈과 윙팁 구두, Dominga·Manuela의 키 차이, Papá 눈 밑의 그늘 등)를 바탕으로
+          <strong>20명의 주요 등장인물</strong>을 1930년대 남부 캘리포니아 35mm 실사 영화 스틸 스타일로 고정한 레퍼런스 페이지입니다.
+          각 인물의 페이지 배지를 클릭하면 원문의 해당 페이지로 바로 이동합니다.
+        </p>
+      </div>
+    </section>
+
+    <div class="char-controls" id="filterBar">
+      <div class="filter-pills">
+        <button class="filter-pill active" data-group="all">전체 (20)</button>
+        <button class="filter-pill" data-group="family">알바레즈 가족 (6)</button>
+        <button class="filter-pill" data-group="friends">절친 &amp; 친구들 (8)</button>
+        <button class="filter-pill" data-group="school">학교 어른들 (2)</button>
+        <button class="filter-pill" data-group="colonia">라 콜로니아 &amp; 성당 (4)</button>
+      </div>
+    </div>
+
+    <section class="char-grid" id="charGrid"></section>
+    <section class="sheets-stack hidden" id="heightStack"></section>
+    <section class="sheets-stack hidden" id="sheetsStack"></section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <img id="lbImg" alt="캐릭터 확대 이미지" />
+      <div class="lightbox-caption">
+        <div>
+          <h4 id="lbName"></h4>
+          <p id="lbDesc"></p>
+        </div>
+        <button class="icon-btn close-btn" id="lbClose" aria-label="닫기">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/characters_ui.js"></script>
+  <script>
+    (() => {
+      const DATA = window.CHARACTER_DATA;
+      const STORAGE_KEY = 'lemon_trees_reader_v1';
+      let currentGroup = 'all';
+
+      // Sync theme with main reader
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (_) {}
+      const initTheme = ['paper', 'sepia', 'night'].includes(saved.theme) ? saved.theme : 'paper';
+
+      function setTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        document.querySelectorAll('[data-theme-set]').forEach(b => {
+          b.classList.toggle('active', b.dataset.themeSet === t);
+        });
+        saved.theme = t;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (_) {}
+      }
+      setTheme(initTheme);
+
+      document.querySelectorAll('[data-theme-set]').forEach(b => {
+        b.addEventListener('click', () => setTheme(b.dataset.themeSet));
+      });
+
+      const charGrid = document.getElementById('charGrid');
+      const heightStack = document.getElementById('heightStack');
+      const sheetsStack = document.getElementById('sheetsStack');
+      const filterBar = document.getElementById('filterBar');
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+      }
+
+      function renderCards() {
+        const list = currentGroup === 'all'
+          ? DATA.characters
+          : DATA.characters.filter(c => c.group === currentGroup);
+
+        charGrid.innerHTML = list.map(c => {
+          const sheetImg = `characters/sheets_individual/${c.id}.png`;
+          return `
+          <article class="char-card">
+            <div class="char-portrait-wrap" data-id="${c.id}">
+              <img src="${sheetImg}" alt="${c.name} 캐릭터 시트" loading="lazy" />
+              <span class="char-group-tag">${c.groupLabel}</span>
+            </div>
+            <div class="char-body">
+              <div class="char-header">
+                <h2 class="char-name">${c.name}</h2>
+              </div>
+              <div class="char-role">${c.role}</div>
+              <p class="char-desc">${c.visual}</p>
+              <p class="char-evidence">${c.evidence}</p>
+              <div class="char-pages">
+                ${c.pages.map(p => `<a class="page-chip" href="index.html#page=${p}" title="원문 ${p}쪽으로 이동">p. ${p}</a>`).join('')}
+              </div>
+              <div class="char-footer">
+                <button class="copy-prompt-btn" data-prompt="${c.prompt.replace(/"/g, '&quot;')}">영문 일관성 프롬프트 복사</button>
+              </div>
+            </div>
+          </article>
+        `;
+        }).join('');
+      }
+
+      function renderHeightView() {
+        const sortedChars = [...DATA.characters]
+          .map(c => ({ ...c, cm: DATA.heightsCm[c.id] || 150 }))
+          .sort((a, b) => b.cm - a.cm);
+
+        const maxCm = 190;
+        const barsHtml = sortedChars.map(c => {
+          const hPx = Math.round((c.cm / maxCm) * 180);
+          return `
+            <div class="h-col" title="${c.name}: ${c.cm}cm (${c.role})">
+              <span class="h-val">${c.cm}</span>
+              <div class="h-bar" style="height:${hPx}px"></div>
+            </div>
+          `;
+        }).join('');
+
+        const namesHtml = sortedChars.map(c => `
+          <div style="text-align:center;font-size:10.5px;font-weight:600;color:var(--text-main);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${c.name}">${c.name.split(' ')[0]}</div>
+        `).join('');
+
+        const sheetsHtml = DATA.heightSheets.map(s => `
+          <article class="sheet-card">
+            <h3>${s.title}</h3>
+            <img src="${s.path}" alt="${s.title}" class="zoomable-sheet" data-title="${s.title}" data-desc="${s.lineup}" loading="lazy" />
+            <p class="sheet-lineup-legend"><strong>좌→우 순서:</strong> ${s.lineup}</p>
+          </article>
+        `).join('');
+
+        heightStack.innerHTML = sheetsHtml + `
+          <article class="height-scale-card">
+            <h3>전 등장인물 20명 신장 스케일 비교 (cm)</h3>
+            <p class="scale-sub">Mr. Green(181cm)부터 Manuela(124cm)까지 전체 20명의 상대 신장 기준표입니다. (원문 p.30: Dominga는 또래보다 크고, Manuela는 까치발을 들어도 언니 어깨에 겨우 닿는 크기)</p>
+            <div class="height-bars">${barsHtml}</div>
+            <div style="display:grid;grid-template-columns:repeat(20, minmax(46px, 1fr));gap:6px;padding:8px 8px 0;overflow-x:auto;">${namesHtml}</div>
+          </article>
+        `;
+      }
+
+      function renderSheets() {
+        sheetsStack.innerHTML = DATA.sheets.map(s => `
+          <article class="sheet-card">
+            <h3>${s.title}</h3>
+            <img src="${s.path}" alt="${s.title}" class="zoomable-sheet" data-title="${s.title}" data-desc="" loading="lazy" />
+          </article>
+        `).join('');
+      }
+
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentGroup = btn.dataset.group;
+          renderCards();
+        });
+      });
+
+      const viewCards = document.getElementById('viewCards');
+      const viewHeight = document.getElementById('viewHeight');
+      const viewSheets = document.getElementById('viewSheets');
+
+      function setView(which) {
+        viewCards.classList.toggle('active', which === 'cards');
+        viewHeight.classList.toggle('active', which === 'height');
+        viewSheets.classList.toggle('active', which === 'sheets');
+
+        charGrid.classList.toggle('hidden', which !== 'cards');
+        filterBar.classList.toggle('hidden', which !== 'cards');
+        heightStack.classList.toggle('hidden', which !== 'height');
+        sheetsStack.classList.toggle('hidden', which !== 'sheets');
+      }
+
+      viewCards.addEventListener('click', () => setView('cards'));
+      viewHeight.addEventListener('click', () => setView('height'));
+      viewSheets.addEventListener('click', () => setView('sheets'));
+
+      // Lightbox & Copy
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbName = document.getElementById('lbName');
+      const lbDesc = document.getElementById('lbDesc');
+
+      charGrid.addEventListener('click', async e => {
+        const copyBtn = e.target.closest('.copy-prompt-btn');
+        if (copyBtn) {
+          try {
+            await navigator.clipboard.writeText(copyBtn.dataset.prompt);
+            showToast('캐릭터 영문 프롬프트를 복사했습니다.');
+          } catch (_) {
+            showToast('복사에 실패했습니다.');
+          }
+          return;
+        }
+        const wrap = e.target.closest('.char-portrait-wrap');
+        if (wrap) {
+          const c = DATA.characters.find(x => x.id === wrap.dataset.id);
+          if (!c) return;
+          lbImg.src = `characters/sheets_individual/${c.id}.png`;
+          lbName.textContent = `${c.name} — ${c.role}`;
+          lbDesc.textContent = c.visual;
+          lightbox.classList.add('open');
+        }
+      });
+
+      document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+      lightbox.addEventListener('click', e => {
+        if (e.target === lightbox) lightbox.classList.remove('open');
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') lightbox.classList.remove('open');
+      });
+
+      [heightStack, sheetsStack].forEach(container => {
+        container.addEventListener('click', e => {
+          const img = e.target.closest('.zoomable-sheet');
+          if (!img) return;
+          lbImg.src = img.src;
+          lbName.textContent = img.dataset.title || '';
+          lbDesc.textContent = img.dataset.desc || '';
+          lightbox.classList.add('open');
+        });
+      });
+
+      renderCards();
+      renderHeightView();
+      renderSheets();
+    })();
+  </script>
+</body>
+</html>

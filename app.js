@@ -1,0 +1,655 @@
+(() => {
+  'use strict';
+
+  const BOOK = window.BOOK_DATA;
+  if (!BOOK || !Array.isArray(BOOK.pages)) {
+    document.body.innerHTML = '<p style="padding:2rem;font-family:sans-serif;">book_data.js를 불러오지 못했습니다.</p>';
+    return;
+  }
+
+  const TOTAL = BOOK.pages.length;
+  const STORAGE_KEY = 'lemon_trees_reader_v1';
+
+  // Map printed_page -> index
+  const pageByPrinted = new Map();
+  BOOK.pages.forEach((p, idx) => pageByPrinted.set(p.printed_page, idx));
+
+  // State
+  const state = {
+    currentPage: 1, // printed_page (1..101)
+    mode: 'page',   // 'page' | 'scroll'
+    comparing: false,
+    theme: 'paper',
+    fontSize: 20,
+    lineHeight: 1.65,
+    showScanBadge: true,
+    bookmarks: [],
+    scrollRendered: false
+  };
+
+  // Load saved state
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    if (saved.currentPage >= 1 && saved.currentPage <= TOTAL) state.currentPage = saved.currentPage;
+    if (saved.mode === 'page' || saved.mode === 'scroll') state.mode = saved.mode;
+    if (['paper', 'sepia', 'night'].includes(saved.theme)) state.theme = saved.theme;
+    if (saved.fontSize >= 15 && saved.fontSize <= 28) state.fontSize = saved.fontSize;
+    if (saved.lineHeight >= 1.35 && saved.lineHeight <= 2.1) state.lineHeight = saved.lineHeight;
+    if (typeof saved.showScanBadge === 'boolean') state.showScanBadge = saved.showScanBadge;
+    if (Array.isArray(saved.bookmarks)) state.bookmarks = saved.bookmarks;
+  } catch (_) {}
+
+  // Support deep link hash like index.html#page=100
+  const hashMatch = window.location.hash.match(/page=(\d+)/);
+  if (hashMatch) {
+    const hp = Number(hashMatch[1]);
+    if (hp >= 1 && hp <= TOTAL) state.currentPage = hp;
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        currentPage: state.currentPage,
+        mode: state.mode,
+        theme: state.theme,
+        fontSize: state.fontSize,
+        lineHeight: state.lineHeight,
+        showScanBadge: state.showScanBadge,
+        bookmarks: state.bookmarks
+      }));
+    } catch (_) {}
+  }
+
+  // DOM Elements
+  const el = {
+    progressFill: document.getElementById('progressFill'),
+    bookBrand: document.getElementById('bookBrand'),
+    btnToc: document.getElementById('btnToc'),
+    btnSearch: document.getElementById('btnSearch'),
+    btnCompare: document.getElementById('btnCompare'),
+    btnSettings: document.getElementById('btnSettings'),
+    modePage: document.getElementById('modePage'),
+    modeScroll: document.getElementById('modeScroll'),
+
+    drawerBackdrop: document.getElementById('drawerBackdrop'),
+    tocDrawer: document.getElementById('tocDrawer'),
+    closeToc: document.getElementById('closeToc'),
+    tabToc: document.getElementById('tabToc'),
+    tabBookmarks: document.getElementById('tabBookmarks'),
+    tocCount: document.getElementById('tocCount'),
+    bookmarkCount: document.getElementById('bookmarkCount'),
+    tocFilterWrap: document.getElementById('tocFilterWrap'),
+    tocFilter: document.getElementById('tocFilter'),
+    tocList: document.getElementById('tocList'),
+    bookmarkList: document.getElementById('bookmarkList'),
+
+    searchModal: document.getElementById('searchModal'),
+    searchInput: document.getElementById('searchInput'),
+    clearSearch: document.getElementById('clearSearch'),
+    closeSearch: document.getElementById('closeSearch'),
+    searchMeta: document.getElementById('searchMeta'),
+    searchResults: document.getElementById('searchResults'),
+
+    settingsPopover: document.getElementById('settingsPopover'),
+    fontRange: document.getElementById('fontRange'),
+    fontSizeVal: document.getElementById('fontSizeVal'),
+    fontDec: document.getElementById('fontDec'),
+    fontInc: document.getElementById('fontInc'),
+    lhRange: document.getElementById('lhRange'),
+    lineHeightVal: document.getElementById('lineHeightVal'),
+    lhDec: document.getElementById('lhDec'),
+    lhInc: document.getElementById('lhInc'),
+    toggleScanBadge: document.getElementById('toggleScanBadge'),
+
+    pageStage: document.getElementById('pageStage'),
+    scrollStage: document.getElementById('scrollStage'),
+    bookSpread: document.getElementById('bookSpread'),
+    pageBadge: document.getElementById('pageBadge'),
+    scanBadge: document.getElementById('scanBadge'),
+    btnBookmark: document.getElementById('btnBookmark'),
+    btnCopy: document.getElementById('btnCopy'),
+    verseContainer: document.getElementById('verseContainer'),
+    sheetFolio: document.getElementById('sheetFolio'),
+
+    scanSheet: document.getElementById('scanSheet'),
+    scanImgLabel: document.getElementById('scanImgLabel'),
+    scanImg: document.getElementById('scanImg'),
+    btnCloseScan: document.getElementById('btnCloseScan'),
+
+    btnPrev: document.getElementById('btnPrev'),
+    btnNext: document.getElementById('btnNext'),
+    pageInput: document.getElementById('pageInput'),
+    pageSlider: document.getElementById('pageSlider'),
+    toast: document.getElementById('toast')
+  };
+
+  // Toast helper
+  let toastTimer = null;
+  function showToast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2100);
+  }
+
+  // Render verse HTML for a page object
+  function buildVerseHTML(page) {
+    return page.stanzas.map(stanza => {
+      const lines = stanza.map(line => {
+        const classes = ['verse-line'];
+        if (line.is_opening) classes.push('is-opening');
+        if (line.is_heading) classes.push('is-heading');
+        if (line.spaced) classes.push('is-spaced');
+        if (line.align === 'center') classes.push('align-center');
+        if (line.align === 'right') classes.push('align-right');
+        const indentVal = typeof line.indent === 'number' ? line.indent : 0;
+        const styleAttr = indentVal > 0 ? ` style="--indent:${indentVal}"` : '';
+        return `<span class="${classes.join(' ')}"${styleAttr}>${line.html}</span>`;
+      }).join('');
+      return `<div class="stanza">${lines}</div>`;
+    }).join('');
+  }
+
+  // Plain text of a page for copy
+  function getPagePlainText(page) {
+    return page.stanzas
+      .map(stanza => stanza.map(line => {
+        const spaces = line.indent ? ' '.repeat(Math.round(line.indent * 2)) : '';
+        return spaces + line.plain;
+      }).join('\n'))
+      .join('\n\n');
+  }
+
+  // Find current section title for a given printed page
+  function getSectionForPage(printedPage) {
+    let current = '';
+    for (const poem of BOOK.poems) {
+      if (poem.printed_page <= printedPage) current = poem.title;
+      else break;
+    }
+    return current;
+  }
+
+  // Scan image relative path
+  function getScanImagePath(pdfPage) {
+    return `pages_img/sea if lemon trees 001 to 100-p${pdfPage}-1.png`;
+  }
+
+  // Render single page view
+  function renderCurrentPage() {
+    const idx = pageByPrinted.get(state.currentPage) ?? 0;
+    const page = BOOK.pages[idx];
+
+    el.pageBadge.textContent = `Page ${page.printed_page}`;
+    el.verseContainer.innerHTML = buildVerseHTML(page);
+
+    // Folio left on even pages, right on odd pages (authentic book layout)
+    el.sheetFolio.textContent = page.printed_page;
+    el.sheetFolio.className = 'sheet-folio ' + (page.printed_page % 2 === 1 ? 'folio-right' : 'folio-left');
+
+    // Scan order correction badge
+    if (state.showScanBadge && page.pdf_page !== page.printed_page) {
+      el.scanBadge.textContent = `스캔 순서 보정 · PDF p.${page.pdf_page}`;
+      el.scanBadge.classList.remove('hidden');
+    } else {
+      el.scanBadge.classList.add('hidden');
+    }
+
+    // Compare scan panel
+    if (state.comparing) {
+      el.scanSheet.classList.remove('hidden');
+      el.bookSpread.classList.add('comparing');
+      el.btnCompare.classList.add('active');
+      el.scanImgLabel.textContent = `원본 스캔 (PDF p.${page.pdf_page} → 인쇄 p.${page.printed_page})`;
+      el.scanImg.src = getScanImagePath(page.pdf_page);
+    } else {
+      el.scanSheet.classList.add('hidden');
+      el.bookSpread.classList.remove('comparing');
+      el.btnCompare.classList.remove('active');
+    }
+
+    // Bookmark button state
+    const isBm = state.bookmarks.includes(page.printed_page);
+    el.btnBookmark.classList.toggle('bookmarked', isBm);
+
+    // Navigation controls
+    el.btnPrev.disabled = state.currentPage <= 1;
+    el.btnNext.disabled = state.currentPage >= TOTAL;
+    el.pageInput.value = state.currentPage;
+    el.pageSlider.value = state.currentPage;
+
+    // Progress bar
+    const pct = (state.currentPage / TOTAL) * 100;
+    el.progressFill.style.width = `${pct}%`;
+
+    // Highlight active TOC item
+    updateTocActive();
+    saveState();
+  }
+
+  // Render full scroll view (lazy once)
+  function renderScrollView() {
+    if (state.scrollRendered) return;
+    const frag = document.createDocumentFragment();
+    BOOK.pages.forEach(page => {
+      const card = document.createElement('article');
+      card.className = 'scroll-page-card';
+      card.id = `scroll-p-${page.printed_page}`;
+      card.dataset.page = page.printed_page;
+
+      const scanNote = (page.pdf_page !== page.printed_page)
+        ? `<span class="scan-corrected-badge scroll-scan-badge${state.showScanBadge ? '' : ' hidden'}">PDF p.${page.pdf_page}</span>`
+        : '';
+
+      card.innerHTML = `
+        <div class="sheet-toolbar">
+          <div class="sheet-meta-left">
+            <span class="page-badge">Page ${page.printed_page}</span>
+            ${scanNote}
+          </div>
+          <div class="sheet-meta-right">
+            <button class="mini-btn scroll-open-page" data-page="${page.printed_page}" title="페이지 모드로 열기">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="verse-container">${buildVerseHTML(page)}</div>
+        <footer class="sheet-folio ${page.printed_page % 2 === 1 ? 'folio-right' : 'folio-left'}">${page.printed_page}</footer>
+      `;
+      frag.appendChild(card);
+    });
+    el.scrollStage.appendChild(frag);
+    state.scrollRendered = true;
+
+    // Click to switch to page view at that page
+    el.scrollStage.addEventListener('click', (e) => {
+      const btn = e.target.closest('.scroll-open-page');
+      if (!btn) return;
+      const p = Number(btn.dataset.page);
+      state.currentPage = p;
+      setMode('page');
+    });
+  }
+
+  // Switch reading mode
+  function setMode(mode) {
+    state.mode = mode;
+    el.modePage.classList.toggle('active', mode === 'page');
+    el.modeScroll.classList.toggle('active', mode === 'scroll');
+
+    if (mode === 'page') {
+      el.pageStage.classList.remove('hidden');
+      el.scrollStage.classList.add('hidden');
+      el.btnCompare.classList.remove('hidden');
+      renderCurrentPage();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } else {
+      el.pageStage.classList.add('hidden');
+      el.scrollStage.classList.remove('hidden');
+      el.btnCompare.classList.add('hidden');
+      renderScrollView();
+      const target = document.getElementById(`scroll-p-${state.currentPage}`);
+      if (target) target.scrollIntoView({ behavior: 'instant' });
+    }
+    saveState();
+  }
+
+  function goToPage(pageNum, smoothScroll = false) {
+    const clamped = Math.max(1, Math.min(TOTAL, Number(pageNum) || 1));
+    state.currentPage = clamped;
+    if (state.mode === 'page') {
+      renderCurrentPage();
+      window.scrollTo({ top: 0, behavior: smoothScroll ? 'smooth' : 'instant' });
+    } else {
+      renderScrollView();
+      const target = document.getElementById(`scroll-p-${clamped}`);
+      if (target) target.scrollIntoView({ behavior: smoothScroll ? 'smooth' : 'instant' });
+      saveState();
+    }
+  }
+
+  // Theme & Typography
+  function applyVisualSettings() {
+    document.documentElement.setAttribute('data-theme', state.theme);
+    document.documentElement.style.setProperty('--reader-font-size', `${state.fontSize}px`);
+    document.documentElement.style.setProperty('--reader-line-height', String(state.lineHeight));
+
+    el.fontRange.value = state.fontSize;
+    el.fontSizeVal.textContent = `${state.fontSize}px`;
+    el.lhRange.value = state.lineHeight;
+    el.lineHeightVal.textContent = state.lineHeight.toFixed(2);
+    el.toggleScanBadge.checked = state.showScanBadge;
+
+    document.querySelectorAll('.theme-pill').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.themeVal === state.theme);
+    });
+
+    // Update scroll scan badges if already rendered
+    document.querySelectorAll('.scroll-scan-badge').forEach(b => {
+      b.classList.toggle('hidden', !state.showScanBadge);
+    });
+
+    renderCurrentPage();
+  }
+
+  // TOC & Bookmarks
+  function renderToc(filterText = '') {
+    const q = filterText.trim().toLowerCase();
+    const items = BOOK.poems.filter(poem => {
+      if (!q) return true;
+      return poem.title.toLowerCase().includes(q) || String(poem.printed_page).includes(q);
+    });
+
+    el.tocCount.textContent = BOOK.poems.length;
+
+    if (!items.length) {
+      el.tocList.innerHTML = '<div class="empty-state">일치하는 목차 항목이 없습니다.</div>';
+      return;
+    }
+
+    el.tocList.innerHTML = items.map(poem => `
+      <button class="toc-item" data-page="${poem.printed_page}">
+        <span class="toc-title">${poem.title}</span>
+        <span class="toc-page">p. ${poem.printed_page}</span>
+      </button>
+    `).join('');
+
+    updateTocActive();
+  }
+
+  function updateTocActive() {
+    let activePage = 1;
+    for (const poem of BOOK.poems) {
+      if (poem.printed_page <= state.currentPage) activePage = poem.printed_page;
+      else break;
+    }
+    el.tocList.querySelectorAll('.toc-item').forEach(item => {
+      item.classList.toggle('current', Number(item.dataset.page) === activePage);
+    });
+  }
+
+  function renderBookmarks() {
+    el.bookmarkCount.textContent = state.bookmarks.length;
+    if (!state.bookmarks.length) {
+      el.bookmarkList.innerHTML = '<div class="empty-state">저장된 북마크가 없습니다.<br/>페이지 우측 상단의 북마크 아이콘을 눌러 저장하세요.</div>';
+      return;
+    }
+    const sorted = [...state.bookmarks].sort((a, b) => a - b);
+    el.bookmarkList.innerHTML = sorted.map(p => {
+      const sec = getSectionForPage(p) || `Page ${p}`;
+      return `
+        <button class="toc-item" data-page="${p}">
+          <span class="toc-title">${sec}</span>
+          <span class="toc-page">p. ${p}</span>
+        </button>
+      `;
+    }).join('');
+  }
+
+  function openDrawer(tab = 'toc') {
+    el.drawerBackdrop.classList.add('open');
+    el.tocDrawer.classList.add('open');
+    switchDrawerTab(tab);
+  }
+
+  function closeDrawer() {
+    el.drawerBackdrop.classList.remove('open');
+    el.tocDrawer.classList.remove('open');
+  }
+
+  function switchDrawerTab(tab) {
+    const isToc = tab === 'toc';
+    el.tabToc.classList.toggle('active', isToc);
+    el.tabBookmarks.classList.toggle('active', !isToc);
+    el.tocFilterWrap.classList.toggle('hidden', !isToc);
+    el.tocList.classList.toggle('hidden', !isToc);
+    el.bookmarkList.classList.toggle('hidden', isToc);
+    if (!isToc) renderBookmarks();
+  }
+
+  // Search
+  function escapeHtml(str) {
+    return str.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+  }
+
+  function normalizeForSearch(str) {
+    return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+
+  function runSearch(query) {
+    const raw = query.trim();
+    el.clearSearch.classList.toggle('hidden', !raw);
+    if (!raw) {
+      el.searchMeta.textContent = '검색어를 입력하면 1–101페이지 전체에서 원문을 찾습니다.';
+      el.searchResults.innerHTML = '';
+      return;
+    }
+
+    const normQ = normalizeForSearch(raw);
+    const hits = [];
+
+    for (const page of BOOK.pages) {
+      const matchedLines = [];
+      for (const stanza of page.stanzas) {
+        for (const line of stanza) {
+          if (normalizeForSearch(line.plain).includes(normQ)) {
+            matchedLines.push(line.plain);
+          }
+        }
+      }
+      if (matchedLines.length) {
+        hits.push({
+          printed_page: page.printed_page,
+          section: getSectionForPage(page.printed_page),
+          lines: matchedLines.slice(0, 3)
+        });
+      }
+    }
+
+    el.searchMeta.textContent = `총 ${hits.length}개 페이지에서 검색되었습니다.`;
+
+    if (!hits.length) {
+      el.searchResults.innerHTML = '<div class="empty-state">검색 결과가 없습니다.</div>';
+      return;
+    }
+
+    const safeRegex = new RegExp(`(${raw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+    el.searchResults.innerHTML = hits.map(hit => {
+      const snippet = hit.lines
+        .map(l => escapeHtml(l).replace(safeRegex, '<mark>$1</mark>'))
+        .join('<br/>');
+      return `
+        <button class="search-hit" data-page="${hit.printed_page}">
+          <div class="search-hit-head">
+            <span class="search-hit-page">Page ${hit.printed_page}</span>
+            <span class="search-hit-section">${escapeHtml(hit.section)}</span>
+          </div>
+          <div class="search-hit-snippet">${snippet}</div>
+        </button>
+      `;
+    }).join('');
+  }
+
+  function openSearch() {
+    el.searchModal.classList.add('open');
+    setTimeout(() => el.searchInput.focus(), 50);
+  }
+
+  function closeSearch() {
+    el.searchModal.classList.remove('open');
+  }
+
+  // Event Listeners
+  el.bookBrand.addEventListener('click', () => goToPage(1, true));
+  el.btnToc.addEventListener('click', () => openDrawer('toc'));
+  el.closeToc.addEventListener('click', closeDrawer);
+  el.drawerBackdrop.addEventListener('click', closeDrawer);
+  el.tabToc.addEventListener('click', () => switchDrawerTab('toc'));
+  el.tabBookmarks.addEventListener('click', () => switchDrawerTab('bookmarks'));
+  el.tocFilter.addEventListener('input', e => renderToc(e.target.value));
+
+  [el.tocList, el.bookmarkList].forEach(container => {
+    container.addEventListener('click', e => {
+      const item = e.target.closest('.toc-item');
+      if (!item) return;
+      goToPage(Number(item.dataset.page), false);
+      closeDrawer();
+    });
+  });
+
+  el.btnSearch.addEventListener('click', openSearch);
+  el.closeSearch.addEventListener('click', closeSearch);
+  el.searchModal.addEventListener('click', e => {
+    if (e.target === el.searchModal) closeSearch();
+  });
+  el.searchInput.addEventListener('input', e => runSearch(e.target.value));
+  el.clearSearch.addEventListener('click', () => {
+    el.searchInput.value = '';
+    runSearch('');
+    el.searchInput.focus();
+  });
+  el.searchResults.addEventListener('click', e => {
+    const hit = e.target.closest('.search-hit');
+    if (!hit) return;
+    goToPage(Number(hit.dataset.page), false);
+    closeSearch();
+  });
+
+  el.modePage.addEventListener('click', () => setMode('page'));
+  el.modeScroll.addEventListener('click', () => setMode('scroll'));
+
+  el.btnCompare.addEventListener('click', () => {
+    state.comparing = !state.comparing;
+    renderCurrentPage();
+  });
+  el.btnCloseScan.addEventListener('click', () => {
+    state.comparing = false;
+    renderCurrentPage();
+  });
+
+  el.btnSettings.addEventListener('click', e => {
+    e.stopPropagation();
+    el.settingsPopover.classList.toggle('hidden');
+  });
+  document.addEventListener('click', e => {
+    if (!el.settingsPopover.contains(e.target) && !el.btnSettings.contains(e.target)) {
+      el.settingsPopover.classList.add('hidden');
+    }
+  });
+
+  document.querySelectorAll('.theme-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.theme = btn.dataset.themeVal;
+      applyVisualSettings();
+    });
+  });
+
+  el.fontRange.addEventListener('input', e => {
+    state.fontSize = Number(e.target.value);
+    applyVisualSettings();
+  });
+  el.fontDec.addEventListener('click', () => {
+    state.fontSize = Math.max(15, state.fontSize - 1);
+    applyVisualSettings();
+  });
+  el.fontInc.addEventListener('click', () => {
+    state.fontSize = Math.min(28, state.fontSize + 1);
+    applyVisualSettings();
+  });
+
+  el.lhRange.addEventListener('input', e => {
+    state.lineHeight = Number(e.target.value);
+    applyVisualSettings();
+  });
+  el.lhDec.addEventListener('click', () => {
+    state.lineHeight = Math.max(1.35, +(state.lineHeight - 0.05).toFixed(2));
+    applyVisualSettings();
+  });
+  el.lhInc.addEventListener('click', () => {
+    state.lineHeight = Math.min(2.1, +(state.lineHeight + 0.05).toFixed(2));
+    applyVisualSettings();
+  });
+
+  el.toggleScanBadge.addEventListener('change', e => {
+    state.showScanBadge = e.target.checked;
+    applyVisualSettings();
+  });
+
+  el.btnPrev.addEventListener('click', () => goToPage(state.currentPage - 1));
+  el.btnNext.addEventListener('click', () => goToPage(state.currentPage + 1));
+  el.pageSlider.addEventListener('input', e => goToPage(Number(e.target.value)));
+  el.pageInput.addEventListener('change', e => goToPage(Number(e.target.value)));
+
+  el.btnBookmark.addEventListener('click', () => {
+    const p = state.currentPage;
+    const idx = state.bookmarks.indexOf(p);
+    if (idx === -1) {
+      state.bookmarks.push(p);
+      showToast(`Page ${p} 북마크에 저장했습니다.`);
+    } else {
+      state.bookmarks.splice(idx, 1);
+      showToast(`Page ${p} 북마크를 해제했습니다.`);
+    }
+    renderBookmarks();
+    renderCurrentPage();
+  });
+
+  el.btnCopy.addEventListener('click', async () => {
+    const idx = pageByPrinted.get(state.currentPage) ?? 0;
+    const text = getPagePlainText(BOOK.pages[idx]);
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(`Page ${state.currentPage} 원문을 복사했습니다.`);
+    } catch (_) {
+      showToast('클립보드 복사에 실패했습니다.');
+    }
+  });
+
+  // Keyboard shortcuts
+  document.addEventListener('keydown', e => {
+    const tag = (e.target.tagName || '').toLowerCase();
+    const isInput = tag === 'input' || tag === 'textarea';
+
+    if (e.key === 'Escape') {
+      closeSearch();
+      closeDrawer();
+      el.settingsPopover.classList.add('hidden');
+      return;
+    }
+
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      openSearch();
+      return;
+    }
+
+    if (isInput) return;
+
+    if (state.mode === 'page') {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+        e.preventDefault();
+        goToPage(state.currentPage + 1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        goToPage(state.currentPage - 1);
+      }
+    }
+  });
+
+  // Update progress bar on scroll mode
+  window.addEventListener('scroll', () => {
+    if (state.mode !== 'scroll') return;
+    const scrollTop = window.scrollY;
+    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    el.progressFill.style.width = `${Math.min(100, (scrollTop / maxScroll) * 100)}%`;
+  }, { passive: true });
+
+  // Initial boot
+  renderToc();
+  renderBookmarks();
+  applyVisualSettings();
+  setMode(state.mode);
+})();

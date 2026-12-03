@@ -1,0 +1,111 @@
+{
+  "book": "A Sea of Lemon Trees: The Corrido of Roberto Alvarez",
+  "era_setting": "1930-1931 rural Lemon Grove, Southern California (la colonia, sunlit lemon orchards, modest wooden homes, Lemon Grove Grammar School, St. Theresa Catholic Church)",
+  "characters": {
+    "Roberto": {
+      "full_name": "Roberto Alvarez",
+      "role": "12-year-old Mexican-American boy, narrator, youngest child",
+      "prompt_token": "Roberto (a 12-year-old Mexican-American boy with warm brown skin, short slightly tousled dark hair, expressive dark brown eyes, wearing a simple 1930s cream collared button-up shirt with rolled sleeves, worn dark trousers with suspenders, and scuffed brown leather shoes)"
+    },
+    "Mamá": {
+      "full_name": "Mamá (Señora Alvarez)",
+      "role": "Roberto's mother",
+      "prompt_token": "Mamá (a warm, strong late-30s Mexican-American mother with warm brown skin, dark hair neatly tied back in a low bun, gentle determined eyes, wearing a modest 1930s floral cotton dress with a light apron)"
+    },
+    "Papá": {
+      "full_name": "Papá (Mr. Alvarez)",
+      "role": "Roberto's father",
+      "prompt_token": "Papá (an early-40s Mexican-American father with sun-weathered brown skin, short dark hair, neat mustache, faint gray-lavender shadows of hard work under his eyes yet a warm easy smile, wearing a worn 1930s work shirt and trousers)"
+    },
+    "Antonio": {
+      "full_name": "Antonio Alvarez",
+      "role": "Roberto's older brother",
+      "prompt_token": "Antonio (an 18-year-old Mexican-American young man, taller and broader than Roberto, neatly combed dark hair, wearing a 1930s button-up shirt and slacks)"
+    },
+    "Mercedes": {
+      "full_name": "Mercedes Alvarez",
+      "role": "Roberto's eldest sister",
+      "prompt_token": "Mercedes (a 16-year-old Mexican-American teenage girl with long dark hair tied half-up with a ribbon, wearing a modest 1930s cotton dress)"
+    },
+    "Beatrice": {
+      "full_name": "Beatrice Alvarez",
+      "role": "Roberto's older sister",
+      "prompt_token": "Beatrice (a 14-year-old Mexican-American girl with shoulder-length dark curly hair, wearing a modest 1930s cotton dress and cardigan)"
+    },
+    "David": {
+      "full_name": "David Ruiz",
+      "role": "Roberto's best friend",
+      "prompt_token": "David (a 12-year-old Mexican-American boy, Roberto's best friend, slightly slender with neat short dark hair and thoughtful dark eyes, wearing a 1930s patterned shirt or knit vest and worn trousers)"
+    },
+    "Carter": {
+      "full_name": "Carter",
+      "role": "Classmate and friend",
+      "prompt_token": "Carter (a lively 12-year-old Mexican-American boy with slightly wavy dark hair and a playful grin, wearing a 1930s rolled-sleeve shirt and casual trousers)"
+    },
+    "Pancho": {
+      "full_name": "Pancho",
+      "role": "Classmate and friend",
+      "prompt_token": "Pancho (a cheerful 11-year-old Mexican-American boy with a round smiling face, wearing a worn 1930s newsboy cap and overalls/suspenders)"
+    },
+    "Dominga": {
+      "full_name": "Dominga",
+      "role": "Tall older sister visiting from Oklahoma",
+      "prompt_token": "Dominga (a noticeably tall 14-year-old Mexican-American girl with clear brown eyes, long braided dark hair, quiet thoughtful expression, wearing a faded 1930s cotton dress)"
+    },
+    "Manuela": {
+      "full_name": "Manuela",
+      "role": "Small younger sister visiting from Oklahoma",
+      "prompt_token": "Manuela (a petite 8-year-old Mexican-American girl much shorter than her sister Dominga, clear brown eyes, dark hair in two braids, bright spirited expression, wearing a simple 1930s cotton dress)"
+    },
+    "Mary": {
+      "full_name": "Mary",
+      "role": "Classmate",
+      "prompt_token": "Mary (a 12-year-old Mexican-American girl with short bobbed dark hair, wearing a simple 1930s school dress)"
+    },
+    "Socorro": {
+      "full_name": "Socorro",
+      "role": "Classmate",
+      "prompt_token": "Socorro (a 12-year-old Mexican-American girl with long braided dark hair, wearing a simple 1930s school dress)"
+    },
+    "Enrique": {
+      "full_name": "Enrique",
+      "role": "Mischievous classmate",
+      "prompt_token": "Enrique (a 12-year-old Mexican-American boy with a sheepish grin, messy dark hair, untucked 1930s shirt)"
+    },
+    "Mr. Green": {
+      "full_name": "Mr. Green",
+      "role": "Principal of Lemon Grove Grammar School",
+      "prompt_token": "Mr. Green (a late-40s white American male school principal with distinct stormy blue eyes, neatly parted graying-brown hair, wearing a 1930s gray wool suit, tie, and polished leather wingtip shoes)"
+    },
+    "Mrs. Markland": {
+      "full_name": "Mrs. Markland",
+      "role": "Classroom teacher",
+      "prompt_token": "Mrs. Markland (a stern 40s white American female schoolteacher with brown hair pulled into a tight bun, wearing a 1930s high-collared blouse and long dark skirt, holding a wooden ruler)"
+    },
+    "Father Mesny": {
+      "full_name": "Father Mesny",
+      "role": "Parish priest at St. Theresa of the Child Jesus",
+      "prompt_token": "Father Mesny (a gentle 50s Catholic priest wearing a black cassock with a white Roman collar)"
+    },
+    "Tío Tiburcio": {
+      "full_name": "Tío Tiburcio",
+      "role": "Uncle in la colonia",
+      "prompt_token": "Tío Tiburcio (a sturdy late-40s Mexican-American uncle with a thick mustache, wearing a 1930s work shirt, vest, and worn hat)"
+    },
+    "Anastácio": {
+      "full_name": "Anastácio",
+      "role": "Neighbor guitarist",
+      "prompt_token": "Anastácio (a warm-smiling 20s Mexican-American young man in a white shirt and dark vest, playing a wooden acoustic guitar)"
+    },
+    "La Viuda Ramírez": {
+      "full_name": "La Viuda Ramírez",
+      "role": "Elderly widow neighbor",
+      "prompt_token": "La Viuda Ramírez (a wise 70s Mexican-American grandmother with silver-streaked hair draped in a dark woven rebozo shawl, gentle weathered face, dark long dress)"
+    },
+    "Señor González": {
+      "full_name": "Señor González",
+      "role": "Neighbor in la colonia",
+      "prompt_token": "Señor González (a dignified 50s Mexican-American man in a 1930s collared shirt and worn jacket)"
+    }
+  }
+}

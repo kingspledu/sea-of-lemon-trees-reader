@@ -1,0 +1,10 @@
+# Raw book scan images & scratch raw 2x2 sheets (kept local)
+pages_img/
+sheets_raw/
+style_samples/
+characters/portraits/
+data/batch_*.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
