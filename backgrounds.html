@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>배경 일관성 시트 — A Sea of Lemon Trees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .bg-page-main {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 28px 22px 72px;
+    }
+
+    .bg-hero {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sheet);
+      padding: 26px 32px;
+      margin-bottom: 22px;
+    }
+
+    .bg-hero h1 {
+      margin: 0 0 6px;
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .bg-hero p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      max-width: 780px;
+    }
+
+    .bg-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(540px, 1fr));
+      gap: 24px;
+    }
+
+    @media (max-width: 620px) {
+      .bg-grid { grid-template-columns: 1fr; }
+    }
+
+    .bg-card {
+      background: var(--bg-sheet);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      box-shadow: var(--shadow-sheet);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bg-img-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #222;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+
+    .bg-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .bg-img-wrap:hover img { transform: scale(1.02); }
+
+    .bg-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(24, 20, 15, 0.74);
+      color: #FAF6EE;
+      backdrop-filter: blur(4px);
+    }
+
+    .bg-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .bg-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .bg-en {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      color: var(--accent-leaf);
+      font-weight: 600;
+    }
+
+    .bg-desc {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-main);
+    }
+
+    .bg-pages {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .page-chip {
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .page-chip:hover {
+      background: var(--bg-active);
+      border-color: var(--accent);
+      color: var(--text-main);
+    }
+
+    .bg-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .copy-prompt-btn {
+      font-family: var(--font-ui);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-app);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .copy-prompt-btn:hover {
+      background: var(--bg-hover);
+      color: var(--text-main);
+    }
+
+    .nav-link-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+    }
+
+    .nav-link-btn:hover { background: var(--bg-hover); }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 10, 8, 0.84);
+      backdrop-filter: blur(5px);
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .lightbox.open { opacity: 1; pointer-events: auto; }
+    .lightbox-inner {
+      max-width: 1120px;
+      width: 100%;
+      background: var(--bg-elevated);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-pop);
+    }
+    .lightbox-inner img { width: 100%; height: auto; display: block; }
+    .lightbox-caption {
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .lightbox-caption h4 { margin: 0 0 4px; font-size: 19px; }
+    .lightbox-caption p { margin: 0; font-size: 13px; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="nav-link-btn" href="index.html">← 원문 읽기</a>
+      <a class="nav-link-btn" href="characters.html">캐릭터 시트</a>
+    </div>
+    <div class="topbar-center">
+      <div class="book-brand" onclick="location.href='index.html'">
+        <span class="lemon-dot" aria-hidden="true">🍋</span>
+        <span class="brand-title">A Sea of Lemon Trees</span>
+        <span class="brand-range">배경 일관성 시트</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="mode-switch" role="group" aria-label="테마">
+        <button class="mode-btn" data-theme-set="paper">페이퍼</button>
+        <button class="mode-btn" data-theme-set="sepia">세피아</button>
+        <button class="mode-btn" data-theme-set="night">다크</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="bg-page-main">
+    <section class="bg-hero">
+      <h1>Background Consistency Sheet (10대 핵심 로케이션 · 1930s)</h1>
+      <p>
+        원문 1–101쪽 전체에서 반복 등장하는 <strong>10대 핵심 배경</strong>을 1930년대 남부 캘리포니아 35mm 실사 영화 로케이션 시트(좌상: 와이드 마스터 / 우상: 눈높이 시선 / 좌하: 건축·자연 디테일 / 우하: 황혼·저녁·흐린 날씨 변주)로 고정한 기준 페이지입니다.
+      </p>
+    </section>
+
+    <section class="bg-grid" id="bgGrid"></section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <img id="lbImg" alt="배경 시트 확대" />
+      <div class="lightbox-caption">
+        <div>
+          <h4 id="lbName"></h4>
+          <p id="lbDesc"></p>
+        </div>
+        <button class="icon-btn close-btn" id="lbClose" aria-label="닫기">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/backgrounds_ui.js"></script>
+  <script>
+    (() => {
+      const DATA = window.BACKGROUND_DATA;
+      const STORAGE_KEY = 'lemon_trees_reader_v1';
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (_) {}
+      const initTheme = ['paper', 'sepia', 'night'].includes(saved.theme) ? saved.theme : 'paper';
+
+      function setTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        document.querySelectorAll('[data-theme-set]').forEach(b => b.classList.toggle('active', b.dataset.themeSet === t));
+        saved.theme = t;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (_) {}
+      }
+      setTheme(initTheme);
+      document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.themeSet)));
+
+      const bgGrid = document.getElementById('bgGrid');
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+      }
+
+      bgGrid.innerHTML = DATA.backgrounds.map((b, i) => `
+        <article class="bg-card">
+          <div class="bg-img-wrap" data-id="${b.id}">
+            <img src="${b.image}" alt="${b.name}" loading="lazy" />
+            <span class="bg-tag">${String(i+1).padStart(2,'0')} · ${b.groupLabel}</span>
+          </div>
+          <div class="bg-body">
+            <h2 class="bg-title">${b.name}</h2>
+            <div class="bg-en">${b.enName}</div>
+            <p class="bg-desc">${b.desc}</p>
+            <div class="bg-pages">
+              ${b.pages.map(p => `<a class="page-chip" href="index.html#page=${p}">p. ${p}</a>`).join('')}
+            </div>
+            <div class="bg-footer">
+              <button class="copy-prompt-btn" data-prompt="${b.prompt.replace(/"/g, '&quot;')}">영문 배경 일관성 프롬프트 복사</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbName = document.getElementById('lbName');
+      const lbDesc = document.getElementById('lbDesc');
+
+      bgGrid.addEventListener('click', async e => {
+        const btn = e.target.closest('.copy-prompt-btn');
+        if (btn) {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.prompt);
+            showToast('배경 영문 프롬프트를 복사했습니다.');
+          } catch (_) { showToast('복사에 실패했습니다.'); }
+          return;
+        }
+        const wrap = e.target.closest('.bg-img-wrap');
+        if (wrap) {
+          const b = DATA.backgrounds.find(x => x.id === wrap.dataset.id);
+          if (!b) return;
+          lbImg.src = b.image;
+          lbName.textContent = `${b.name} (${b.enName})`;
+          lbDesc.textContent = b.desc;
+          lightbox.classList.add('open');
+        }
+      });
+
+      document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+      lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+    })();
+  </script>
+</body>
+</html>
