@@ -48,7 +48,7 @@
     showVocab: true,
     pageVocabOpen: true,
     theme: 'paper',
-    fontSize: 20,
+    fontSize: 16,
     lineHeight: 1.65,
     showScanBadge: true,
     bookmarks: [],
@@ -62,7 +62,7 @@
     if (typeof saved.currentScene === 'number' && saved.currentScene >= 0 && saved.currentScene < TOTAL_SCENES) state.currentScene = saved.currentScene;
     if (['page', 'spread', 'scroll'].includes(saved.mode)) state.mode = saved.mode;
     if (['paper', 'sepia', 'night'].includes(saved.theme)) state.theme = saved.theme;
-    if (saved.fontSize >= 15 && saved.fontSize <= 28) state.fontSize = saved.fontSize;
+    if (saved.fontSize >= 12 && saved.fontSize <= 70) state.fontSize = saved.fontSize;
     if (saved.lineHeight >= 1.35 && saved.lineHeight <= 2.1) state.lineHeight = saved.lineHeight;
     if (typeof saved.showScanBadge === 'boolean') state.showScanBadge = saved.showScanBadge;
     if (Array.isArray(saved.bookmarks)) state.bookmarks = saved.bookmarks;
@@ -599,11 +599,11 @@
   // Theme & Typography
   function applyVisualSettings() {
     document.documentElement.setAttribute('data-theme', state.theme);
-    document.documentElement.style.setProperty('--reader-font-size', `${state.fontSize}px`);
+    document.documentElement.style.setProperty('--reader-font-size', `${state.fontSize}pt`);
     document.documentElement.style.setProperty('--reader-line-height', String(state.lineHeight));
 
     el.fontRange.value = state.fontSize;
-    el.fontSizeVal.textContent = `${state.fontSize}px`;
+    el.fontSizeVal.textContent = `${state.fontSize}pt`;
     el.lhRange.value = state.lineHeight;
     el.lineHeightVal.textContent = state.lineHeight.toFixed(2);
     el.toggleScanBadge.checked = state.showScanBadge;
@@ -1009,11 +1009,11 @@
     applyVisualSettings();
   });
   el.fontDec.addEventListener('click', () => {
-    state.fontSize = Math.max(15, state.fontSize - 1);
+    state.fontSize = Math.max(12, state.fontSize - 2);
     applyVisualSettings();
   });
   el.fontInc.addEventListener('click', () => {
-    state.fontSize = Math.min(28, state.fontSize + 1);
+    state.fontSize = Math.min(70, state.fontSize + 2);
     applyVisualSettings();
   });
 

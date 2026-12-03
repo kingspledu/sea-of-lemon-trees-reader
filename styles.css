@@ -6,7 +6,7 @@
 :root {
   --font-serif: 'EB Garamond', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
-  --reader-font-size: 20px;
+  --reader-font-size: 16pt;
   --reader-line-height: 1.65;
   --indent-unit: 1.05em;
 
@@ -410,7 +410,7 @@ html, body {
   display: block;
   padding-left: calc(var(--indent, 0) * var(--indent-unit));
   white-space: pre-wrap;
-  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 .verse-line.align-center {
