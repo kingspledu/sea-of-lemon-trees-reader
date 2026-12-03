@@ -14,10 +14,35 @@
   const pageByPrinted = new Map();
   BOOK.pages.forEach((p, idx) => pageByPrinted.set(p.printed_page, idx));
 
+  // Build flat ALL_SCENES list (378 scenes in exact printed book order) for Landscape Spread Mode
+  const ALL_SCENES = [];
+  const firstSceneOfPage = new Map();
+  if (window.SCENES_BY_PAGE) {
+    let secTitle = '';
+    BOOK.pages.forEach(page => {
+      if (page.section_title) secTitle = page.section_title;
+      const pScenes = window.SCENES_BY_PAGE[String(page.printed_page)] || [];
+      pScenes.forEach(sc => {
+        const idx = ALL_SCENES.length;
+        if (!firstSceneOfPage.has(page.printed_page)) {
+          firstSceneOfPage.set(page.printed_page, idx);
+        }
+        ALL_SCENES.push({
+          ...sc,
+          index: idx,
+          printed_page: page.printed_page,
+          section_title: secTitle
+        });
+      });
+    });
+  }
+  const TOTAL_SCENES = ALL_SCENES.length;
+
   // State
   const state = {
     currentPage: 1, // printed_page (1..101)
-    mode: 'page',   // 'page' | 'scroll'
+    currentScene: 0, // 0..TOTAL_SCENES-1
+    mode: 'page',   // 'page' | 'spread' | 'scroll'
     comparing: false,
     showIllustrations: true,
     showVocab: true,
@@ -34,7 +59,8 @@
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
     if (saved.currentPage >= 1 && saved.currentPage <= TOTAL) state.currentPage = saved.currentPage;
-    if (saved.mode === 'page' || saved.mode === 'scroll') state.mode = saved.mode;
+    if (typeof saved.currentScene === 'number' && saved.currentScene >= 0 && saved.currentScene < TOTAL_SCENES) state.currentScene = saved.currentScene;
+    if (['page', 'spread', 'scroll'].includes(saved.mode)) state.mode = saved.mode;
     if (['paper', 'sepia', 'night'].includes(saved.theme)) state.theme = saved.theme;
     if (saved.fontSize >= 15 && saved.fontSize <= 28) state.fontSize = saved.fontSize;
     if (saved.lineHeight >= 1.35 && saved.lineHeight <= 2.1) state.lineHeight = saved.lineHeight;
@@ -53,6 +79,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         currentPage: state.currentPage,
+        currentScene: state.currentScene,
         mode: state.mode,
         theme: state.theme,
         fontSize: state.fontSize,
@@ -80,7 +107,25 @@
     togglePageVocab: document.getElementById('togglePageVocab'),
     btnSettings: document.getElementById('btnSettings'),
     modePage: document.getElementById('modePage'),
+    modeSpread: document.getElementById('modeSpread'),
     modeScroll: document.getElementById('modeScroll'),
+
+    spreadStage: document.getElementById('spreadStage'),
+    spreadBook: document.getElementById('spreadBook'),
+    spreadImg: document.getElementById('spreadImg'),
+    spreadSection: document.getElementById('spreadSection'),
+    spreadCounter: document.getElementById('spreadCounter'),
+    spreadPageBadge: document.getElementById('spreadPageBadge'),
+    spreadBookmark: document.getElementById('spreadBookmark'),
+    spreadCopy: document.getElementById('spreadCopy'),
+    spreadVerse: document.getElementById('spreadVerse'),
+    spreadVocabChips: document.getElementById('spreadVocabChips'),
+    spreadFolio: document.getElementById('spreadFolio'),
+    spreadPrev: document.getElementById('spreadPrev'),
+    spreadNext: document.getElementById('spreadNext'),
+    spreadInput: document.getElementById('spreadInput'),
+    spreadSlider: document.getElementById('spreadSlider'),
+    btnFullscreen: document.getElementById('btnFullscreen'),
 
     drawerBackdrop: document.getElementById('drawerBackdrop'),
     tocDrawer: document.getElementById('tocDrawer'),
@@ -424,22 +469,110 @@
     });
   }
 
+  // Render Landscape Picture-Book Spread Mode (1 scene = left image + right verse)
+  function extractSceneVocabKeys(linesArr) {
+    if (!VOCAB) return [];
+    const seen = [];
+    const set = new Set();
+    linesArr.forEach(line => {
+      const matches = (line.plain || '').match(WORD_TOKEN_RE) || [];
+      matches.forEach(raw => {
+        let norm = raw.toLowerCase().replace(/’/g, "'");
+        if (norm.endsWith("'s") && VOCAB_DICT[norm.slice(0, -2)]) norm = norm.slice(0, -2);
+        if (VOCAB_DICT[norm] && !set.has(norm)) {
+          set.add(norm);
+          seen.push(norm);
+        }
+      });
+    });
+    // Prioritize ES, PN, L3, L2, then L1 for compact chips
+    const prio = { ES: 0, PN: 1, L3: 2, L2: 3, L1: 4 };
+    return seen.sort((a, b) => (prio[VOCAB_DICT[a].level] ?? 9) - (prio[VOCAB_DICT[b].level] ?? 9));
+  }
+
+  function renderSpreadScene(direction = 0) {
+    if (!TOTAL_SCENES) return;
+    const idx = Math.max(0, Math.min(TOTAL_SCENES - 1, state.currentScene));
+    state.currentScene = idx;
+    const sc = ALL_SCENES[idx];
+    state.currentPage = sc.printed_page;
+
+    // Trigger page-turn animation
+    if (direction !== 0 && el.spreadBook) {
+      el.spreadBook.classList.remove('flip-next', 'flip-prev');
+      void el.spreadBook.offsetWidth;
+      el.spreadBook.classList.add(direction > 0 ? 'flip-next' : 'flip-prev');
+    }
+
+    el.spreadImg.src = sc.image_path;
+    el.spreadImg.alt = `Page ${sc.printed_page} · Scene ${idx + 1}`;
+    el.spreadSection.textContent = sc.section_title || `Page ${sc.printed_page}`;
+    el.spreadCounter.textContent = `Scene ${idx + 1} / ${TOTAL_SCENES}`;
+    el.spreadPageBadge.textContent = `Page ${sc.printed_page}`;
+    el.spreadFolio.textContent = sc.printed_page;
+    el.spreadVerse.innerHTML = renderLinesHtml(sc.lines);
+
+    // Compact vocabulary chips for this scene
+    if (state.showVocab && VOCAB) {
+      const keys = extractSceneVocabKeys(sc.lines).slice(0, 6);
+      el.spreadVocabChips.innerHTML = keys.map(k => {
+        const v = VOCAB_DICT[k];
+        return `<button class="sv-chip vocab-word" data-v="${k}" data-lvl="${v.level}" title="${escapeHtml(v.en)}"><span class="sv-chip-w">${escapeHtml(v.display)}</span><span class="sv-chip-ko">${escapeHtml(v.ko)}</span></button>`;
+      }).join('');
+    } else {
+      el.spreadVocabChips.innerHTML = '';
+    }
+
+    el.spreadBookmark.classList.toggle('bookmarked', state.bookmarks.includes(sc.printed_page));
+    el.spreadPrev.disabled = idx <= 0;
+    el.spreadNext.disabled = idx >= TOTAL_SCENES - 1;
+    el.spreadInput.value = idx + 1;
+    el.spreadSlider.value = idx + 1;
+    el.spreadInput.max = TOTAL_SCENES;
+    el.spreadSlider.max = TOTAL_SCENES;
+
+    const pct = ((idx + 1) / TOTAL_SCENES) * 100;
+    el.progressFill.style.width = `${pct}%`;
+
+    hideVocabPopover();
+    updateTocActive();
+    saveState();
+  }
+
+  function goToScene(oneBasedNum, direction = 0) {
+    const idx = Math.max(0, Math.min(TOTAL_SCENES - 1, (Number(oneBasedNum) || 1) - 1));
+    renderSpreadScene(direction || (idx > state.currentScene ? 1 : (idx < state.currentScene ? -1 : 0)));
+  }
+
   // Switch reading mode
   function setMode(mode) {
+    const prevMode = state.mode;
     state.mode = mode;
     el.modePage.classList.toggle('active', mode === 'page');
+    if (el.modeSpread) el.modeSpread.classList.toggle('active', mode === 'spread');
     el.modeScroll.classList.toggle('active', mode === 'scroll');
+    document.body.classList.toggle('spread-mode', mode === 'spread');
+
+    el.pageStage.classList.toggle('hidden', mode !== 'page');
+    if (el.spreadStage) el.spreadStage.classList.toggle('hidden', mode !== 'spread');
+    el.scrollStage.classList.toggle('hidden', mode !== 'scroll');
+    el.btnCompare.classList.toggle('hidden', mode !== 'page');
+    if (el.btnIllust) el.btnIllust.classList.toggle('hidden', mode === 'spread');
 
     if (mode === 'page') {
-      el.pageStage.classList.remove('hidden');
-      el.scrollStage.classList.add('hidden');
-      el.btnCompare.classList.remove('hidden');
       renderCurrentPage();
       window.scrollTo({ top: 0, behavior: 'instant' });
+    } else if (mode === 'spread') {
+      // Sync to current page's first scene when entering spread mode from page/scroll
+      if (prevMode !== 'spread' && firstSceneOfPage.has(state.currentPage)) {
+        const curSc = ALL_SCENES[state.currentScene];
+        if (!curSc || curSc.printed_page !== state.currentPage) {
+          state.currentScene = firstSceneOfPage.get(state.currentPage);
+        }
+      }
+      renderSpreadScene(0);
+      window.scrollTo({ top: 0, behavior: 'instant' });
     } else {
-      el.pageStage.classList.add('hidden');
-      el.scrollStage.classList.remove('hidden');
-      el.btnCompare.classList.add('hidden');
       renderScrollView();
       const target = document.getElementById(`scroll-p-${state.currentPage}`);
       if (target) target.scrollIntoView({ behavior: 'instant' });
@@ -453,6 +586,11 @@
     if (state.mode === 'page') {
       renderCurrentPage();
       window.scrollTo({ top: 0, behavior: smoothScroll ? 'smooth' : 'instant' });
+    } else if (state.mode === 'spread') {
+      if (firstSceneOfPage.has(clamped)) {
+        state.currentScene = firstSceneOfPage.get(clamped);
+      }
+      renderSpreadScene(0);
     } else {
       renderScrollView();
       const target = document.getElementById(`scroll-p-${clamped}`);
@@ -669,7 +807,98 @@
   });
 
   el.modePage.addEventListener('click', () => setMode('page'));
+  if (el.modeSpread) el.modeSpread.addEventListener('click', () => setMode('spread'));
   el.modeScroll.addEventListener('click', () => setMode('scroll'));
+
+  // Spread Mode controls (prev/next/slider/input/bookmark/copy/fullscreen/swipe)
+  if (el.spreadPrev) {
+    el.spreadPrev.addEventListener('click', () => {
+      if (state.currentScene > 0) {
+        state.currentScene -= 1;
+        renderSpreadScene(-1);
+      }
+    });
+  }
+  if (el.spreadNext) {
+    el.spreadNext.addEventListener('click', () => {
+      if (state.currentScene < TOTAL_SCENES - 1) {
+        state.currentScene += 1;
+        renderSpreadScene(1);
+      }
+    });
+  }
+  if (el.spreadSlider) {
+    el.spreadSlider.addEventListener('input', e => {
+      const idx = Number(e.target.value) - 1;
+      const dir = idx > state.currentScene ? 1 : -1;
+      state.currentScene = idx;
+      renderSpreadScene(dir);
+    });
+  }
+  if (el.spreadInput) {
+    el.spreadInput.addEventListener('change', e => {
+      const idx = Math.max(0, Math.min(TOTAL_SCENES - 1, (Number(e.target.value) || 1) - 1));
+      const dir = idx > state.currentScene ? 1 : -1;
+      state.currentScene = idx;
+      renderSpreadScene(dir);
+    });
+  }
+  if (el.spreadBookmark) {
+    el.spreadBookmark.addEventListener('click', () => {
+      const p = state.currentPage;
+      const idx = state.bookmarks.indexOf(p);
+      if (idx === -1) {
+        state.bookmarks.push(p);
+        showToast(`Page ${p} 북마크에 저장했습니다.`);
+      } else {
+        state.bookmarks.splice(idx, 1);
+        showToast(`Page ${p} 북마크를 해제했습니다.`);
+      }
+      renderBookmarks();
+      renderSpreadScene(0);
+    });
+  }
+  if (el.spreadCopy) {
+    el.spreadCopy.addEventListener('click', async () => {
+      const sc = ALL_SCENES[state.currentScene];
+      if (!sc) return;
+      const text = sc.lines.map(l => l.plain).join('\n');
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(`Scene ${state.currentScene + 1} 원문을 복사했습니다.`);
+      } catch (_) {
+        showToast('클립보드 복사에 실패했습니다.');
+      }
+    });
+  }
+  if (el.btnFullscreen) {
+    el.btnFullscreen.addEventListener('click', () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.().catch(() => {});
+        el.btnFullscreen.textContent = '전체화면 종료';
+      } else {
+        document.exitFullscreen?.().catch(() => {});
+        el.btnFullscreen.textContent = '전체화면';
+      }
+    });
+  }
+  if (el.spreadBook) {
+    let touchStartX = 0;
+    el.spreadBook.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    el.spreadBook.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) < 48) return;
+      if (dx < 0 && state.currentScene < TOTAL_SCENES - 1) {
+        state.currentScene += 1;
+        renderSpreadScene(1);
+      } else if (dx > 0 && state.currentScene > 0) {
+        state.currentScene -= 1;
+        renderSpreadScene(-1);
+      }
+    }, { passive: true });
+  }
 
   if (el.btnIllust) {
     el.btnIllust.addEventListener('click', () => {
@@ -688,6 +917,7 @@
     if (el.btnVocab) el.btnVocab.classList.toggle('active', state.showVocab);
     if (!state.showVocab) hideVocabPopover();
     renderPageVocab(state.currentPage);
+    if (state.mode === 'spread') renderSpreadScene(0);
   }
 
   if (el.btnVocab) {
@@ -833,6 +1063,20 @@
       } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
         e.preventDefault();
         goToPage(state.currentPage - 1);
+      }
+    } else if (state.mode === 'spread') {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+        e.preventDefault();
+        if (state.currentScene < TOTAL_SCENES - 1) {
+          state.currentScene += 1;
+          renderSpreadScene(1);
+        }
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        if (state.currentScene > 0) {
+          state.currentScene -= 1;
+          renderSpreadScene(-1);
+        }
       }
     }
   });

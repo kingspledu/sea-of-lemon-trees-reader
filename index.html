@@ -70,6 +70,7 @@
     <div class="topbar-right">
       <div class="mode-switch" role="group" aria-label="읽기 모드">
         <button class="mode-btn active" id="modePage" data-mode="page" title="한 페이지씩 보기">페이지</button>
+        <button class="mode-btn" id="modeSpread" data-mode="spread" title="가로모드 (좌: 삽화 / 우: 원문)">가로모드</button>
         <button class="mode-btn" id="modeScroll" data-mode="scroll" title="전체 연속 스크롤 보기">스크롤</button>
       </div>
 
@@ -273,6 +274,80 @@
         </div>
         <div class="page-vocab-grid" id="pageVocabGrid"></div>
       </section>
+    </section>
+
+    <!-- Landscape Picture-Book Spread View -->
+    <section class="spread-stage hidden" id="spreadStage" aria-label="가로모드 그림책 보기">
+      <div class="spread-shell">
+        <button class="spread-arrow spread-arrow-left" id="spreadPrev" aria-label="이전 장면" title="이전 장면 (←)">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <div class="spread-book" id="spreadBook">
+          <div class="spread-left">
+            <div class="spread-img-frame">
+              <img id="spreadImg" alt="장면 삽화" />
+            </div>
+            <div class="spread-left-meta">
+              <span class="spread-section-name" id="spreadSection"></span>
+              <span class="spread-scene-counter" id="spreadCounter">Scene 1 / 378</span>
+            </div>
+          </div>
+
+          <div class="spread-spine" aria-hidden="true"></div>
+
+          <div class="spread-right">
+            <div class="spread-right-head">
+              <span class="page-badge" id="spreadPageBadge">Page 1</span>
+              <div class="sheet-meta-right">
+                <button class="mini-btn" id="spreadBookmark" title="이 페이지 북마크">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                  </svg>
+                </button>
+                <button class="mini-btn" id="spreadCopy" title="이 장면 원문 복사">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="spread-verse-wrap">
+              <div class="verse-container spread-verse" id="spreadVerse"></div>
+            </div>
+
+            <div class="spread-right-foot">
+              <div class="spread-vocab-chips" id="spreadVocabChips"></div>
+              <div class="spread-folio" id="spreadFolio">1</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="spread-arrow spread-arrow-right" id="spreadNext" aria-label="다음 장면" title="다음 장면 (→ / Space)">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="spread-nav" aria-label="장면 이동">
+        <div class="spread-nav-left">
+          <span class="spread-hint">← / → 또는 Space로 넘기기</span>
+        </div>
+        <div class="page-jumper">
+          <span class="page-total">Scene</span>
+          <input type="number" id="spreadInput" min="1" max="378" value="1" aria-label="장면 번호 입력" />
+          <span class="page-total">/ 378</span>
+          <input type="range" id="spreadSlider" min="1" max="378" value="1" aria-label="장면 슬라이더" />
+        </div>
+        <div class="spread-nav-right">
+          <button class="mini-text-btn" id="btnFullscreen" title="전체화면 전환">전체화면</button>
+        </div>
+      </nav>
     </section>
 
     <!-- Continuous Scroll View -->
