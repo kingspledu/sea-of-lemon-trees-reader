@@ -1197,6 +1197,7 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
 body.spread-mode {
   overflow: hidden;
   height: 100vh;
+  overscroll-behavior: none;
 }
 
 body.spread-mode .reader-main {
@@ -1392,6 +1393,8 @@ body.spread-mode .reader-main {
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
   padding: 24px 6px 24px 0;
   display: flex;
   flex-direction: column;
@@ -1479,9 +1482,18 @@ body.fs-menu-open .fs-menu-fab {
   opacity: 1;
 }
 
+html:has(body.is-fullscreen),
 body.is-fullscreen {
   overflow: hidden;
   height: 100vh;
+  height: 100dvh;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
+body.is-fullscreen .spread-verse-wrap {
+  touch-action: pan-y;
+  overscroll-behavior-y: contain;
 }
 
 body.is-fullscreen .topbar {

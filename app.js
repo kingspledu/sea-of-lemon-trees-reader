@@ -893,7 +893,7 @@
       if (!isImmersiveFs) {
         if (state.mode !== 'spread') setMode('spread');
         setFullscreenState(true);
-        document.documentElement.requestFullscreen?.().catch(() => {});
+        document.documentElement.requestFullscreen?.({ navigationUI: 'hide' }).catch(() => {});
       } else {
         setFullscreenState(false);
         if (document.fullscreenElement) {
@@ -903,11 +903,10 @@
     });
   }
 
+  // Keep immersive fullscreen layout active even if a downward touch-scroll exits native browser fullscreen.
+  // Only explicit "전체화면 종료" button or Esc exits immersive fullscreen.
   document.addEventListener('fullscreenchange', () => {
-    const nativeFs = !!document.fullscreenElement;
-    if (!nativeFs && isImmersiveFs) {
-      setFullscreenState(false);
-    }
+    // Intentionally do not auto-exit isImmersiveFs on accidental swipe-down exit.
   });
 
   if (el.btnFsMenu) {
@@ -919,12 +918,16 @@
   }
   if (el.spreadBook) {
     let touchStartX = 0;
+    let touchStartY = 0;
     el.spreadBook.addEventListener('touchstart', e => {
       touchStartX = e.changedTouches[0].clientX;
+      touchStartY = e.changedTouches[0].clientY;
     }, { passive: true });
     el.spreadBook.addEventListener('touchend', e => {
       const dx = e.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(dx) < 48) return;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      // Only trigger horizontal page flip when swipe is clearly horizontal (not vertical text scrolling)
+      if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
       if (dx < 0 && state.currentScene < TOTAL_SCENES - 1) {
         state.currentScene += 1;
         renderSpreadScene(1);
