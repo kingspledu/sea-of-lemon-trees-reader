@@ -50,6 +50,7 @@
     theme: 'paper',
     fontSize: 16,
     lineHeight: 1.65,
+    vocabScale: 1.0,
     showScanBadge: true,
     bookmarks: [],
     scrollRendered: false
@@ -64,6 +65,7 @@
     if (['paper', 'sepia', 'night'].includes(saved.theme)) state.theme = saved.theme;
     if (saved.fontSize >= 12 && saved.fontSize <= 70) state.fontSize = saved.fontSize;
     if (saved.lineHeight >= 1.35 && saved.lineHeight <= 2.1) state.lineHeight = saved.lineHeight;
+    if (saved.vocabScale >= 0.8 && saved.vocabScale <= 8.0) state.vocabScale = saved.vocabScale;
     if (typeof saved.showScanBadge === 'boolean') state.showScanBadge = saved.showScanBadge;
     if (Array.isArray(saved.bookmarks)) state.bookmarks = saved.bookmarks;
   } catch (_) {}
@@ -84,6 +86,7 @@
         theme: state.theme,
         fontSize: state.fontSize,
         lineHeight: state.lineHeight,
+        vocabScale: state.vocabScale,
         showScanBadge: state.showScanBadge,
         bookmarks: state.bookmarks
       }));
@@ -158,6 +161,10 @@
     lineHeightVal: document.getElementById('lineHeightVal'),
     lhDec: document.getElementById('lhDec'),
     lhInc: document.getElementById('lhInc'),
+    vsRange: document.getElementById('vsRange'),
+    vocabScaleVal: document.getElementById('vocabScaleVal'),
+    vsDec: document.getElementById('vsDec'),
+    vsInc: document.getElementById('vsInc'),
     toggleScanBadge: document.getElementById('toggleScanBadge'),
 
     pageStage: document.getElementById('pageStage'),
@@ -603,13 +610,14 @@
     document.documentElement.setAttribute('data-theme', state.theme);
     document.documentElement.style.setProperty('--reader-font-size', `${state.fontSize}pt`);
     document.documentElement.style.setProperty('--reader-line-height', String(state.lineHeight));
-    const vpScale = Math.max(0.85, Math.min(2.4, state.fontSize / 16));
-    document.documentElement.style.setProperty('--vp-scale', vpScale.toFixed(3));
+    document.documentElement.style.setProperty('--vocab-scale', String(state.vocabScale));
 
     el.fontRange.value = state.fontSize;
     el.fontSizeVal.textContent = `${state.fontSize}pt`;
     el.lhRange.value = state.lineHeight;
     el.lineHeightVal.textContent = state.lineHeight.toFixed(2);
+    if (el.vsRange) el.vsRange.value = state.vocabScale;
+    if (el.vocabScaleVal) el.vocabScaleVal.textContent = `${state.vocabScale.toFixed(1)}×`;
     el.toggleScanBadge.checked = state.showScanBadge;
 
     document.querySelectorAll('.theme-pill').forEach(btn => {
@@ -1190,6 +1198,25 @@
     state.lineHeight = Math.min(2.1, +(state.lineHeight + 0.05).toFixed(2));
     applyVisualSettings();
   });
+
+  if (el.vsRange) {
+    el.vsRange.addEventListener('input', e => {
+      state.vocabScale = Number(e.target.value);
+      applyVisualSettings();
+    });
+  }
+  if (el.vsDec) {
+    el.vsDec.addEventListener('click', () => {
+      state.vocabScale = Math.max(0.8, +(state.vocabScale - 0.2).toFixed(1));
+      applyVisualSettings();
+    });
+  }
+  if (el.vsInc) {
+    el.vsInc.addEventListener('click', () => {
+      state.vocabScale = Math.min(8.0, +(state.vocabScale + 0.2).toFixed(1));
+      applyVisualSettings();
+    });
+  }
 
   el.toggleScanBadge.addEventListener('change', e => {
     state.showScanBadge = e.target.checked;

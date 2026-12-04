@@ -998,14 +998,15 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
 .vocab-popover {
   position: fixed;
   z-index: 460;
-  width: min(calc(var(--reader-font-size) * 18), 94vw);
-  max-height: 85vh;
+  width: min(calc(340px * var(--vocab-scale, 1)), 96vw);
+  max-height: 90vh;
   overflow-y: auto;
+  overflow-wrap: break-word;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: clamp(12px, calc(var(--reader-font-size) * 0.45), 24px);
+  border-radius: clamp(12px, calc(12px * var(--vocab-scale, 1)), 28px);
   box-shadow: var(--shadow-pop);
-  padding: calc(var(--reader-font-size) * 0.65) calc(var(--reader-font-size) * 0.8);
+  padding: clamp(12px, calc(14px * var(--vocab-scale, 1)), 36px) clamp(14px, calc(16px * var(--vocab-scale, 1)), 42px);
   font-family: var(--font-ui);
 }
 
@@ -1013,32 +1014,33 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: calc(var(--reader-font-size) * 0.4);
-  margin-bottom: calc(var(--reader-font-size) * 0.35);
+  flex-wrap: wrap;
+  gap: calc(8px * min(var(--vocab-scale, 1), 3));
+  margin-bottom: calc(6px * min(var(--vocab-scale, 1), 3));
 }
 
 .vp-word-group {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: calc(var(--reader-font-size) * 0.35);
+  gap: calc(6px * min(var(--vocab-scale, 1), 3));
 }
 
 .vp-word {
   font-family: var(--font-serif);
-  font-size: calc(var(--reader-font-size) * 1.15);
+  font-size: calc(21px * var(--vocab-scale, 1));
   font-weight: 700;
   color: var(--text-main);
-  line-height: 1.2;
+  line-height: 1.15;
 }
 
 .vp-lemma {
-  font-size: calc(var(--reader-font-size) * 0.65);
+  font-size: calc(11.5px * var(--vocab-scale, 1));
   color: var(--text-muted);
 }
 
 .vp-pos {
-  font-size: calc(var(--reader-font-size) * 0.65);
+  font-size: calc(11px * var(--vocab-scale, 1));
   color: var(--text-muted);
   font-style: italic;
 }
@@ -1046,34 +1048,34 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
 .vp-pron {
   display: inline-block;
   font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
-  font-size: calc(var(--reader-font-size) * 0.78);
+  font-size: calc(12px * var(--vocab-scale, 1));
   font-weight: 600;
   color: var(--accent-leaf);
   background: rgba(74, 106, 66, 0.11);
-  padding: calc(var(--reader-font-size) * 0.14) calc(var(--reader-font-size) * 0.42);
-  border-radius: clamp(6px, calc(var(--reader-font-size) * 0.25), 14px);
-  margin-bottom: calc(var(--reader-font-size) * 0.42);
+  padding: calc(2px * min(var(--vocab-scale, 1), 3)) calc(8px * min(var(--vocab-scale, 1), 3));
+  border-radius: clamp(6px, calc(6px * var(--vocab-scale, 1)), 16px);
+  margin-bottom: calc(8px * min(var(--vocab-scale, 1), 3));
   letter-spacing: 0.02em;
 }
 
 .vp-ko {
-  font-size: var(--reader-font-size);
+  font-size: calc(15px * var(--vocab-scale, 1));
   font-weight: 700;
   color: var(--text-main);
-  margin: 0 0 calc(var(--reader-font-size) * 0.32);
-  line-height: 1.35;
+  margin: 0 0 calc(5px * min(var(--vocab-scale, 1), 3));
+  line-height: 1.25;
 }
 
 .vp-en {
-  font-size: calc(var(--reader-font-size) * 0.88);
+  font-size: calc(13px * var(--vocab-scale, 1));
   color: var(--text-muted);
   margin: 0;
-  line-height: 1.4;
+  line-height: 1.3;
 }
 
 .vocab-popover .lvl-badge {
-  font-size: calc(var(--reader-font-size) * 0.62);
-  padding: calc(var(--reader-font-size) * 0.14) calc(var(--reader-font-size) * 0.42);
+  font-size: calc(10.5px * var(--vocab-scale, 1));
+  padding: calc(2px * min(var(--vocab-scale, 1), 3)) calc(7px * min(var(--vocab-scale, 1), 3));
 }
 
 .lvl-badge {
