@@ -126,6 +126,7 @@
     spreadInput: document.getElementById('spreadInput'),
     spreadSlider: document.getElementById('spreadSlider'),
     btnFullscreen: document.getElementById('btnFullscreen'),
+    fullscreenLabel: document.getElementById('fullscreenLabel'),
     btnFsMenu: document.getElementById('btnFsMenu'),
     fsMenuLabel: document.getElementById('fsMenuLabel'),
 
@@ -880,13 +881,17 @@
     }
     if (el.fsMenuLabel) el.fsMenuLabel.textContent = '메뉴';
     if (el.btnFullscreen) {
-      el.btnFullscreen.textContent = active ? '전체화면 종료' : '전체화면';
+      el.btnFullscreen.classList.toggle('active', active);
+    }
+    if (el.fullscreenLabel) {
+      el.fullscreenLabel.textContent = active ? '전체화면 종료' : '전체화면';
     }
   }
 
   if (el.btnFullscreen) {
     el.btnFullscreen.addEventListener('click', () => {
       if (!isImmersiveFs) {
+        if (state.mode !== 'spread') setMode('spread');
         setFullscreenState(true);
         document.documentElement.requestFullscreen?.().catch(() => {});
       } else {
