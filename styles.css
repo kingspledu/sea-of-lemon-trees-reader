@@ -998,14 +998,14 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
 .vocab-popover {
   position: fixed;
   z-index: 460;
-  width: min(calc(340px * var(--vp-scale, 1)), 92vw);
-  max-height: 82vh;
+  width: min(calc(var(--reader-font-size) * 18), 94vw);
+  max-height: 85vh;
   overflow-y: auto;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: calc(12px * min(var(--vp-scale, 1), 1.6));
+  border-radius: clamp(12px, calc(var(--reader-font-size) * 0.45), 24px);
   box-shadow: var(--shadow-pop);
-  padding: calc(14px * var(--vp-scale, 1)) calc(16px * var(--vp-scale, 1));
+  padding: calc(var(--reader-font-size) * 0.65) calc(var(--reader-font-size) * 0.8);
   font-family: var(--font-ui);
 }
 
@@ -1013,32 +1013,32 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: calc(8px * var(--vp-scale, 1));
-  margin-bottom: calc(6px * var(--vp-scale, 1));
+  gap: calc(var(--reader-font-size) * 0.4);
+  margin-bottom: calc(var(--reader-font-size) * 0.35);
 }
 
 .vp-word-group {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: calc(6px * var(--vp-scale, 1));
+  gap: calc(var(--reader-font-size) * 0.35);
 }
 
 .vp-word {
   font-family: var(--font-serif);
-  font-size: calc(21px * var(--vp-scale, 1));
+  font-size: calc(var(--reader-font-size) * 1.15);
   font-weight: 700;
   color: var(--text-main);
   line-height: 1.2;
 }
 
 .vp-lemma {
-  font-size: calc(11.5px * var(--vp-scale, 1));
+  font-size: calc(var(--reader-font-size) * 0.65);
   color: var(--text-muted);
 }
 
 .vp-pos {
-  font-size: calc(11px * var(--vp-scale, 1));
+  font-size: calc(var(--reader-font-size) * 0.65);
   color: var(--text-muted);
   font-style: italic;
 }
@@ -1046,34 +1046,34 @@ body.vocab-on .vocab-word[data-lvl="PN"] {
 .vp-pron {
   display: inline-block;
   font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
-  font-size: calc(12px * var(--vp-scale, 1));
+  font-size: calc(var(--reader-font-size) * 0.78);
   font-weight: 600;
   color: var(--accent-leaf);
   background: rgba(74, 106, 66, 0.11);
-  padding: calc(2px * var(--vp-scale, 1)) calc(8px * var(--vp-scale, 1));
-  border-radius: calc(6px * min(var(--vp-scale, 1), 1.5));
-  margin-bottom: calc(8px * var(--vp-scale, 1));
+  padding: calc(var(--reader-font-size) * 0.14) calc(var(--reader-font-size) * 0.42);
+  border-radius: clamp(6px, calc(var(--reader-font-size) * 0.25), 14px);
+  margin-bottom: calc(var(--reader-font-size) * 0.42);
   letter-spacing: 0.02em;
 }
 
 .vp-ko {
-  font-size: calc(15px * var(--vp-scale, 1));
+  font-size: var(--reader-font-size);
   font-weight: 700;
   color: var(--text-main);
-  margin: 0 0 calc(5px * var(--vp-scale, 1));
-  line-height: 1.4;
+  margin: 0 0 calc(var(--reader-font-size) * 0.32);
+  line-height: 1.35;
 }
 
 .vp-en {
-  font-size: calc(13px * var(--vp-scale, 1));
+  font-size: calc(var(--reader-font-size) * 0.88);
   color: var(--text-muted);
   margin: 0;
-  line-height: 1.45;
+  line-height: 1.4;
 }
 
 .vocab-popover .lvl-badge {
-  font-size: calc(10.5px * var(--vp-scale, 1));
-  padding: calc(2px * var(--vp-scale, 1)) calc(7px * var(--vp-scale, 1));
+  font-size: calc(var(--reader-font-size) * 0.62);
+  padding: calc(var(--reader-font-size) * 0.14) calc(var(--reader-font-size) * 0.42);
 }
 
 .lvl-badge {
