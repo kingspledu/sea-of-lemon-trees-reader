@@ -603,6 +603,8 @@
     document.documentElement.setAttribute('data-theme', state.theme);
     document.documentElement.style.setProperty('--reader-font-size', `${state.fontSize}pt`);
     document.documentElement.style.setProperty('--reader-line-height', String(state.lineHeight));
+    const vpScale = Math.max(0.85, Math.min(2.4, state.fontSize / 16));
+    document.documentElement.style.setProperty('--vp-scale', vpScale.toFixed(3));
 
     el.fontRange.value = state.fontSize;
     el.fontSizeVal.textContent = `${state.fontSize}pt`;
