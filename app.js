@@ -509,6 +509,7 @@
 
     el.spreadImg.src = sc.image_path;
     el.spreadImg.alt = `Page ${sc.printed_page} · Scene ${idx + 1}`;
+    if (typeof resetSpreadImgZoom === 'function') resetSpreadImgZoom();
     el.spreadSection.textContent = sc.section_title || `Page ${sc.printed_page}`;
     el.spreadCounter.textContent = `Scene ${idx + 1} / ${TOTAL_SCENES}`;
     el.spreadPageBadge.textContent = `Page ${sc.printed_page}`;
@@ -916,14 +917,164 @@
       if (el.fsMenuLabel) el.fsMenuLabel.textContent = open ? '접기' : '메뉴';
     });
   }
+  // Pinch-to-zoom, pan, trackpad pinch (Ctrl+wheel), and double-tap zoom for Spread Illustration
+  let imgScale = 1;
+  let imgTx = 0;
+  let imgTy = 0;
+  let zoomBadgeEl = null;
+
+  function applySpreadImgZoom() {
+    if (!el.spreadImg) return;
+    if (imgScale <= 1.01) {
+      imgScale = 1;
+      imgTx = 0;
+      imgTy = 0;
+    } else {
+      const rect = el.spreadImg.parentElement.getBoundingClientRect();
+      const maxX = (rect.width * (imgScale - 1)) / 2;
+      const maxY = (rect.height * (imgScale - 1)) / 2;
+      imgTx = Math.max(-maxX, Math.min(maxX, imgTx));
+      imgTy = Math.max(-maxY, Math.min(maxY, imgTy));
+    }
+    el.spreadImg.style.transform = `translate3d(${imgTx}px, ${imgTy}px, 0) scale(${imgScale})`;
+    el.spreadImg.style.cursor = imgScale > 1 ? 'grab' : 'zoom-in';
+    if (zoomBadgeEl) {
+      if (imgScale > 1.02) {
+        zoomBadgeEl.textContent = `${imgScale.toFixed(1)}× · 초기화`;
+        zoomBadgeEl.classList.remove('hidden');
+      } else {
+        zoomBadgeEl.classList.add('hidden');
+      }
+    }
+  }
+
+  function resetSpreadImgZoom() {
+    imgScale = 1;
+    imgTx = 0;
+    imgTy = 0;
+    applySpreadImgZoom();
+  }
+
+  if (el.spreadImg && el.spreadImg.parentElement) {
+    const frame = el.spreadImg.parentElement;
+    zoomBadgeEl = document.createElement('button');
+    zoomBadgeEl.className = 'img-zoom-badge hidden';
+    zoomBadgeEl.title = '원래 크기로 돌아가기';
+    zoomBadgeEl.addEventListener('click', e => {
+      e.stopPropagation();
+      resetSpreadImgZoom();
+    });
+    frame.appendChild(zoomBadgeEl);
+
+    let pinchStartDist = 0;
+    let pinchStartScale = 1;
+    let panStartX = 0;
+    let panStartY = 0;
+    let panOriginTx = 0;
+    let panOriginTy = 0;
+    let isPanning = false;
+    let lastTapTime = 0;
+
+    function getTouchDist(t1, t2) {
+      return Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+    }
+
+    frame.addEventListener('touchstart', e => {
+      if (e.touches.length === 2) {
+        e.preventDefault();
+        isPanning = false;
+        pinchStartDist = getTouchDist(e.touches[0], e.touches[1]);
+        pinchStartScale = imgScale;
+      } else if (e.touches.length === 1) {
+        const now = Date.now();
+        if (now - lastTapTime < 280) {
+          e.preventDefault();
+          imgScale = imgScale > 1.05 ? 1 : 2.2;
+          if (imgScale === 1) { imgTx = 0; imgTy = 0; }
+          applySpreadImgZoom();
+          lastTapTime = 0;
+          return;
+        }
+        lastTapTime = now;
+        if (imgScale > 1) {
+          isPanning = true;
+          panStartX = e.touches[0].clientX;
+          panStartY = e.touches[0].clientY;
+          panOriginTx = imgTx;
+          panOriginTy = imgTy;
+        }
+      }
+    }, { passive: false });
+
+    frame.addEventListener('touchmove', e => {
+      if (e.touches.length === 2 && pinchStartDist > 0) {
+        e.preventDefault();
+        const dist = getTouchDist(e.touches[0], e.touches[1]);
+        imgScale = Math.max(1, Math.min(4, pinchStartScale * (dist / pinchStartDist)));
+        applySpreadImgZoom();
+      } else if (e.touches.length === 1 && isPanning && imgScale > 1) {
+        e.preventDefault();
+        imgTx = panOriginTx + (e.touches[0].clientX - panStartX);
+        imgTy = panOriginTy + (e.touches[0].clientY - panStartY);
+        applySpreadImgZoom();
+      }
+    }, { passive: false });
+
+    frame.addEventListener('touchend', e => {
+      if (e.touches.length < 2) pinchStartDist = 0;
+      if (e.touches.length === 0) isPanning = false;
+    }, { passive: true });
+
+    // Laptop trackpad pinch (Ctrl+wheel) & double-click zoom
+    frame.addEventListener('wheel', e => {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      const delta = e.deltaY < 0 ? 1.12 : 0.89;
+      imgScale = Math.max(1, Math.min(4, imgScale * delta));
+      applySpreadImgZoom();
+    }, { passive: false });
+
+    frame.addEventListener('dblclick', e => {
+      e.preventDefault();
+      imgScale = imgScale > 1.05 ? 1 : 2.2;
+      if (imgScale === 1) { imgTx = 0; imgTy = 0; }
+      applySpreadImgZoom();
+    });
+
+    // Mouse drag pan when zoomed on desktop
+    let mouseDown = false;
+    frame.addEventListener('mousedown', e => {
+      if (imgScale <= 1) return;
+      mouseDown = true;
+      panStartX = e.clientX;
+      panStartY = e.clientY;
+      panOriginTx = imgTx;
+      panOriginTy = imgTy;
+      el.spreadImg.style.cursor = 'grabbing';
+    });
+    window.addEventListener('mousemove', e => {
+      if (!mouseDown) return;
+      imgTx = panOriginTx + (e.clientX - panStartX);
+      imgTy = panOriginTy + (e.clientY - panStartY);
+      applySpreadImgZoom();
+    });
+    window.addEventListener('mouseup', () => {
+      if (!mouseDown) return;
+      mouseDown = false;
+      el.spreadImg.style.cursor = imgScale > 1 ? 'grab' : 'zoom-in';
+    });
+  }
+
   if (el.spreadBook) {
     let touchStartX = 0;
     let touchStartY = 0;
     el.spreadBook.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1 || imgScale > 1) return;
       touchStartX = e.changedTouches[0].clientX;
       touchStartY = e.changedTouches[0].clientY;
     }, { passive: true });
     el.spreadBook.addEventListener('touchend', e => {
+      if (imgScale > 1 || e.touches.length > 0) return;
       const dx = e.changedTouches[0].clientX - touchStartX;
       const dy = e.changedTouches[0].clientY - touchStartY;
       // Only trigger horizontal page flip when swipe is clearly horizontal (not vertical text scrolling)
