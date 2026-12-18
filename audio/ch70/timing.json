@@ -1,0 +1,1656 @@
+{
+  "chapter": 70,
+  "title": "PAPÁ, MAMÁ, MERCEDES, BEATRICE, AND ANTONIO",
+  "duration": 68.142,
+  "timing_coverage": 0.9938,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 597,
+      "chapter": 70,
+      "sentence_id": "c70-st01-s01",
+      "paragraph_id": "c70-st01",
+      "scene_ids": [
+        "s334"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "PAPÁ, MAMÁ, MERCEDES, BEATRICE, AND ANTONIO are already eating breakfast when I wake up.",
+      "src": "audio/clips/SOLT_C70_V02_0597_S334_ROBERTO_c5004736696a.mp3",
+      "original_duration": 8.76,
+      "trim_start": 0.0,
+      "trim_end": 8.76,
+      "duration": 8.76,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c70-st01-s01",
+          "word": 0,
+          "text": "PAPÁ",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.082
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 1,
+          "text": "MAMÁ",
+          "start": 1.36,
+          "end": 1.84,
+          "prob": 0.701
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 2,
+          "text": "MERCEDES",
+          "start": 2.38,
+          "end": 3.46,
+          "prob": 0.572
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 3,
+          "text": "BEATRICE",
+          "start": 3.94,
+          "end": 4.62,
+          "prob": 0.294
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 4,
+          "text": "AND",
+          "start": 5.0,
+          "end": 5.02,
+          "prob": 0.139
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 5,
+          "text": "ANTONIO",
+          "start": 5.02,
+          "end": 5.6,
+          "prob": 0.897
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 6,
+          "text": "are",
+          "start": 5.6,
+          "end": 6.3,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 7,
+          "text": "already",
+          "start": 6.3,
+          "end": 6.76,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 8,
+          "text": "eating",
+          "start": 6.76,
+          "end": 7.12,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 9,
+          "text": "breakfast",
+          "start": 7.12,
+          "end": 7.52,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 10,
+          "text": "when",
+          "start": 7.52,
+          "end": 7.9,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 11,
+          "text": "I",
+          "start": 7.9,
+          "end": 7.98,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 12,
+          "text": "wake",
+          "start": 7.98,
+          "end": 8.16,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c70-st01-s01",
+          "word": 13,
+          "text": "up",
+          "start": 8.16,
+          "end": 8.46,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 598,
+      "chapter": 70,
+      "sentence_id": "c70-st02-s01",
+      "paragraph_id": "c70-st02",
+      "scene_ids": [
+        "s335",
+        "s336"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Their cups of coffee are almost empty, like they have been awake and talking for a long time.",
+      "src": "audio/clips/SOLT_C70_V02_0598_S335_ROBERTO_1ae9a280a3f0.mp3",
+      "original_duration": 6.984,
+      "trim_start": 0.0,
+      "trim_end": 6.64,
+      "duration": 6.64,
+      "offset": 8.76,
+      "words": [
+        {
+          "sentence": "c70-st02-s01",
+          "word": 0,
+          "text": "Their",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.66
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 1,
+          "text": "cups",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 2,
+          "text": "of",
+          "start": 0.82,
+          "end": 1.08,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 3,
+          "text": "coffee",
+          "start": 1.08,
+          "end": 1.54,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 4,
+          "text": "are",
+          "start": 1.54,
+          "end": 2.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 5,
+          "text": "almost",
+          "start": 2.0,
+          "end": 2.42,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 6,
+          "text": "empty",
+          "start": 2.42,
+          "end": 2.8,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 7,
+          "text": "like",
+          "start": 3.38,
+          "end": 3.78,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 8,
+          "text": "they",
+          "start": 3.78,
+          "end": 3.96,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 9,
+          "text": "have",
+          "start": 3.96,
+          "end": 4.12,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 10,
+          "text": "been",
+          "start": 4.12,
+          "end": 4.26,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 11,
+          "text": "awake",
+          "start": 4.26,
+          "end": 4.62,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.62,
+          "end": 5.1,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 13,
+          "text": "talking",
+          "start": 5.1,
+          "end": 5.6,
+          "prob": 0.334
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 14,
+          "text": "for",
+          "start": 5.6,
+          "end": 5.84,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 15,
+          "text": "a",
+          "start": 5.84,
+          "end": 5.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 16,
+          "text": "long",
+          "start": 5.94,
+          "end": 6.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c70-st02-s01",
+          "word": 17,
+          "text": "time",
+          "start": 6.12,
+          "end": 6.52,
+          "prob": 0.026
+        }
+      ]
+    },
+    {
+      "order": 599,
+      "chapter": 70,
+      "sentence_id": "c70-st02-s02",
+      "paragraph_id": "c70-st02",
+      "scene_ids": [
+        "s335",
+        "s336"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Roberto, if they tell you to go to the Olive Street School, don’t.",
+      "src": "audio/clips/SOLT_C70_V02_0599_S335_PAPA_440d28c184ab.mp3",
+      "original_duration": 5.952,
+      "trim_start": 0.21,
+      "trim_end": 5.86,
+      "duration": 5.65,
+      "offset": 15.4,
+      "words": [
+        {
+          "sentence": "c70-st02-s02",
+          "word": 0,
+          "text": "Roberto",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 1,
+          "text": "if",
+          "start": 1.34,
+          "end": 1.74,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 2,
+          "text": "they",
+          "start": 1.74,
+          "end": 1.88,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 3,
+          "text": "tell",
+          "start": 1.88,
+          "end": 2.22,
+          "prob": 0.302
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 4,
+          "text": "you",
+          "start": 2.22,
+          "end": 2.4,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 5,
+          "text": "to",
+          "start": 2.4,
+          "end": 2.56,
+          "prob": 0.051
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 6,
+          "text": "go",
+          "start": 2.56,
+          "end": 2.84,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 7,
+          "text": "to",
+          "start": 2.84,
+          "end": 3.22,
+          "prob": 0.162
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 8,
+          "text": "the",
+          "start": 3.22,
+          "end": 3.54,
+          "prob": 0.181
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 9,
+          "text": "Olive",
+          "start": 3.54,
+          "end": 3.96,
+          "prob": 0.274
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 10,
+          "text": "Street",
+          "start": 3.96,
+          "end": 4.28,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 11,
+          "text": "School",
+          "start": 4.28,
+          "end": 4.72,
+          "prob": 0.75
+        },
+        {
+          "sentence": "c70-st02-s02",
+          "word": 12,
+          "text": "don’t",
+          "start": 5.18,
+          "end": 5.8,
+          "prob": 0.423
+        }
+      ]
+    },
+    {
+      "order": 600,
+      "chapter": 70,
+      "sentence_id": "c70-st02-s03",
+      "paragraph_id": "c70-st02",
+      "scene_ids": [
+        "s335",
+        "s336"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Just say no.",
+      "src": "audio/clips/SOLT_C70_V02_0600_S335_PAPA_aa8c642e98b0.mp3",
+      "original_duration": 1.584,
+      "trim_start": 0.21,
+      "trim_end": 1.22,
+      "duration": 1.01,
+      "offset": 21.05,
+      "words": [
+        {
+          "sentence": "c70-st02-s03",
+          "word": 0,
+          "text": "Just",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.544
+        },
+        {
+          "sentence": "c70-st02-s03",
+          "word": 1,
+          "text": "say",
+          "start": 0.5,
+          "end": 0.8,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c70-st02-s03",
+          "word": 2,
+          "text": "no",
+          "start": 0.8,
+          "end": 1.06,
+          "prob": 0.919
+        }
+      ]
+    },
+    {
+      "order": 601,
+      "chapter": 70,
+      "sentence_id": "c70-st02-s04",
+      "paragraph_id": "c70-st02",
+      "scene_ids": [
+        "s335",
+        "s336"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Don’t fight, don’t argue, just come home,",
+      "src": "audio/clips/SOLT_C70_V02_0601_S335_PAPA_be93e450ecd7.mp3",
+      "original_duration": 3.984,
+      "trim_start": 0.16,
+      "trim_end": 3.59,
+      "duration": 3.43,
+      "offset": 22.06,
+      "words": [
+        {
+          "sentence": "c70-st02-s04",
+          "word": 0,
+          "text": "Don’t",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.32
+        },
+        {
+          "sentence": "c70-st02-s04",
+          "word": 1,
+          "text": "fight",
+          "start": 0.76,
+          "end": 1.1,
+          "prob": 0.866
+        },
+        {
+          "sentence": "c70-st02-s04",
+          "word": 2,
+          "text": "don’t",
+          "start": 1.4,
+          "end": 1.74,
+          "prob": 0.826
+        },
+        {
+          "sentence": "c70-st02-s04",
+          "word": 3,
+          "text": "argue",
+          "start": 1.74,
+          "end": 2.06,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c70-st02-s04",
+          "word": 4,
+          "text": "just",
+          "start": 2.6,
+          "end": 2.86,
+          "prob": 0.887
+        },
+        {
+          "sentence": "c70-st02-s04",
+          "word": 5,
+          "text": "come",
+          "start": 2.86,
+          "end": 3.06,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c70-st02-s04",
+          "word": 6,
+          "text": "home",
+          "start": 3.06,
+          "end": 3.36,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "order": 602,
+      "chapter": 70,
+      "sentence_id": "c70-st02-s05",
+      "paragraph_id": "c70-st02",
+      "scene_ids": [
+        "s335",
+        "s336"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Papá.",
+      "src": "audio/clips/SOLT_C70_V02_0602_S335_ROBERTO_531610d01c48.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.27,
+      "trim_end": 1.632,
+      "duration": 1.362,
+      "offset": 25.49,
+      "words": [
+        {
+          "sentence": "c70-st02-s05",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c70-st02-s05",
+          "word": 1,
+          "text": "Papá",
+          "start": 0.66,
+          "end": 1.24,
+          "prob": 0.074
+        }
+      ]
+    },
+    {
+      "order": 603,
+      "chapter": 70,
+      "sentence_id": "c70-st03-s01",
+      "paragraph_id": "c70-st03",
+      "scene_ids": [
+        "s337"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá’s hands, warm as my blankets in the morning, hold mine.",
+      "src": "audio/clips/SOLT_C70_V02_0603_S337_ROBERTO_d735be4284c4.mp3",
+      "original_duration": 4.872,
+      "trim_start": 0.0,
+      "trim_end": 4.65,
+      "duration": 4.65,
+      "offset": 26.852,
+      "words": [
+        {
+          "sentence": "c70-st03-s01",
+          "word": 0,
+          "text": "Mamá’s",
+          "start": 0.7,
+          "end": 1.34,
+          "prob": 0.105
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 1,
+          "text": "hands",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 2,
+          "text": "warm",
+          "start": 1.64,
+          "end": 1.98,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 3,
+          "text": "as",
+          "start": 1.98,
+          "end": 2.18,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 4,
+          "text": "my",
+          "start": 2.18,
+          "end": 2.32,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 5,
+          "text": "blankets",
+          "start": 2.32,
+          "end": 2.72,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 6,
+          "text": "in",
+          "start": 2.72,
+          "end": 2.92,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.92,
+          "end": 3.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 8,
+          "text": "morning",
+          "start": 3.0,
+          "end": 3.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 9,
+          "text": "hold",
+          "start": 3.82,
+          "end": 4.1,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c70-st03-s01",
+          "word": 10,
+          "text": "mine",
+          "start": 4.1,
+          "end": 4.42,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 604,
+      "chapter": 70,
+      "sentence_id": "c70-st03-s02",
+      "paragraph_id": "c70-st03",
+      "scene_ids": [
+        "s337"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Mamá, it is a misunderstanding,",
+      "src": "audio/clips/SOLT_C70_V02_0604_S337_ROBERTO_7bfaad6863de.mp3",
+      "original_duration": 3.024,
+      "trim_start": 0.27,
+      "trim_end": 2.77,
+      "duration": 2.5,
+      "offset": 31.502,
+      "words": [
+        {
+          "sentence": "c70-st03-s02",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.032
+        },
+        {
+          "sentence": "c70-st03-s02",
+          "word": 1,
+          "text": "it",
+          "start": 0.94,
+          "end": 1.36,
+          "prob": 0.721
+        },
+        {
+          "sentence": "c70-st03-s02",
+          "word": 2,
+          "text": "is",
+          "start": 1.36,
+          "end": 1.54,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c70-st03-s02",
+          "word": 3,
+          "text": "a",
+          "start": 1.54,
+          "end": 1.64,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c70-st03-s02",
+          "word": 4,
+          "text": "misunderstanding",
+          "start": 1.64,
+          "end": 2.3,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 605,
+      "chapter": 70,
+      "sentence_id": "c70-st03-s03",
+      "paragraph_id": "c70-st03",
+      "scene_ids": [
+        "s337"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C70_V02_0605_S337_ROBERTO_0f0d7caeeca7.mp3",
+      "original_duration": 1.032,
+      "trim_start": 0.19,
+      "trim_end": 1.032,
+      "duration": 0.842,
+      "offset": 34.002,
+      "words": [
+        {
+          "sentence": "c70-st03-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.801
+        },
+        {
+          "sentence": "c70-st03-s03",
+          "word": 1,
+          "text": "say",
+          "start": 0.4,
+          "end": 0.66,
+          "prob": 0.773
+        }
+      ]
+    },
+    {
+      "order": 606,
+      "chapter": 70,
+      "sentence_id": "c70-st04-s01",
+      "paragraph_id": "c70-st04",
+      "scene_ids": [
+        "s338"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá’s hand, calloused and firm, scratchy as the burlap sacks they use to pack lemons, clasps my shoulder.",
+      "src": "audio/clips/SOLT_C70_V02_0606_S338_ROBERTO_0ab2ada48396.mp3",
+      "original_duration": 8.064,
+      "trim_start": 0.0,
+      "trim_end": 7.82,
+      "duration": 7.82,
+      "offset": 34.844,
+      "words": [
+        {
+          "sentence": "c70-st04-s01",
+          "word": 0,
+          "text": "Papá’s",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.051
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 1,
+          "text": "hand",
+          "start": 0.82,
+          "end": 1.2,
+          "prob": 0.746
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 2,
+          "text": "calloused",
+          "start": 1.62,
+          "end": 2.18,
+          "prob": 0.257
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 3,
+          "text": "and",
+          "start": 2.18,
+          "end": 2.3,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 4,
+          "text": "firm",
+          "start": 2.3,
+          "end": 2.64,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 5,
+          "text": "scratchy",
+          "start": 3.32,
+          "end": 3.84,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 6,
+          "text": "as",
+          "start": 3.84,
+          "end": 3.98,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 7,
+          "text": "the",
+          "start": 3.98,
+          "end": 4.1,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 8,
+          "text": "burlap",
+          "start": 4.1,
+          "end": 4.48,
+          "prob": 0.321
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 9,
+          "text": "sacks",
+          "start": 4.48,
+          "end": 4.76,
+          "prob": 0.646
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 10,
+          "text": "they",
+          "start": 4.76,
+          "end": 5.04,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 11,
+          "text": "use",
+          "start": 5.04,
+          "end": 5.24,
+          "prob": 0.089
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 12,
+          "text": "to",
+          "start": 5.24,
+          "end": 5.42,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 13,
+          "text": "pack",
+          "start": 5.42,
+          "end": 5.58,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 14,
+          "text": "lemons",
+          "start": 5.58,
+          "end": 5.94,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 15,
+          "text": "clasps",
+          "start": 6.62,
+          "end": 7.02,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 16,
+          "text": "my",
+          "start": 7.02,
+          "end": 7.24,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c70-st04-s01",
+          "word": 17,
+          "text": "shoulder",
+          "start": 7.24,
+          "end": 7.58,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 607,
+      "chapter": 70,
+      "sentence_id": "c70-st04-s02",
+      "paragraph_id": "c70-st04",
+      "scene_ids": [
+        "s338"
+      ],
+      "pages": [
+        91
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Roberto, you must be brave.",
+      "src": "audio/clips/SOLT_C70_V02_0607_S338_PAPA_8eb09a4b5ed5.mp3",
+      "original_duration": 3.24,
+      "trim_start": 0.32,
+      "trim_end": 3.24,
+      "duration": 2.92,
+      "offset": 42.664,
+      "words": [
+        {
+          "sentence": "c70-st04-s02",
+          "word": 0,
+          "text": "Roberto",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c70-st04-s02",
+          "word": 1,
+          "text": "you",
+          "start": 1.58,
+          "end": 1.7,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c70-st04-s02",
+          "word": 2,
+          "text": "must",
+          "start": 1.7,
+          "end": 2.14,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c70-st04-s02",
+          "word": 3,
+          "text": "be",
+          "start": 2.14,
+          "end": 2.38,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c70-st04-s02",
+          "word": 4,
+          "text": "brave",
+          "start": 2.38,
+          "end": 2.8,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 608,
+      "chapter": 70,
+      "sentence_id": "c70-st05-s01",
+      "paragraph_id": "c70-st05",
+      "scene_ids": [
+        "s339",
+        "s340"
+      ],
+      "pages": [
+        91,
+        92
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I make sure my shoelaces are double knotted before I grab my school bag.",
+      "src": "audio/clips/SOLT_C70_V02_0608_S339_ROBERTO_609b30e9a0f4.mp3",
+      "original_duration": 5.544,
+      "trim_start": 0.0,
+      "trim_end": 5.28,
+      "duration": 5.28,
+      "offset": 45.584,
+      "words": [
+        {
+          "sentence": "c70-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.526
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 1,
+          "text": "make",
+          "start": 0.4,
+          "end": 0.66,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 2,
+          "text": "sure",
+          "start": 0.66,
+          "end": 1.0,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 3,
+          "text": "my",
+          "start": 1.0,
+          "end": 1.26,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 4,
+          "text": "shoelaces",
+          "start": 1.26,
+          "end": 1.92,
+          "prob": 0.746
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 5,
+          "text": "are",
+          "start": 1.92,
+          "end": 2.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 6,
+          "text": "double",
+          "start": 2.18,
+          "end": 2.52,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 7,
+          "text": "knotted",
+          "start": 2.52,
+          "end": 2.96,
+          "prob": 0.677
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 8,
+          "text": "before",
+          "start": 2.96,
+          "end": 3.82,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 9,
+          "text": "I",
+          "start": 3.82,
+          "end": 4.04,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 10,
+          "text": "grab",
+          "start": 4.04,
+          "end": 4.3,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 11,
+          "text": "my",
+          "start": 4.3,
+          "end": 4.54,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 12,
+          "text": "school",
+          "start": 4.54,
+          "end": 4.8,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c70-st05-s01",
+          "word": 13,
+          "text": "bag",
+          "start": 4.8,
+          "end": 5.08,
+          "prob": 0.892
+        }
+      ]
+    },
+    {
+      "order": 609,
+      "chapter": 70,
+      "sentence_id": "c70-st05-s02",
+      "paragraph_id": "c70-st05",
+      "scene_ids": [
+        "s339",
+        "s340"
+      ],
+      "pages": [
+        91,
+        92
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "I am sure this is a misunderstanding.",
+      "src": "audio/clips/SOLT_C70_V02_0609_S339_ROBERTO_5fe3c95ae0b7.mp3",
+      "original_duration": 2.514,
+      "trim_start": 0.14,
+      "trim_end": 2.514,
+      "duration": 2.374,
+      "offset": 50.864,
+      "words": [
+        {
+          "sentence": "c70-st05-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c70-st05-s02",
+          "word": 1,
+          "text": "am",
+          "start": 0.32,
+          "end": 0.46,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c70-st05-s02",
+          "word": 2,
+          "text": "sure",
+          "start": 0.46,
+          "end": 0.82,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c70-st05-s02",
+          "word": 3,
+          "text": "this",
+          "start": 0.82,
+          "end": 1.06,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c70-st05-s02",
+          "word": 4,
+          "text": "is",
+          "start": 1.06,
+          "end": 1.18,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c70-st05-s02",
+          "word": 5,
+          "text": "a",
+          "start": 1.18,
+          "end": 1.32,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c70-st05-s02",
+          "word": 6,
+          "text": "misunderstanding",
+          "start": 1.32,
+          "end": 1.88,
+          "prob": 0.97
+        }
+      ]
+    },
+    {
+      "order": 610,
+      "chapter": 70,
+      "sentence_id": "c70-st06-s01",
+      "paragraph_id": "c70-st06",
+      "scene_ids": [
+        "s341"
+      ],
+      "pages": [
+        92
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "By the way Mamá’s shoulders sag, the way Papá’s lips thin into a grim line, and the way my brother and sisters, who always have something to say, say nothing, you’d think I was off to battle instead of walking to school.",
+      "src": "audio/clips/SOLT_C70_V02_0610_S341_ROBERTO_523bf89641c9.mp3",
+      "original_duration": 14.904,
+      "trim_start": 0.0,
+      "trim_end": 14.904,
+      "duration": 14.904,
+      "offset": 53.238,
+      "words": [
+        {
+          "sentence": "c70-st06-s01",
+          "word": 0,
+          "text": "By",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.56,
+          "end": 0.76,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 2,
+          "text": "way",
+          "start": 0.76,
+          "end": 0.96,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 3,
+          "text": "Mamá’s",
+          "start": 0.96,
+          "end": 1.56,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 4,
+          "text": "shoulders",
+          "start": 1.56,
+          "end": 1.82,
+          "prob": 0.249
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 5,
+          "text": "sag",
+          "start": 1.82,
+          "end": 2.2,
+          "prob": 0.753
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.78,
+          "end": 2.86,
+          "prob": 0.08
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 7,
+          "text": "way",
+          "start": 2.86,
+          "end": 3.1,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 8,
+          "text": "Papá’s",
+          "start": 3.1,
+          "end": 3.7,
+          "prob": 0.715
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 9,
+          "text": "lips",
+          "start": 3.7,
+          "end": 3.88,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 10,
+          "text": "thin",
+          "start": 3.88,
+          "end": 4.4,
+          "prob": 0.325
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 11,
+          "text": "into",
+          "start": 4.4,
+          "end": 4.7,
+          "prob": 0.42
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 12,
+          "text": "a",
+          "start": 4.7,
+          "end": 4.84,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 13,
+          "text": "grim",
+          "start": 4.84,
+          "end": 5.06,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 14,
+          "text": "line",
+          "start": 5.06,
+          "end": 5.46,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 15,
+          "text": "and",
+          "start": 6.02,
+          "end": 6.16,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 16,
+          "text": "the",
+          "start": 6.16,
+          "end": 6.28,
+          "prob": 0.364
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 17,
+          "text": "way",
+          "start": 6.28,
+          "end": 6.5,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 18,
+          "text": "my",
+          "start": 6.5,
+          "end": 6.7,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 19,
+          "text": "brother",
+          "start": 6.7,
+          "end": 7.04,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 20,
+          "text": "and",
+          "start": 7.04,
+          "end": 7.26,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 21,
+          "text": "sisters",
+          "start": 7.26,
+          "end": 7.68,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 22,
+          "text": "who",
+          "start": 7.68,
+          "end": 8.3,
+          "prob": 0.733
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 23,
+          "text": "always",
+          "start": 8.3,
+          "end": 8.66,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 24,
+          "text": "have",
+          "start": 8.66,
+          "end": 8.86,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 25,
+          "text": "something",
+          "start": 8.86,
+          "end": 9.22,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 26,
+          "text": "to",
+          "start": 9.22,
+          "end": 9.4,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 27,
+          "text": "say",
+          "start": 9.4,
+          "end": 9.68,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 28,
+          "text": "say",
+          "start": 10.1,
+          "end": 10.38,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 29,
+          "text": "nothing",
+          "start": 10.38,
+          "end": 10.78,
+          "prob": 0.854
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 30,
+          "text": "you’d",
+          "start": 11.38,
+          "end": 11.76,
+          "prob": 0.486
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 31,
+          "text": "think",
+          "start": 11.76,
+          "end": 11.98,
+          "prob": 0.018
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 32,
+          "text": "I",
+          "start": 11.98,
+          "end": 12.1,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 33,
+          "text": "was",
+          "start": 12.1,
+          "end": 12.22,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 34,
+          "text": "off",
+          "start": 12.22,
+          "end": 12.44,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 35,
+          "text": "to",
+          "start": 12.44,
+          "end": 12.54,
+          "prob": 0.078
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 36,
+          "text": "battle",
+          "start": 12.54,
+          "end": 12.88,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 37,
+          "text": "instead",
+          "start": 12.88,
+          "end": 13.5,
+          "prob": 0.156
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 38,
+          "text": "of",
+          "start": 13.5,
+          "end": 13.7,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 39,
+          "text": "walking",
+          "start": 13.7,
+          "end": 13.96,
+          "prob": 0.897
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 40,
+          "text": "to",
+          "start": 13.96,
+          "end": 14.14,
+          "prob": 0.38
+        },
+        {
+          "sentence": "c70-st06-s01",
+          "word": 41,
+          "text": "school",
+          "start": 14.14,
+          "end": 14.4,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

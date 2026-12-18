@@ -1,0 +1,1046 @@
+{
+  "chapter": 76,
+  "title": "EVEN THOUGH MAMÁ WARNED ME,",
+  "duration": 42.014,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 629,
+      "chapter": 76,
+      "sentence_id": "c76-st01-s01",
+      "paragraph_id": "c76-st01",
+      "scene_ids": [
+        "s358",
+        "s359",
+        "s360",
+        "s361",
+        "s362"
+      ],
+      "pages": [
+        98
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "EVEN THOUGH MAMÁ WARNED ME, the deepest most secret part of me did not believe her.",
+      "src": "audio/clips/SOLT_C76_V02_0629_S358_ROBERTO_a65ebab449f2.mp3",
+      "original_duration": 7.08,
+      "trim_start": 0.0,
+      "trim_end": 7.08,
+      "duration": 7.08,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c76-st01-s01",
+          "word": 0,
+          "text": "EVEN",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.488
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 1,
+          "text": "THOUGH",
+          "start": 0.66,
+          "end": 0.9,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 2,
+          "text": "MAMÁ",
+          "start": 0.9,
+          "end": 1.38,
+          "prob": 0.194
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 3,
+          "text": "WARNED",
+          "start": 1.38,
+          "end": 1.94,
+          "prob": 0.69
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 4,
+          "text": "ME",
+          "start": 1.94,
+          "end": 2.12,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.38,
+          "end": 2.86,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 6,
+          "text": "deepest",
+          "start": 2.86,
+          "end": 3.4,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 7,
+          "text": "most",
+          "start": 3.4,
+          "end": 3.8,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 8,
+          "text": "secret",
+          "start": 3.8,
+          "end": 4.26,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 9,
+          "text": "part",
+          "start": 4.26,
+          "end": 4.6,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 10,
+          "text": "of",
+          "start": 4.6,
+          "end": 4.76,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 11,
+          "text": "me",
+          "start": 4.76,
+          "end": 5.02,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 12,
+          "text": "did",
+          "start": 5.02,
+          "end": 5.72,
+          "prob": 0.308
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 13,
+          "text": "not",
+          "start": 5.72,
+          "end": 5.98,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 14,
+          "text": "believe",
+          "start": 5.98,
+          "end": 6.36,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c76-st01-s01",
+          "word": 15,
+          "text": "her",
+          "start": 6.36,
+          "end": 6.64,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 630,
+      "chapter": 76,
+      "sentence_id": "c76-st02-s01",
+      "paragraph_id": "c76-st02",
+      "scene_ids": [
+        "s363"
+      ],
+      "pages": [
+        98
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mr. Green is not a bad man.",
+      "src": "audio/clips/SOLT_C76_V02_0630_S363_ROBERTO_5f56a2fb3b00.mp3",
+      "original_duration": 2.88,
+      "trim_start": 0.0,
+      "trim_end": 2.88,
+      "duration": 2.88,
+      "offset": 7.08,
+      "words": [
+        {
+          "sentence": "c76-st02-s01",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.701
+        },
+        {
+          "sentence": "c76-st02-s01",
+          "word": 1,
+          "text": "Green",
+          "start": 0.68,
+          "end": 0.98,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c76-st02-s01",
+          "word": 2,
+          "text": "is",
+          "start": 0.98,
+          "end": 1.38,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c76-st02-s01",
+          "word": 3,
+          "text": "not",
+          "start": 1.38,
+          "end": 1.74,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c76-st02-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.74,
+          "end": 2.0,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c76-st02-s01",
+          "word": 5,
+          "text": "bad",
+          "start": 2.0,
+          "end": 2.2,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c76-st02-s01",
+          "word": 6,
+          "text": "man",
+          "start": 2.2,
+          "end": 2.58,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 631,
+      "chapter": 76,
+      "sentence_id": "c76-st03-s01",
+      "paragraph_id": "c76-st03",
+      "scene_ids": [
+        "s364"
+      ],
+      "pages": [
+        98
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He will let us in.",
+      "src": "audio/clips/SOLT_C76_V02_0631_S364_ROBERTO_74289ac2424f.mp3",
+      "original_duration": 1.944,
+      "trim_start": 0.0,
+      "trim_end": 1.944,
+      "duration": 1.944,
+      "offset": 9.96,
+      "words": [
+        {
+          "sentence": "c76-st03-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.713
+        },
+        {
+          "sentence": "c76-st03-s01",
+          "word": 1,
+          "text": "will",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c76-st03-s01",
+          "word": 2,
+          "text": "let",
+          "start": 0.82,
+          "end": 1.16,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c76-st03-s01",
+          "word": 3,
+          "text": "us",
+          "start": 1.16,
+          "end": 1.34,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c76-st03-s01",
+          "word": 4,
+          "text": "in",
+          "start": 1.34,
+          "end": 1.64,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 632,
+      "chapter": 76,
+      "sentence_id": "c76-st04-s01",
+      "paragraph_id": "c76-st04",
+      "scene_ids": [
+        "s365"
+      ],
+      "pages": [
+        98
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The other kids are standing behind him for a reason I do not yet know.",
+      "src": "audio/clips/SOLT_C76_V02_0632_S365_ROBERTO_2a3718a8c820.mp3",
+      "original_duration": 5.712,
+      "trim_start": 0.0,
+      "trim_end": 5.712,
+      "duration": 5.712,
+      "offset": 11.904,
+      "words": [
+        {
+          "sentence": "c76-st04-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 1,
+          "text": "other",
+          "start": 0.48,
+          "end": 0.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 2,
+          "text": "kids",
+          "start": 0.74,
+          "end": 1.1,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 3,
+          "text": "are",
+          "start": 1.1,
+          "end": 1.5,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 4,
+          "text": "standing",
+          "start": 1.5,
+          "end": 2.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 5,
+          "text": "behind",
+          "start": 2.02,
+          "end": 2.46,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 6,
+          "text": "him",
+          "start": 2.46,
+          "end": 2.82,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 7,
+          "text": "for",
+          "start": 2.82,
+          "end": 3.2,
+          "prob": 0.342
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 8,
+          "text": "a",
+          "start": 3.2,
+          "end": 3.4,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 9,
+          "text": "reason",
+          "start": 3.4,
+          "end": 3.74,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 10,
+          "text": "I",
+          "start": 3.74,
+          "end": 4.06,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 11,
+          "text": "do",
+          "start": 4.06,
+          "end": 4.24,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 12,
+          "text": "not",
+          "start": 4.24,
+          "end": 4.52,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 13,
+          "text": "yet",
+          "start": 4.52,
+          "end": 4.88,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c76-st04-s01",
+          "word": 14,
+          "text": "know",
+          "start": 4.88,
+          "end": 5.24,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 633,
+      "chapter": 76,
+      "sentence_id": "c76-st05-s01",
+      "paragraph_id": "c76-st05",
+      "scene_ids": [
+        "s366"
+      ],
+      "pages": [
+        98
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My shoes are heavy as the volcanic stone the men from the colonia pull from the quarry as I climb the steps.",
+      "src": "audio/clips/SOLT_C76_V02_0633_S366_ROBERTO_f9a18b860245.mp3",
+      "original_duration": 8.352,
+      "trim_start": 0.0,
+      "trim_end": 8.352,
+      "duration": 8.352,
+      "offset": 17.616,
+      "words": [
+        {
+          "sentence": "c76-st05-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 1,
+          "text": "shoes",
+          "start": 0.34,
+          "end": 0.8,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 2,
+          "text": "are",
+          "start": 0.8,
+          "end": 1.22,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 3,
+          "text": "heavy",
+          "start": 1.22,
+          "end": 1.74,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 4,
+          "text": "as",
+          "start": 1.74,
+          "end": 2.24,
+          "prob": 0.728
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.24,
+          "end": 2.4,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 6,
+          "text": "volcanic",
+          "start": 2.4,
+          "end": 2.88,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 7,
+          "text": "stone",
+          "start": 2.88,
+          "end": 3.56,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.56,
+          "end": 3.96,
+          "prob": 0.026
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 9,
+          "text": "men",
+          "start": 3.96,
+          "end": 4.26,
+          "prob": 0.327
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 10,
+          "text": "from",
+          "start": 4.26,
+          "end": 4.5,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.5,
+          "end": 4.68,
+          "prob": 0.066
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 12,
+          "text": "colonia",
+          "start": 4.68,
+          "end": 5.26,
+          "prob": 0.822
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 13,
+          "text": "pull",
+          "start": 5.26,
+          "end": 5.66,
+          "prob": 0.596
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 14,
+          "text": "from",
+          "start": 5.66,
+          "end": 5.94,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 15,
+          "text": "the",
+          "start": 5.94,
+          "end": 6.08,
+          "prob": 0.315
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 16,
+          "text": "quarry",
+          "start": 6.08,
+          "end": 6.58,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 17,
+          "text": "as",
+          "start": 6.58,
+          "end": 6.88,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 18,
+          "text": "I",
+          "start": 6.88,
+          "end": 6.98,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 19,
+          "text": "climb",
+          "start": 6.98,
+          "end": 7.28,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 20,
+          "text": "the",
+          "start": 7.28,
+          "end": 7.48,
+          "prob": 0.338
+        },
+        {
+          "sentence": "c76-st05-s01",
+          "word": 21,
+          "text": "steps",
+          "start": 7.48,
+          "end": 7.88,
+          "prob": 0.97
+        }
+      ]
+    },
+    {
+      "order": 635,
+      "chapter": 76,
+      "sentence_id": "c76-st06-s01",
+      "paragraph_id": "c76-st06",
+      "scene_ids": [
+        "s367"
+      ],
+      "pages": [
+        99
+      ],
+      "cast_id": "mr_green",
+      "speaker": "Mr. Green",
+      "voice": "Orus",
+      "kind": "dialogue",
+      "text": "Mr. Ruiz, Mr. Alvarez . . . will you please stand over there?",
+      "src": "audio/clips/SOLT_C76_V02_0635_S367_MR_GREEN_12ecd4d13cf9.mp3",
+      "original_duration": 5.352,
+      "trim_start": 0.0,
+      "trim_end": 5.13,
+      "duration": 5.13,
+      "offset": 25.968,
+      "words": [
+        {
+          "sentence": "c76-st06-s01",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 1,
+          "text": "Ruiz",
+          "start": 0.94,
+          "end": 1.22,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 2,
+          "text": "Mr",
+          "start": 1.7,
+          "end": 1.92,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 3,
+          "text": "Alvarez",
+          "start": 2.06,
+          "end": 2.44,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 4,
+          "text": "will",
+          "start": 3.2,
+          "end": 3.3,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 5,
+          "text": "you",
+          "start": 3.3,
+          "end": 3.54,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 6,
+          "text": "please",
+          "start": 3.54,
+          "end": 3.84,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 7,
+          "text": "stand",
+          "start": 3.84,
+          "end": 4.26,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 8,
+          "text": "over",
+          "start": 4.26,
+          "end": 4.6,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c76-st06-s01",
+          "word": 9,
+          "text": "there",
+          "start": 4.6,
+          "end": 4.94,
+          "prob": 0.005
+        }
+      ]
+    },
+    {
+      "order": 636,
+      "chapter": 76,
+      "sentence_id": "c76-st06-s02",
+      "paragraph_id": "c76-st06",
+      "scene_ids": [
+        "s367"
+      ],
+      "pages": [
+        99
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Mr. Green.",
+      "src": "audio/clips/SOLT_C76_V02_0636_S367_ROBERTO_f00e71796fdb.mp3",
+      "original_duration": 1.584,
+      "trim_start": 0.22,
+      "trim_end": 1.584,
+      "duration": 1.364,
+      "offset": 31.098,
+      "words": [
+        {
+          "sentence": "c76-st06-s02",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.498
+        },
+        {
+          "sentence": "c76-st06-s02",
+          "word": 1,
+          "text": "Mr",
+          "start": 0.62,
+          "end": 0.84,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c76-st06-s02",
+          "word": 2,
+          "text": "Green",
+          "start": 1.04,
+          "end": 1.18,
+          "prob": 0.899
+        }
+      ]
+    },
+    {
+      "order": 637,
+      "chapter": 76,
+      "sentence_id": "c76-st07-s01",
+      "paragraph_id": "c76-st07",
+      "scene_ids": [
+        "s368"
+      ],
+      "pages": [
+        99
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mi corazón tumbles out of my chest and to the muddy bottom of the volcanic quarry as we take our places next to Carter and Pancho.",
+      "src": "audio/clips/SOLT_C76_V02_0637_S368_ROBERTO_4dbd5b7b2130.mp3",
+      "original_duration": 9.552,
+      "trim_start": 0.0,
+      "trim_end": 9.552,
+      "duration": 9.552,
+      "offset": 32.462,
+      "words": [
+        {
+          "sentence": "c76-st07-s01",
+          "word": 0,
+          "text": "Mi",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.288
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 1,
+          "text": "corazón",
+          "start": 0.56,
+          "end": 1.1,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 2,
+          "text": "tumbles",
+          "start": 1.1,
+          "end": 2.1,
+          "prob": 0.298
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 3,
+          "text": "out",
+          "start": 2.1,
+          "end": 2.5,
+          "prob": 0.877
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 4,
+          "text": "of",
+          "start": 2.5,
+          "end": 2.66,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 5,
+          "text": "my",
+          "start": 2.66,
+          "end": 2.8,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 6,
+          "text": "chest",
+          "start": 2.8,
+          "end": 3.28,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.28,
+          "end": 3.56,
+          "prob": 0.72
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 8,
+          "text": "to",
+          "start": 3.56,
+          "end": 3.72,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.72,
+          "end": 3.84,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 10,
+          "text": "muddy",
+          "start": 3.84,
+          "end": 4.2,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 11,
+          "text": "bottom",
+          "start": 4.2,
+          "end": 4.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 12,
+          "text": "of",
+          "start": 4.64,
+          "end": 4.86,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 13,
+          "text": "the",
+          "start": 4.86,
+          "end": 4.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 14,
+          "text": "volcanic",
+          "start": 4.96,
+          "end": 5.42,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 15,
+          "text": "quarry",
+          "start": 5.42,
+          "end": 6.02,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 16,
+          "text": "as",
+          "start": 6.02,
+          "end": 6.6,
+          "prob": 0.514
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 17,
+          "text": "we",
+          "start": 6.6,
+          "end": 6.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 18,
+          "text": "take",
+          "start": 6.74,
+          "end": 6.96,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 19,
+          "text": "our",
+          "start": 6.96,
+          "end": 7.16,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 20,
+          "text": "places",
+          "start": 7.16,
+          "end": 7.56,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 21,
+          "text": "next",
+          "start": 7.56,
+          "end": 7.92,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 22,
+          "text": "to",
+          "start": 7.92,
+          "end": 8.16,
+          "prob": 0.321
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 23,
+          "text": "Carter",
+          "start": 8.16,
+          "end": 8.46,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 24,
+          "text": "and",
+          "start": 8.46,
+          "end": 8.84,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c76-st07-s01",
+          "word": 25,
+          "text": "Pancho",
+          "start": 8.84,
+          "end": 9.28,
+          "prob": 0.819
+        }
+      ]
+    }
+  ]
+}

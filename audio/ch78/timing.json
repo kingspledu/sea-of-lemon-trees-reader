@@ -1,0 +1,593 @@
+{
+  "chapter": 78,
+  "title": "MR. GREEN’S SHOULDERS HUNCH",
+  "duration": 43.818,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 644,
+      "chapter": 78,
+      "sentence_id": "c78-st01-s01",
+      "paragraph_id": "c78-st01",
+      "scene_ids": [
+        "s373"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MR.",
+      "src": "audio/clips/SOLT_C78_V02_0644_S373_ROBERTO_1751f83997d0.mp3",
+      "original_duration": 22.56,
+      "trim_start": 0.0,
+      "trim_end": 22.29,
+      "duration": 22.29,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c78-st01-s01",
+          "word": 0,
+          "text": "MR",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.581
+        }
+      ]
+    },
+    {
+      "order": 645,
+      "chapter": 78,
+      "sentence_id": "c78-st01-s02",
+      "paragraph_id": "c78-st01",
+      "scene_ids": [
+        "s373"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "GREEN’S SHOULDERS HUNCH when he takes a deep breath and shake when he lets it out.",
+      "src": "audio/clips/SOLT_C78_V02_0645_S373_ROBERTO_038cbacd6003.mp3",
+      "original_duration": 6.144,
+      "trim_start": 0.24,
+      "trim_end": 6.144,
+      "duration": 5.904,
+      "offset": 22.29,
+      "words": [
+        {
+          "sentence": "c78-st01-s02",
+          "word": 0,
+          "text": "GREEN’S",
+          "start": 0.6,
+          "end": 1.08,
+          "prob": 0.096
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 1,
+          "text": "SHOULDERS",
+          "start": 1.08,
+          "end": 1.56,
+          "prob": 0.569
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 2,
+          "text": "HUNCH",
+          "start": 1.56,
+          "end": 2.12,
+          "prob": 0.537
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 3,
+          "text": "when",
+          "start": 2.12,
+          "end": 2.28,
+          "prob": 0.659
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 4,
+          "text": "he",
+          "start": 2.28,
+          "end": 2.44,
+          "prob": 0.886
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 5,
+          "text": "takes",
+          "start": 2.44,
+          "end": 2.64,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 6,
+          "text": "a",
+          "start": 2.64,
+          "end": 2.84,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 7,
+          "text": "deep",
+          "start": 2.84,
+          "end": 3.02,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 8,
+          "text": "breath",
+          "start": 3.02,
+          "end": 3.36,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 9,
+          "text": "and",
+          "start": 3.36,
+          "end": 4.32,
+          "prob": 0.469
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 10,
+          "text": "shake",
+          "start": 4.32,
+          "end": 4.66,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 11,
+          "text": "when",
+          "start": 4.66,
+          "end": 5.06,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 12,
+          "text": "he",
+          "start": 5.06,
+          "end": 5.22,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 13,
+          "text": "lets",
+          "start": 5.22,
+          "end": 5.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 14,
+          "text": "it",
+          "start": 5.44,
+          "end": 5.6,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c78-st01-s02",
+          "word": 15,
+          "text": "out",
+          "start": 5.6,
+          "end": 5.84,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 646,
+      "chapter": 78,
+      "sentence_id": "c78-st02-s01",
+      "paragraph_id": "c78-st02",
+      "scene_ids": [
+        "s374"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I feel sorry for him.",
+      "src": "audio/clips/SOLT_C78_V02_0646_S374_ROBERTO_b31c715b08a2.mp3",
+      "original_duration": 2.04,
+      "trim_start": 0.0,
+      "trim_end": 2.04,
+      "duration": 2.04,
+      "offset": 28.194,
+      "words": [
+        {
+          "sentence": "c78-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c78-st02-s01",
+          "word": 1,
+          "text": "feel",
+          "start": 0.46,
+          "end": 0.72,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c78-st02-s01",
+          "word": 2,
+          "text": "sorry",
+          "start": 0.72,
+          "end": 1.08,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c78-st02-s01",
+          "word": 3,
+          "text": "for",
+          "start": 1.08,
+          "end": 1.38,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c78-st02-s01",
+          "word": 4,
+          "text": "him",
+          "start": 1.38,
+          "end": 1.66,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 647,
+      "chapter": 78,
+      "sentence_id": "c78-st03-s01",
+      "paragraph_id": "c78-st03",
+      "scene_ids": [
+        "s375"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But only for a second.",
+      "src": "audio/clips/SOLT_C78_V02_0647_S375_ROBERTO_b80c24bcb25e.mp3",
+      "original_duration": 2.88,
+      "trim_start": 0.0,
+      "trim_end": 2.88,
+      "duration": 2.88,
+      "offset": 30.234,
+      "words": [
+        {
+          "sentence": "c78-st03-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.448
+        },
+        {
+          "sentence": "c78-st03-s01",
+          "word": 1,
+          "text": "only",
+          "start": 0.54,
+          "end": 1.1,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c78-st03-s01",
+          "word": 2,
+          "text": "for",
+          "start": 1.1,
+          "end": 1.34,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c78-st03-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.34,
+          "end": 1.48,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c78-st03-s01",
+          "word": 4,
+          "text": "second",
+          "start": 1.48,
+          "end": 1.9,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 648,
+      "chapter": 78,
+      "sentence_id": "c78-st04-s01",
+      "paragraph_id": "c78-st04",
+      "scene_ids": [
+        "s376"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Because even if he doesn’t agree, doesn’t want to, doesn’t think it’s right . . .",
+      "src": "audio/clips/SOLT_C78_V02_0648_S376_ROBERTO_7423a016022f.mp3",
+      "original_duration": 6.432,
+      "trim_start": 0.0,
+      "trim_end": 6.432,
+      "duration": 6.432,
+      "offset": 33.114,
+      "words": [
+        {
+          "sentence": "c78-st04-s01",
+          "word": 0,
+          "text": "Because",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.529
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 1,
+          "text": "even",
+          "start": 0.6,
+          "end": 1.16,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 2,
+          "text": "if",
+          "start": 1.16,
+          "end": 1.44,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 3,
+          "text": "he",
+          "start": 1.44,
+          "end": 1.56,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 4,
+          "text": "doesn’t",
+          "start": 1.56,
+          "end": 1.92,
+          "prob": 0.498
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 5,
+          "text": "agree",
+          "start": 1.92,
+          "end": 2.34,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 6,
+          "text": "doesn’t",
+          "start": 3.1,
+          "end": 3.54,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 7,
+          "text": "want",
+          "start": 3.54,
+          "end": 3.74,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 8,
+          "text": "to",
+          "start": 3.74,
+          "end": 4.06,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 9,
+          "text": "doesn’t",
+          "start": 4.8,
+          "end": 5.2,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 10,
+          "text": "think",
+          "start": 5.2,
+          "end": 5.38,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 11,
+          "text": "it’s",
+          "start": 5.38,
+          "end": 5.64,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c78-st04-s01",
+          "word": 12,
+          "text": "right",
+          "start": 5.64,
+          "end": 5.94,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 649,
+      "chapter": 78,
+      "sentence_id": "c78-st05-s01",
+      "paragraph_id": "c78-st05",
+      "scene_ids": [
+        "s377"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He still does it.",
+      "src": "audio/clips/SOLT_C78_V02_0649_S377_ROBERTO_3b9b477dcfca.mp3",
+      "original_duration": 1.872,
+      "trim_start": 0.0,
+      "trim_end": 1.872,
+      "duration": 1.872,
+      "offset": 39.546,
+      "words": [
+        {
+          "sentence": "c78-st05-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.764
+        },
+        {
+          "sentence": "c78-st05-s01",
+          "word": 1,
+          "text": "still",
+          "start": 0.48,
+          "end": 0.98,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c78-st05-s01",
+          "word": 2,
+          "text": "does",
+          "start": 0.98,
+          "end": 1.42,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c78-st05-s01",
+          "word": 3,
+          "text": "it",
+          "start": 1.42,
+          "end": 1.68,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 650,
+      "chapter": 78,
+      "sentence_id": "c78-st06-s01",
+      "paragraph_id": "c78-st06",
+      "scene_ids": [
+        "s378"
+      ],
+      "pages": [
+        101
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And it’s what you do that counts.",
+      "src": "audio/clips/SOLT_C78_V02_0650_S378_ROBERTO_a41f57b31996.mp3",
+      "original_duration": 2.4,
+      "trim_start": 0.0,
+      "trim_end": 2.4,
+      "duration": 2.4,
+      "offset": 41.418,
+      "words": [
+        {
+          "sentence": "c78-st06-s01",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.524
+        },
+        {
+          "sentence": "c78-st06-s01",
+          "word": 1,
+          "text": "it’s",
+          "start": 0.42,
+          "end": 0.64,
+          "prob": 0.476
+        },
+        {
+          "sentence": "c78-st06-s01",
+          "word": 2,
+          "text": "what",
+          "start": 0.64,
+          "end": 0.8,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c78-st06-s01",
+          "word": 3,
+          "text": "you",
+          "start": 0.8,
+          "end": 1.02,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c78-st06-s01",
+          "word": 4,
+          "text": "do",
+          "start": 1.02,
+          "end": 1.3,
+          "prob": 0.698
+        },
+        {
+          "sentence": "c78-st06-s01",
+          "word": 5,
+          "text": "that",
+          "start": 1.3,
+          "end": 1.6,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c78-st06-s01",
+          "word": 6,
+          "text": "counts",
+          "start": 1.6,
+          "end": 2.06,
+          "prob": 0.986
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "chapter": 73,
+  "title": "DAVID AND I LEAD",
+  "duration": 26.016,
+  "timing_coverage": 0.9623,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 615,
+      "chapter": 73,
+      "sentence_id": "c73-st01-s01",
+      "paragraph_id": "c73-st01",
+      "scene_ids": [
+        "s345"
+      ],
+      "pages": [
+        95
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "DAVID AND I LEAD his little brothers through the damp citrus groves and muddy puddles.",
+      "src": "audio/clips/SOLT_C73_V02_0615_S345_ROBERTO_062cf1093edc.mp3",
+      "original_duration": 6.48,
+      "trim_start": 0.0,
+      "trim_end": 6.48,
+      "duration": 6.48,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c73-st01-s01",
+          "word": 0,
+          "text": "DAVID",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.837
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 1,
+          "text": "AND",
+          "start": 0.82,
+          "end": 1.2,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.2,
+          "end": 1.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 3,
+          "text": "LEAD",
+          "start": 1.38,
+          "end": 1.86,
+          "prob": 0.258
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 4,
+          "text": "his",
+          "start": 1.86,
+          "end": 2.02,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 5,
+          "text": "little",
+          "start": 2.02,
+          "end": 2.36,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 6,
+          "text": "brothers",
+          "start": 2.36,
+          "end": 2.74,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 7,
+          "text": "through",
+          "start": 2.74,
+          "end": 3.3,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.3,
+          "end": 3.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 9,
+          "text": "damp",
+          "start": 3.44,
+          "end": 3.78,
+          "prob": 0.767
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 10,
+          "text": "citrus",
+          "start": 3.78,
+          "end": 4.32,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 11,
+          "text": "groves",
+          "start": 4.32,
+          "end": 4.98,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.98,
+          "end": 5.14,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 13,
+          "text": "muddy",
+          "start": 5.14,
+          "end": 5.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c73-st01-s01",
+          "word": 14,
+          "text": "puddles",
+          "start": 5.46,
+          "end": 6.1,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 616,
+      "chapter": 73,
+      "sentence_id": "c73-st02-s01",
+      "paragraph_id": "c73-st02",
+      "scene_ids": [
+        "s346"
+      ],
+      "pages": [
+        95
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Glossy green leaves drip plip-plop plip-plop into little puddles between tree roots.",
+      "src": "audio/clips/SOLT_C73_V02_0616_S346_ROBERTO_401ec1d4eef8.mp3",
+      "original_duration": 7.272,
+      "trim_start": 0.0,
+      "trim_end": 7.272,
+      "duration": 7.272,
+      "offset": 6.48,
+      "words": [
+        {
+          "sentence": "c73-st02-s01",
+          "word": 0,
+          "text": "Glossy",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 1,
+          "text": "green",
+          "start": 0.84,
+          "end": 1.22,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 2,
+          "text": "leaves",
+          "start": 1.22,
+          "end": 1.8,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 3,
+          "text": "drip",
+          "start": 1.8,
+          "end": 2.22,
+          "prob": 0.141
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 4,
+          "text": "plip-plop",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 5,
+          "text": "plip-plop",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 6,
+          "text": "into",
+          "start": 4.48,
+          "end": 4.94,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 7,
+          "text": "little",
+          "start": 4.94,
+          "end": 5.28,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 8,
+          "text": "puddles",
+          "start": 5.28,
+          "end": 5.8,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 9,
+          "text": "between",
+          "start": 5.8,
+          "end": 6.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 10,
+          "text": "tree",
+          "start": 6.18,
+          "end": 6.52,
+          "prob": 0.307
+        },
+        {
+          "sentence": "c73-st02-s01",
+          "word": 11,
+          "text": "roots",
+          "start": 6.52,
+          "end": 6.78,
+          "prob": 0.877
+        }
+      ]
+    },
+    {
+      "order": 617,
+      "chapter": 73,
+      "sentence_id": "c73-st03-s01",
+      "paragraph_id": "c73-st03",
+      "scene_ids": [
+        "s347"
+      ],
+      "pages": [
+        95
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A rooster crows ki ki ri ki from somewhere nearby.",
+      "src": "audio/clips/SOLT_C73_V02_0617_S347_ROBERTO_3e243aae1f3b.mp3",
+      "original_duration": 4.44,
+      "trim_start": 0.0,
+      "trim_end": 4.44,
+      "duration": 4.44,
+      "offset": 13.752,
+      "words": [
+        {
+          "sentence": "c73-st03-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.537
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 1,
+          "text": "rooster",
+          "start": 0.42,
+          "end": 0.84,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 2,
+          "text": "crows",
+          "start": 0.84,
+          "end": 1.5,
+          "prob": 0.78
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 3,
+          "text": "ki",
+          "start": 1.5,
+          "end": 2.04,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 4,
+          "text": "ki",
+          "start": 2.04,
+          "end": 2.2,
+          "prob": 0.107
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 5,
+          "text": "ri",
+          "start": 2.2,
+          "end": 2.28,
+          "prob": 0.022
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 6,
+          "text": "ki",
+          "start": 2.28,
+          "end": 2.48,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 7,
+          "text": "from",
+          "start": 2.48,
+          "end": 2.96,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 8,
+          "text": "somewhere",
+          "start": 2.96,
+          "end": 3.38,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c73-st03-s01",
+          "word": 9,
+          "text": "nearby",
+          "start": 3.38,
+          "end": 3.76,
+          "prob": 0.928
+        }
+      ]
+    },
+    {
+      "order": 618,
+      "chapter": 73,
+      "sentence_id": "c73-st04-s01",
+      "paragraph_id": "c73-st04",
+      "scene_ids": [
+        "s348"
+      ],
+      "pages": [
+        95
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We pass by la caballeriza.",
+      "src": "audio/clips/SOLT_C73_V02_0618_S348_ROBERTO_968ebe4283fe.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.0,
+      "trim_end": 2.52,
+      "duration": 2.52,
+      "offset": 18.192,
+      "words": [
+        {
+          "sentence": "c73-st04-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c73-st04-s01",
+          "word": 1,
+          "text": "pass",
+          "start": 0.46,
+          "end": 0.82,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c73-st04-s01",
+          "word": 2,
+          "text": "by",
+          "start": 0.82,
+          "end": 1.16,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c73-st04-s01",
+          "word": 3,
+          "text": "la",
+          "start": 1.16,
+          "end": 1.3,
+          "prob": 0.074
+        },
+        {
+          "sentence": "c73-st04-s01",
+          "word": 4,
+          "text": "caballeriza",
+          "start": 1.3,
+          "end": 2.16,
+          "prob": 0.021
+        }
+      ]
+    },
+    {
+      "order": 619,
+      "chapter": 73,
+      "sentence_id": "c73-st05-s01",
+      "paragraph_id": "c73-st05",
+      "scene_ids": [
+        "s349"
+      ],
+      "pages": [
+        95
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It looks empty.",
+      "src": "audio/clips/SOLT_C73_V02_0619_S349_ROBERTO_26af17b87cf1.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.0,
+      "trim_end": 1.56,
+      "duration": 1.56,
+      "offset": 20.712,
+      "words": [
+        {
+          "sentence": "c73-st05-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.716
+        },
+        {
+          "sentence": "c73-st05-s01",
+          "word": 1,
+          "text": "looks",
+          "start": 0.48,
+          "end": 0.78,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c73-st05-s01",
+          "word": 2,
+          "text": "empty",
+          "start": 0.78,
+          "end": 1.14,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 620,
+      "chapter": 73,
+      "sentence_id": "c73-st06-s01",
+      "paragraph_id": "c73-st06",
+      "scene_ids": [
+        "s350"
+      ],
+      "pages": [
+        95
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We linger for a second, and keep going.",
+      "src": "audio/clips/SOLT_C73_V02_0620_S350_ROBERTO_60e0b3f29d6c.mp3",
+      "original_duration": 3.744,
+      "trim_start": 0.0,
+      "trim_end": 3.744,
+      "duration": 3.744,
+      "offset": 22.272,
+      "words": [
+        {
+          "sentence": "c73-st06-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 1,
+          "text": "linger",
+          "start": 0.5,
+          "end": 0.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 2,
+          "text": "for",
+          "start": 0.94,
+          "end": 1.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.24,
+          "end": 1.4,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 4,
+          "text": "second",
+          "start": 1.4,
+          "end": 1.82,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 5,
+          "text": "and",
+          "start": 1.92,
+          "end": 2.7,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 6,
+          "text": "keep",
+          "start": 2.7,
+          "end": 2.98,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c73-st06-s01",
+          "word": 7,
+          "text": "going",
+          "start": 2.98,
+          "end": 3.36,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

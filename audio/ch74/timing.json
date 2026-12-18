@@ -1,0 +1,630 @@
+{
+  "chapter": 74,
+  "title": "AT MAIN STREET",
+  "duration": 34.494,
+  "timing_coverage": 0.9839,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 621,
+      "chapter": 74,
+      "sentence_id": "c74-st01-s01",
+      "paragraph_id": "c74-st01",
+      "scene_ids": [
+        "s351"
+      ],
+      "pages": [
+        96
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "AT MAIN STREET we look left, right, and left again before crossing, tiptoeing across the tricky train tracks, con cuidado.",
+      "src": "audio/clips/SOLT_C74_V02_0621_S351_ROBERTO_2107bf83d668.mp3",
+      "original_duration": 10.08,
+      "trim_start": 0.0,
+      "trim_end": 10.08,
+      "duration": 10.08,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c74-st01-s01",
+          "word": 0,
+          "text": "AT",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 1,
+          "text": "MAIN",
+          "start": 0.44,
+          "end": 0.82,
+          "prob": 0.56
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 2,
+          "text": "STREET",
+          "start": 0.82,
+          "end": 1.34,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 3,
+          "text": "we",
+          "start": 1.34,
+          "end": 1.56,
+          "prob": 0.273
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 4,
+          "text": "look",
+          "start": 1.56,
+          "end": 1.82,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 5,
+          "text": "left",
+          "start": 1.82,
+          "end": 2.36,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 6,
+          "text": "right",
+          "start": 2.64,
+          "end": 3.02,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.4,
+          "end": 3.62,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 8,
+          "text": "left",
+          "start": 3.62,
+          "end": 3.86,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 9,
+          "text": "again",
+          "start": 3.86,
+          "end": 4.3,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 10,
+          "text": "before",
+          "start": 4.3,
+          "end": 4.9,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 11,
+          "text": "crossing",
+          "start": 4.9,
+          "end": 5.5,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 12,
+          "text": "tiptoeing",
+          "start": 6.02,
+          "end": 6.8,
+          "prob": 0.288
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 13,
+          "text": "across",
+          "start": 6.8,
+          "end": 7.1,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 14,
+          "text": "the",
+          "start": 7.1,
+          "end": 7.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 15,
+          "text": "tricky",
+          "start": 7.42,
+          "end": 7.82,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 16,
+          "text": "train",
+          "start": 7.82,
+          "end": 8.14,
+          "prob": 0.884
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 17,
+          "text": "tracks",
+          "start": 8.14,
+          "end": 8.68,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 18,
+          "text": "con",
+          "start": 9.06,
+          "end": 9.22,
+          "prob": 0.38
+        },
+        {
+          "sentence": "c74-st01-s01",
+          "word": 19,
+          "text": "cuidado",
+          "start": 9.22,
+          "end": 9.58,
+          "prob": 0.968
+        }
+      ]
+    },
+    {
+      "order": 622,
+      "chapter": 74,
+      "sentence_id": "c74-st02-s01",
+      "paragraph_id": "c74-st02",
+      "scene_ids": [
+        "s352"
+      ],
+      "pages": [
+        96
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Main Street, where all the ends meet: people, car, horse, train.",
+      "src": "audio/clips/SOLT_C74_V02_0622_S352_ROBERTO_b93b84393593.mp3",
+      "original_duration": 7.32,
+      "trim_start": 0.0,
+      "trim_end": 7.32,
+      "duration": 7.32,
+      "offset": 10.08,
+      "words": [
+        {
+          "sentence": "c74-st02-s01",
+          "word": 0,
+          "text": "Main",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 1,
+          "text": "Street",
+          "start": 0.52,
+          "end": 0.98,
+          "prob": 0.349
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 2,
+          "text": "where",
+          "start": 1.34,
+          "end": 1.8,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 3,
+          "text": "all",
+          "start": 1.8,
+          "end": 2.24,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.24,
+          "end": 2.52,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 5,
+          "text": "ends",
+          "start": 2.52,
+          "end": 2.82,
+          "prob": 0.891
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 6,
+          "text": "meet",
+          "start": 2.82,
+          "end": 3.28,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 7,
+          "text": "people",
+          "start": 3.78,
+          "end": 4.28,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 8,
+          "text": "car",
+          "start": 4.66,
+          "end": 5.08,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 9,
+          "text": "horse",
+          "start": 5.5,
+          "end": 6.0,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c74-st02-s01",
+          "word": 10,
+          "text": "train",
+          "start": 6.46,
+          "end": 6.84,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 623,
+      "chapter": 74,
+      "sentence_id": "c74-st03-s01",
+      "paragraph_id": "c74-st03",
+      "scene_ids": [
+        "s353"
+      ],
+      "pages": [
+        96
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Where la colonia becomes the neighborhood, holas become hellos, and roosters sing cock-a-doodle-doo.",
+      "src": "audio/clips/SOLT_C74_V02_0623_S353_ROBERTO_1a1f0ea855c7.mp3",
+      "original_duration": 9.6,
+      "trim_start": 0.0,
+      "trim_end": 9.6,
+      "duration": 9.6,
+      "offset": 17.4,
+      "words": [
+        {
+          "sentence": "c74-st03-s01",
+          "word": 0,
+          "text": "Where",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.319
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 1,
+          "text": "la",
+          "start": 0.62,
+          "end": 1.0,
+          "prob": 0.126
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 2,
+          "text": "colonia",
+          "start": 1.0,
+          "end": 1.72,
+          "prob": 0.539
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 3,
+          "text": "becomes",
+          "start": 1.72,
+          "end": 2.26,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.26,
+          "end": 2.68,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 5,
+          "text": "neighborhood",
+          "start": 2.68,
+          "end": 3.22,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 6,
+          "text": "holas",
+          "start": 3.9,
+          "end": 4.62,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 7,
+          "text": "become",
+          "start": 4.62,
+          "end": 5.06,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 8,
+          "text": "hellos",
+          "start": 5.06,
+          "end": 5.96,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 9,
+          "text": "and",
+          "start": 6.56,
+          "end": 6.68,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 10,
+          "text": "roosters",
+          "start": 6.68,
+          "end": 7.12,
+          "prob": 0.789
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 11,
+          "text": "sing",
+          "start": 7.12,
+          "end": 7.7,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c74-st03-s01",
+          "word": 12,
+          "text": "cock-a-doodle-doo",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 624,
+      "chapter": 74,
+      "sentence_id": "c74-st04-s01",
+      "paragraph_id": "c74-st04",
+      "scene_ids": [
+        "s354"
+      ],
+      "pages": [
+        96
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Main Street is the line that divides the sea of lemon trees between us and them.",
+      "src": "audio/clips/SOLT_C74_V02_0624_S354_ROBERTO_512c6e633ca1.mp3",
+      "original_duration": 7.32,
+      "trim_start": 0.0,
+      "trim_end": 6.36,
+      "duration": 6.36,
+      "offset": 27.0,
+      "words": [
+        {
+          "sentence": "c74-st04-s01",
+          "word": 0,
+          "text": "Main",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.808
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 1,
+          "text": "Street",
+          "start": 0.7,
+          "end": 1.12,
+          "prob": 0.405
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.12,
+          "end": 1.48,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.48,
+          "end": 1.66,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 4,
+          "text": "line",
+          "start": 1.66,
+          "end": 2.08,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 5,
+          "text": "that",
+          "start": 2.08,
+          "end": 2.42,
+          "prob": 0.013
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 6,
+          "text": "divides",
+          "start": 2.42,
+          "end": 2.82,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.82,
+          "end": 3.22,
+          "prob": 0.101
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 8,
+          "text": "sea",
+          "start": 3.22,
+          "end": 3.52,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 9,
+          "text": "of",
+          "start": 3.52,
+          "end": 3.74,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 10,
+          "text": "lemon",
+          "start": 3.74,
+          "end": 4.02,
+          "prob": 0.539
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 11,
+          "text": "trees",
+          "start": 4.02,
+          "end": 4.54,
+          "prob": 0.4
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 12,
+          "text": "between",
+          "start": 4.54,
+          "end": 4.9,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 13,
+          "text": "us",
+          "start": 4.9,
+          "end": 5.28,
+          "prob": 0.918
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.28,
+          "end": 5.8,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c74-st04-s01",
+          "word": 15,
+          "text": "them",
+          "start": 5.8,
+          "end": 6.12,
+          "prob": 0.231
+        }
+      ]
+    },
+    {
+      "order": 625,
+      "chapter": 74,
+      "sentence_id": "c74-st04-s02",
+      "paragraph_id": "c74-st04",
+      "scene_ids": [
+        "s354"
+      ],
+      "pages": [
+        96
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A border.",
+      "src": "audio/clips/SOLT_C74_V02_0625_S354_ROBERTO_52e67a267e38.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.33,
+      "trim_end": 1.464,
+      "duration": 1.134,
+      "offset": 33.36,
+      "words": [
+        {
+          "sentence": "c74-st04-s02",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.45
+        },
+        {
+          "sentence": "c74-st04-s02",
+          "word": 1,
+          "text": "border",
+          "start": 0.48,
+          "end": 0.86,
+          "prob": 0.773
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "chapter": 75,
+  "title": "THE ICY WIND BLOWS FIERCE,",
+  "duration": 20.304,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 626,
+      "chapter": 75,
+      "sentence_id": "c75-st01-s01",
+      "paragraph_id": "c75-st01",
+      "scene_ids": [
+        "s355"
+      ],
+      "pages": [
+        97
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE ICY WIND BLOWS FIERCE, and I pull down the sleeves of my shirt over my fingers to keep them warm.",
+      "src": "audio/clips/SOLT_C75_V02_0626_S355_ROBERTO_097cc9e5d98d.mp3",
+      "original_duration": 7.44,
+      "trim_start": 0.0,
+      "trim_end": 7.44,
+      "duration": 7.44,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c75-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 1,
+          "text": "ICY",
+          "start": 0.5,
+          "end": 1.14,
+          "prob": 0.433
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 2,
+          "text": "WIND",
+          "start": 1.14,
+          "end": 1.42,
+          "prob": 0.529
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 3,
+          "text": "BLOWS",
+          "start": 1.42,
+          "end": 1.98,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 4,
+          "text": "FIERCE",
+          "start": 1.98,
+          "end": 2.6,
+          "prob": 0.214
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.78,
+          "end": 3.18,
+          "prob": 0.385
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 6,
+          "text": "I",
+          "start": 3.18,
+          "end": 3.3,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 7,
+          "text": "pull",
+          "start": 3.3,
+          "end": 3.56,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 8,
+          "text": "down",
+          "start": 3.56,
+          "end": 3.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.84,
+          "end": 4.06,
+          "prob": 0.007
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 10,
+          "text": "sleeves",
+          "start": 4.06,
+          "end": 4.4,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.4,
+          "end": 4.64,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 12,
+          "text": "my",
+          "start": 4.64,
+          "end": 4.8,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 13,
+          "text": "shirt",
+          "start": 4.8,
+          "end": 5.1,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 14,
+          "text": "over",
+          "start": 5.1,
+          "end": 5.44,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 15,
+          "text": "my",
+          "start": 5.44,
+          "end": 5.64,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 16,
+          "text": "fingers",
+          "start": 5.64,
+          "end": 5.96,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 17,
+          "text": "to",
+          "start": 5.96,
+          "end": 6.36,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 18,
+          "text": "keep",
+          "start": 6.36,
+          "end": 6.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 19,
+          "text": "them",
+          "start": 6.52,
+          "end": 6.68,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c75-st01-s01",
+          "word": 20,
+          "text": "warm",
+          "start": 6.68,
+          "end": 7.0,
+          "prob": 0.521
+        }
+      ]
+    },
+    {
+      "order": 627,
+      "chapter": 75,
+      "sentence_id": "c75-st02-s01",
+      "paragraph_id": "c75-st02",
+      "scene_ids": [
+        "s356"
+      ],
+      "pages": [
+        97
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I tell myself that everything is going to be okay as we approach Lincoln and School Lane.",
+      "src": "audio/clips/SOLT_C75_V02_0627_S356_ROBERTO_41b090441c50.mp3",
+      "original_duration": 7.152,
+      "trim_start": 0.0,
+      "trim_end": 7.152,
+      "duration": 7.152,
+      "offset": 7.44,
+      "words": [
+        {
+          "sentence": "c75-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 1,
+          "text": "tell",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 0.27
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 2,
+          "text": "myself",
+          "start": 0.72,
+          "end": 1.1,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 3,
+          "text": "that",
+          "start": 1.1,
+          "end": 1.54,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 4,
+          "text": "everything",
+          "start": 1.54,
+          "end": 2.18,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 5,
+          "text": "is",
+          "start": 2.18,
+          "end": 2.6,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 6,
+          "text": "going",
+          "start": 2.6,
+          "end": 2.88,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.88,
+          "end": 3.08,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 8,
+          "text": "be",
+          "start": 3.08,
+          "end": 3.24,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 9,
+          "text": "okay",
+          "start": 3.24,
+          "end": 3.74,
+          "prob": 0.438
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 10,
+          "text": "as",
+          "start": 3.74,
+          "end": 4.44,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 11,
+          "text": "we",
+          "start": 4.44,
+          "end": 4.64,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 12,
+          "text": "approach",
+          "start": 4.64,
+          "end": 5.22,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 13,
+          "text": "Lincoln",
+          "start": 5.22,
+          "end": 5.64,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.64,
+          "end": 6.06,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 15,
+          "text": "School",
+          "start": 6.06,
+          "end": 6.36,
+          "prob": 0.062
+        },
+        {
+          "sentence": "c75-st02-s01",
+          "word": 16,
+          "text": "Lane",
+          "start": 6.36,
+          "end": 6.68,
+          "prob": 0.926
+        }
+      ]
+    },
+    {
+      "order": 628,
+      "chapter": 75,
+      "sentence_id": "c75-st03-s01",
+      "paragraph_id": "c75-st03",
+      "scene_ids": [
+        "s357"
+      ],
+      "pages": [
+        97
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My stomach clenches when I see brown faces standing behind Mr. Green.",
+      "src": "audio/clips/SOLT_C75_V02_0628_S357_ROBERTO_7c91b27d8158.mp3",
+      "original_duration": 5.712,
+      "trim_start": 0.0,
+      "trim_end": 5.712,
+      "duration": 5.712,
+      "offset": 14.592,
+      "words": [
+        {
+          "sentence": "c75-st03-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 1,
+          "text": "stomach",
+          "start": 0.62,
+          "end": 1.16,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 2,
+          "text": "clenches",
+          "start": 1.16,
+          "end": 1.86,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 3,
+          "text": "when",
+          "start": 1.86,
+          "end": 2.26,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 4,
+          "text": "I",
+          "start": 2.26,
+          "end": 2.38,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 5,
+          "text": "see",
+          "start": 2.38,
+          "end": 2.6,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 6,
+          "text": "brown",
+          "start": 2.6,
+          "end": 2.9,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 7,
+          "text": "faces",
+          "start": 2.9,
+          "end": 3.4,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 8,
+          "text": "standing",
+          "start": 3.4,
+          "end": 4.2,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 9,
+          "text": "behind",
+          "start": 4.2,
+          "end": 4.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 10,
+          "text": "Mr",
+          "start": 4.62,
+          "end": 4.98,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c75-st03-s01",
+          "word": 11,
+          "text": "Green",
+          "start": 5.16,
+          "end": 5.24,
+          "prob": 0.835
+        }
+      ]
+    }
+  ]
+}

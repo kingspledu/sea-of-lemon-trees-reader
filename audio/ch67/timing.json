@@ -1,0 +1,2498 @@
+{
+  "chapter": 67,
+  "title": "THE MOON RISES",
+  "duration": 92.304,
+  "timing_coverage": 0.9817,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 533,
+      "chapter": 67,
+      "sentence_id": "c67-st01-s01",
+      "paragraph_id": "c67-st01",
+      "scene_ids": [
+        "s299"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE MOON RISES behind a wispy lacing of clouds while Mamá shows Mercedes and Beatrice how to brown onions.",
+      "src": "audio/clips/SOLT_C67_V02_0533_S299_ROBERTO_5d3f070c24e2.mp3",
+      "original_duration": 9.144,
+      "trim_start": 0.0,
+      "trim_end": 9.144,
+      "duration": 9.144,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c67-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 1,
+          "text": "MOON",
+          "start": 0.46,
+          "end": 0.88,
+          "prob": 0.489
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 2,
+          "text": "RISES",
+          "start": 0.88,
+          "end": 1.52,
+          "prob": 0.732
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 3,
+          "text": "behind",
+          "start": 1.52,
+          "end": 1.92,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.92,
+          "end": 2.16,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 5,
+          "text": "wispy",
+          "start": 2.16,
+          "end": 2.76,
+          "prob": 0.638
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 6,
+          "text": "lacing",
+          "start": 2.76,
+          "end": 3.08,
+          "prob": 0.81
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 7,
+          "text": "of",
+          "start": 3.08,
+          "end": 3.36,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 8,
+          "text": "clouds",
+          "start": 3.36,
+          "end": 3.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 9,
+          "text": "while",
+          "start": 3.92,
+          "end": 4.6,
+          "prob": 0.042
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 10,
+          "text": "Mamá",
+          "start": 4.6,
+          "end": 5.08,
+          "prob": 0.518
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 11,
+          "text": "shows",
+          "start": 5.08,
+          "end": 5.4,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 12,
+          "text": "Mercedes",
+          "start": 5.4,
+          "end": 5.98,
+          "prob": 0.891
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 13,
+          "text": "and",
+          "start": 5.98,
+          "end": 6.42,
+          "prob": 0.426
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 14,
+          "text": "Beatrice",
+          "start": 6.42,
+          "end": 7.06,
+          "prob": 0.477
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 15,
+          "text": "how",
+          "start": 7.06,
+          "end": 7.54,
+          "prob": 0.731
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 16,
+          "text": "to",
+          "start": 7.54,
+          "end": 7.8,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 17,
+          "text": "brown",
+          "start": 7.8,
+          "end": 8.06,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c67-st01-s01",
+          "word": 18,
+          "text": "onions",
+          "start": 8.06,
+          "end": 8.56,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "order": 534,
+      "chapter": 67,
+      "sentence_id": "c67-st02-s01",
+      "paragraph_id": "c67-st02",
+      "scene_ids": [
+        "s300"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Candlelight flickers across Tío Tiburcio’s and Papá’s faces as they whisper about a newspaper article.",
+      "src": "audio/clips/SOLT_C67_V02_0534_S300_ROBERTO_dc8757e74b90.mp3",
+      "original_duration": 7.92,
+      "trim_start": 0.0,
+      "trim_end": 7.67,
+      "duration": 7.67,
+      "offset": 9.144,
+      "words": [
+        {
+          "sentence": "c67-st02-s01",
+          "word": 0,
+          "text": "Candlelight",
+          "start": 0.0,
+          "end": 0.98,
+          "prob": 0.542
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 1,
+          "text": "flickers",
+          "start": 0.98,
+          "end": 1.68,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 2,
+          "text": "across",
+          "start": 1.68,
+          "end": 2.04,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 3,
+          "text": "Tío",
+          "start": 2.04,
+          "end": 2.46,
+          "prob": 0.023
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 4,
+          "text": "Tiburcio’s",
+          "start": 2.46,
+          "end": 3.4,
+          "prob": 0.131
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.4,
+          "end": 3.5,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 6,
+          "text": "Papá’s",
+          "start": 3.5,
+          "end": 4.04,
+          "prob": 0.552
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 7,
+          "text": "faces",
+          "start": 4.04,
+          "end": 4.54,
+          "prob": 0.836
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 8,
+          "text": "as",
+          "start": 4.54,
+          "end": 5.24,
+          "prob": 0.847
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 9,
+          "text": "they",
+          "start": 5.24,
+          "end": 5.34,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 10,
+          "text": "whisper",
+          "start": 5.34,
+          "end": 5.78,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 11,
+          "text": "about",
+          "start": 5.78,
+          "end": 6.24,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 12,
+          "text": "a",
+          "start": 6.24,
+          "end": 6.4,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 13,
+          "text": "newspaper",
+          "start": 6.4,
+          "end": 6.78,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c67-st02-s01",
+          "word": 14,
+          "text": "article",
+          "start": 6.78,
+          "end": 7.48,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 535,
+      "chapter": 67,
+      "sentence_id": "c67-st02-s02",
+      "paragraph_id": "c67-st02",
+      "scene_ids": [
+        "s300"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "tio_tiburcio",
+      "speaker": "Tío Tiburcio",
+      "voice": "Umbriel",
+      "kind": "dialogue",
+      "text": "A raid.",
+      "src": "audio/clips/SOLT_C67_V02_0535_S300_TIO_TIBURCIO_0a6bcde77466.mp3",
+      "original_duration": 1.344,
+      "trim_start": 0.27,
+      "trim_end": 1.344,
+      "duration": 1.074,
+      "offset": 16.814,
+      "words": [
+        {
+          "sentence": "c67-st02-s02",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.209
+        },
+        {
+          "sentence": "c67-st02-s02",
+          "word": 1,
+          "text": "raid",
+          "start": 0.44,
+          "end": 0.82,
+          "prob": 0.122
+        }
+      ]
+    },
+    {
+      "order": 536,
+      "chapter": 67,
+      "sentence_id": "c67-st03-s01",
+      "paragraph_id": "c67-st03",
+      "scene_ids": [
+        "s301"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The word Manuela said.",
+      "src": "audio/clips/SOLT_C67_V02_0536_S301_ROBERTO_19dc0c171d34.mp3",
+      "original_duration": 2.28,
+      "trim_start": 0.0,
+      "trim_end": 2.1,
+      "duration": 2.1,
+      "offset": 17.888,
+      "words": [
+        {
+          "sentence": "c67-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.792
+        },
+        {
+          "sentence": "c67-st03-s01",
+          "word": 1,
+          "text": "word",
+          "start": 0.5,
+          "end": 0.9,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c67-st03-s01",
+          "word": 2,
+          "text": "Manuela",
+          "start": 0.9,
+          "end": 1.52,
+          "prob": 0.778
+        },
+        {
+          "sentence": "c67-st03-s01",
+          "word": 3,
+          "text": "said",
+          "start": 1.52,
+          "end": 1.9,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 537,
+      "chapter": 67,
+      "sentence_id": "c67-st03-s02",
+      "paragraph_id": "c67-st03",
+      "scene_ids": [
+        "s301"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The one I am researching when I go back to school.",
+      "src": "audio/clips/SOLT_C67_V02_0537_S301_ROBERTO_e2ff3bb47c4e.mp3",
+      "original_duration": 3.432,
+      "trim_start": 0.28,
+      "trim_end": 3.432,
+      "duration": 3.152,
+      "offset": 19.988,
+      "words": [
+        {
+          "sentence": "c67-st03-s02",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.797
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 1,
+          "text": "one",
+          "start": 0.5,
+          "end": 0.74,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 2,
+          "text": "I",
+          "start": 0.74,
+          "end": 1.02,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 3,
+          "text": "am",
+          "start": 1.02,
+          "end": 1.16,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 4,
+          "text": "researching",
+          "start": 1.16,
+          "end": 1.72,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 5,
+          "text": "when",
+          "start": 1.72,
+          "end": 2.16,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 6,
+          "text": "I",
+          "start": 2.16,
+          "end": 2.28,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 7,
+          "text": "go",
+          "start": 2.28,
+          "end": 2.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 8,
+          "text": "back",
+          "start": 2.4,
+          "end": 2.56,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 9,
+          "text": "to",
+          "start": 2.56,
+          "end": 2.72,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c67-st03-s02",
+          "word": 10,
+          "text": "school",
+          "start": 2.72,
+          "end": 3.0,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 538,
+      "chapter": 67,
+      "sentence_id": "c67-st04-s01",
+      "paragraph_id": "c67-st04",
+      "scene_ids": [
+        "s302"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I know better than to ask this time, and by the way Papá and Tío Tiburcio stare at each other, it must be something bad.",
+      "src": "audio/clips/SOLT_C67_V02_0538_S302_ROBERTO_a5465314af55.mp3",
+      "original_duration": 8.184,
+      "trim_start": 0.0,
+      "trim_end": 8.184,
+      "duration": 8.184,
+      "offset": 23.14,
+      "words": [
+        {
+          "sentence": "c67-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 1,
+          "text": "know",
+          "start": 0.48,
+          "end": 0.62,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 2,
+          "text": "better",
+          "start": 0.62,
+          "end": 0.98,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 3,
+          "text": "than",
+          "start": 0.98,
+          "end": 1.2,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.2,
+          "end": 1.38,
+          "prob": 0.212
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 5,
+          "text": "ask",
+          "start": 1.38,
+          "end": 1.64,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 6,
+          "text": "this",
+          "start": 1.64,
+          "end": 1.88,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 7,
+          "text": "time",
+          "start": 1.88,
+          "end": 2.24,
+          "prob": 0.262
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 8,
+          "text": "and",
+          "start": 2.78,
+          "end": 2.92,
+          "prob": 0.802
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 9,
+          "text": "by",
+          "start": 2.92,
+          "end": 3.06,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.06,
+          "end": 3.2,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 11,
+          "text": "way",
+          "start": 3.2,
+          "end": 3.4,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 12,
+          "text": "Papá",
+          "start": 3.4,
+          "end": 3.9,
+          "prob": 0.108
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 13,
+          "text": "and",
+          "start": 3.9,
+          "end": 4.22,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 14,
+          "text": "Tío",
+          "start": 4.22,
+          "end": 4.46,
+          "prob": 0.039
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 15,
+          "text": "Tiburcio",
+          "start": 4.46,
+          "end": 4.96,
+          "prob": 0.315
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 16,
+          "text": "stare",
+          "start": 4.96,
+          "end": 5.34,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 17,
+          "text": "at",
+          "start": 5.34,
+          "end": 5.52,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 18,
+          "text": "each",
+          "start": 5.52,
+          "end": 5.68,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 19,
+          "text": "other",
+          "start": 5.68,
+          "end": 5.92,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 20,
+          "text": "it",
+          "start": 6.4,
+          "end": 6.66,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 21,
+          "text": "must",
+          "start": 6.66,
+          "end": 6.84,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 22,
+          "text": "be",
+          "start": 6.84,
+          "end": 7.06,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 23,
+          "text": "something",
+          "start": 7.06,
+          "end": 7.36,
+          "prob": 0.924
+        },
+        {
+          "sentence": "c67-st04-s01",
+          "word": 24,
+          "text": "bad",
+          "start": 7.36,
+          "end": 7.7,
+          "prob": 0.942
+        }
+      ]
+    },
+    {
+      "order": 539,
+      "chapter": 67,
+      "sentence_id": "c67-st05-s01",
+      "paragraph_id": "c67-st05",
+      "scene_ids": [
+        "s303"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I lean over to Antonio.",
+      "src": "audio/clips/SOLT_C67_V02_0539_S303_ROBERTO_e3c5d65a8853.mp3",
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 1.9,
+      "duration": 1.9,
+      "offset": 31.324,
+      "words": [
+        {
+          "sentence": "c67-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.703
+        },
+        {
+          "sentence": "c67-st05-s01",
+          "word": 1,
+          "text": "lean",
+          "start": 0.5,
+          "end": 0.7,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c67-st05-s01",
+          "word": 2,
+          "text": "over",
+          "start": 0.7,
+          "end": 1.02,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st05-s01",
+          "word": 3,
+          "text": "to",
+          "start": 1.02,
+          "end": 1.24,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c67-st05-s01",
+          "word": 4,
+          "text": "Antonio",
+          "start": 1.24,
+          "end": 1.64,
+          "prob": 0.297
+        }
+      ]
+    },
+    {
+      "order": 540,
+      "chapter": 67,
+      "sentence_id": "c67-st05-s02",
+      "paragraph_id": "c67-st05",
+      "scene_ids": [
+        "s303"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "What are they talking about?",
+      "src": "audio/clips/SOLT_C67_V02_0540_S303_ROBERTO_252084a2e840.mp3",
+      "original_duration": 1.824,
+      "trim_start": 0.21,
+      "trim_end": 1.69,
+      "duration": 1.48,
+      "offset": 33.224,
+      "words": [
+        {
+          "sentence": "c67-st05-s02",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.804
+        },
+        {
+          "sentence": "c67-st05-s02",
+          "word": 1,
+          "text": "are",
+          "start": 0.46,
+          "end": 0.58,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c67-st05-s02",
+          "word": 2,
+          "text": "they",
+          "start": 0.58,
+          "end": 0.74,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c67-st05-s02",
+          "word": 3,
+          "text": "talking",
+          "start": 0.74,
+          "end": 1.24,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c67-st05-s02",
+          "word": 4,
+          "text": "about",
+          "start": 1.24,
+          "end": 1.46,
+          "prob": 0.934
+        }
+      ]
+    },
+    {
+      "order": 541,
+      "chapter": 67,
+      "sentence_id": "c67-st05-s03",
+      "paragraph_id": "c67-st05",
+      "scene_ids": [
+        "s303"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I whisper.",
+      "src": "audio/clips/SOLT_C67_V02_0541_S303_ROBERTO_0cc8b7693713.mp3",
+      "original_duration": 1.104,
+      "trim_start": 0.24,
+      "trim_end": 0.95,
+      "duration": 0.71,
+      "offset": 34.704,
+      "words": [
+        {
+          "sentence": "c67-st05-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.807
+        },
+        {
+          "sentence": "c67-st05-s03",
+          "word": 1,
+          "text": "whisper",
+          "start": 0.38,
+          "end": 0.72,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 542,
+      "chapter": 67,
+      "sentence_id": "c67-st05-s04",
+      "paragraph_id": "c67-st05",
+      "scene_ids": [
+        "s303"
+      ],
+      "pages": [
+        84
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He shakes his head and doesn’t answer.",
+      "src": "audio/clips/SOLT_C67_V02_0542_S303_ROBERTO_8e5f3b6ba273.mp3",
+      "original_duration": 2.88,
+      "trim_start": 0.32,
+      "trim_end": 2.88,
+      "duration": 2.56,
+      "offset": 35.414,
+      "words": [
+        {
+          "sentence": "c67-st05-s04",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.853
+        },
+        {
+          "sentence": "c67-st05-s04",
+          "word": 1,
+          "text": "shakes",
+          "start": 0.5,
+          "end": 0.8,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c67-st05-s04",
+          "word": 2,
+          "text": "his",
+          "start": 0.8,
+          "end": 0.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c67-st05-s04",
+          "word": 3,
+          "text": "head",
+          "start": 0.98,
+          "end": 1.3,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c67-st05-s04",
+          "word": 4,
+          "text": "and",
+          "start": 1.3,
+          "end": 1.76,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c67-st05-s04",
+          "word": 5,
+          "text": "doesn’t",
+          "start": 1.76,
+          "end": 2.44,
+          "prob": 0.336
+        },
+        {
+          "sentence": "c67-st05-s04",
+          "word": 6,
+          "text": "answer",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 543,
+      "chapter": 67,
+      "sentence_id": "c67-st06-s01",
+      "paragraph_id": "c67-st06",
+      "scene_ids": [
+        "s304",
+        "s305",
+        "s306"
+      ],
+      "pages": [
+        84,
+        85
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "¿Listo pa’ la escuela mañana?",
+      "src": "audio/clips/SOLT_C67_V02_0543_S304_MAMA_966626777878.mp3",
+      "original_duration": 2.16,
+      "trim_start": 0.0,
+      "trim_end": 2.0,
+      "duration": 2.0,
+      "offset": 37.974,
+      "words": [
+        {
+          "sentence": "c67-st06-s01",
+          "word": 0,
+          "text": "Listo",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.634
+        },
+        {
+          "sentence": "c67-st06-s01",
+          "word": 1,
+          "text": "pa",
+          "start": 0.64,
+          "end": 0.9,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c67-st06-s01",
+          "word": 2,
+          "text": "la",
+          "start": 0.9,
+          "end": 1.0,
+          "prob": 0.21
+        },
+        {
+          "sentence": "c67-st06-s01",
+          "word": 3,
+          "text": "escuela",
+          "start": 1.0,
+          "end": 1.34,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c67-st06-s01",
+          "word": 4,
+          "text": "mañana",
+          "start": 1.34,
+          "end": 1.74,
+          "prob": 0.368
+        }
+      ]
+    },
+    {
+      "order": 544,
+      "chapter": 67,
+      "sentence_id": "c67-st06-s02",
+      "paragraph_id": "c67-st06",
+      "scene_ids": [
+        "s304",
+        "s305",
+        "s306"
+      ],
+      "pages": [
+        84,
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá’s question reminds me of the perfect white paper tucked in my back pocket.",
+      "src": "audio/clips/SOLT_C67_V02_0544_S304_ROBERTO_93c8a08072df.mp3",
+      "original_duration": 6.024,
+      "trim_start": 0.28,
+      "trim_end": 5.91,
+      "duration": 5.63,
+      "offset": 39.974,
+      "words": [
+        {
+          "sentence": "c67-st06-s02",
+          "word": 0,
+          "text": "Mamá’s",
+          "start": 0.0,
+          "end": 0.86,
+          "prob": 0.098
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 1,
+          "text": "question",
+          "start": 0.86,
+          "end": 1.4,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 2,
+          "text": "reminds",
+          "start": 1.4,
+          "end": 2.06,
+          "prob": 0.829
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 3,
+          "text": "me",
+          "start": 2.06,
+          "end": 2.4,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 4,
+          "text": "of",
+          "start": 2.4,
+          "end": 2.54,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 5,
+          "text": "the",
+          "start": 2.54,
+          "end": 2.68,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 6,
+          "text": "perfect",
+          "start": 2.68,
+          "end": 3.12,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 7,
+          "text": "white",
+          "start": 3.12,
+          "end": 3.5,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 8,
+          "text": "paper",
+          "start": 3.5,
+          "end": 4.02,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 9,
+          "text": "tucked",
+          "start": 4.02,
+          "end": 4.82,
+          "prob": 0.445
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 10,
+          "text": "in",
+          "start": 4.82,
+          "end": 4.86,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 11,
+          "text": "my",
+          "start": 4.86,
+          "end": 5.02,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 12,
+          "text": "back",
+          "start": 5.02,
+          "end": 5.28,
+          "prob": 0.737
+        },
+        {
+          "sentence": "c67-st06-s02",
+          "word": 13,
+          "text": "pocket",
+          "start": 5.28,
+          "end": 5.72,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "order": 545,
+      "chapter": 67,
+      "sentence_id": "c67-st06-s03",
+      "paragraph_id": "c67-st06",
+      "scene_ids": [
+        "s304",
+        "s305",
+        "s306"
+      ],
+      "pages": [
+        84,
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Mr. Green told me to find out who’s going to the Olive Street School?",
+      "src": "audio/clips/SOLT_C67_V02_0545_S304_ROBERTO_88a6de3a7e17.mp3",
+      "original_duration": 5.04,
+      "trim_start": 0.26,
+      "trim_end": 4.76,
+      "duration": 4.5,
+      "offset": 45.604,
+      "words": [
+        {
+          "sentence": "c67-st06-s03",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 1,
+          "text": "Green",
+          "start": 0.78,
+          "end": 1.02,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 2,
+          "text": "told",
+          "start": 1.02,
+          "end": 1.5,
+          "prob": 0.241
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 3,
+          "text": "me",
+          "start": 1.5,
+          "end": 1.6,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 4,
+          "text": "to",
+          "start": 1.6,
+          "end": 1.74,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 5,
+          "text": "find",
+          "start": 1.74,
+          "end": 2.02,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 6,
+          "text": "out",
+          "start": 2.02,
+          "end": 2.32,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 7,
+          "text": "who’s",
+          "start": 2.32,
+          "end": 2.94,
+          "prob": 0.412
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 8,
+          "text": "going",
+          "start": 2.94,
+          "end": 3.16,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 9,
+          "text": "to",
+          "start": 3.16,
+          "end": 3.44,
+          "prob": 0.038
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 10,
+          "text": "the",
+          "start": 3.44,
+          "end": 3.6,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 11,
+          "text": "Olive",
+          "start": 3.6,
+          "end": 3.94,
+          "prob": 0.657
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 12,
+          "text": "Street",
+          "start": 3.94,
+          "end": 4.28,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c67-st06-s03",
+          "word": 13,
+          "text": "School",
+          "start": 4.28,
+          "end": 4.6,
+          "prob": 0.596
+        }
+      ]
+    },
+    {
+      "order": 546,
+      "chapter": 67,
+      "sentence_id": "c67-st06-s04",
+      "paragraph_id": "c67-st06",
+      "scene_ids": [
+        "s304",
+        "s305",
+        "s306"
+      ],
+      "pages": [
+        84,
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C67_V02_0546_S304_ROBERTO_3e9258bbdfa8.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.29,
+      "trim_end": 0.98,
+      "duration": 0.69,
+      "offset": 50.104,
+      "words": [
+        {
+          "sentence": "c67-st06-s04",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c67-st06-s04",
+          "word": 1,
+          "text": "say",
+          "start": 0.48,
+          "end": 0.76,
+          "prob": 0.928
+        }
+      ]
+    },
+    {
+      "order": 547,
+      "chapter": 67,
+      "sentence_id": "c67-st06-s05",
+      "paragraph_id": "c67-st06",
+      "scene_ids": [
+        "s304",
+        "s305",
+        "s306"
+      ],
+      "pages": [
+        84,
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "But I don’t know what he’s talking about.",
+      "src": "audio/clips/SOLT_C67_V02_0547_S304_ROBERTO_cbf8e12b5204.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.26,
+      "trim_end": 2.52,
+      "duration": 2.26,
+      "offset": 50.794,
+      "words": [
+        {
+          "sentence": "c67-st06-s05",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.527
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 1,
+          "text": "I",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 2,
+          "text": "don’t",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 3,
+          "text": "know",
+          "start": 0.84,
+          "end": 0.98,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 4,
+          "text": "what",
+          "start": 0.98,
+          "end": 1.18,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 5,
+          "text": "he’s",
+          "start": 1.18,
+          "end": 1.42,
+          "prob": 0.825
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 6,
+          "text": "talking",
+          "start": 1.42,
+          "end": 1.76,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c67-st06-s05",
+          "word": 7,
+          "text": "about",
+          "start": 1.76,
+          "end": 2.08,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 548,
+      "chapter": 67,
+      "sentence_id": "c67-st07-s01",
+      "paragraph_id": "c67-st07",
+      "scene_ids": [
+        "s307"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The onions snap and crackle on the stove.",
+      "src": "audio/clips/SOLT_C67_V02_0548_S307_ROBERTO_392038bf2af0.mp3",
+      "original_duration": 3.72,
+      "trim_start": 0.0,
+      "trim_end": 3.45,
+      "duration": 3.45,
+      "offset": 53.054,
+      "words": [
+        {
+          "sentence": "c67-st07-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.564
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 1,
+          "text": "onions",
+          "start": 0.42,
+          "end": 0.92,
+          "prob": 0.326
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 2,
+          "text": "snap",
+          "start": 0.92,
+          "end": 1.6,
+          "prob": 0.405
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.6,
+          "end": 1.92,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 4,
+          "text": "crackle",
+          "start": 1.92,
+          "end": 2.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 5,
+          "text": "on",
+          "start": 2.54,
+          "end": 2.7,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.7,
+          "end": 2.84,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c67-st07-s01",
+          "word": 7,
+          "text": "stove",
+          "start": 2.84,
+          "end": 3.2,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "order": 549,
+      "chapter": 67,
+      "sentence_id": "c67-st07-s02",
+      "paragraph_id": "c67-st07",
+      "scene_ids": [
+        "s307"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Everyone stares at me.",
+      "src": "audio/clips/SOLT_C67_V02_0549_S307_ROBERTO_19a80019bf1e.mp3",
+      "original_duration": 1.944,
+      "trim_start": 0.27,
+      "trim_end": 1.944,
+      "duration": 1.674,
+      "offset": 56.504,
+      "words": [
+        {
+          "sentence": "c67-st07-s02",
+          "word": 0,
+          "text": "Everyone",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c67-st07-s02",
+          "word": 1,
+          "text": "stares",
+          "start": 0.74,
+          "end": 1.22,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c67-st07-s02",
+          "word": 2,
+          "text": "at",
+          "start": 1.22,
+          "end": 1.38,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c67-st07-s02",
+          "word": 3,
+          "text": "me",
+          "start": 1.38,
+          "end": 1.56,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 550,
+      "chapter": 67,
+      "sentence_id": "c67-st08-s01",
+      "paragraph_id": "c67-st08",
+      "scene_ids": [
+        "s308"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "¿Qué escuela en Olive Street?",
+      "src": "audio/clips/SOLT_C67_V02_0550_S308_MAMA_5842a7cb9ae2.mp3",
+      "original_duration": 2.4,
+      "trim_start": 0.0,
+      "trim_end": 2.2,
+      "duration": 2.2,
+      "offset": 58.178,
+      "words": [
+        {
+          "sentence": "c67-st08-s01",
+          "word": 0,
+          "text": "Qué",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.042
+        },
+        {
+          "sentence": "c67-st08-s01",
+          "word": 1,
+          "text": "escuela",
+          "start": 0.42,
+          "end": 1.06,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c67-st08-s01",
+          "word": 2,
+          "text": "en",
+          "start": 1.06,
+          "end": 1.32,
+          "prob": 0.14
+        },
+        {
+          "sentence": "c67-st08-s01",
+          "word": 3,
+          "text": "Olive",
+          "start": 1.32,
+          "end": 1.58,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c67-st08-s01",
+          "word": 4,
+          "text": "Street",
+          "start": 1.58,
+          "end": 1.94,
+          "prob": 0.012
+        }
+      ]
+    },
+    {
+      "order": 551,
+      "chapter": 67,
+      "sentence_id": "c67-st08-s02",
+      "paragraph_id": "c67-st08",
+      "scene_ids": [
+        "s308"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Mamá.",
+      "src": "audio/clips/SOLT_C67_V02_0551_S308_ROBERTO_2944bb39ef0f.mp3",
+      "original_duration": 1.272,
+      "trim_start": 0.24,
+      "trim_end": 1.272,
+      "duration": 1.032,
+      "offset": 60.378,
+      "words": [
+        {
+          "sentence": "c67-st08-s02",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.021
+        },
+        {
+          "sentence": "c67-st08-s02",
+          "word": 1,
+          "text": "Mamá",
+          "start": 0.62,
+          "end": 1.0,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "order": 552,
+      "chapter": 67,
+      "sentence_id": "c67-st09-s01",
+      "paragraph_id": "c67-st09",
+      "scene_ids": [
+        "s309"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My hands tremble as I unfold the white paper, now creased and smudged with dirt.",
+      "src": "audio/clips/SOLT_C67_V02_0552_S309_ROBERTO_46ae9a6263a7.mp3",
+      "original_duration": 6.672,
+      "trim_start": 0.0,
+      "trim_end": 6.672,
+      "duration": 6.672,
+      "offset": 61.41,
+      "words": [
+        {
+          "sentence": "c67-st09-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 1,
+          "text": "hands",
+          "start": 0.48,
+          "end": 0.92,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 2,
+          "text": "tremble",
+          "start": 0.92,
+          "end": 1.58,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 3,
+          "text": "as",
+          "start": 1.58,
+          "end": 1.82,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 4,
+          "text": "I",
+          "start": 1.82,
+          "end": 1.96,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 5,
+          "text": "unfold",
+          "start": 1.96,
+          "end": 2.34,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.34,
+          "end": 2.76,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 7,
+          "text": "white",
+          "start": 2.76,
+          "end": 3.0,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 8,
+          "text": "paper",
+          "start": 3.0,
+          "end": 3.5,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 9,
+          "text": "now",
+          "start": 3.94,
+          "end": 4.32,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 10,
+          "text": "creased",
+          "start": 4.32,
+          "end": 4.98,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 11,
+          "text": "and",
+          "start": 4.98,
+          "end": 5.12,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 12,
+          "text": "smudged",
+          "start": 5.12,
+          "end": 5.72,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 13,
+          "text": "with",
+          "start": 5.72,
+          "end": 5.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c67-st09-s01",
+          "word": 14,
+          "text": "dirt",
+          "start": 5.94,
+          "end": 6.18,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 553,
+      "chapter": 67,
+      "sentence_id": "c67-st10-s01",
+      "paragraph_id": "c67-st10",
+      "scene_ids": [
+        "s310"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Angry eyes.",
+      "src": "audio/clips/SOLT_C67_V02_0553_S310_ROBERTO_40ab2e2369e4.mp3",
+      "original_duration": 1.872,
+      "trim_start": 0.0,
+      "trim_end": 1.872,
+      "duration": 1.872,
+      "offset": 68.082,
+      "words": [
+        {
+          "sentence": "c67-st10-s01",
+          "word": 0,
+          "text": "Angry",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.533
+        },
+        {
+          "sentence": "c67-st10-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.76,
+          "end": 1.3,
+          "prob": 0.83
+        }
+      ]
+    },
+    {
+      "order": 554,
+      "chapter": 67,
+      "sentence_id": "c67-st11-s01",
+      "paragraph_id": "c67-st11",
+      "scene_ids": [
+        "s311"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Furious whispers.",
+      "src": "audio/clips/SOLT_C67_V02_0554_S311_ROBERTO_b6a8b0d6d7c1.mp3",
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 69.954,
+      "words": [
+        {
+          "sentence": "c67-st11-s01",
+          "word": 0,
+          "text": "Furious",
+          "start": 0.0,
+          "end": 1.16,
+          "prob": 0.855
+        },
+        {
+          "sentence": "c67-st11-s01",
+          "word": 1,
+          "text": "whispers",
+          "start": 1.16,
+          "end": 1.82,
+          "prob": 0.896
+        }
+      ]
+    },
+    {
+      "order": 555,
+      "chapter": 67,
+      "sentence_id": "c67-st12-s01",
+      "paragraph_id": "c67-st12",
+      "scene_ids": [
+        "s312"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Finally, Papá says,",
+      "src": "audio/clips/SOLT_C67_V02_0555_S312_ROBERTO_1b60b1fded19.mp3",
+      "original_duration": 2.352,
+      "trim_start": 0.0,
+      "trim_end": 2.17,
+      "duration": 2.17,
+      "offset": 72.258,
+      "words": [
+        {
+          "sentence": "c67-st12-s01",
+          "word": 0,
+          "text": "Finally",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.822
+        },
+        {
+          "sentence": "c67-st12-s01",
+          "word": 1,
+          "text": "Papá",
+          "start": 1.24,
+          "end": 1.56,
+          "prob": 0.108
+        },
+        {
+          "sentence": "c67-st12-s01",
+          "word": 2,
+          "text": "says",
+          "start": 1.56,
+          "end": 1.84,
+          "prob": 0.931
+        }
+      ]
+    },
+    {
+      "order": 556,
+      "chapter": 67,
+      "sentence_id": "c67-st12-s02",
+      "paragraph_id": "c67-st12",
+      "scene_ids": [
+        "s312"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "They mean la caballeriza.",
+      "src": "audio/clips/SOLT_C67_V02_0556_S312_PAPA_06f80d3fc12a.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.25,
+      "trim_end": 2.37,
+      "duration": 2.12,
+      "offset": 74.428,
+      "words": [
+        {
+          "sentence": "c67-st12-s02",
+          "word": 0,
+          "text": "They",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c67-st12-s02",
+          "word": 1,
+          "text": "mean",
+          "start": 0.64,
+          "end": 0.92,
+          "prob": 0.206
+        },
+        {
+          "sentence": "c67-st12-s02",
+          "word": 2,
+          "text": "la",
+          "start": 0.92,
+          "end": 1.38,
+          "prob": 0.7
+        },
+        {
+          "sentence": "c67-st12-s02",
+          "word": 3,
+          "text": "caballeriza",
+          "start": 1.38,
+          "end": 2.22,
+          "prob": 0.414
+        }
+      ]
+    },
+    {
+      "order": 557,
+      "chapter": 67,
+      "sentence_id": "c67-st12-s03",
+      "paragraph_id": "c67-st12",
+      "scene_ids": [
+        "s312"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Van a mandar a los niños mexicanos allí,",
+      "src": "audio/clips/SOLT_C67_V02_0557_S312_MAMA_d13792440842.mp3",
+      "original_duration": 3.312,
+      "trim_start": 0.26,
+      "trim_end": 3.15,
+      "duration": 2.89,
+      "offset": 76.548,
+      "words": [
+        {
+          "sentence": "c67-st12-s03",
+          "word": 0,
+          "text": "Van",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.155
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 1,
+          "text": "a",
+          "start": 0.54,
+          "end": 0.7,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 2,
+          "text": "mandar",
+          "start": 0.7,
+          "end": 1.06,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 3,
+          "text": "a",
+          "start": 1.06,
+          "end": 1.22,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 4,
+          "text": "los",
+          "start": 1.22,
+          "end": 1.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 5,
+          "text": "niños",
+          "start": 1.42,
+          "end": 1.76,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 6,
+          "text": "mexicanos",
+          "start": 1.76,
+          "end": 2.68,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c67-st12-s03",
+          "word": 7,
+          "text": "allí",
+          "start": 2.68,
+          "end": 2.96,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 558,
+      "chapter": 67,
+      "sentence_id": "c67-st12-s04",
+      "paragraph_id": "c67-st12",
+      "scene_ids": [
+        "s312"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá says.",
+      "src": "audio/clips/SOLT_C67_V02_0558_S312_ROBERTO_dd9f24f6b20d.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.25,
+      "trim_end": 1.29,
+      "duration": 1.04,
+      "offset": 79.438,
+      "words": [
+        {
+          "sentence": "c67-st12-s04",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.069
+        },
+        {
+          "sentence": "c67-st12-s04",
+          "word": 1,
+          "text": "says",
+          "start": 0.7,
+          "end": 0.98,
+          "prob": 0.186
+        }
+      ]
+    },
+    {
+      "order": 559,
+      "chapter": 67,
+      "sentence_id": "c67-st12-s05",
+      "paragraph_id": "c67-st12",
+      "scene_ids": [
+        "s312"
+      ],
+      "pages": [
+        85
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "I heard a rumor but didn’t believe it.",
+      "src": "audio/clips/SOLT_C67_V02_0559_S312_MAMA_d6f62109e08e.mp3",
+      "original_duration": 3.552,
+      "trim_start": 0.27,
+      "trim_end": 3.552,
+      "duration": 3.282,
+      "offset": 80.478,
+      "words": [
+        {
+          "sentence": "c67-st12-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 1,
+          "text": "heard",
+          "start": 0.52,
+          "end": 0.86,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 2,
+          "text": "a",
+          "start": 0.86,
+          "end": 1.04,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 3,
+          "text": "rumor",
+          "start": 1.04,
+          "end": 1.44,
+          "prob": 0.924
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 4,
+          "text": "but",
+          "start": 1.44,
+          "end": 2.0,
+          "prob": 0.743
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 5,
+          "text": "didn’t",
+          "start": 2.0,
+          "end": 2.64,
+          "prob": 0.48
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 6,
+          "text": "believe",
+          "start": 2.64,
+          "end": 2.9,
+          "prob": 0.739
+        },
+        {
+          "sentence": "c67-st12-s05",
+          "word": 7,
+          "text": "it",
+          "start": 2.9,
+          "end": 3.28,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 560,
+      "chapter": 67,
+      "sentence_id": "c67-st13-s01",
+      "paragraph_id": "c67-st13",
+      "scene_ids": [
+        "s313"
+      ],
+      "pages": [
+        86
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She tears the paper into a thousand tiny pieces.",
+      "src": "audio/clips/SOLT_C67_V02_0560_S313_ROBERTO_1266ceaccc2d.mp3",
+      "original_duration": 3.96,
+      "trim_start": 0.0,
+      "trim_end": 3.96,
+      "duration": 3.96,
+      "offset": 83.76,
+      "words": [
+        {
+          "sentence": "c67-st13-s01",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 1,
+          "text": "tears",
+          "start": 0.38,
+          "end": 0.84,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.84,
+          "end": 1.08,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 3,
+          "text": "paper",
+          "start": 1.08,
+          "end": 1.5,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 4,
+          "text": "into",
+          "start": 1.5,
+          "end": 1.88,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 5,
+          "text": "a",
+          "start": 1.88,
+          "end": 2.06,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 6,
+          "text": "thousand",
+          "start": 2.06,
+          "end": 2.72,
+          "prob": 0.474
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 7,
+          "text": "tiny",
+          "start": 2.72,
+          "end": 3.08,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c67-st13-s01",
+          "word": 8,
+          "text": "pieces",
+          "start": 3.08,
+          "end": 3.58,
+          "prob": 0.858
+        }
+      ]
+    },
+    {
+      "order": 561,
+      "chapter": 67,
+      "sentence_id": "c67-st14-s01",
+      "paragraph_id": "c67-st14",
+      "scene_ids": [
+        "s314"
+      ],
+      "pages": [
+        86
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Itty bitty flakes, like snow, flutter to the ground.",
+      "src": "audio/clips/SOLT_C67_V02_0561_S314_ROBERTO_3edf78664bde.mp3",
+      "original_duration": 4.584,
+      "trim_start": 0.0,
+      "trim_end": 4.584,
+      "duration": 4.584,
+      "offset": 87.72,
+      "words": [
+        {
+          "sentence": "c67-st14-s01",
+          "word": 0,
+          "text": "Itty",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.82
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 1,
+          "text": "bitty",
+          "start": 0.62,
+          "end": 0.94,
+          "prob": 0.837
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 2,
+          "text": "flakes",
+          "start": 0.94,
+          "end": 1.4,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 3,
+          "text": "like",
+          "start": 1.92,
+          "end": 2.04,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 4,
+          "text": "snow",
+          "start": 2.04,
+          "end": 2.46,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 5,
+          "text": "flutter",
+          "start": 3.14,
+          "end": 3.44,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 6,
+          "text": "to",
+          "start": 3.44,
+          "end": 3.72,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 7,
+          "text": "the",
+          "start": 3.72,
+          "end": 3.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c67-st14-s01",
+          "word": 8,
+          "text": "ground",
+          "start": 3.84,
+          "end": 4.2,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}
