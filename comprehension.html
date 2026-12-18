@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A Sea of Lemon Trees — Reading Comprehension &amp; Figurative Language Guide (pp. 1–101)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f6f1e6;
+    --surface: #fffdf7;
+    --surface-2: #f3ecdc;
+    --ink: #242019;
+    --muted: #6c6455;
+    --line: #e4dac5;
+    --olive: #3f6237;
+    --olive-soft: #eaf2e7;
+    --lemon: #d49e04;
+    --lemon-soft: #fef6d8;
+    --blue: #255785;
+    --blue-soft: #e8f1fa;
+    --rust: #a84228;
+    --rust-soft: #fcece7;
+    --font-scale: 1;
+    --shadow: 0 2px 14px rgba(36, 32, 25, 0.06);
+  }
+  [data-theme="sepia"] {
+    --bg: #ede3ce; --surface: #f8f0df; --surface-2: #efe4cc; --ink: #2b2318; --line: #d7c7a7;
+  }
+  [data-theme="night"] {
+    --bg: #15171b; --surface: #1e2128; --surface-2: #262a33; --ink: #ece8df; --muted: #a19c90;
+    --line: #343844; --olive: #7cb66f; --olive-soft: rgba(124, 182, 111, 0.14);
+    --lemon-soft: rgba(212, 158, 4, 0.16); --blue: #7ab6ef; --blue-soft: rgba(122, 182, 239, 0.14);
+    --rust: #ef8a72; --rust-soft: rgba(239, 138, 114, 0.14);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+
+  /* Header */
+  header.topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: var(--surface); border-bottom: 1px solid var(--line);
+    padding: 10px 18px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-icon {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: var(--lemon-soft); border: 1px solid rgba(212, 158, 4, 0.4);
+    display: grid; place-items: center; font-size: 18px;
+  }
+  .brand h1 { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.15; }
+  .brand small { display: block; font-size: 11.5px; color: var(--muted); }
+
+  .top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+  .btn {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 6px 11px; border-radius: 8px; font-size: 12px; font-weight: 600;
+    cursor: pointer; transition: 0.12s; white-space: nowrap;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn.active, .btn-primary { background: var(--olive); border-color: var(--olive); color: #fff; }
+  [data-theme="night"] .btn.active, [data-theme="night"] .btn-primary { color: #111510; }
+  .btn-lemon { background: var(--lemon-soft); border-color: rgba(212, 158, 4, 0.5); color: var(--ink); }
+
+  /* Layout */
+  .shell {
+    max-width: 1320px; margin: 0 auto; padding: 18px 16px 64px;
+    display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 18px; align-items: start;
+  }
+  @media (max-width: 920px) {
+    .shell { grid-template-columns: 1fr; }
+    aside.sidebar { position: static !important; max-height: none !important; }
+  }
+
+  /* Sidebar */
+  aside.sidebar {
+    position: sticky; top: 72px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: var(--shadow); overflow: hidden;
+    display: flex; flex-direction: column; max-height: calc(100vh - 92px);
+  }
+  .side-head { padding: 12px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  .side-search {
+    width: 100%; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--surface); color: var(--ink); font: inherit; font-size: 12.5px;
+  }
+  .side-stats { font-size: 11.5px; color: var(--muted); margin-top: 7px; display: flex; justify-content: space-between; }
+  .page-list { overflow-y: auto; flex: 1; }
+  .page-item {
+    display: flex; align-items: baseline; gap: 8px;
+    padding: 8px 12px; border-bottom: 1px solid var(--line);
+    cursor: pointer; font-size: 12.5px; transition: background 0.1s;
+  }
+  .page-item:hover { background: var(--surface-2); }
+  .page-item.active { background: var(--lemon-soft); border-left: 3.5px solid var(--lemon); padding-left: 8.5px; font-weight: 700; }
+  .pg-num { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--olive); font-weight: 700; min-width: 34px; }
+  .pg-title { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pg-cnt { font-size: 10.5px; color: var(--muted); }
+
+  /* Main Stage */
+  .page-hero {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 22px; box-shadow: var(--shadow); margin-bottom: 16px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .hero-left h2 {
+    margin: 0; font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: calc(25px * var(--font-scale)); line-height: 1.2;
+  }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+    background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);
+  }
+  .pill.olive { background: var(--olive-soft); border-color: rgba(63, 98, 55, 0.3); color: var(--olive); }
+  .pill.blue { background: var(--blue-soft); border-color: rgba(37, 87, 133, 0.3); color: var(--blue); }
+  .pill.rust { background: var(--rust-soft); border-color: rgba(168, 66, 40, 0.3); color: var(--rust); }
+
+  .filter-tabs {
+    display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px;
+  }
+  .ftab {
+    border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+    padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .ftab.active { background: var(--olive); border-color: var(--olive); color: #fff; }
+  [data-theme="night"] .ftab.active { color: #111510; }
+
+  /* Section Headings */
+  .sec-block { margin-bottom: 22px; }
+  .sec-title {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--olive); margin: 0 0 10px 2px;
+  }
+
+  /* Cards */
+  .qa-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 15px 18px; box-shadow: var(--shadow); margin-bottom: 10px;
+  }
+  .qa-card.situation { border-left: 4px solid var(--blue); }
+  .qa-card.figurative { border-left: 4px solid var(--lemon); }
+  .qa-card.sentence { border-left: 4px solid var(--olive); }
+
+  .quote-box {
+    font-family: "EB Garamond", Georgia, serif;
+    font-size: calc(19px * var(--font-scale)); line-height: 1.5;
+    padding: 8px 12px; background: var(--surface-2); border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  .card-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+  .q-row {
+    font-size: calc(14.5px * var(--font-scale)); font-weight: 600; margin-bottom: 8px;
+    display: flex; gap: 8px; align-items: baseline;
+  }
+  .q-badge {
+    display: inline-block; min-width: 22px; text-align: center; font-size: 11px; font-weight: 800;
+    padding: 1px 6px; border-radius: 5px; background: var(--olive-soft); color: var(--olive);
+  }
+  .a-badge {
+    display: inline-block; min-width: 22px; text-align: center; font-size: 11px; font-weight: 800;
+    padding: 1px 6px; border-radius: 5px; background: var(--lemon-soft); color: #7c5b00;
+  }
+  [data-theme="night"] .a-badge { color: #f6ce54; }
+  .a-row {
+    font-size: calc(14px * var(--font-scale)); color: var(--ink);
+    padding: 9px 12px; border-radius: 8px; background: var(--surface-2);
+    display: flex; gap: 8px; align-items: baseline;
+  }
+  .a-row.masked { display: none; }
+  .reveal-btn {
+    border: 1px dashed var(--line); background: transparent; color: var(--muted);
+    padding: 5px 10px; border-radius: 7px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .reveal-btn:hover { background: var(--surface-2); color: var(--ink); }
+
+  .pager {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line);
+  }
+
+  /* Search results banner */
+  .search-panel {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  .hidden { display: none !important; }
+
+  @media print {
+    header.topbar, aside.sidebar, .filter-tabs, .pager, .reveal-btn { display: none !important; }
+    .shell { display: block; max-width: 100%; padding: 0; }
+    .a-row.masked { display: flex !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-icon">🍋</div>
+    <div>
+      <h1>A Sea of Lemon Trees — Comprehension &amp; Literary Guide</h1>
+      <small>Page-by-Page Sentence Q&amp;A · Figurative Language · Scene Context (pp. 1–101 · English)</small>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button class="btn btn-lemon" id="btnQuizMode" type="button">🙈 Quiz Mode: Answers Visible</button>
+    <button class="btn" id="btnTheme" type="button">Theme: Paper</button>
+    <button class="btn" id="btnFontDec" type="button">A-</button>
+    <button class="btn" id="btnFontInc" type="button">A+</button>
+    <button class="btn" id="btnPrint" type="button">🖨 Print Page</button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar">
+    <div class="side-head">
+      <input type="search" id="searchInput" class="side-search" placeholder="Search page, quote, metaphor, keyword..." autocomplete="off" />
+      <div class="side-stats">
+        <span id="sideCount">101 pages</span>
+        <span id="sideTotals">Loading...</span>
+      </div>
+    </div>
+    <div class="page-list" id="pageList"></div>
+  </aside>
+
+  <main id="mainStage">
+    <div id="searchResultsBox" class="search-panel hidden"></div>
+    <div id="pageContent">Loading study guide...</div>
+  </main>
+</div>
+
+<script src="data/comprehension_data.js"></script>
+<script>
+(() => {
+  'use strict';
+
+  const DATA = window.COMPREHENSION_DATA || [];
+  if (!DATA.length) {
+    document.getElementById('pageContent').innerHTML = '<div class="qa-card">Could not load <code>data/comprehension_data.js</code>.</div>';
+    return;
+  }
+
+  const STORAGE_KEY = 'solt_comprehension_v1';
+  const state = {
+    page: 1,
+    filter: 'all', // all | situation | figurative | sentence
+    quizMode: false,
+    themeIdx: 0,
+    themes: ['paper', 'sepia', 'night'],
+    fontScale: 1.0,
+    query: '',
+  };
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    if (saved.page >= 1 && saved.page <= DATA.length) state.page = saved.page;
+    if (typeof saved.quizMode === 'boolean') state.quizMode = saved.quizMode;
+    if (typeof saved.themeIdx === 'number') state.themeIdx = saved.themeIdx % 3;
+    if (saved.fontScale >= 0.85 && saved.fontScale <= 1.45) state.fontScale = saved.fontScale;
+  } catch (_) {}
+
+  const hashM = window.location.hash.match(/page=(\d+)/);
+  if (hashM) {
+    const hp = Number(hashM[1]);
+    if (hp >= 1 && hp <= DATA.length) state.page = hp;
+  }
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ page: state.page, quizMode: state.quizMode, themeIdx: state.themeIdx, fontScale: state.fontScale })); } catch (_) {}
+  }
+
+  function esc(s) {
+    return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  const totalSent = DATA.reduce((a, p) => a + (p.sentence_qa?.length || 0), 0);
+  const totalFig = DATA.reduce((a, p) => a + (p.figurative_qa?.length || 0), 0);
+  const totalSit = DATA.reduce((a, p) => a + (p.situation_qa?.length || 0), 0);
+  document.getElementById('sideTotals').textContent = `${totalSent} S · ${totalFig} Fig · ${totalSit} Sit`;
+
+  function applyVisual() {
+    const th = state.themes[state.themeIdx];
+    document.documentElement.setAttribute('data-theme', th);
+    document.documentElement.style.setProperty('--font-scale', String(state.fontScale));
+    document.getElementById('btnTheme').textContent = `Theme: ${th[0].toUpperCase() + th.slice(1)}`;
+    const qBtn = document.getElementById('btnQuizMode');
+    qBtn.textContent = state.quizMode ? '👁 Quiz Mode: Answers Hidden' : '🙈 Quiz Mode: Answers Visible';
+    qBtn.classList.toggle('active', state.quizMode);
+  }
+
+  function renderSidebar() {
+    const q = state.query.trim().toLowerCase();
+    const list = DATA.filter(p => {
+      if (!q) return true;
+      if (String(p.page) === q || `p.${p.page}` === q || `page ${p.page}` === q) return true;
+      if ((p.poem_title || '').toLowerCase().includes(q)) return true;
+      if ((p.figurative_qa || []).some(f => (f.device + ' ' + f.expression + ' ' + f.question + ' ' + f.answer).toLowerCase().includes(q))) return true;
+      if ((p.situation_qa || []).some(s => (s.question + ' ' + s.answer).toLowerCase().includes(q))) return true;
+      if ((p.sentence_qa || []).some(s => (s.text + ' ' + s.question + ' ' + s.answer + ' ' + s.speaker).toLowerCase().includes(q))) return true;
+      return false;
+    });
+    document.getElementById('sideCount').textContent = q ? `${list.length} / ${DATA.length} pages` : `${DATA.length} pages`;
+    const container = document.getElementById('pageList');
+    container.innerHTML = list.map(p => `
+      <div class="page-item ${p.page === state.page ? 'active' : ''}" data-page="${p.page}">
+        <span class="pg-num">p.${p.page}</span>
+        <span class="pg-title">${esc(p.poem_title)}</span>
+        <span class="pg-cnt">${p.sentence_qa.length}q</span>
+      </div>
+    `).join('');
+    container.querySelectorAll('.page-item').forEach(el => {
+      el.addEventListener('click', () => goToPage(Number(el.dataset.page)));
+    });
+  }
+
+  function renderAnswerBlock(ansText, uid) {
+    if (!state.quizMode) {
+      return `<div class="a-row"><span class="a-badge">A</span><span>${esc(ansText)}</span></div>`;
+    }
+    return `
+      <button class="reveal-btn" data-reveal="${uid}" type="button">Show Model Answer</button>
+      <div class="a-row masked" id="${uid}"><span class="a-badge">A</span><span>${esc(ansText)}</span></div>
+    `;
+  }
+
+  function renderPage() {
+    const p = DATA.find(x => x.page === state.page) || DATA[0];
+    const showSit = state.filter === 'all' || state.filter === 'situation';
+    const showFig = state.filter === 'all' || state.filter === 'figurative';
+    const showSent = state.filter === 'all' || state.filter === 'sentence';
+
+    const sitHtml = showSit ? `
+      <section class="sec-block">
+        <div class="sec-title"><span>📍 Scene &amp; Situation Context (${p.situation_qa.length})</span></div>
+        ${p.situation_qa.map((item, i) => `
+          <div class="qa-card situation">
+            <div class="q-row"><span class="q-badge">Q</span><span>${esc(item.question)}</span></div>
+            ${renderAnswerBlock(item.answer, `sit-${p.page}-${i}`)}
+          </div>
+        `).join('')}
+      </section>
+    ` : '';
+
+    const figHtml = showFig ? `
+      <section class="sec-block">
+        <div class="sec-title"><span>✨ Figurative Language &amp; Poetic Devices (${p.figurative_qa.length})</span></div>
+        ${p.figurative_qa.map((item, i) => `
+          <div class="qa-card figurative">
+            <div class="card-meta">
+              <span class="pill rust">${esc(item.device)}</span>
+              <span class="pill">“${esc(item.expression)}”</span>
+            </div>
+            <div class="q-row"><span class="q-badge">Q</span><span>${esc(item.question)}</span></div>
+            ${renderAnswerBlock(item.answer, `fig-${p.page}-${i}`)}
+          </div>
+        `).join('')}
+      </section>
+    ` : '';
+
+    const sentHtml = showSent ? `
+      <section class="sec-block">
+        <div class="sec-title"><span>📖 Sentence-by-Sentence Comprehension (${p.sentence_qa.length})</span></div>
+        ${p.sentence_qa.map((item, i) => `
+          <div class="qa-card sentence">
+            <div class="card-meta">
+              <span class="pill olive">#${i + 1} · ${esc(item.sentence_id)}</span>
+              <span class="pill blue">${esc(item.speaker)}</span>
+            </div>
+            <div class="quote-box">${esc(item.text)}</div>
+            <div class="q-row"><span class="q-badge">Q</span><span>${esc(item.question)}</span></div>
+            ${renderAnswerBlock(item.answer, `sent-${p.page}-${i}`)}
+          </div>
+        `).join('')}
+      </section>
+    ` : '';
+
+    document.getElementById('pageContent').innerHTML = `
+      <div class="page-hero">
+        <div class="hero-left">
+          <h2>Page ${p.page} — ${esc(p.poem_title)}</h2>
+          <div class="hero-meta">
+            <span class="pill olive">Poem ${p.chapter} / 78</span>
+            <span class="pill blue">${p.situation_qa.length} Situation Q&amp;A</span>
+            <span class="pill rust">${p.figurative_qa.length} Figurative Q&amp;A</span>
+            <span class="pill">${p.sentence_qa.length} Sentence Q&amp;A</span>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button class="btn" id="btnPrevTop" type="button" ${p.page <= 1 ? 'disabled' : ''}>← Prev</button>
+          <button class="btn" id="btnNextTop" type="button" ${p.page >= DATA.length ? 'disabled' : ''}>Next →</button>
+        </div>
+      </div>
+
+      <div class="filter-tabs" id="filterTabs">
+        <button class="ftab ${state.filter==='all'?'active':''}" data-f="all" type="button">All (${p.situation_qa.length + p.figurative_qa.length + p.sentence_qa.length})</button>
+        <button class="ftab ${state.filter==='situation'?'active':''}" data-f="situation" type="button">Situation (${p.situation_qa.length})</button>
+        <button class="ftab ${state.filter==='figurative'?'active':''}" data-f="figurative" type="button">Figurative Language (${p.figurative_qa.length})</button>
+        <button class="ftab ${state.filter==='sentence'?'active':''}" data-f="sentence" type="button">Sentence Q&amp;A (${p.sentence_qa.length})</button>
+      </div>
+
+      ${sitHtml}
+      ${figHtml}
+      ${sentHtml}
+
+      <nav class="pager">
+        <button class="btn" id="btnPrevBot" type="button" ${p.page <= 1 ? 'disabled' : ''}>← Previous Page</button>
+        <span style="font-size:13px;color:var(--muted);font-weight:600;">Page ${p.page} of ${DATA.length}</span>
+        <button class="btn" id="btnNextBot" type="button" ${p.page >= DATA.length ? 'disabled' : ''}>Next Page →</button>
+      </nav>
+    `;
+
+    document.querySelectorAll('#filterTabs .ftab').forEach(b => {
+      b.addEventListener('click', () => { state.filter = b.dataset.f; renderPage(); });
+    });
+    document.querySelectorAll('.reveal-btn').forEach(b => {
+      b.addEventListener('click', () => {
+        const target = document.getElementById(b.dataset.reveal);
+        if (target) target.classList.remove('masked');
+        b.remove();
+      });
+    });
+    const prevFn = () => goToPage(Math.max(1, state.page - 1));
+    const nextFn = () => goToPage(Math.min(DATA.length, state.page + 1));
+    document.getElementById('btnPrevTop')?.addEventListener('click', prevFn);
+    document.getElementById('btnNextTop')?.addEventListener('click', nextFn);
+    document.getElementById('btnPrevBot')?.addEventListener('click', prevFn);
+    document.getElementById('btnNextBot')?.addEventListener('click', nextFn);
+  }
+
+  function goToPage(num) {
+    state.page = Math.max(1, Math.min(DATA.length, num));
+    window.history.replaceState(null, '', `#page=${state.page}`);
+    saveState();
+    renderSidebar();
+    renderPage();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  document.getElementById('searchInput').addEventListener('input', (e) => {
+    state.query = e.target.value;
+    renderSidebar();
+  });
+  document.getElementById('btnQuizMode').addEventListener('click', () => {
+    state.quizMode = !state.quizMode;
+    saveState();
+    applyVisual();
+    renderPage();
+  });
+  document.getElementById('btnTheme').addEventListener('click', () => {
+    state.themeIdx = (state.themeIdx + 1) % state.themes.length;
+    saveState();
+    applyVisual();
+  });
+  document.getElementById('btnFontDec').addEventListener('click', () => {
+    state.fontScale = Math.max(0.85, Number((state.fontScale - 0.08).toFixed(2)));
+    saveState();
+    applyVisual();
+  });
+  document.getElementById('btnFontInc').addEventListener('click', () => {
+    state.fontScale = Math.min(1.45, Number((state.fontScale + 0.08).toFixed(2)));
+    saveState();
+    applyVisual();
+  });
+  document.getElementById('btnPrint').addEventListener('click', () => window.print());
+
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'ArrowRight') goToPage(state.page + 1);
+    else if (e.key === 'ArrowLeft') goToPage(state.page - 1);
+  });
+
+  applyVisual();
+  renderSidebar();
+  renderPage();
+})();
+</script>
+</body>
+</html>
