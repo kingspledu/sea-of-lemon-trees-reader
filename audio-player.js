@@ -142,9 +142,11 @@
             const matches = tn.nodeValue.match(WORD_RE);
             if (matches && matches.length === 1 && tokCursor < toks.length) {
               const t = toks[tokCursor++];
-              parentEl.classList.add('audio-word');
-              parentEl.dataset.sent = t.s;
-              parentEl.dataset.wi = String(t.w);
+              if (t.s) {
+                parentEl.classList.add('audio-word');
+                parentEl.dataset.sent = t.s;
+                parentEl.dataset.wi = String(t.w);
+              }
               continue;
             }
           }
@@ -159,12 +161,16 @@
           while ((m = WORD_RE.exec(val)) !== null && tokCursor < toks.length) {
             if (m.index > lastPos) frag.appendChild(document.createTextNode(val.slice(lastPos, m.index)));
             const t = toks[tokCursor++];
-            const sp = document.createElement('span');
-            sp.className = 'audio-word';
-            sp.dataset.sent = t.s;
-            sp.dataset.wi = String(t.w);
-            sp.textContent = m[0];
-            frag.appendChild(sp);
+            if (t.s) {
+              const sp = document.createElement('span');
+              sp.className = 'audio-word';
+              sp.dataset.sent = t.s;
+              sp.dataset.wi = String(t.w);
+              sp.textContent = m[0];
+              frag.appendChild(sp);
+            } else {
+              frag.appendChild(document.createTextNode(m[0]));
+            }
             lastPos = m.index + m[0].length;
             wrappedAny = true;
           }
@@ -176,7 +182,8 @@
       }
 
       // Add subtle play button on the first line of each sentence
-      const firstSid = toks[0].s;
+      const firstValidTok = toks.find(t => t.s);
+      const firstSid = firstValidTok ? firstValidTok.s : null;
       if (firstSid && firstSid !== lastCueSid) {
         lastCueSid = firstSid;
         lineEl.classList.add('has-audio-cue');
@@ -494,7 +501,7 @@
       Object.entries(SCENE_MAP).forEach(([sceneId, info]) => {
         info.lines.forEach(toks => {
           toks.forEach(t => {
-            wordLocation.set(`${t.s}:${t.w}`, { page: info.page, sceneId });
+            if (t.s) wordLocation.set(`${t.s}:${t.w}`, { page: info.page, sceneId });
           });
         });
       });

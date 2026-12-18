@@ -1,0 +1,275 @@
+{
+  "chapter": 51,
+  "title": "SHOES KICK UP PUFFS OF DIRT",
+  "duration": 9.624,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 416,
+      "chapter": 51,
+      "sentence_id": "c51-st01-s01",
+      "paragraph_id": "c51-st01",
+      "scene_ids": [
+        "s234"
+      ],
+      "pages": [
+        66
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "SHOES KICK UP PUFFS OF DIRT that taste like mud when you lick your lips, but none of that matters when you are trying to become king of the mountain.",
+      "src": "audio/clips/SOLT_C51_V02_0416_S234_ROBERTO_52a7ef1f7891.mp3",
+      "original_duration": 9.624,
+      "trim_start": 0.0,
+      "trim_end": 9.624,
+      "duration": 9.624,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c51-st01-s01",
+          "word": 0,
+          "text": "SHOES",
+          "start": 0.0,
+          "end": 0.94,
+          "prob": 0.377
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 1,
+          "text": "KICK",
+          "start": 0.94,
+          "end": 1.24,
+          "prob": 0.464
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 2,
+          "text": "UP",
+          "start": 1.24,
+          "end": 1.42,
+          "prob": 0.691
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 3,
+          "text": "PUFFS",
+          "start": 1.42,
+          "end": 1.88,
+          "prob": 0.469
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 4,
+          "text": "OF",
+          "start": 1.88,
+          "end": 2.0,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 5,
+          "text": "DIRT",
+          "start": 2.0,
+          "end": 2.42,
+          "prob": 0.705
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 6,
+          "text": "that",
+          "start": 2.42,
+          "end": 2.66,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 7,
+          "text": "taste",
+          "start": 2.66,
+          "end": 3.04,
+          "prob": 0.034
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 8,
+          "text": "like",
+          "start": 3.04,
+          "end": 3.22,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 9,
+          "text": "mud",
+          "start": 3.22,
+          "end": 3.52,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 10,
+          "text": "when",
+          "start": 3.52,
+          "end": 3.8,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 11,
+          "text": "you",
+          "start": 3.8,
+          "end": 3.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 12,
+          "text": "lick",
+          "start": 3.94,
+          "end": 4.1,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 13,
+          "text": "your",
+          "start": 4.1,
+          "end": 4.32,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 14,
+          "text": "lips",
+          "start": 4.32,
+          "end": 4.62,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 15,
+          "text": "but",
+          "start": 4.86,
+          "end": 5.18,
+          "prob": 0.831
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 16,
+          "text": "none",
+          "start": 5.18,
+          "end": 5.44,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 17,
+          "text": "of",
+          "start": 5.44,
+          "end": 5.6,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 18,
+          "text": "that",
+          "start": 5.6,
+          "end": 5.8,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 19,
+          "text": "matters",
+          "start": 5.8,
+          "end": 6.2,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 20,
+          "text": "when",
+          "start": 6.2,
+          "end": 6.58,
+          "prob": 0.907
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 21,
+          "text": "you",
+          "start": 6.58,
+          "end": 6.72,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 22,
+          "text": "are",
+          "start": 6.72,
+          "end": 6.82,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 23,
+          "text": "trying",
+          "start": 6.82,
+          "end": 7.28,
+          "prob": 0.353
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 24,
+          "text": "to",
+          "start": 7.28,
+          "end": 7.52,
+          "prob": 0.047
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 25,
+          "text": "become",
+          "start": 7.52,
+          "end": 7.84,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 26,
+          "text": "king",
+          "start": 7.84,
+          "end": 8.28,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 27,
+          "text": "of",
+          "start": 8.28,
+          "end": 8.68,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 28,
+          "text": "the",
+          "start": 8.68,
+          "end": 8.8,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c51-st01-s01",
+          "word": 29,
+          "text": "mountain",
+          "start": 8.8,
+          "end": 9.16,
+          "prob": 0.763
+        }
+      ]
+    }
+  ]
+}

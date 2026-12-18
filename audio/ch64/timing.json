@@ -1,0 +1,340 @@
+{
+  "chapter": 64,
+  "title": "AFTER EVERYONE ELSE LEAVES,",
+  "duration": 15.792,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 503,
+      "chapter": 64,
+      "sentence_id": "c64-st01-s01",
+      "paragraph_id": "c64-st01",
+      "scene_ids": [
+        "s284"
+      ],
+      "pages": [
+        81
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "AFTER EVERYONE ELSE LEAVES, me and David watch the sun slowly dip into the glittering horizon.",
+      "src": "audio/clips/SOLT_C64_V02_0503_S284_ROBERTO_9009cea52a92.mp3",
+      "original_duration": 6.96,
+      "trim_start": 0.0,
+      "trim_end": 6.96,
+      "duration": 6.96,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c64-st01-s01",
+          "word": 0,
+          "text": "AFTER",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.498
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 1,
+          "text": "EVERYONE",
+          "start": 0.62,
+          "end": 1.14,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 2,
+          "text": "ELSE",
+          "start": 1.14,
+          "end": 1.4,
+          "prob": 0.847
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 3,
+          "text": "LEAVES",
+          "start": 1.4,
+          "end": 1.9,
+          "prob": 0.799
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 4,
+          "text": "me",
+          "start": 2.38,
+          "end": 2.48,
+          "prob": 0.14
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.48,
+          "end": 2.7,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 6,
+          "text": "David",
+          "start": 2.7,
+          "end": 3.0,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 7,
+          "text": "watch",
+          "start": 3.0,
+          "end": 3.38,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.38,
+          "end": 3.62,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 9,
+          "text": "sun",
+          "start": 3.62,
+          "end": 3.96,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 10,
+          "text": "slowly",
+          "start": 3.96,
+          "end": 4.64,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 11,
+          "text": "dip",
+          "start": 4.64,
+          "end": 5.0,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 12,
+          "text": "into",
+          "start": 5.0,
+          "end": 5.36,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 13,
+          "text": "the",
+          "start": 5.36,
+          "end": 5.54,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 14,
+          "text": "glittering",
+          "start": 5.54,
+          "end": 6.02,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c64-st01-s01",
+          "word": 15,
+          "text": "horizon",
+          "start": 6.02,
+          "end": 6.46,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 504,
+      "chapter": 64,
+      "sentence_id": "c64-st02-s01",
+      "paragraph_id": "c64-st02",
+      "scene_ids": [
+        "s285"
+      ],
+      "pages": [
+        81
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sitting, panting, sweating, the ghost of our laughter lingering on the sea breeze, watching colors bloom in the sky.",
+      "src": "audio/clips/SOLT_C64_V02_0504_S285_ROBERTO_30b1338c6ed1.mp3",
+      "original_duration": 8.832,
+      "trim_start": 0.0,
+      "trim_end": 8.832,
+      "duration": 8.832,
+      "offset": 6.96,
+      "words": [
+        {
+          "sentence": "c64-st02-s01",
+          "word": 0,
+          "text": "Sitting",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 1,
+          "text": "panting",
+          "start": 1.46,
+          "end": 1.98,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 2,
+          "text": "sweating",
+          "start": 2.52,
+          "end": 2.86,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 3,
+          "text": "the",
+          "start": 3.26,
+          "end": 3.7,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 4,
+          "text": "ghost",
+          "start": 3.7,
+          "end": 4.02,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 5,
+          "text": "of",
+          "start": 4.02,
+          "end": 4.26,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 6,
+          "text": "our",
+          "start": 4.26,
+          "end": 4.38,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 7,
+          "text": "laughter",
+          "start": 4.38,
+          "end": 4.78,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 8,
+          "text": "lingering",
+          "start": 4.78,
+          "end": 5.16,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 9,
+          "text": "on",
+          "start": 5.16,
+          "end": 5.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 10,
+          "text": "the",
+          "start": 5.52,
+          "end": 5.64,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 11,
+          "text": "sea",
+          "start": 5.64,
+          "end": 5.84,
+          "prob": 0.707
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 12,
+          "text": "breeze",
+          "start": 5.84,
+          "end": 6.12,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 13,
+          "text": "watching",
+          "start": 6.8,
+          "end": 7.12,
+          "prob": 0.599
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 14,
+          "text": "colors",
+          "start": 7.12,
+          "end": 7.54,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 15,
+          "text": "bloom",
+          "start": 7.54,
+          "end": 7.86,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 16,
+          "text": "in",
+          "start": 7.86,
+          "end": 8.02,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 17,
+          "text": "the",
+          "start": 8.02,
+          "end": 8.12,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c64-st02-s01",
+          "word": 18,
+          "text": "sky",
+          "start": 8.12,
+          "end": 8.38,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

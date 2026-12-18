@@ -1,0 +1,977 @@
+{
+  "chapter": 53,
+  "title": "SITTING UNDERNEATH THE SCRAGGLY TREES",
+  "duration": 30.594,
+  "timing_coverage": 0.9726,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 444,
+      "chapter": 53,
+      "sentence_id": "c53-st01-s01",
+      "paragraph_id": "c53-st01",
+      "scene_ids": [
+        "s243"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "SITTING UNDERNEATH THE SCRAGGLY TREES that grow like crooked fingers at the edge of the lot, Dominga says,",
+      "src": "audio/clips/SOLT_C53_V02_0444_S243_ROBERTO_f1f98050c352.mp3",
+      "original_duration": 7.152,
+      "trim_start": 0.0,
+      "trim_end": 6.94,
+      "duration": 6.94,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c53-st01-s01",
+          "word": 0,
+          "text": "SITTING",
+          "start": 0.6,
+          "end": 1.12,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 1,
+          "text": "UNDERNEATH",
+          "start": 1.12,
+          "end": 1.62,
+          "prob": 0.238
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 2,
+          "text": "THE",
+          "start": 1.62,
+          "end": 1.72,
+          "prob": 0.283
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 3,
+          "text": "SCRAGGLY",
+          "start": 1.72,
+          "end": 2.28,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 4,
+          "text": "TREES",
+          "start": 2.28,
+          "end": 2.78,
+          "prob": 0.548
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 5,
+          "text": "that",
+          "start": 2.78,
+          "end": 2.98,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 6,
+          "text": "grow",
+          "start": 2.98,
+          "end": 3.18,
+          "prob": 0.482
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 7,
+          "text": "like",
+          "start": 3.18,
+          "end": 3.42,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 8,
+          "text": "crooked",
+          "start": 3.42,
+          "end": 3.74,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 9,
+          "text": "fingers",
+          "start": 3.74,
+          "end": 4.2,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 10,
+          "text": "at",
+          "start": 4.2,
+          "end": 4.46,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.46,
+          "end": 4.56,
+          "prob": 0.045
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 12,
+          "text": "edge",
+          "start": 4.56,
+          "end": 4.8,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 13,
+          "text": "of",
+          "start": 4.8,
+          "end": 4.92,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 14,
+          "text": "the",
+          "start": 4.92,
+          "end": 5.04,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 15,
+          "text": "lot",
+          "start": 5.04,
+          "end": 5.28,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 16,
+          "text": "Dominga",
+          "start": 5.92,
+          "end": 6.34,
+          "prob": 0.709
+        },
+        {
+          "sentence": "c53-st01-s01",
+          "word": 17,
+          "text": "says",
+          "start": 6.34,
+          "end": 6.6,
+          "prob": 0.944
+        }
+      ]
+    },
+    {
+      "order": 445,
+      "chapter": 53,
+      "sentence_id": "c53-st01-s02",
+      "paragraph_id": "c53-st01",
+      "scene_ids": [
+        "s243"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "dominga",
+      "speaker": "Dominga",
+      "voice": "Pulcherrima",
+      "kind": "dialogue",
+      "text": "I wish we could stay here.",
+      "src": "audio/clips/SOLT_C53_V02_0445_S243_DOMINGA_a2711706d225.mp3",
+      "original_duration": 2.352,
+      "trim_start": 0.25,
+      "trim_end": 2.18,
+      "duration": 1.93,
+      "offset": 6.94,
+      "words": [
+        {
+          "sentence": "c53-st01-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.816
+        },
+        {
+          "sentence": "c53-st01-s02",
+          "word": 1,
+          "text": "wish",
+          "start": 0.5,
+          "end": 0.98,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c53-st01-s02",
+          "word": 2,
+          "text": "we",
+          "start": 0.98,
+          "end": 1.16,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c53-st01-s02",
+          "word": 3,
+          "text": "could",
+          "start": 1.16,
+          "end": 1.32,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c53-st01-s02",
+          "word": 4,
+          "text": "stay",
+          "start": 1.32,
+          "end": 1.6,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c53-st01-s02",
+          "word": 5,
+          "text": "here",
+          "start": 1.6,
+          "end": 1.92,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 446,
+      "chapter": 53,
+      "sentence_id": "c53-st01-s03",
+      "paragraph_id": "c53-st01",
+      "scene_ids": [
+        "s243"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "manuela",
+      "speaker": "Manuela",
+      "voice": "Laomedeia",
+      "kind": "dialogue",
+      "text": "Maybe we can visit again one day,",
+      "src": "audio/clips/SOLT_C53_V02_0446_S243_MANUELA_f497a43fdbfd.mp3",
+      "original_duration": 2.64,
+      "trim_start": 0.23,
+      "trim_end": 2.49,
+      "duration": 2.26,
+      "offset": 8.87,
+      "words": [
+        {
+          "sentence": "c53-st01-s03",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.093
+        },
+        {
+          "sentence": "c53-st01-s03",
+          "word": 1,
+          "text": "we",
+          "start": 0.6,
+          "end": 0.86,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c53-st01-s03",
+          "word": 2,
+          "text": "can",
+          "start": 0.86,
+          "end": 1.04,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c53-st01-s03",
+          "word": 3,
+          "text": "visit",
+          "start": 1.04,
+          "end": 1.36,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c53-st01-s03",
+          "word": 4,
+          "text": "again",
+          "start": 1.36,
+          "end": 1.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c53-st01-s03",
+          "word": 5,
+          "text": "one",
+          "start": 1.66,
+          "end": 1.92,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c53-st01-s03",
+          "word": 6,
+          "text": "day",
+          "start": 1.92,
+          "end": 2.26,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 447,
+      "chapter": 53,
+      "sentence_id": "c53-st01-s04",
+      "paragraph_id": "c53-st01",
+      "scene_ids": [
+        "s243"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Manuela.",
+      "src": "audio/clips/SOLT_C53_V02_0447_S243_ROBERTO_bbb407dcf397.mp3",
+      "original_duration": 1.152,
+      "trim_start": 0.15,
+      "trim_end": 1.152,
+      "duration": 1.002,
+      "offset": 11.13,
+      "words": [
+        {
+          "sentence": "c53-st01-s04",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c53-st01-s04",
+          "word": 1,
+          "text": "Manuela",
+          "start": 0.5,
+          "end": 0.84,
+          "prob": 0.635
+        }
+      ]
+    },
+    {
+      "order": 448,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s01",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But Dominga’s smile says she knows they won’t.",
+      "src": "audio/clips/SOLT_C53_V02_0448_S244_ROBERTO_78a7ce992697.mp3",
+      "original_duration": 4.2,
+      "trim_start": 0.0,
+      "trim_end": 3.97,
+      "duration": 3.97,
+      "offset": 12.132,
+      "words": [
+        {
+          "sentence": "c53-st02-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 1,
+          "text": "Dominga’s",
+          "start": 0.74,
+          "end": 1.58,
+          "prob": 0.393
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 2,
+          "text": "smile",
+          "start": 1.58,
+          "end": 1.94,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 3,
+          "text": "says",
+          "start": 1.94,
+          "end": 2.48,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 4,
+          "text": "she",
+          "start": 2.48,
+          "end": 2.92,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 5,
+          "text": "knows",
+          "start": 2.92,
+          "end": 3.12,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 6,
+          "text": "they",
+          "start": 3.12,
+          "end": 3.44,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c53-st02-s01",
+          "word": 7,
+          "text": "won’t",
+          "start": 3.44,
+          "end": 3.96,
+          "prob": 0.555
+        }
+      ]
+    },
+    {
+      "order": 449,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s02",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "When are you leaving?",
+      "src": "audio/clips/SOLT_C53_V02_0449_S244_PANCHO_daea9521a3af.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.25,
+      "trim_end": 1.35,
+      "duration": 1.1,
+      "offset": 16.102,
+      "words": [
+        {
+          "sentence": "c53-st02-s02",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.737
+        },
+        {
+          "sentence": "c53-st02-s02",
+          "word": 1,
+          "text": "are",
+          "start": 0.52,
+          "end": 0.6,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c53-st02-s02",
+          "word": 2,
+          "text": "you",
+          "start": 0.6,
+          "end": 0.76,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c53-st02-s02",
+          "word": 3,
+          "text": "leaving",
+          "start": 0.76,
+          "end": 1.08,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 450,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s03",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Pancho.",
+      "src": "audio/clips/SOLT_C53_V02_0450_S244_ROBERTO_350bbd444bef.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.25,
+      "trim_end": 1.3,
+      "duration": 1.05,
+      "offset": 17.202,
+      "words": [
+        {
+          "sentence": "c53-st02-s03",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.583
+        },
+        {
+          "sentence": "c53-st02-s03",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.6,
+          "end": 1.16,
+          "prob": 0.478
+        }
+      ]
+    },
+    {
+      "order": 451,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s04",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "manuela",
+      "speaker": "Manuela",
+      "voice": "Laomedeia",
+      "kind": "dialogue",
+      "text": "Tonight,",
+      "src": "audio/clips/SOLT_C53_V02_0451_S244_MANUELA_9d846f7ddcdd.mp3",
+      "original_duration": 1.152,
+      "trim_start": 0.24,
+      "trim_end": 1.0,
+      "duration": 0.76,
+      "offset": 18.252,
+      "words": [
+        {
+          "sentence": "c53-st02-s04",
+          "word": 0,
+          "text": "Tonight",
+          "start": 0.0,
+          "end": 1.12,
+          "prob": 0.479
+        }
+      ]
+    },
+    {
+      "order": 452,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s05",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Manuela.",
+      "src": "audio/clips/SOLT_C53_V02_0452_S244_ROBERTO_4d688f249e66.mp3",
+      "original_duration": 1.584,
+      "trim_start": 0.27,
+      "trim_end": 1.46,
+      "duration": 1.19,
+      "offset": 19.012,
+      "words": [
+        {
+          "sentence": "c53-st02-s05",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c53-st02-s05",
+          "word": 1,
+          "text": "Manuela",
+          "start": 0.74,
+          "end": 1.2,
+          "prob": 0.769
+        }
+      ]
+    },
+    {
+      "order": 453,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s06",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "manuela",
+      "speaker": "Manuela",
+      "voice": "Laomedeia",
+      "kind": "dialogue",
+      "text": "We’re off to Bakersfield.",
+      "src": "audio/clips/SOLT_C53_V02_0453_S244_MANUELA_8c695cf9ee3f.mp3",
+      "original_duration": 2.232,
+      "trim_start": 0.2,
+      "trim_end": 2.04,
+      "duration": 1.84,
+      "offset": 20.202,
+      "words": [
+        {
+          "sentence": "c53-st02-s06",
+          "word": 0,
+          "text": "We’re",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.297
+        },
+        {
+          "sentence": "c53-st02-s06",
+          "word": 1,
+          "text": "off",
+          "start": 0.56,
+          "end": 0.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c53-st02-s06",
+          "word": 2,
+          "text": "to",
+          "start": 0.84,
+          "end": 1.0,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c53-st02-s06",
+          "word": 3,
+          "text": "Bakersfield",
+          "start": 1.0,
+          "end": 1.72,
+          "prob": 0.316
+        }
+      ]
+    },
+    {
+      "order": 454,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s07",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Why is it called Bakersfield?",
+      "src": "audio/clips/SOLT_C53_V02_0454_S244_ROBERTO_d23f2bd6eb7b.mp3",
+      "original_duration": 2.4,
+      "trim_start": 0.28,
+      "trim_end": 2.23,
+      "duration": 1.95,
+      "offset": 22.042,
+      "words": [
+        {
+          "sentence": "c53-st02-s07",
+          "word": 0,
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.817
+        },
+        {
+          "sentence": "c53-st02-s07",
+          "word": 1,
+          "text": "is",
+          "start": 0.66,
+          "end": 0.84,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c53-st02-s07",
+          "word": 2,
+          "text": "it",
+          "start": 0.84,
+          "end": 0.94,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c53-st02-s07",
+          "word": 3,
+          "text": "called",
+          "start": 0.94,
+          "end": 1.22,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c53-st02-s07",
+          "word": 4,
+          "text": "Bakersfield",
+          "start": 1.22,
+          "end": 1.98,
+          "prob": 0.75
+        }
+      ]
+    },
+    {
+      "order": 455,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s08",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C53_V02_0455_S244_ROBERTO_43d5f1d03530.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.25,
+      "trim_end": 0.96,
+      "duration": 0.71,
+      "offset": 23.992,
+      "words": [
+        {
+          "sentence": "c53-st02-s08",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c53-st02-s08",
+          "word": 1,
+          "text": "ask",
+          "start": 0.42,
+          "end": 0.8,
+          "prob": 0.901
+        }
+      ]
+    },
+    {
+      "order": 456,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s09",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "manuela",
+      "speaker": "Manuela",
+      "voice": "Laomedeia",
+      "kind": "dialogue",
+      "text": "Because it’s hot as an oven!",
+      "src": "audio/clips/SOLT_C53_V02_0456_S244_MANUELA_64621c4bf23f.mp3",
+      "original_duration": 2.352,
+      "trim_start": 0.19,
+      "trim_end": 2.17,
+      "duration": 1.98,
+      "offset": 24.702,
+      "words": [
+        {
+          "sentence": "c53-st02-s09",
+          "word": 0,
+          "text": "Because",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.371
+        },
+        {
+          "sentence": "c53-st02-s09",
+          "word": 1,
+          "text": "it’s",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.36
+        },
+        {
+          "sentence": "c53-st02-s09",
+          "word": 2,
+          "text": "hot",
+          "start": 0.82,
+          "end": 1.02,
+          "prob": 0.76
+        },
+        {
+          "sentence": "c53-st02-s09",
+          "word": 3,
+          "text": "as",
+          "start": 1.02,
+          "end": 1.28,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c53-st02-s09",
+          "word": 4,
+          "text": "an",
+          "start": 1.28,
+          "end": 1.44,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c53-st02-s09",
+          "word": 5,
+          "text": "oven",
+          "start": 1.44,
+          "end": 1.78,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 457,
+      "chapter": 53,
+      "sentence_id": "c53-st02-s10",
+      "paragraph_id": "c53-st02",
+      "scene_ids": [
+        "s244",
+        "s245"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Manuela shouts.",
+      "src": "audio/clips/SOLT_C53_V02_0457_S244_ROBERTO_308608c94046.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.24,
+      "trim_end": 1.56,
+      "duration": 1.32,
+      "offset": 26.682,
+      "words": [
+        {
+          "sentence": "c53-st02-s10",
+          "word": 0,
+          "text": "Manuela",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.795
+        },
+        {
+          "sentence": "c53-st02-s10",
+          "word": 1,
+          "text": "shouts",
+          "start": 0.66,
+          "end": 1.14,
+          "prob": 0.501
+        }
+      ]
+    },
+    {
+      "order": 458,
+      "chapter": 53,
+      "sentence_id": "c53-st03-s01",
+      "paragraph_id": "c53-st03",
+      "scene_ids": [
+        "s246"
+      ],
+      "pages": [
+        68
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Everyone laughs, even Dominga.",
+      "src": "audio/clips/SOLT_C53_V02_0458_S246_ROBERTO_2af2fcec092c.mp3",
+      "original_duration": 2.592,
+      "trim_start": 0.0,
+      "trim_end": 2.592,
+      "duration": 2.592,
+      "offset": 28.002,
+      "words": [
+        {
+          "sentence": "c53-st03-s01",
+          "word": 0,
+          "text": "Everyone",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.76
+        },
+        {
+          "sentence": "c53-st03-s01",
+          "word": 1,
+          "text": "laughs",
+          "start": 0.66,
+          "end": 1.12,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c53-st03-s01",
+          "word": 2,
+          "text": "even",
+          "start": 1.48,
+          "end": 1.74,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c53-st03-s01",
+          "word": 3,
+          "text": "Dominga",
+          "start": 1.74,
+          "end": 2.36,
+          "prob": 0.648
+        }
+      ]
+    }
+  ]
+}

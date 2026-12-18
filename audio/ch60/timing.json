@@ -1,0 +1,1305 @@
+{
+  "chapter": 60,
+  "title": "ON PAPÁ’S DAY OFF,",
+  "duration": 53.352,
+  "timing_coverage": 0.9857,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 484,
+      "chapter": 60,
+      "sentence_id": "c60-st01-s01",
+      "paragraph_id": "c60-st01",
+      "scene_ids": [
+        "s267"
+      ],
+      "pages": [
+        76
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "ON PAPÁ’S DAY OFF, we start preparations for el Día de Los Reyes.",
+      "src": "audio/clips/SOLT_C60_V02_0484_S267_ROBERTO_0944738b9597.mp3",
+      "original_duration": 5.04,
+      "trim_start": 0.0,
+      "trim_end": 5.04,
+      "duration": 5.04,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c60-st01-s01",
+          "word": 0,
+          "text": "ON",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 1,
+          "text": "PAPÁ’S",
+          "start": 0.42,
+          "end": 1.06,
+          "prob": 0.2
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 2,
+          "text": "DAY",
+          "start": 1.06,
+          "end": 1.1,
+          "prob": 0.309
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 3,
+          "text": "OFF",
+          "start": 1.1,
+          "end": 1.56,
+          "prob": 0.717
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 4,
+          "text": "we",
+          "start": 1.88,
+          "end": 1.96,
+          "prob": 0.143
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 5,
+          "text": "start",
+          "start": 1.96,
+          "end": 2.28,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 6,
+          "text": "preparations",
+          "start": 2.28,
+          "end": 2.84,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 7,
+          "text": "for",
+          "start": 2.84,
+          "end": 3.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 8,
+          "text": "el",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 9,
+          "text": "Día",
+          "start": 3.58,
+          "end": 3.94,
+          "prob": 0.108
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 10,
+          "text": "de",
+          "start": 3.94,
+          "end": 4.04,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 11,
+          "text": "Los",
+          "start": 4.04,
+          "end": 4.22,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c60-st01-s01",
+          "word": 12,
+          "text": "Reyes",
+          "start": 4.22,
+          "end": 4.76,
+          "prob": 0.915
+        }
+      ]
+    },
+    {
+      "order": 485,
+      "chapter": 60,
+      "sentence_id": "c60-st02-s01",
+      "paragraph_id": "c60-st02",
+      "scene_ids": [
+        "s268"
+      ],
+      "pages": [
+        76
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He shows Antonio, David, and me how to whittle a little baby Jesus from the branch of a lemon tree.",
+      "src": "audio/clips/SOLT_C60_V02_0485_S268_ROBERTO_ee79a264928c.mp3",
+      "original_duration": 7.2,
+      "trim_start": 0.0,
+      "trim_end": 7.2,
+      "duration": 7.2,
+      "offset": 5.04,
+      "words": [
+        {
+          "sentence": "c60-st02-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.806
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 1,
+          "text": "shows",
+          "start": 0.42,
+          "end": 0.76,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 2,
+          "text": "Antonio",
+          "start": 0.76,
+          "end": 1.42,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 3,
+          "text": "David",
+          "start": 1.78,
+          "end": 2.02,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 4,
+          "text": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 5,
+          "text": "me",
+          "start": 2.3,
+          "end": 2.54,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 6,
+          "text": "how",
+          "start": 2.54,
+          "end": 3.18,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 3.18,
+          "end": 3.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 8,
+          "text": "whittle",
+          "start": 3.42,
+          "end": 3.76,
+          "prob": 0.634
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.76,
+          "end": 4.0,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 10,
+          "text": "little",
+          "start": 4.0,
+          "end": 4.3,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 11,
+          "text": "baby",
+          "start": 4.3,
+          "end": 4.64,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 12,
+          "text": "Jesus",
+          "start": 4.64,
+          "end": 5.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 13,
+          "text": "from",
+          "start": 5.12,
+          "end": 5.46,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 14,
+          "text": "the",
+          "start": 5.46,
+          "end": 5.6,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 15,
+          "text": "branch",
+          "start": 5.6,
+          "end": 5.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 16,
+          "text": "of",
+          "start": 5.86,
+          "end": 6.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 17,
+          "text": "a",
+          "start": 6.12,
+          "end": 6.22,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 18,
+          "text": "lemon",
+          "start": 6.22,
+          "end": 6.42,
+          "prob": 0.617
+        },
+        {
+          "sentence": "c60-st02-s01",
+          "word": 19,
+          "text": "tree",
+          "start": 6.42,
+          "end": 6.76,
+          "prob": 0.325
+        }
+      ]
+    },
+    {
+      "order": 486,
+      "chapter": 60,
+      "sentence_id": "c60-st03-s01",
+      "paragraph_id": "c60-st03",
+      "scene_ids": [
+        "s269"
+      ],
+      "pages": [
+        76
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Bits of wood shavings flake and pool around our shoes as our pocketknives work back and forth.",
+      "src": "audio/clips/SOLT_C60_V02_0486_S269_ROBERTO_6ebc7027d27f.mp3",
+      "original_duration": 6.912,
+      "trim_start": 0.0,
+      "trim_end": 6.912,
+      "duration": 6.912,
+      "offset": 12.24,
+      "words": [
+        {
+          "sentence": "c60-st03-s01",
+          "word": 0,
+          "text": "Bits",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.808
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 1,
+          "text": "of",
+          "start": 0.62,
+          "end": 0.82,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 2,
+          "text": "wood",
+          "start": 0.82,
+          "end": 1.02,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 3,
+          "text": "shavings",
+          "start": 1.02,
+          "end": 1.62,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 4,
+          "text": "flake",
+          "start": 1.62,
+          "end": 2.16,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.16,
+          "end": 2.44,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 6,
+          "text": "pool",
+          "start": 2.44,
+          "end": 2.78,
+          "prob": 0.549
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 7,
+          "text": "around",
+          "start": 2.78,
+          "end": 3.22,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 8,
+          "text": "our",
+          "start": 3.22,
+          "end": 3.42,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 9,
+          "text": "shoes",
+          "start": 3.42,
+          "end": 3.78,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 10,
+          "text": "as",
+          "start": 3.78,
+          "end": 4.42,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 11,
+          "text": "our",
+          "start": 4.42,
+          "end": 4.54,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 12,
+          "text": "pocketknives",
+          "start": 4.54,
+          "end": 5.26,
+          "prob": 0.647
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 13,
+          "text": "work",
+          "start": 5.26,
+          "end": 5.52,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 14,
+          "text": "back",
+          "start": 5.52,
+          "end": 5.88,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 15,
+          "text": "and",
+          "start": 5.88,
+          "end": 6.14,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c60-st03-s01",
+          "word": 16,
+          "text": "forth",
+          "start": 6.14,
+          "end": 6.46,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 487,
+      "chapter": 60,
+      "sentence_id": "c60-st04-s01",
+      "paragraph_id": "c60-st04",
+      "scene_ids": [
+        "s270"
+      ],
+      "pages": [
+        76
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Once we have freed the baby Jesus from the lemon branch, we drop it into an old tin can Papá placed between us.",
+      "src": "audio/clips/SOLT_C60_V02_0487_S270_ROBERTO_d9653451c051.mp3",
+      "original_duration": 8.112,
+      "trim_start": 0.0,
+      "trim_end": 8.112,
+      "duration": 8.112,
+      "offset": 19.152,
+      "words": [
+        {
+          "sentence": "c60-st04-s01",
+          "word": 0,
+          "text": "Once",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.902
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 1,
+          "text": "we",
+          "start": 0.56,
+          "end": 0.78,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 2,
+          "text": "have",
+          "start": 0.78,
+          "end": 0.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 3,
+          "text": "freed",
+          "start": 0.94,
+          "end": 1.34,
+          "prob": 0.504
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.34,
+          "end": 1.64,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 5,
+          "text": "baby",
+          "start": 1.64,
+          "end": 1.92,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 6,
+          "text": "Jesus",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.099
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 7,
+          "text": "from",
+          "start": 2.36,
+          "end": 2.84,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.84,
+          "end": 3.0,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 9,
+          "text": "lemon",
+          "start": 3.0,
+          "end": 3.22,
+          "prob": 0.83
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 10,
+          "text": "branch",
+          "start": 3.22,
+          "end": 3.78,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 11,
+          "text": "we",
+          "start": 4.1,
+          "end": 4.4,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 12,
+          "text": "drop",
+          "start": 4.4,
+          "end": 4.64,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 13,
+          "text": "it",
+          "start": 4.64,
+          "end": 4.9,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 14,
+          "text": "into",
+          "start": 4.9,
+          "end": 5.18,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 15,
+          "text": "an",
+          "start": 5.18,
+          "end": 5.38,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 16,
+          "text": "old",
+          "start": 5.38,
+          "end": 5.54,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 17,
+          "text": "tin",
+          "start": 5.54,
+          "end": 5.8,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 18,
+          "text": "can",
+          "start": 5.8,
+          "end": 6.12,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 19,
+          "text": "Papá",
+          "start": 6.12,
+          "end": 6.72,
+          "prob": 0.075
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 20,
+          "text": "placed",
+          "start": 6.72,
+          "end": 7.14,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 21,
+          "text": "between",
+          "start": 7.14,
+          "end": 7.52,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st04-s01",
+          "word": 22,
+          "text": "us",
+          "start": 7.52,
+          "end": 7.84,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 488,
+      "chapter": 60,
+      "sentence_id": "c60-st05-s01",
+      "paragraph_id": "c60-st05",
+      "scene_ids": [
+        "s271"
+      ],
+      "pages": [
+        76
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It clinks, bouncing off the can’s ridges, as it goes down to rest with the other baby Jesuses.",
+      "src": "audio/clips/SOLT_C60_V02_0488_S271_ROBERTO_ab067da6e687.mp3",
+      "original_duration": 7.32,
+      "trim_start": 0.0,
+      "trim_end": 7.32,
+      "duration": 7.32,
+      "offset": 27.264,
+      "words": [
+        {
+          "sentence": "c60-st05-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.665
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 1,
+          "text": "clinks",
+          "start": 0.32,
+          "end": 0.98,
+          "prob": 0.54
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 2,
+          "text": "bouncing",
+          "start": 1.46,
+          "end": 1.8,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 3,
+          "text": "off",
+          "start": 1.8,
+          "end": 2.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.12,
+          "end": 2.3,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 5,
+          "text": "can’s",
+          "start": 2.3,
+          "end": 2.68,
+          "prob": 0.271
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 6,
+          "text": "ridges",
+          "start": 2.68,
+          "end": 3.12,
+          "prob": 0.671
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 7,
+          "text": "as",
+          "start": 3.56,
+          "end": 3.7,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 8,
+          "text": "it",
+          "start": 3.7,
+          "end": 3.9,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 9,
+          "text": "goes",
+          "start": 3.9,
+          "end": 4.12,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 10,
+          "text": "down",
+          "start": 4.12,
+          "end": 4.44,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 11,
+          "text": "to",
+          "start": 4.44,
+          "end": 4.86,
+          "prob": 0.06
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 12,
+          "text": "rest",
+          "start": 4.86,
+          "end": 5.14,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 13,
+          "text": "with",
+          "start": 5.14,
+          "end": 5.54,
+          "prob": 0.872
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 14,
+          "text": "the",
+          "start": 5.54,
+          "end": 5.72,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 15,
+          "text": "other",
+          "start": 5.72,
+          "end": 6.08,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 16,
+          "text": "baby",
+          "start": 6.08,
+          "end": 6.38,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c60-st05-s01",
+          "word": 17,
+          "text": "Jesuses",
+          "start": 6.38,
+          "end": 7.1,
+          "prob": 0.404
+        }
+      ]
+    },
+    {
+      "order": 489,
+      "chapter": 60,
+      "sentence_id": "c60-st06-s01",
+      "paragraph_id": "c60-st06",
+      "scene_ids": [
+        "s272",
+        "s273"
+      ],
+      "pages": [
+        76,
+        77
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "In a few days, these baby Jesuses will be dreaming in a bed of pillowy soft dough, surrounded by dried figs, slivers of acitrón, and nuts.",
+      "src": "audio/clips/SOLT_C60_V02_0489_S272_ROBERTO_602ecbdac1e0.mp3",
+      "original_duration": 10.704,
+      "trim_start": 0.0,
+      "trim_end": 10.704,
+      "duration": 10.704,
+      "offset": 34.584,
+      "words": [
+        {
+          "sentence": "c60-st06-s01",
+          "word": 0,
+          "text": "In",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 1,
+          "text": "a",
+          "start": 0.46,
+          "end": 0.58,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 2,
+          "text": "few",
+          "start": 0.58,
+          "end": 0.8,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 3,
+          "text": "days",
+          "start": 0.8,
+          "end": 1.2,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 4,
+          "text": "these",
+          "start": 1.66,
+          "end": 1.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 5,
+          "text": "baby",
+          "start": 1.8,
+          "end": 2.16,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 6,
+          "text": "Jesuses",
+          "start": 2.16,
+          "end": 2.98,
+          "prob": 0.531
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 7,
+          "text": "will",
+          "start": 2.98,
+          "end": 3.14,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 8,
+          "text": "be",
+          "start": 3.14,
+          "end": 3.32,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 9,
+          "text": "dreaming",
+          "start": 3.32,
+          "end": 3.76,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 10,
+          "text": "in",
+          "start": 3.76,
+          "end": 4.06,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 11,
+          "text": "a",
+          "start": 4.06,
+          "end": 4.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 12,
+          "text": "bed",
+          "start": 4.18,
+          "end": 4.48,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 13,
+          "text": "of",
+          "start": 4.48,
+          "end": 4.76,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 14,
+          "text": "pillowy",
+          "start": 4.76,
+          "end": 5.28,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 15,
+          "text": "soft",
+          "start": 5.28,
+          "end": 5.68,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 16,
+          "text": "dough",
+          "start": 5.68,
+          "end": 6.0,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 17,
+          "text": "surrounded",
+          "start": 6.44,
+          "end": 6.8,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 18,
+          "text": "by",
+          "start": 6.8,
+          "end": 7.06,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 19,
+          "text": "dried",
+          "start": 7.06,
+          "end": 7.4,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 20,
+          "text": "figs",
+          "start": 7.4,
+          "end": 8.08,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 21,
+          "text": "slivers",
+          "start": 8.42,
+          "end": 8.66,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 22,
+          "text": "of",
+          "start": 8.66,
+          "end": 8.9,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 23,
+          "text": "acitrón",
+          "start": 8.9,
+          "end": 9.5,
+          "prob": 0.141
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 24,
+          "text": "and",
+          "start": 9.76,
+          "end": 9.86,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c60-st06-s01",
+          "word": 25,
+          "text": "nuts",
+          "start": 9.86,
+          "end": 10.12,
+          "prob": 0.729
+        }
+      ]
+    },
+    {
+      "order": 490,
+      "chapter": 60,
+      "sentence_id": "c60-st07-s01",
+      "paragraph_id": "c60-st07",
+      "scene_ids": [
+        "s274"
+      ],
+      "pages": [
+        77
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Waking up when someone bites them and has to make the tamales and champurrado for the feast on el Día de la Candelaria.",
+      "src": "audio/clips/SOLT_C60_V02_0490_S274_ROBERTO_230f537f74e5.mp3",
+      "original_duration": 8.064,
+      "trim_start": 0.0,
+      "trim_end": 8.064,
+      "duration": 8.064,
+      "offset": 45.288,
+      "words": [
+        {
+          "sentence": "c60-st07-s01",
+          "word": 0,
+          "text": "Waking",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.84
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 1,
+          "text": "up",
+          "start": 0.68,
+          "end": 0.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 2,
+          "text": "when",
+          "start": 0.98,
+          "end": 1.32,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 3,
+          "text": "someone",
+          "start": 1.32,
+          "end": 1.72,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 4,
+          "text": "bites",
+          "start": 1.72,
+          "end": 2.04,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 5,
+          "text": "them",
+          "start": 2.04,
+          "end": 2.46,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.46,
+          "end": 2.86,
+          "prob": 0.799
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 7,
+          "text": "has",
+          "start": 2.86,
+          "end": 3.1,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 8,
+          "text": "to",
+          "start": 3.1,
+          "end": 3.32,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 9,
+          "text": "make",
+          "start": 3.32,
+          "end": 3.48,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.48,
+          "end": 3.66,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 11,
+          "text": "tamales",
+          "start": 3.66,
+          "end": 4.18,
+          "prob": 0.352
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.18,
+          "end": 4.46,
+          "prob": 0.128
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 13,
+          "text": "champurrado",
+          "start": 4.46,
+          "end": 5.18,
+          "prob": 0.624
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 14,
+          "text": "for",
+          "start": 5.18,
+          "end": 5.48,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 15,
+          "text": "the",
+          "start": 5.48,
+          "end": 5.62,
+          "prob": 0.438
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 16,
+          "text": "feast",
+          "start": 5.62,
+          "end": 6.02,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 17,
+          "text": "on",
+          "start": 6.02,
+          "end": 6.34,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 18,
+          "text": "el",
+          "start": 6.34,
+          "end": 6.5,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 19,
+          "text": "Día",
+          "start": 6.5,
+          "end": 6.82,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 20,
+          "text": "de",
+          "start": 6.82,
+          "end": 6.92,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 21,
+          "text": "la",
+          "start": 6.92,
+          "end": 7.06,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c60-st07-s01",
+          "word": 22,
+          "text": "Candelaria",
+          "start": 7.06,
+          "end": 7.68,
+          "prob": 0.874
+        }
+      ]
+    }
+  ]
+}

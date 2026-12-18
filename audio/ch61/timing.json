@@ -1,0 +1,718 @@
+{
+  "chapter": 61,
+  "title": "MAMÁ SAYS",
+  "duration": 35.136,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 491,
+      "chapter": 61,
+      "sentence_id": "c61-st01-s01",
+      "paragraph_id": "c61-st01",
+      "scene_ids": [
+        "s275"
+      ],
+      "pages": [
+        78
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MAMÁ SAYS son tiempos difíciles, and we must always help our neighbors.",
+      "src": "audio/clips/SOLT_C61_V02_0491_S275_ROBERTO_a821504ec574.mp3",
+      "original_duration": 6.12,
+      "trim_start": 0.0,
+      "trim_end": 6.12,
+      "duration": 6.12,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c61-st01-s01",
+          "word": 0,
+          "text": "MAMÁ",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.091
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 1,
+          "text": "SAYS",
+          "start": 0.84,
+          "end": 1.42,
+          "prob": 0.335
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 2,
+          "text": "son",
+          "start": 1.42,
+          "end": 1.88,
+          "prob": 0.051
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 3,
+          "text": "tiempos",
+          "start": 1.88,
+          "end": 2.46,
+          "prob": 0.413
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 4,
+          "text": "difíciles",
+          "start": 2.46,
+          "end": 3.2,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.72,
+          "end": 3.88,
+          "prob": 0.831
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 6,
+          "text": "we",
+          "start": 3.88,
+          "end": 4.04,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 7,
+          "text": "must",
+          "start": 4.04,
+          "end": 4.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 8,
+          "text": "always",
+          "start": 4.22,
+          "end": 4.64,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 9,
+          "text": "help",
+          "start": 4.64,
+          "end": 4.98,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 10,
+          "text": "our",
+          "start": 4.98,
+          "end": 5.16,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c61-st01-s01",
+          "word": 11,
+          "text": "neighbors",
+          "start": 5.16,
+          "end": 5.48,
+          "prob": 0.867
+        }
+      ]
+    },
+    {
+      "order": 492,
+      "chapter": 61,
+      "sentence_id": "c61-st02-s01",
+      "paragraph_id": "c61-st02",
+      "scene_ids": [
+        "s276"
+      ],
+      "pages": [
+        78
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá says juntos salimos adelante, and we must always help our neighbors.",
+      "src": "audio/clips/SOLT_C61_V02_0492_S276_ROBERTO_6c5ba40b89e3.mp3",
+      "original_duration": 6.24,
+      "trim_start": 0.0,
+      "trim_end": 6.24,
+      "duration": 6.24,
+      "offset": 6.12,
+      "words": [
+        {
+          "sentence": "c61-st02-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.067
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 1,
+          "text": "says",
+          "start": 0.72,
+          "end": 1.12,
+          "prob": 0.021
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 2,
+          "text": "juntos",
+          "start": 1.12,
+          "end": 1.9,
+          "prob": 0.427
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 3,
+          "text": "salimos",
+          "start": 1.9,
+          "end": 2.6,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 4,
+          "text": "adelante",
+          "start": 2.6,
+          "end": 3.12,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.56,
+          "end": 4.02,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 6,
+          "text": "we",
+          "start": 4.02,
+          "end": 4.18,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 7,
+          "text": "must",
+          "start": 4.18,
+          "end": 4.4,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 8,
+          "text": "always",
+          "start": 4.4,
+          "end": 4.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 9,
+          "text": "help",
+          "start": 4.94,
+          "end": 5.28,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 10,
+          "text": "our",
+          "start": 5.28,
+          "end": 5.46,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c61-st02-s01",
+          "word": 11,
+          "text": "neighbors",
+          "start": 5.46,
+          "end": 5.76,
+          "prob": 0.902
+        }
+      ]
+    },
+    {
+      "order": 493,
+      "chapter": 61,
+      "sentence_id": "c61-st03-s01",
+      "paragraph_id": "c61-st03",
+      "scene_ids": [
+        "s277"
+      ],
+      "pages": [
+        78
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá says uno nunca sabe, and we must always help our neighbors.",
+      "src": "audio/clips/SOLT_C61_V02_0493_S277_ROBERTO_5a6908fadd20.mp3",
+      "original_duration": 5.712,
+      "trim_start": 0.0,
+      "trim_end": 5.712,
+      "duration": 5.712,
+      "offset": 12.36,
+      "words": [
+        {
+          "sentence": "c61-st03-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.509
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 1,
+          "text": "says",
+          "start": 0.72,
+          "end": 1.22,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 2,
+          "text": "uno",
+          "start": 1.22,
+          "end": 1.76,
+          "prob": 0.094
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 3,
+          "text": "nunca",
+          "start": 1.76,
+          "end": 2.1,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 4,
+          "text": "sabe",
+          "start": 2.1,
+          "end": 2.56,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.06,
+          "end": 3.16,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 6,
+          "text": "we",
+          "start": 3.16,
+          "end": 3.32,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 7,
+          "text": "must",
+          "start": 3.32,
+          "end": 3.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 8,
+          "text": "always",
+          "start": 3.52,
+          "end": 4.06,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 9,
+          "text": "help",
+          "start": 4.06,
+          "end": 4.62,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 10,
+          "text": "our",
+          "start": 4.62,
+          "end": 4.84,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st03-s01",
+          "word": 11,
+          "text": "neighbors",
+          "start": 4.84,
+          "end": 5.16,
+          "prob": 0.869
+        }
+      ]
+    },
+    {
+      "order": 494,
+      "chapter": 61,
+      "sentence_id": "c61-st04-s01",
+      "paragraph_id": "c61-st04",
+      "scene_ids": [
+        "s278"
+      ],
+      "pages": [
+        78
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá, with soft eyes the color of freshly turned earth, and hair that curls like clouds, who smells like home and never forgets las viudas o los huérfanos, hands me a wicker basket, and sends me to help our neighbors.",
+      "src": "audio/clips/SOLT_C61_V02_0494_S278_ROBERTO_398949cf5012.mp3",
+      "original_duration": 17.064,
+      "trim_start": 0.0,
+      "trim_end": 17.064,
+      "duration": 17.064,
+      "offset": 18.072,
+      "words": [
+        {
+          "sentence": "c61-st04-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.244
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 1,
+          "text": "with",
+          "start": 1.06,
+          "end": 1.38,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 2,
+          "text": "soft",
+          "start": 1.38,
+          "end": 1.82,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 3,
+          "text": "eyes",
+          "start": 1.82,
+          "end": 2.3,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.3,
+          "end": 2.6,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 5,
+          "text": "color",
+          "start": 2.6,
+          "end": 2.9,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.9,
+          "end": 3.14,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 7,
+          "text": "freshly",
+          "start": 3.14,
+          "end": 3.48,
+          "prob": 0.885
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 8,
+          "text": "turned",
+          "start": 3.48,
+          "end": 4.06,
+          "prob": 0.336
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 9,
+          "text": "earth",
+          "start": 4.06,
+          "end": 4.5,
+          "prob": 0.618
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.8,
+          "end": 5.16,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 11,
+          "text": "hair",
+          "start": 5.16,
+          "end": 5.5,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 12,
+          "text": "that",
+          "start": 5.5,
+          "end": 5.78,
+          "prob": 0.03
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 13,
+          "text": "curls",
+          "start": 5.78,
+          "end": 6.12,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 14,
+          "text": "like",
+          "start": 6.12,
+          "end": 6.5,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 15,
+          "text": "clouds",
+          "start": 6.5,
+          "end": 6.92,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 16,
+          "text": "who",
+          "start": 7.58,
+          "end": 7.86,
+          "prob": 0.825
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 17,
+          "text": "smells",
+          "start": 7.86,
+          "end": 8.16,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 18,
+          "text": "like",
+          "start": 8.16,
+          "end": 8.54,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 19,
+          "text": "home",
+          "start": 8.54,
+          "end": 8.9,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 20,
+          "text": "and",
+          "start": 8.9,
+          "end": 9.56,
+          "prob": 0.714
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 21,
+          "text": "never",
+          "start": 9.56,
+          "end": 9.88,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 22,
+          "text": "forgets",
+          "start": 9.88,
+          "end": 10.54,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 23,
+          "text": "las",
+          "start": 10.54,
+          "end": 10.66,
+          "prob": 0.472
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 24,
+          "text": "viudas",
+          "start": 10.66,
+          "end": 11.18,
+          "prob": 0.629
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 25,
+          "text": "o",
+          "start": 11.18,
+          "end": 11.5,
+          "prob": 0.677
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 26,
+          "text": "los",
+          "start": 11.5,
+          "end": 11.66,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 27,
+          "text": "huérfanos",
+          "start": 11.66,
+          "end": 12.38,
+          "prob": 0.662
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 28,
+          "text": "hands",
+          "start": 13.2,
+          "end": 13.42,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 29,
+          "text": "me",
+          "start": 13.42,
+          "end": 13.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 30,
+          "text": "a",
+          "start": 13.58,
+          "end": 13.72,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 31,
+          "text": "wicker",
+          "start": 13.72,
+          "end": 14.0,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 32,
+          "text": "basket",
+          "start": 14.0,
+          "end": 14.48,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 33,
+          "text": "and",
+          "start": 15.08,
+          "end": 15.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 34,
+          "text": "sends",
+          "start": 15.18,
+          "end": 15.42,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 35,
+          "text": "me",
+          "start": 15.42,
+          "end": 15.68,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 36,
+          "text": "to",
+          "start": 15.68,
+          "end": 15.86,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 37,
+          "text": "help",
+          "start": 15.86,
+          "end": 16.06,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 38,
+          "text": "our",
+          "start": 16.06,
+          "end": 16.22,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c61-st04-s01",
+          "word": 39,
+          "text": "neighbors",
+          "start": 16.22,
+          "end": 16.5,
+          "prob": 0.82
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1689 @@
+{
+  "chapter": 52,
+  "title": "WE ARE BACK IN THE DUST BOWL,",
+  "duration": 50.86,
+  "timing_coverage": 0.9913,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 417,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s01",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "manuela",
+      "speaker": "Manuela",
+      "voice": "Laomedeia",
+      "kind": "dialogue",
+      "text": "WE ARE BACK IN THE DUST BOWL,",
+      "src": "audio/clips/SOLT_C52_V02_0417_S235_MANUELA_1430fe7a747d.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.0,
+      "trim_end": 2.32,
+      "duration": 2.32,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c52-st01-s01",
+          "word": 0,
+          "text": "WE",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c52-st01-s01",
+          "word": 1,
+          "text": "ARE",
+          "start": 0.48,
+          "end": 0.62,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c52-st01-s01",
+          "word": 2,
+          "text": "BACK",
+          "start": 0.62,
+          "end": 0.92,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c52-st01-s01",
+          "word": 3,
+          "text": "IN",
+          "start": 0.92,
+          "end": 1.2,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c52-st01-s01",
+          "word": 4,
+          "text": "THE",
+          "start": 1.2,
+          "end": 1.34,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c52-st01-s01",
+          "word": 5,
+          "text": "DUST",
+          "start": 1.34,
+          "end": 1.74,
+          "prob": 0.69
+        },
+        {
+          "sentence": "c52-st01-s01",
+          "word": 6,
+          "text": "BOWL",
+          "start": 1.74,
+          "end": 2.24,
+          "prob": 0.389
+        }
+      ]
+    },
+    {
+      "order": 418,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s02",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "laughs Manuela.",
+      "src": "audio/clips/SOLT_C52_V02_0418_S235_ROBERTO_2aab0d9216b5.mp3",
+      "original_duration": 2.04,
+      "trim_start": 0.12,
+      "trim_end": 1.91,
+      "duration": 1.79,
+      "offset": 2.32,
+      "words": [
+        {
+          "sentence": "c52-st01-s02",
+          "word": 0,
+          "text": "laughs",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c52-st01-s02",
+          "word": 1,
+          "text": "Manuela",
+          "start": 1.2,
+          "end": 1.72,
+          "prob": 0.568
+        }
+      ]
+    },
+    {
+      "order": 419,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s03",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "What’s the dust bowl?",
+      "src": "audio/clips/SOLT_C52_V02_0419_S235_PANCHO_be37543b94f3.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.19,
+      "trim_end": 1.31,
+      "duration": 1.12,
+      "offset": 4.11,
+      "words": [
+        {
+          "sentence": "c52-st01-s03",
+          "word": 0,
+          "text": "What’s",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.198
+        },
+        {
+          "sentence": "c52-st01-s03",
+          "word": 1,
+          "text": "the",
+          "start": 0.54,
+          "end": 0.62,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c52-st01-s03",
+          "word": 2,
+          "text": "dust",
+          "start": 0.62,
+          "end": 0.84,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c52-st01-s03",
+          "word": 3,
+          "text": "bowl",
+          "start": 0.84,
+          "end": 1.12,
+          "prob": 0.343
+        }
+      ]
+    },
+    {
+      "order": 420,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s04",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Pancho.",
+      "src": "audio/clips/SOLT_C52_V02_0420_S235_ROBERTO_a1ebe896c9d4.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.16,
+      "trim_end": 1.15,
+      "duration": 0.99,
+      "offset": 5.23,
+      "words": [
+        {
+          "sentence": "c52-st01-s04",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.604
+        },
+        {
+          "sentence": "c52-st01-s04",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.46,
+          "end": 1.02,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 421,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s05",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "dominga",
+      "speaker": "Dominga",
+      "voice": "Pulcherrima",
+      "kind": "dialogue",
+      "text": "La gran polvedera,",
+      "src": "audio/clips/SOLT_C52_V02_0421_S235_DOMINGA_1adea4867473.mp3",
+      "original_duration": 1.872,
+      "trim_start": 0.24,
+      "trim_end": 1.65,
+      "duration": 1.41,
+      "offset": 6.22,
+      "words": [
+        {
+          "sentence": "c52-st01-s05",
+          "word": 0,
+          "text": "La",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.398
+        },
+        {
+          "sentence": "c52-st01-s05",
+          "word": 1,
+          "text": "gran",
+          "start": 0.46,
+          "end": 0.72,
+          "prob": 0.67
+        },
+        {
+          "sentence": "c52-st01-s05",
+          "word": 2,
+          "text": "polvedera",
+          "start": 0.72,
+          "end": 1.52,
+          "prob": 0.877
+        }
+      ]
+    },
+    {
+      "order": 422,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s06",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Dominga.",
+      "src": "audio/clips/SOLT_C52_V02_0422_S235_ROBERTO_67fdea8f0966.mp3",
+      "original_duration": 1.344,
+      "trim_start": 0.26,
+      "trim_end": 1.21,
+      "duration": 0.95,
+      "offset": 7.63,
+      "words": [
+        {
+          "sentence": "c52-st01-s06",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c52-st01-s06",
+          "word": 1,
+          "text": "Dominga",
+          "start": 0.58,
+          "end": 1.08,
+          "prob": 0.661
+        }
+      ]
+    },
+    {
+      "order": 423,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s07",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "dominga",
+      "speaker": "Dominga",
+      "voice": "Pulcherrima",
+      "kind": "dialogue",
+      "text": "The reason we left Oklahoma.",
+      "src": "audio/clips/SOLT_C52_V02_0423_S235_DOMINGA_69ebda1a6561.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.21,
+      "trim_end": 2.29,
+      "duration": 2.08,
+      "offset": 8.58,
+      "words": [
+        {
+          "sentence": "c52-st01-s07",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.71
+        },
+        {
+          "sentence": "c52-st01-s07",
+          "word": 1,
+          "text": "reason",
+          "start": 0.38,
+          "end": 0.8,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c52-st01-s07",
+          "word": 2,
+          "text": "we",
+          "start": 0.8,
+          "end": 1.08,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c52-st01-s07",
+          "word": 3,
+          "text": "left",
+          "start": 1.08,
+          "end": 1.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c52-st01-s07",
+          "word": 4,
+          "text": "Oklahoma",
+          "start": 1.38,
+          "end": 1.76,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 424,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s08",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "dominga",
+      "speaker": "Dominga",
+      "voice": "Pulcherrima",
+      "kind": "dialogue",
+      "text": "One of them, anyway.",
+      "src": "audio/clips/SOLT_C52_V02_0424_S235_DOMINGA_57d6f2abb449.mp3",
+      "original_duration": 1.992,
+      "trim_start": 0.3,
+      "trim_end": 1.8,
+      "duration": 1.5,
+      "offset": 10.66,
+      "words": [
+        {
+          "sentence": "c52-st01-s08",
+          "word": 0,
+          "text": "One",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.601
+        },
+        {
+          "sentence": "c52-st01-s08",
+          "word": 1,
+          "text": "of",
+          "start": 0.58,
+          "end": 0.7,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c52-st01-s08",
+          "word": 2,
+          "text": "them",
+          "start": 0.7,
+          "end": 0.98,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c52-st01-s08",
+          "word": 3,
+          "text": "anyway",
+          "start": 1.16,
+          "end": 1.52,
+          "prob": 0.798
+        }
+      ]
+    },
+    {
+      "order": 425,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s09",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Is there really dust everywhere?",
+      "src": "audio/clips/SOLT_C52_V02_0425_S235_DAVID_71666a04d3dc.mp3",
+      "original_duration": 2.472,
+      "trim_start": 0.25,
+      "trim_end": 2.28,
+      "duration": 2.03,
+      "offset": 12.16,
+      "words": [
+        {
+          "sentence": "c52-st01-s09",
+          "word": 0,
+          "text": "Is",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.774
+        },
+        {
+          "sentence": "c52-st01-s09",
+          "word": 1,
+          "text": "there",
+          "start": 0.42,
+          "end": 0.66,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c52-st01-s09",
+          "word": 2,
+          "text": "really",
+          "start": 0.66,
+          "end": 1.08,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c52-st01-s09",
+          "word": 3,
+          "text": "dust",
+          "start": 1.08,
+          "end": 1.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c52-st01-s09",
+          "word": 4,
+          "text": "everywhere",
+          "start": 1.44,
+          "end": 1.92,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 426,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s10",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks David.",
+      "src": "audio/clips/SOLT_C52_V02_0426_S235_ROBERTO_1e3e9763f346.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.29,
+      "trim_end": 1.28,
+      "duration": 0.99,
+      "offset": 14.19,
+      "words": [
+        {
+          "sentence": "c52-st01-s10",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c52-st01-s10",
+          "word": 1,
+          "text": "David",
+          "start": 0.62,
+          "end": 1.02,
+          "prob": 0.101
+        }
+      ]
+    },
+    {
+      "order": 427,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s11",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "manuela",
+      "speaker": "Manuela",
+      "voice": "Laomedeia",
+      "kind": "dialogue",
+      "text": "Everywhere,",
+      "src": "audio/clips/SOLT_C52_V02_0427_S235_MANUELA_1103907dabef.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.25,
+      "trim_end": 1.37,
+      "duration": 1.12,
+      "offset": 15.18,
+      "words": [
+        {
+          "sentence": "c52-st01-s11",
+          "word": 0,
+          "text": "Everywhere",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.384
+        }
+      ]
+    },
+    {
+      "order": 428,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s12",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "answer Manuela and Dominga.",
+      "src": "audio/clips/SOLT_C52_V02_0428_S235_ROBERTO_4951fde1306c.mp3",
+      "original_duration": 2.232,
+      "trim_start": 0.12,
+      "trim_end": 2.13,
+      "duration": 2.01,
+      "offset": 16.3,
+      "words": [
+        {
+          "sentence": "c52-st01-s12",
+          "word": 0,
+          "text": "answer",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.297
+        },
+        {
+          "sentence": "c52-st01-s12",
+          "word": 1,
+          "text": "Manuela",
+          "start": 0.56,
+          "end": 1.26,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c52-st01-s12",
+          "word": 2,
+          "text": "and",
+          "start": 1.26,
+          "end": 1.5,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c52-st01-s12",
+          "word": 3,
+          "text": "Dominga",
+          "start": 1.5,
+          "end": 2.06,
+          "prob": 0.648
+        }
+      ]
+    },
+    {
+      "order": 429,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s13",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "dominga",
+      "speaker": "Dominga",
+      "voice": "Pulcherrima",
+      "kind": "dialogue",
+      "text": "On your skin, in your shoes, in the house—",
+      "src": "audio/clips/SOLT_C52_V02_0429_S235_DOMINGA_1681fa2d7ed0.mp3",
+      "original_duration": 4.032,
+      "trim_start": 0.25,
+      "trim_end": 3.87,
+      "duration": 3.62,
+      "offset": 18.31,
+      "words": [
+        {
+          "sentence": "c52-st01-s13",
+          "word": 0,
+          "text": "On",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.282
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 1,
+          "text": "your",
+          "start": 0.42,
+          "end": 0.62,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 2,
+          "text": "skin",
+          "start": 0.62,
+          "end": 1.08,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 3,
+          "text": "in",
+          "start": 1.62,
+          "end": 1.7,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 4,
+          "text": "your",
+          "start": 1.7,
+          "end": 1.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 5,
+          "text": "shoes",
+          "start": 1.88,
+          "end": 2.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 6,
+          "text": "in",
+          "start": 2.8,
+          "end": 2.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 7,
+          "text": "the",
+          "start": 2.98,
+          "end": 3.14,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c52-st01-s13",
+          "word": 8,
+          "text": "house",
+          "start": 3.14,
+          "end": 4.0,
+          "prob": 0.493
+        }
+      ]
+    },
+    {
+      "order": 430,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s14",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "socorro",
+      "speaker": "Socorro",
+      "voice": "Zephyr",
+      "kind": "dialogue",
+      "text": "Your food!",
+      "src": "audio/clips/SOLT_C52_V02_0430_S235_SOCORRO_b43fa3e1c18a.mp3",
+      "original_duration": 1.224,
+      "trim_start": 0.21,
+      "trim_end": 1.09,
+      "duration": 0.88,
+      "offset": 21.93,
+      "words": [
+        {
+          "sentence": "c52-st01-s14",
+          "word": 0,
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.467
+        },
+        {
+          "sentence": "c52-st01-s14",
+          "word": 1,
+          "text": "food",
+          "start": 0.42,
+          "end": 0.82,
+          "prob": 0.044
+        }
+      ]
+    },
+    {
+      "order": 431,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s15",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Socorro, tossing the ball to Dominga.",
+      "src": "audio/clips/SOLT_C52_V02_0431_S235_ROBERTO_072cf9ba5ccc.mp3",
+      "original_duration": 3.6,
+      "trim_start": 0.22,
+      "trim_end": 3.43,
+      "duration": 3.21,
+      "offset": 22.81,
+      "words": [
+        {
+          "sentence": "c52-st01-s15",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c52-st01-s15",
+          "word": 1,
+          "text": "Socorro",
+          "start": 0.5,
+          "end": 1.1,
+          "prob": 0.336
+        },
+        {
+          "sentence": "c52-st01-s15",
+          "word": 2,
+          "text": "tossing",
+          "start": 1.72,
+          "end": 2.04,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c52-st01-s15",
+          "word": 3,
+          "text": "the",
+          "start": 2.04,
+          "end": 2.26,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c52-st01-s15",
+          "word": 4,
+          "text": "ball",
+          "start": 2.26,
+          "end": 2.52,
+          "prob": 0.028
+        },
+        {
+          "sentence": "c52-st01-s15",
+          "word": 5,
+          "text": "to",
+          "start": 2.52,
+          "end": 2.76,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c52-st01-s15",
+          "word": 6,
+          "text": "Dominga",
+          "start": 2.76,
+          "end": 3.28,
+          "prob": 0.4
+        }
+      ]
+    },
+    {
+      "order": 432,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s16",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "dominga",
+      "speaker": "Dominga",
+      "voice": "Pulcherrima",
+      "kind": "dialogue",
+      "text": "Your eyelashes!",
+      "src": "audio/clips/SOLT_C52_V02_0432_S235_DOMINGA_a924c4a0f0ec.mp3",
+      "original_duration": 1.824,
+      "trim_start": 0.27,
+      "trim_end": 1.59,
+      "duration": 1.32,
+      "offset": 26.02,
+      "words": [
+        {
+          "sentence": "c52-st01-s16",
+          "word": 0,
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.205
+        },
+        {
+          "sentence": "c52-st01-s16",
+          "word": 1,
+          "text": "eyelashes",
+          "start": 0.5,
+          "end": 0.98,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 433,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s17",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Dominga, who throws the ball to Pancho.",
+      "src": "audio/clips/SOLT_C52_V02_0433_S235_ROBERTO_dc0053d69363.mp3",
+      "original_duration": 3.552,
+      "trim_start": 0.18,
+      "trim_end": 3.4,
+      "duration": 3.22,
+      "offset": 27.34,
+      "words": [
+        {
+          "sentence": "c52-st01-s17",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.137
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 1,
+          "text": "Dominga",
+          "start": 0.5,
+          "end": 1.26,
+          "prob": 0.758
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 2,
+          "text": "who",
+          "start": 1.48,
+          "end": 1.7,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 3,
+          "text": "throws",
+          "start": 1.7,
+          "end": 2.04,
+          "prob": 0.287
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 4,
+          "text": "the",
+          "start": 2.04,
+          "end": 2.24,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 5,
+          "text": "ball",
+          "start": 2.24,
+          "end": 2.48,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 6,
+          "text": "to",
+          "start": 2.48,
+          "end": 2.76,
+          "prob": 0.016
+        },
+        {
+          "sentence": "c52-st01-s17",
+          "word": 7,
+          "text": "Pancho",
+          "start": 2.76,
+          "end": 3.3,
+          "prob": 0.502
+        }
+      ]
+    },
+    {
+      "order": 434,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s18",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "In your tortillas!",
+      "src": "audio/clips/SOLT_C52_V02_0434_S235_PANCHO_66cf78de7a16.mp3",
+      "original_duration": 1.992,
+      "trim_start": 0.2,
+      "trim_end": 1.78,
+      "duration": 1.58,
+      "offset": 30.56,
+      "words": [
+        {
+          "sentence": "c52-st01-s18",
+          "word": 0,
+          "text": "In",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.036
+        },
+        {
+          "sentence": "c52-st01-s18",
+          "word": 1,
+          "text": "your",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c52-st01-s18",
+          "word": 2,
+          "text": "tortillas",
+          "start": 0.58,
+          "end": 1.28,
+          "prob": 0.947
+        }
+      ]
+    },
+    {
+      "order": 435,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s19",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "adds Pancho.",
+      "src": "audio/clips/SOLT_C52_V02_0435_S235_ROBERTO_1f3a458a2ca0.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.25,
+      "trim_end": 1.2,
+      "duration": 0.95,
+      "offset": 32.14,
+      "words": [
+        {
+          "sentence": "c52-st01-s19",
+          "word": 0,
+          "text": "adds",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.408
+        },
+        {
+          "sentence": "c52-st01-s19",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.5,
+          "end": 1.04,
+          "prob": 0.483
+        }
+      ]
+    },
+    {
+      "order": 437,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s21",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "yells Carter, and we all laugh.",
+      "src": "audio/clips/SOLT_C52_V02_0437_S235_ROBERTO_bf7d2f11a0e1.mp3",
+      "original_duration": 2.76,
+      "trim_start": 0.2,
+      "trim_end": 2.41,
+      "duration": 2.21,
+      "offset": 33.09,
+      "words": [
+        {
+          "sentence": "c52-st01-s21",
+          "word": 0,
+          "text": "yells",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c52-st01-s21",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.52,
+          "end": 0.92,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c52-st01-s21",
+          "word": 2,
+          "text": "and",
+          "start": 1.26,
+          "end": 1.62,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c52-st01-s21",
+          "word": 3,
+          "text": "we",
+          "start": 1.62,
+          "end": 1.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c52-st01-s21",
+          "word": 4,
+          "text": "all",
+          "start": 1.8,
+          "end": 1.94,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c52-st01-s21",
+          "word": 5,
+          "text": "laugh",
+          "start": 1.94,
+          "end": 2.28,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 438,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s22",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Under your fingernails,",
+      "src": "audio/clips/SOLT_C52_V02_0438_S235_DAVID_aa9858004bb4.mp3",
+      "original_duration": 1.704,
+      "trim_start": 0.23,
+      "trim_end": 1.58,
+      "duration": 1.35,
+      "offset": 35.3,
+      "words": [
+        {
+          "sentence": "c52-st01-s22",
+          "word": 0,
+          "text": "Under",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.438
+        },
+        {
+          "sentence": "c52-st01-s22",
+          "word": 1,
+          "text": "your",
+          "start": 0.52,
+          "end": 0.66,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c52-st01-s22",
+          "word": 2,
+          "text": "fingernails",
+          "start": 0.66,
+          "end": 1.46,
+          "prob": 0.934
+        }
+      ]
+    },
+    {
+      "order": 439,
+      "chapter": 52,
+      "sentence_id": "c52-st01-s23",
+      "paragraph_id": "c52-st01",
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says David.",
+      "src": "audio/clips/SOLT_C52_V02_0439_S235_ROBERTO_5393475f66a2.mp3",
+      "original_duration": 0.984,
+      "trim_start": 0.12,
+      "trim_end": 0.984,
+      "duration": 0.864,
+      "offset": 36.65,
+      "words": [
+        {
+          "sentence": "c52-st01-s23",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c52-st01-s23",
+          "word": 1,
+          "text": "David",
+          "start": 0.38,
+          "end": 0.66,
+          "prob": 0.886
+        }
+      ]
+    },
+    {
+      "order": 440,
+      "chapter": 52,
+      "sentence_id": "c52-st02-s01",
+      "paragraph_id": "c52-st02",
+      "scene_ids": [
+        "s241"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Finally, it is my turn, and I catch the ball.",
+      "src": "audio/clips/SOLT_C52_V02_0440_S241_ROBERTO_a7d121cc97bb.mp3",
+      "original_duration": 3.96,
+      "trim_start": 0.0,
+      "trim_end": 3.78,
+      "duration": 3.78,
+      "offset": 37.514,
+      "words": [
+        {
+          "sentence": "c52-st02-s01",
+          "word": 0,
+          "text": "Finally",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 1,
+          "text": "it",
+          "start": 1.24,
+          "end": 1.38,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.38,
+          "end": 1.52,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 3,
+          "text": "my",
+          "start": 1.52,
+          "end": 1.7,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 4,
+          "text": "turn",
+          "start": 1.7,
+          "end": 2.02,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.56,
+          "end": 2.64,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 6,
+          "text": "I",
+          "start": 2.64,
+          "end": 2.76,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 7,
+          "text": "catch",
+          "start": 2.76,
+          "end": 3.04,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.04,
+          "end": 3.32,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c52-st02-s01",
+          "word": 9,
+          "text": "ball",
+          "start": 3.32,
+          "end": 3.58,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 441,
+      "chapter": 52,
+      "sentence_id": "c52-st02-s02",
+      "paragraph_id": "c52-st02",
+      "scene_ids": [
+        "s241"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Polvo, polvo, everywhere!",
+      "src": "audio/clips/SOLT_C52_V02_0441_S241_ROBERTO_84601902202d.mp3",
+      "original_duration": 3.504,
+      "trim_start": 0.25,
+      "trim_end": 3.504,
+      "duration": 3.254,
+      "offset": 41.294,
+      "words": [
+        {
+          "sentence": "c52-st02-s02",
+          "word": 0,
+          "text": "Polvo",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.432
+        },
+        {
+          "sentence": "c52-st02-s02",
+          "word": 1,
+          "text": "polvo",
+          "start": 1.2,
+          "end": 1.7,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c52-st02-s02",
+          "word": 2,
+          "text": "everywhere",
+          "start": 2.02,
+          "end": 2.82,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "order": 442,
+      "chapter": 52,
+      "sentence_id": "c52-st03-s01",
+      "paragraph_id": "c52-st03",
+      "scene_ids": [
+        "s242"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I throw the ball up, squinting against the bright sun.",
+      "src": "audio/clips/SOLT_C52_V02_0442_S242_ROBERTO_04bcfa056cdf.mp3",
+      "original_duration": 4.032,
+      "trim_start": 0.0,
+      "trim_end": 3.83,
+      "duration": 3.83,
+      "offset": 44.548,
+      "words": [
+        {
+          "sentence": "c52-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 1,
+          "text": "throw",
+          "start": 0.38,
+          "end": 0.68,
+          "prob": 0.201
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.68,
+          "end": 0.82,
+          "prob": 0.011
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 3,
+          "text": "ball",
+          "start": 0.82,
+          "end": 1.08,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 4,
+          "text": "up",
+          "start": 1.08,
+          "end": 1.42,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 5,
+          "text": "squinting",
+          "start": 1.78,
+          "end": 2.4,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 6,
+          "text": "against",
+          "start": 2.4,
+          "end": 2.58,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.58,
+          "end": 2.9,
+          "prob": 0.521
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 8,
+          "text": "bright",
+          "start": 2.9,
+          "end": 3.14,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c52-st03-s01",
+          "word": 9,
+          "text": "sun",
+          "start": 3.14,
+          "end": 3.56,
+          "prob": 0.874
+        }
+      ]
+    },
+    {
+      "order": 443,
+      "chapter": 52,
+      "sentence_id": "c52-st03-s02",
+      "paragraph_id": "c52-st03",
+      "scene_ids": [
+        "s242"
+      ],
+      "pages": [
+        67
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Brown hands reach out to grab it.",
+      "src": "audio/clips/SOLT_C52_V02_0443_S242_ROBERTO_8e27eb975da3.mp3",
+      "original_duration": 2.712,
+      "trim_start": 0.23,
+      "trim_end": 2.712,
+      "duration": 2.482,
+      "offset": 48.378,
+      "words": [
+        {
+          "sentence": "c52-st03-s02",
+          "word": 0,
+          "text": "Brown",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c52-st03-s02",
+          "word": 1,
+          "text": "hands",
+          "start": 0.62,
+          "end": 1.26,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c52-st03-s02",
+          "word": 2,
+          "text": "reach",
+          "start": 1.26,
+          "end": 1.62,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c52-st03-s02",
+          "word": 3,
+          "text": "out",
+          "start": 1.62,
+          "end": 1.9,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c52-st03-s02",
+          "word": 4,
+          "text": "to",
+          "start": 1.9,
+          "end": 2.06,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c52-st03-s02",
+          "word": 5,
+          "text": "grab",
+          "start": 2.06,
+          "end": 2.28,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c52-st03-s02",
+          "word": 6,
+          "text": "it",
+          "start": 2.28,
+          "end": 2.48,
+          "prob": 0.991
+        }
+      ]
+    }
+  ]
+}

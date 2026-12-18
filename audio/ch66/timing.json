@@ -1,0 +1,801 @@
+{
+  "chapter": 66,
+  "title": "DAVID AND I WALK",
+  "duration": 31.438,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 523,
+      "chapter": 66,
+      "sentence_id": "c66-st01-s01",
+      "paragraph_id": "c66-st01",
+      "scene_ids": [
+        "s293"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "DAVID AND I WALK down Olive Street but do not find a new school.",
+      "src": "audio/clips/SOLT_C66_V02_0523_S293_ROBERTO_a1494a428136.mp3",
+      "original_duration": 8.232,
+      "trim_start": 0.0,
+      "trim_end": 8.232,
+      "duration": 8.232,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c66-st01-s01",
+          "word": 0,
+          "text": "DAVID",
+          "start": 0.86,
+          "end": 1.7,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 1,
+          "text": "AND",
+          "start": 1.7,
+          "end": 2.1,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 2,
+          "text": "I",
+          "start": 2.1,
+          "end": 2.26,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 3,
+          "text": "WALK",
+          "start": 2.26,
+          "end": 2.66,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 4,
+          "text": "down",
+          "start": 2.66,
+          "end": 3.32,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 5,
+          "text": "Olive",
+          "start": 3.32,
+          "end": 3.8,
+          "prob": 0.378
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 6,
+          "text": "Street",
+          "start": 3.8,
+          "end": 4.34,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 7,
+          "text": "but",
+          "start": 4.34,
+          "end": 5.2,
+          "prob": 0.359
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 8,
+          "text": "do",
+          "start": 5.2,
+          "end": 5.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 9,
+          "text": "not",
+          "start": 5.38,
+          "end": 5.6,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 10,
+          "text": "find",
+          "start": 5.6,
+          "end": 6.24,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 11,
+          "text": "a",
+          "start": 6.24,
+          "end": 6.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 12,
+          "text": "new",
+          "start": 6.62,
+          "end": 6.82,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c66-st01-s01",
+          "word": 13,
+          "text": "school",
+          "start": 6.82,
+          "end": 7.24,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 524,
+      "chapter": 66,
+      "sentence_id": "c66-st02-s01",
+      "paragraph_id": "c66-st02",
+      "scene_ids": [
+        "s294"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Only the old barn, la caballeriza.",
+      "src": "audio/clips/SOLT_C66_V02_0524_S294_ROBERTO_093490d3dffc.mp3",
+      "original_duration": 3.432,
+      "trim_start": 0.0,
+      "trim_end": 3.432,
+      "duration": 3.432,
+      "offset": 8.232,
+      "words": [
+        {
+          "sentence": "c66-st02-s01",
+          "word": 0,
+          "text": "Only",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.702
+        },
+        {
+          "sentence": "c66-st02-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.62,
+          "end": 0.86,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c66-st02-s01",
+          "word": 2,
+          "text": "old",
+          "start": 0.86,
+          "end": 1.2,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c66-st02-s01",
+          "word": 3,
+          "text": "barn",
+          "start": 1.2,
+          "end": 1.68,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c66-st02-s01",
+          "word": 4,
+          "text": "la",
+          "start": 2.12,
+          "end": 2.26,
+          "prob": 0.372
+        },
+        {
+          "sentence": "c66-st02-s01",
+          "word": 5,
+          "text": "caballeriza",
+          "start": 2.26,
+          "end": 3.06,
+          "prob": 0.274
+        }
+      ]
+    },
+    {
+      "order": 525,
+      "chapter": 66,
+      "sentence_id": "c66-st03-s01",
+      "paragraph_id": "c66-st03",
+      "scene_ids": [
+        "s295"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David shrugs.",
+      "src": "audio/clips/SOLT_C66_V02_0525_S295_ROBERTO_3225b3f24853.mp3",
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.63,
+      "duration": 1.63,
+      "offset": 11.664,
+      "words": [
+        {
+          "sentence": "c66-st03-s01",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c66-st03-s01",
+          "word": 1,
+          "text": "shrugs",
+          "start": 0.68,
+          "end": 1.46,
+          "prob": 0.697
+        }
+      ]
+    },
+    {
+      "order": 526,
+      "chapter": 66,
+      "sentence_id": "c66-st03-s02",
+      "paragraph_id": "c66-st03",
+      "scene_ids": [
+        "s295"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Maybe Mr. Green is just loco.",
+      "src": "audio/clips/SOLT_C66_V02_0526_S295_DAVID_c6246e33ea90.mp3",
+      "original_duration": 3.072,
+      "trim_start": 0.25,
+      "trim_end": 3.072,
+      "duration": 2.822,
+      "offset": 13.294,
+      "words": [
+        {
+          "sentence": "c66-st03-s02",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.651
+        },
+        {
+          "sentence": "c66-st03-s02",
+          "word": 1,
+          "text": "Mr",
+          "start": 0.74,
+          "end": 1.22,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c66-st03-s02",
+          "word": 2,
+          "text": "Green",
+          "start": 1.4,
+          "end": 1.56,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c66-st03-s02",
+          "word": 3,
+          "text": "is",
+          "start": 1.56,
+          "end": 1.86,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c66-st03-s02",
+          "word": 4,
+          "text": "just",
+          "start": 1.86,
+          "end": 2.04,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c66-st03-s02",
+          "word": 5,
+          "text": "loco",
+          "start": 2.04,
+          "end": 2.64,
+          "prob": 0.582
+        }
+      ]
+    },
+    {
+      "order": 527,
+      "chapter": 66,
+      "sentence_id": "c66-st04-s01",
+      "paragraph_id": "c66-st04",
+      "scene_ids": [
+        "s296",
+        "s297"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I fold the paper into a tiny square and tuck it in my pocket.",
+      "src": "audio/clips/SOLT_C66_V02_0527_S296_ROBERTO_a3660e29b1a2.mp3",
+      "original_duration": 5.304,
+      "trim_start": 0.0,
+      "trim_end": 5.3,
+      "duration": 5.3,
+      "offset": 16.116,
+      "words": [
+        {
+          "sentence": "c66-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.744
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 1,
+          "text": "fold",
+          "start": 0.48,
+          "end": 0.78,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.78,
+          "end": 1.02,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 3,
+          "text": "paper",
+          "start": 1.02,
+          "end": 1.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 4,
+          "text": "into",
+          "start": 1.42,
+          "end": 1.92,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 5,
+          "text": "a",
+          "start": 1.92,
+          "end": 2.14,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 6,
+          "text": "tiny",
+          "start": 2.14,
+          "end": 2.48,
+          "prob": 0.321
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 7,
+          "text": "square",
+          "start": 2.48,
+          "end": 2.92,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 8,
+          "text": "and",
+          "start": 2.92,
+          "end": 3.62,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 9,
+          "text": "tuck",
+          "start": 3.62,
+          "end": 3.88,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 10,
+          "text": "it",
+          "start": 3.88,
+          "end": 4.08,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 11,
+          "text": "in",
+          "start": 4.08,
+          "end": 4.24,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 12,
+          "text": "my",
+          "start": 4.24,
+          "end": 4.38,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c66-st04-s01",
+          "word": 13,
+          "text": "pocket",
+          "start": 4.38,
+          "end": 4.8,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 528,
+      "chapter": 66,
+      "sentence_id": "c66-st04-s02",
+      "paragraph_id": "c66-st04",
+      "scene_ids": [
+        "s296",
+        "s297"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Adiós,",
+      "src": "audio/clips/SOLT_C66_V02_0528_S296_DAVID_7326a64fb14d.mp3",
+      "original_duration": 1.152,
+      "trim_start": 0.22,
+      "trim_end": 1.152,
+      "duration": 0.932,
+      "offset": 21.416,
+      "words": [
+        {
+          "sentence": "c66-st04-s02",
+          "word": 0,
+          "text": "Adiós",
+          "start": 0.0,
+          "end": 1.0,
+          "prob": 0.759
+        }
+      ]
+    },
+    {
+      "order": 529,
+      "chapter": 66,
+      "sentence_id": "c66-st04-s03",
+      "paragraph_id": "c66-st04",
+      "scene_ids": [
+        "s296",
+        "s297"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says David when we reach the giant pine.",
+      "src": "audio/clips/SOLT_C66_V02_0529_S296_ROBERTO_329cfe0f3895.mp3",
+      "original_duration": 3.84,
+      "trim_start": 0.5,
+      "trim_end": 3.43,
+      "duration": 2.93,
+      "offset": 22.348,
+      "words": [
+        {
+          "sentence": "c66-st04-s03",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.206
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 1,
+          "text": "David",
+          "start": 0.82,
+          "end": 1.3,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 2,
+          "text": "when",
+          "start": 1.3,
+          "end": 1.66,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 3,
+          "text": "we",
+          "start": 1.66,
+          "end": 1.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 4,
+          "text": "reach",
+          "start": 1.84,
+          "end": 2.18,
+          "prob": 0.288
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 5,
+          "text": "the",
+          "start": 2.18,
+          "end": 2.36,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 6,
+          "text": "giant",
+          "start": 2.36,
+          "end": 2.68,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c66-st04-s03",
+          "word": 7,
+          "text": "pine",
+          "start": 2.68,
+          "end": 3.12,
+          "prob": 0.856
+        }
+      ]
+    },
+    {
+      "order": 530,
+      "chapter": 66,
+      "sentence_id": "c66-st04-s04",
+      "paragraph_id": "c66-st04",
+      "scene_ids": [
+        "s296",
+        "s297"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Hasta luego,",
+      "src": "audio/clips/SOLT_C66_V02_0530_S296_ROBERTO_b06d526b19ae.mp3",
+      "original_duration": 1.272,
+      "trim_start": 0.23,
+      "trim_end": 1.1,
+      "duration": 0.87,
+      "offset": 25.278,
+      "words": [
+        {
+          "sentence": "c66-st04-s04",
+          "word": 0,
+          "text": "Hasta",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.716
+        },
+        {
+          "sentence": "c66-st04-s04",
+          "word": 1,
+          "text": "luego",
+          "start": 0.52,
+          "end": 0.84,
+          "prob": 0.958
+        }
+      ]
+    },
+    {
+      "order": 531,
+      "chapter": 66,
+      "sentence_id": "c66-st04-s05",
+      "paragraph_id": "c66-st04",
+      "scene_ids": [
+        "s296",
+        "s297"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C66_V02_0531_S296_ROBERTO_d55676b01eae.mp3",
+      "original_duration": 0.72,
+      "trim_start": 0.11,
+      "trim_end": 0.72,
+      "duration": 0.61,
+      "offset": 26.148,
+      "words": [
+        {
+          "sentence": "c66-st04-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.26,
+          "prob": 0.479
+        },
+        {
+          "sentence": "c66-st04-s05",
+          "word": 1,
+          "text": "say",
+          "start": 0.26,
+          "end": 0.44,
+          "prob": 0.822
+        }
+      ]
+    },
+    {
+      "order": 532,
+      "chapter": 66,
+      "sentence_id": "c66-st05-s01",
+      "paragraph_id": "c66-st05",
+      "scene_ids": [
+        "s298"
+      ],
+      "pages": [
+        83
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We each find our way to our little corner of la colonia.",
+      "src": "audio/clips/SOLT_C66_V02_0532_S298_ROBERTO_625b59ec4f40.mp3",
+      "original_duration": 4.68,
+      "trim_start": 0.0,
+      "trim_end": 4.68,
+      "duration": 4.68,
+      "offset": 26.758,
+      "words": [
+        {
+          "sentence": "c66-st05-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.774
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 1,
+          "text": "each",
+          "start": 0.62,
+          "end": 0.92,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 2,
+          "text": "find",
+          "start": 0.92,
+          "end": 1.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 3,
+          "text": "our",
+          "start": 1.18,
+          "end": 1.38,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 4,
+          "text": "way",
+          "start": 1.38,
+          "end": 1.64,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 5,
+          "text": "to",
+          "start": 1.64,
+          "end": 1.96,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 6,
+          "text": "our",
+          "start": 1.96,
+          "end": 2.1,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 7,
+          "text": "little",
+          "start": 2.1,
+          "end": 2.38,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 8,
+          "text": "corner",
+          "start": 2.38,
+          "end": 2.86,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 9,
+          "text": "of",
+          "start": 2.86,
+          "end": 3.26,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 10,
+          "text": "la",
+          "start": 3.26,
+          "end": 3.4,
+          "prob": 0.034
+        },
+        {
+          "sentence": "c66-st05-s01",
+          "word": 11,
+          "text": "colonia",
+          "start": 3.4,
+          "end": 4.0,
+          "prob": 0.528
+        }
+      ]
+    }
+  ]
+}

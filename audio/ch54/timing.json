@@ -1,0 +1,515 @@
+{
+  "chapter": 54,
+  "title": "FOUR CROWS FLY FAST ABOVE US",
+  "duration": 17.9,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 459,
+      "chapter": 54,
+      "sentence_id": "c54-st01-s01",
+      "paragraph_id": "c54-st01",
+      "scene_ids": [
+        "s247",
+        "s248"
+      ],
+      "pages": [
+        69
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "FOUR CROWS FLY FAST ABOVE US as we race home into la colonia, splitting off when we get to the giant pine.",
+      "src": "audio/clips/SOLT_C54_V02_0459_S247_ROBERTO_174cc733d59b.mp3",
+      "original_duration": 8.904,
+      "trim_start": 0.0,
+      "trim_end": 8.6,
+      "duration": 8.6,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c54-st01-s01",
+          "word": 0,
+          "text": "FOUR",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.385
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 1,
+          "text": "CROWS",
+          "start": 0.9,
+          "end": 1.6,
+          "prob": 0.705
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 2,
+          "text": "FLY",
+          "start": 1.6,
+          "end": 1.86,
+          "prob": 0.523
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 3,
+          "text": "FAST",
+          "start": 1.86,
+          "end": 2.44,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 4,
+          "text": "ABOVE",
+          "start": 2.44,
+          "end": 2.84,
+          "prob": 0.54
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 5,
+          "text": "US",
+          "start": 2.84,
+          "end": 3.08,
+          "prob": 0.804
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 6,
+          "text": "as",
+          "start": 3.08,
+          "end": 3.46,
+          "prob": 0.559
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 7,
+          "text": "we",
+          "start": 3.46,
+          "end": 3.66,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 8,
+          "text": "race",
+          "start": 3.66,
+          "end": 3.88,
+          "prob": 0.807
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 9,
+          "text": "home",
+          "start": 3.88,
+          "end": 4.36,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 10,
+          "text": "into",
+          "start": 4.36,
+          "end": 4.68,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 11,
+          "text": "la",
+          "start": 4.68,
+          "end": 4.82,
+          "prob": 0.052
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 12,
+          "text": "colonia",
+          "start": 4.82,
+          "end": 5.42,
+          "prob": 0.539
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 13,
+          "text": "splitting",
+          "start": 6.02,
+          "end": 6.24,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 14,
+          "text": "off",
+          "start": 6.24,
+          "end": 6.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 15,
+          "text": "when",
+          "start": 6.6,
+          "end": 6.86,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 16,
+          "text": "we",
+          "start": 6.86,
+          "end": 7.02,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 17,
+          "text": "get",
+          "start": 7.02,
+          "end": 7.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 18,
+          "text": "to",
+          "start": 7.22,
+          "end": 7.46,
+          "prob": 0.763
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 19,
+          "text": "the",
+          "start": 7.46,
+          "end": 7.58,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 20,
+          "text": "giant",
+          "start": 7.58,
+          "end": 7.9,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c54-st01-s01",
+          "word": 21,
+          "text": "pine",
+          "start": 7.9,
+          "end": 8.3,
+          "prob": 0.957
+        }
+      ]
+    },
+    {
+      "order": 460,
+      "chapter": 54,
+      "sentence_id": "c54-st01-s02",
+      "paragraph_id": "c54-st01",
+      "scene_ids": [
+        "s247",
+        "s248"
+      ],
+      "pages": [
+        69
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Hasta luego,",
+      "src": "audio/clips/SOLT_C54_V02_0460_S247_DAVID_e6f6d465efd3.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.2,
+      "trim_end": 1.1,
+      "duration": 0.9,
+      "offset": 8.6,
+      "words": [
+        {
+          "sentence": "c54-st01-s02",
+          "word": 0,
+          "text": "Hasta",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c54-st01-s02",
+          "word": 1,
+          "text": "luego",
+          "start": 0.54,
+          "end": 0.8,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 461,
+      "chapter": 54,
+      "sentence_id": "c54-st01-s03",
+      "paragraph_id": "c54-st01",
+      "scene_ids": [
+        "s247",
+        "s248"
+      ],
+      "pages": [
+        69
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David yells as he jumps over a rickety fence.",
+      "src": "audio/clips/SOLT_C54_V02_0461_S247_ROBERTO_7a430e2be3cb.mp3",
+      "original_duration": 3.48,
+      "trim_start": 0.26,
+      "trim_end": 3.3,
+      "duration": 3.04,
+      "offset": 9.5,
+      "words": [
+        {
+          "sentence": "c54-st01-s03",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 1,
+          "text": "yells",
+          "start": 0.66,
+          "end": 1.08,
+          "prob": 0.53
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 2,
+          "text": "as",
+          "start": 1.08,
+          "end": 1.32,
+          "prob": 0.924
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 3,
+          "text": "he",
+          "start": 1.32,
+          "end": 1.46,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 4,
+          "text": "jumps",
+          "start": 1.46,
+          "end": 1.74,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 5,
+          "text": "over",
+          "start": 1.74,
+          "end": 2.08,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 6,
+          "text": "a",
+          "start": 2.08,
+          "end": 2.22,
+          "prob": 0.57
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 7,
+          "text": "rickety",
+          "start": 2.22,
+          "end": 2.6,
+          "prob": 0.851
+        },
+        {
+          "sentence": "c54-st01-s03",
+          "word": 8,
+          "text": "fence",
+          "start": 2.6,
+          "end": 2.96,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 462,
+      "chapter": 54,
+      "sentence_id": "c54-st01-s04",
+      "paragraph_id": "c54-st01",
+      "scene_ids": [
+        "s247",
+        "s248"
+      ],
+      "pages": [
+        69
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "¡Adiós!",
+      "src": "audio/clips/SOLT_C54_V02_0462_S247_ROBERTO_375f13fd6c07.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.28,
+      "trim_end": 1.32,
+      "duration": 1.04,
+      "offset": 12.54,
+      "words": [
+        {
+          "sentence": "c54-st01-s04",
+          "word": 0,
+          "text": "Adiós",
+          "start": 0.0,
+          "end": 0.92,
+          "prob": 0.626
+        }
+      ]
+    },
+    {
+      "order": 463,
+      "chapter": 54,
+      "sentence_id": "c54-st02-s01",
+      "paragraph_id": "c54-st02",
+      "scene_ids": [
+        "s249"
+      ],
+      "pages": [
+        69
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Chickens scatter as I run up the worn stone path to the house.",
+      "src": "audio/clips/SOLT_C54_V02_0463_S249_ROBERTO_734055a47e12.mp3",
+      "original_duration": 4.32,
+      "trim_start": 0.0,
+      "trim_end": 4.32,
+      "duration": 4.32,
+      "offset": 13.58,
+      "words": [
+        {
+          "sentence": "c54-st02-s01",
+          "word": 0,
+          "text": "Chickens",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.376
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 1,
+          "text": "scatter",
+          "start": 0.8,
+          "end": 1.18,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 2,
+          "text": "as",
+          "start": 1.18,
+          "end": 1.5,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.5,
+          "end": 1.6,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 4,
+          "text": "run",
+          "start": 1.6,
+          "end": 1.82,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 5,
+          "text": "up",
+          "start": 1.82,
+          "end": 1.98,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 6,
+          "text": "the",
+          "start": 1.98,
+          "end": 2.1,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 7,
+          "text": "worn",
+          "start": 2.1,
+          "end": 2.34,
+          "prob": 0.058
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 8,
+          "text": "stone",
+          "start": 2.34,
+          "end": 2.64,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 9,
+          "text": "path",
+          "start": 2.64,
+          "end": 3.0,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 10,
+          "text": "to",
+          "start": 3.0,
+          "end": 3.34,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.34,
+          "end": 3.46,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c54-st02-s01",
+          "word": 12,
+          "text": "house",
+          "start": 3.46,
+          "end": 3.72,
+          "prob": 0.975
+        }
+      ]
+    }
+  ]
+}

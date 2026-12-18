@@ -1,0 +1,155 @@
+{
+  "chapter": 57,
+  "title": "THE DAYS AFTER CHRISTMAS",
+  "duration": 7.272,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 477,
+      "chapter": 57,
+      "sentence_id": "c57-st01-s01",
+      "paragraph_id": "c57-st01",
+      "scene_ids": [
+        "s261"
+      ],
+      "pages": [
+        73
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE DAYS AFTER CHRISTMAS are a balloon moving in slow motion through cotton candy clouds.",
+      "src": "audio/clips/SOLT_C57_V02_0477_S261_ROBERTO_6d9261d707a2.mp3",
+      "original_duration": 7.272,
+      "trim_start": 0.0,
+      "trim_end": 7.272,
+      "duration": 7.272,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c57-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 1,
+          "text": "DAYS",
+          "start": 0.48,
+          "end": 0.84,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 2,
+          "text": "AFTER",
+          "start": 0.84,
+          "end": 1.3,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 3,
+          "text": "CHRISTMAS",
+          "start": 1.3,
+          "end": 1.8,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 4,
+          "text": "are",
+          "start": 1.8,
+          "end": 2.56,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 5,
+          "text": "a",
+          "start": 2.56,
+          "end": 2.72,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 6,
+          "text": "balloon",
+          "start": 2.72,
+          "end": 3.06,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 7,
+          "text": "moving",
+          "start": 3.06,
+          "end": 3.68,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 8,
+          "text": "in",
+          "start": 3.68,
+          "end": 3.88,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 9,
+          "text": "slow",
+          "start": 3.88,
+          "end": 4.24,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 10,
+          "text": "motion",
+          "start": 4.24,
+          "end": 4.84,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 11,
+          "text": "through",
+          "start": 4.84,
+          "end": 5.28,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 12,
+          "text": "cotton",
+          "start": 5.28,
+          "end": 5.7,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 13,
+          "text": "candy",
+          "start": 5.7,
+          "end": 6.26,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c57-st01-s01",
+          "word": 14,
+          "text": "clouds",
+          "start": 6.26,
+          "end": 6.68,
+          "prob": 0.98
+        }
+      ]
+    }
+  ]
+}

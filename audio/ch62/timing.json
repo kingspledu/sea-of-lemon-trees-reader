@@ -1,0 +1,560 @@
+{
+  "chapter": 62,
+  "title": "LA VIUDA RAMÍREZ",
+  "duration": 20.554,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 495,
+      "chapter": 62,
+      "sentence_id": "c62-st01-s01",
+      "paragraph_id": "c62-st01",
+      "scene_ids": [
+        "s279"
+      ],
+      "pages": [
+        79
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "LA VIUDA RAMÍREZ says a storm is coming.",
+      "src": "audio/clips/SOLT_C62_V02_0495_S279_ROBERTO_ca6ced4aad08.mp3",
+      "original_duration": 4.632,
+      "trim_start": 0.0,
+      "trim_end": 4.25,
+      "duration": 4.25,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c62-st01-s01",
+          "word": 0,
+          "text": "LA",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 1,
+          "text": "VIUDA",
+          "start": 0.54,
+          "end": 1.08,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 2,
+          "text": "RAMÍREZ",
+          "start": 1.08,
+          "end": 1.92,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 3,
+          "text": "says",
+          "start": 1.92,
+          "end": 2.42,
+          "prob": 0.088
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 4,
+          "text": "a",
+          "start": 2.42,
+          "end": 2.88,
+          "prob": 0.744
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 5,
+          "text": "storm",
+          "start": 2.88,
+          "end": 3.42,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 6,
+          "text": "is",
+          "start": 3.42,
+          "end": 3.66,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c62-st01-s01",
+          "word": 7,
+          "text": "coming",
+          "start": 3.66,
+          "end": 3.98,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 496,
+      "chapter": 62,
+      "sentence_id": "c62-st01-s02",
+      "paragraph_id": "c62-st01",
+      "scene_ids": [
+        "s279"
+      ],
+      "pages": [
+        79
+      ],
+      "cast_id": "la_viuda_ramirez",
+      "speaker": "La Viuda Ramírez",
+      "voice": "Achernar",
+      "kind": "dialogue",
+      "text": "Lo siento en mis huesos,",
+      "src": "audio/clips/SOLT_C62_V02_0496_S279_LA_VIUDA_RAMIREZ_e7c48583b659.mp3",
+      "original_duration": 2.904,
+      "trim_start": 0.24,
+      "trim_end": 2.69,
+      "duration": 2.45,
+      "offset": 4.25,
+      "words": [
+        {
+          "sentence": "c62-st01-s02",
+          "word": 0,
+          "text": "Lo",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.578
+        },
+        {
+          "sentence": "c62-st01-s02",
+          "word": 1,
+          "text": "siento",
+          "start": 0.48,
+          "end": 1.12,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c62-st01-s02",
+          "word": 2,
+          "text": "en",
+          "start": 1.12,
+          "end": 1.44,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c62-st01-s02",
+          "word": 3,
+          "text": "mis",
+          "start": 1.44,
+          "end": 1.72,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c62-st01-s02",
+          "word": 4,
+          "text": "huesos",
+          "start": 1.72,
+          "end": 2.56,
+          "prob": 0.947
+        }
+      ]
+    },
+    {
+      "order": 497,
+      "chapter": 62,
+      "sentence_id": "c62-st01-s03",
+      "paragraph_id": "c62-st01",
+      "scene_ids": [
+        "s279"
+      ],
+      "pages": [
+        79
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she says.",
+      "src": "audio/clips/SOLT_C62_V02_0497_S279_ROBERTO_07bac662867b.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.18,
+      "trim_end": 1.2,
+      "duration": 1.02,
+      "offset": 6.7,
+      "words": [
+        {
+          "sentence": "c62-st01-s03",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.72
+        },
+        {
+          "sentence": "c62-st01-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.44,
+          "end": 0.78,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 498,
+      "chapter": 62,
+      "sentence_id": "c62-st02-s01",
+      "paragraph_id": "c62-st02",
+      "scene_ids": [
+        "s280"
+      ],
+      "pages": [
+        79
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She digs out the eggs, corn tortillas, and romerillo poultice for her arthritis from the wicker basket Mamá sent.",
+      "src": "audio/clips/SOLT_C62_V02_0498_S280_ROBERTO_7e6bd38785a9.mp3",
+      "original_duration": 7.872,
+      "trim_start": 0.0,
+      "trim_end": 7.872,
+      "duration": 7.872,
+      "offset": 7.72,
+      "words": [
+        {
+          "sentence": "c62-st02-s01",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.807
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 1,
+          "text": "digs",
+          "start": 0.42,
+          "end": 0.78,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 2,
+          "text": "out",
+          "start": 0.78,
+          "end": 0.88,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.88,
+          "end": 1.08,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 4,
+          "text": "eggs",
+          "start": 1.08,
+          "end": 1.46,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 5,
+          "text": "corn",
+          "start": 1.9,
+          "end": 2.02,
+          "prob": 0.717
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 6,
+          "text": "tortillas",
+          "start": 2.02,
+          "end": 2.64,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.12,
+          "end": 3.2,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 8,
+          "text": "romerillo",
+          "start": 3.2,
+          "end": 3.72,
+          "prob": 0.364
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 9,
+          "text": "poultice",
+          "start": 3.72,
+          "end": 4.32,
+          "prob": 0.553
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 10,
+          "text": "for",
+          "start": 4.32,
+          "end": 4.5,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 11,
+          "text": "her",
+          "start": 4.5,
+          "end": 4.66,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 12,
+          "text": "arthritis",
+          "start": 4.66,
+          "end": 5.22,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 13,
+          "text": "from",
+          "start": 5.22,
+          "end": 5.74,
+          "prob": 0.831
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 14,
+          "text": "the",
+          "start": 5.88,
+          "end": 5.9,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 15,
+          "text": "wicker",
+          "start": 5.9,
+          "end": 6.2,
+          "prob": 0.849
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 16,
+          "text": "basket",
+          "start": 6.2,
+          "end": 6.62,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 17,
+          "text": "Mamá",
+          "start": 6.62,
+          "end": 7.08,
+          "prob": 0.042
+        },
+        {
+          "sentence": "c62-st02-s01",
+          "word": 18,
+          "text": "sent",
+          "start": 7.08,
+          "end": 7.4,
+          "prob": 0.659
+        }
+      ]
+    },
+    {
+      "order": 499,
+      "chapter": 62,
+      "sentence_id": "c62-st03-s01",
+      "paragraph_id": "c62-st03",
+      "scene_ids": [
+        "s281"
+      ],
+      "pages": [
+        79
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I glance up at the clear sky.",
+      "src": "audio/clips/SOLT_C62_V02_0499_S281_ROBERTO_4d30f736e635.mp3",
+      "original_duration": 2.472,
+      "trim_start": 0.0,
+      "trim_end": 2.3,
+      "duration": 2.3,
+      "offset": 15.592,
+      "words": [
+        {
+          "sentence": "c62-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c62-st03-s01",
+          "word": 1,
+          "text": "glance",
+          "start": 0.38,
+          "end": 0.78,
+          "prob": 0.875
+        },
+        {
+          "sentence": "c62-st03-s01",
+          "word": 2,
+          "text": "up",
+          "start": 0.78,
+          "end": 1.14,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c62-st03-s01",
+          "word": 3,
+          "text": "at",
+          "start": 1.14,
+          "end": 1.28,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c62-st03-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.28,
+          "end": 1.38,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c62-st03-s01",
+          "word": 5,
+          "text": "clear",
+          "start": 1.38,
+          "end": 1.62,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c62-st03-s01",
+          "word": 6,
+          "text": "sky",
+          "start": 1.62,
+          "end": 1.98,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 500,
+      "chapter": 62,
+      "sentence_id": "c62-st03-s02",
+      "paragraph_id": "c62-st03",
+      "scene_ids": [
+        "s281"
+      ],
+      "pages": [
+        79
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "How can you feel a storm in your bones?",
+      "src": "audio/clips/SOLT_C62_V02_0500_S281_ROBERTO_66bba2cd0b04.mp3",
+      "original_duration": 2.952,
+      "trim_start": 0.29,
+      "trim_end": 2.952,
+      "duration": 2.662,
+      "offset": 17.892,
+      "words": [
+        {
+          "sentence": "c62-st03-s02",
+          "word": 0,
+          "text": "How",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 1,
+          "text": "can",
+          "start": 0.5,
+          "end": 0.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 2,
+          "text": "you",
+          "start": 0.7,
+          "end": 0.86,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 3,
+          "text": "feel",
+          "start": 0.86,
+          "end": 1.1,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 4,
+          "text": "a",
+          "start": 1.1,
+          "end": 1.26,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 5,
+          "text": "storm",
+          "start": 1.26,
+          "end": 1.76,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 6,
+          "text": "in",
+          "start": 1.76,
+          "end": 1.88,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 7,
+          "text": "your",
+          "start": 1.88,
+          "end": 2.04,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c62-st03-s02",
+          "word": 8,
+          "text": "bones",
+          "start": 2.04,
+          "end": 2.5,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

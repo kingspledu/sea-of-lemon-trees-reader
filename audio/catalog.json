@@ -1,6 +1,6 @@
 {
-  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–65)",
-  "max_page": 65,
+  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–83)",
+  "max_page": 83,
   "chapters": [
     {
       "chapter": 1,
@@ -616,9 +616,206 @@
       "pages": [
         65
       ]
+    },
+    {
+      "chapter": 51,
+      "title": "SHOES KICK UP PUFFS OF DIRT",
+      "start_segment_index": 416,
+      "timing": "audio/ch51/timing.json",
+      "segments": 1,
+      "duration": 9.624,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        66
+      ]
+    },
+    {
+      "chapter": 52,
+      "title": "WE ARE BACK IN THE DUST BOWL,",
+      "start_segment_index": 417,
+      "timing": "audio/ch52/timing.json",
+      "segments": 26,
+      "duration": 50.86,
+      "word_timing_coverage": 0.9913,
+      "pages": [
+        67
+      ]
+    },
+    {
+      "chapter": 53,
+      "title": "SITTING UNDERNEATH THE SCRAGGLY TREES",
+      "start_segment_index": 443,
+      "timing": "audio/ch53/timing.json",
+      "segments": 15,
+      "duration": 30.594,
+      "word_timing_coverage": 0.9726,
+      "pages": [
+        68
+      ]
+    },
+    {
+      "chapter": 54,
+      "title": "FOUR CROWS FLY FAST ABOVE US",
+      "start_segment_index": 458,
+      "timing": "audio/ch54/timing.json",
+      "segments": 5,
+      "duration": 17.9,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        69
+      ]
+    },
+    {
+      "chapter": 55,
+      "title": "DINNER IS ALWAYS A SURPRISE",
+      "start_segment_index": 463,
+      "timing": "audio/ch55/timing.json",
+      "segments": 7,
+      "duration": 43.562,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "chapter": 56,
+      "title": "TRAINS GO WEST",
+      "start_segment_index": 470,
+      "timing": "audio/ch56/timing.json",
+      "segments": 6,
+      "duration": 42.214,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        72
+      ]
+    },
+    {
+      "chapter": 57,
+      "title": "THE DAYS AFTER CHRISTMAS",
+      "start_segment_index": 476,
+      "timing": "audio/ch57/timing.json",
+      "segments": 1,
+      "duration": 7.272,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        73
+      ]
+    },
+    {
+      "chapter": 58,
+      "title": "ON THE FIRST DAY OF THE NEW YEAR,",
+      "start_segment_index": 477,
+      "timing": "audio/ch58/timing.json",
+      "segments": 3,
+      "duration": 19.728,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        74
+      ]
+    },
+    {
+      "chapter": 59,
+      "title": "THE SHORT DAYS AND LONG NIGHTS",
+      "start_segment_index": 480,
+      "timing": "audio/ch59/timing.json",
+      "segments": 3,
+      "duration": 26.238,
+      "word_timing_coverage": 0.9857,
+      "pages": [
+        75
+      ]
+    },
+    {
+      "chapter": 60,
+      "title": "ON PAPÁ’S DAY OFF,",
+      "start_segment_index": 483,
+      "timing": "audio/ch60/timing.json",
+      "segments": 7,
+      "duration": 53.352,
+      "word_timing_coverage": 0.9857,
+      "pages": [
+        76,
+        77
+      ]
+    },
+    {
+      "chapter": 61,
+      "title": "MAMÁ SAYS",
+      "start_segment_index": 490,
+      "timing": "audio/ch61/timing.json",
+      "segments": 4,
+      "duration": 35.136,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        78
+      ]
+    },
+    {
+      "chapter": 62,
+      "title": "LA VIUDA RAMÍREZ",
+      "start_segment_index": 494,
+      "timing": "audio/ch62/timing.json",
+      "segments": 6,
+      "duration": 20.554,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        79
+      ]
+    },
+    {
+      "chapter": 63,
+      "title": "OUR GAMES IN THE LOT",
+      "start_segment_index": 500,
+      "timing": "audio/ch63/timing.json",
+      "segments": 2,
+      "duration": 12.144,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        80
+      ]
+    },
+    {
+      "chapter": 64,
+      "title": "AFTER EVERYONE ELSE LEAVES,",
+      "start_segment_index": 502,
+      "timing": "audio/ch64/timing.json",
+      "segments": 2,
+      "duration": 15.792,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        81
+      ]
+    },
+    {
+      "chapter": 65,
+      "title": "WE SQUINT",
+      "start_segment_index": 504,
+      "timing": "audio/ch65/timing.json",
+      "segments": 18,
+      "duration": 43.576,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        82
+      ]
+    },
+    {
+      "chapter": 66,
+      "title": "DAVID AND I WALK",
+      "start_segment_index": 522,
+      "timing": "audio/ch66/timing.json",
+      "segments": 10,
+      "duration": 31.438,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        83
+      ]
     }
   ],
-  "total_segments": 416,
-  "total_duration": 1570.886,
-  "word_timing_coverage": 0.992
+  "skipped_segments": [
+    "c52-st01-s20"
+  ],
+  "total_segments": 532,
+  "total_duration": 2030.87,
+  "word_timing_coverage": 0.9926
 }

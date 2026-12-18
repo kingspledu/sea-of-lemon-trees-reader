@@ -1,0 +1,644 @@
+{
+  "chapter": 59,
+  "title": "THE SHORT DAYS AND LONG NIGHTS",
+  "duration": 26.238,
+  "timing_coverage": 0.9857,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 481,
+      "chapter": 59,
+      "sentence_id": "c59-st01-s01",
+      "paragraph_id": "c59-st01",
+      "scene_ids": [
+        "s265"
+      ],
+      "pages": [
+        75
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE SHORT DAYS AND LONG NIGHTS of winter break leave plenty of time for me to read borrowed books, taking me from the sea of lemon trees across time and space on daring adventures to solve mysteries and find treasure.",
+      "src": "audio/clips/SOLT_C59_V02_0481_S265_ROBERTO_22dce98bb5a2.mp3",
+      "original_duration": 15.624,
+      "trim_start": 0.0,
+      "trim_end": 15.624,
+      "duration": 15.624,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c59-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 1,
+          "text": "SHORT",
+          "start": 0.56,
+          "end": 0.98,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 2,
+          "text": "DAYS",
+          "start": 0.98,
+          "end": 1.58,
+          "prob": 0.829
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 3,
+          "text": "AND",
+          "start": 1.58,
+          "end": 1.72,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 4,
+          "text": "LONG",
+          "start": 1.72,
+          "end": 2.06,
+          "prob": 0.829
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 5,
+          "text": "NIGHTS",
+          "start": 2.06,
+          "end": 2.46,
+          "prob": 0.772
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.46,
+          "end": 2.64,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 7,
+          "text": "winter",
+          "start": 2.64,
+          "end": 2.94,
+          "prob": 0.036
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 8,
+          "text": "break",
+          "start": 2.94,
+          "end": 3.42,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 9,
+          "text": "leave",
+          "start": 3.42,
+          "end": 3.92,
+          "prob": 0.728
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 10,
+          "text": "plenty",
+          "start": 3.92,
+          "end": 4.42,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 11,
+          "text": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 12,
+          "text": "time",
+          "start": 4.42,
+          "end": 4.92,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 13,
+          "text": "for",
+          "start": 4.92,
+          "end": 5.08,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 14,
+          "text": "me",
+          "start": 5.08,
+          "end": 5.22,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 15,
+          "text": "to",
+          "start": 5.22,
+          "end": 5.32,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 16,
+          "text": "read",
+          "start": 5.32,
+          "end": 5.56,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 17,
+          "text": "borrowed",
+          "start": 5.56,
+          "end": 5.92,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 18,
+          "text": "books",
+          "start": 5.92,
+          "end": 6.44,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 19,
+          "text": "taking",
+          "start": 6.66,
+          "end": 7.26,
+          "prob": 0.009
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 20,
+          "text": "me",
+          "start": 7.26,
+          "end": 7.52,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 21,
+          "text": "from",
+          "start": 7.52,
+          "end": 7.68,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 22,
+          "text": "the",
+          "start": 7.68,
+          "end": 7.86,
+          "prob": 0.19
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 23,
+          "text": "sea",
+          "start": 7.86,
+          "end": 8.16,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 24,
+          "text": "of",
+          "start": 8.16,
+          "end": 8.42,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 25,
+          "text": "lemon",
+          "start": 8.42,
+          "end": 8.64,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 26,
+          "text": "trees",
+          "start": 8.64,
+          "end": 9.16,
+          "prob": 0.487
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 27,
+          "text": "across",
+          "start": 9.16,
+          "end": 9.72,
+          "prob": 0.391
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 28,
+          "text": "time",
+          "start": 9.72,
+          "end": 10.38,
+          "prob": 0.256
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 29,
+          "text": "and",
+          "start": 10.38,
+          "end": 10.54,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 30,
+          "text": "space",
+          "start": 10.54,
+          "end": 10.92,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 31,
+          "text": "on",
+          "start": 10.92,
+          "end": 11.5,
+          "prob": 0.524
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 32,
+          "text": "daring",
+          "start": 11.5,
+          "end": 11.94,
+          "prob": 0.559
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 33,
+          "text": "adventures",
+          "start": 11.94,
+          "end": 12.54,
+          "prob": 0.18
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 34,
+          "text": "to",
+          "start": 12.54,
+          "end": 13.02,
+          "prob": 0.797
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 35,
+          "text": "solve",
+          "start": 13.02,
+          "end": 13.34,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 36,
+          "text": "mysteries",
+          "start": 13.34,
+          "end": 13.8,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 37,
+          "text": "and",
+          "start": 13.8,
+          "end": 14.34,
+          "prob": 0.532
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 38,
+          "text": "find",
+          "start": 14.34,
+          "end": 14.66,
+          "prob": 0.371
+        },
+        {
+          "sentence": "c59-st01-s01",
+          "word": 39,
+          "text": "treasure",
+          "start": 14.66,
+          "end": 15.2,
+          "prob": 0.557
+        }
+      ]
+    },
+    {
+      "order": 482,
+      "chapter": 59,
+      "sentence_id": "c59-st02-s01",
+      "paragraph_id": "c59-st02",
+      "scene_ids": [
+        "s266"
+      ],
+      "pages": [
+        75
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Short days and long nights make it easy to count down to el Día de los Reyes and back to school where I can borrow more books.",
+      "src": "audio/clips/SOLT_C59_V02_0482_S266_ROBERTO_fa3da6e42e3f.mp3",
+      "original_duration": 8.832,
+      "trim_start": 0.0,
+      "trim_end": 8.67,
+      "duration": 8.67,
+      "offset": 15.624,
+      "words": [
+        {
+          "sentence": "c59-st02-s01",
+          "word": 0,
+          "text": "Short",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.715
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 1,
+          "text": "days",
+          "start": 0.64,
+          "end": 1.06,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 2,
+          "text": "and",
+          "start": 1.06,
+          "end": 1.4,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 3,
+          "text": "long",
+          "start": 1.4,
+          "end": 1.66,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 4,
+          "text": "nights",
+          "start": 1.66,
+          "end": 2.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 5,
+          "text": "make",
+          "start": 2.2,
+          "end": 2.52,
+          "prob": 0.77
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 6,
+          "text": "it",
+          "start": 2.52,
+          "end": 2.68,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 7,
+          "text": "easy",
+          "start": 2.68,
+          "end": 3.0,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 8,
+          "text": "to",
+          "start": 3.0,
+          "end": 3.28,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 9,
+          "text": "count",
+          "start": 3.28,
+          "end": 3.56,
+          "prob": 0.808
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 10,
+          "text": "down",
+          "start": 3.56,
+          "end": 3.78,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 11,
+          "text": "to",
+          "start": 3.78,
+          "end": 4.06,
+          "prob": 0.353
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 12,
+          "text": "el",
+          "start": 4.06,
+          "end": 4.34,
+          "prob": 0.214
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 13,
+          "text": "Día",
+          "start": 4.34,
+          "end": 4.66,
+          "prob": 0.421
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 14,
+          "text": "de",
+          "start": 4.66,
+          "end": 4.82,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 15,
+          "text": "los",
+          "start": 4.82,
+          "end": 5.06,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 16,
+          "text": "Reyes",
+          "start": 5.06,
+          "end": 5.52,
+          "prob": 0.855
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 17,
+          "text": "and",
+          "start": 5.52,
+          "end": 6.04,
+          "prob": 0.488
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 18,
+          "text": "back",
+          "start": 6.04,
+          "end": 6.22,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 19,
+          "text": "to",
+          "start": 6.22,
+          "end": 6.4,
+          "prob": 0.355
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 20,
+          "text": "school",
+          "start": 6.4,
+          "end": 6.72,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 21,
+          "text": "where",
+          "start": 6.72,
+          "end": 7.26,
+          "prob": 0.733
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 22,
+          "text": "I",
+          "start": 7.26,
+          "end": 7.38,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 23,
+          "text": "can",
+          "start": 7.38,
+          "end": 7.48,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 24,
+          "text": "borrow",
+          "start": 7.48,
+          "end": 7.74,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 25,
+          "text": "more",
+          "start": 7.74,
+          "end": 7.98,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c59-st02-s01",
+          "word": 26,
+          "text": "books",
+          "start": 7.98,
+          "end": 8.26,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 483,
+      "chapter": 59,
+      "sentence_id": "c59-st02-s02",
+      "paragraph_id": "c59-st02",
+      "scene_ids": [
+        "s266"
+      ],
+      "pages": [
+        75
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Reading is freedom.",
+      "src": "audio/clips/SOLT_C59_V02_0483_S266_ROBERTO_704e2e6e1b97.mp3",
+      "original_duration": 2.184,
+      "trim_start": 0.24,
+      "trim_end": 2.184,
+      "duration": 1.944,
+      "offset": 24.294,
+      "words": [
+        {
+          "sentence": "c59-st02-s02",
+          "word": 0,
+          "text": "Reading",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.739
+        },
+        {
+          "sentence": "c59-st02-s02",
+          "word": 1,
+          "text": "is",
+          "start": 0.72,
+          "end": 1.24,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c59-st02-s02",
+          "word": 2,
+          "text": "freedom",
+          "start": 1.24,
+          "end": 1.7,
+          "prob": 0.925
+        }
+      ]
+    }
+  ]
+}
