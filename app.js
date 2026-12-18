@@ -396,13 +396,20 @@
       el.scanBadge.classList.add('hidden');
     }
 
-    // Compare scan panel
+    // Compare scan panel (scan images included for pp. 1-101 only)
     if (state.comparing) {
       el.scanSheet.classList.remove('hidden');
       el.bookSpread.classList.add('comparing');
       el.btnCompare.classList.add('active');
-      el.scanImgLabel.textContent = `원본 스캔 (PDF p.${page.pdf_page} → 인쇄 p.${page.printed_page})`;
-      el.scanImg.src = getScanImagePath(page.pdf_page);
+      if (page.printed_page <= 101) {
+        el.scanImgLabel.textContent = `원본 스캔 (PDF p.${page.pdf_page} → 인쇄 p.${page.printed_page})`;
+        el.scanImg.style.display = '';
+        el.scanImg.src = getScanImagePath(page.pdf_page);
+      } else {
+        el.scanImgLabel.textContent = `p.${page.printed_page} — 텍스트 전용 수록 (원본 스캔 미포함)`;
+        el.scanImg.style.display = 'none';
+        el.scanImg.removeAttribute('src');
+      }
     } else {
       el.scanSheet.classList.add('hidden');
       el.bookSpread.classList.remove('comparing');
