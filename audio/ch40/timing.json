@@ -1,0 +1,171 @@
+{
+  "chapter": 40,
+  "title": "MY HEART POUNDS",
+  "duration": 7.32,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 333,
+      "chapter": 40,
+      "sentence_id": "c40-st01-s01",
+      "paragraph_id": "c40-st01",
+      "scene_ids": [
+        "s189"
+      ],
+      "pages": [
+        52
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MY HEART POUNDS when it is Dominga’s turn and she swings like Babe Ruth hitting home runs.",
+      "src": "audio/clips/SOLT_C40_V02_0333_S189_ROBERTO_7f1f8bb345b4.mp3",
+      "original_duration": 7.32,
+      "trim_start": 0.0,
+      "trim_end": 7.32,
+      "duration": 7.32,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c40-st01-s01",
+          "word": 0,
+          "text": "MY",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.797
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 1,
+          "text": "HEART",
+          "start": 0.36,
+          "end": 0.76,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 2,
+          "text": "POUNDS",
+          "start": 0.76,
+          "end": 1.24,
+          "prob": 0.574
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 3,
+          "text": "when",
+          "start": 1.24,
+          "end": 1.76,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 4,
+          "text": "it",
+          "start": 1.76,
+          "end": 1.9,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 5,
+          "text": "is",
+          "start": 1.9,
+          "end": 2.06,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 6,
+          "text": "Dominga’s",
+          "start": 2.06,
+          "end": 2.7,
+          "prob": 0.354
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 7,
+          "text": "turn",
+          "start": 2.7,
+          "end": 2.92,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 8,
+          "text": "and",
+          "start": 2.92,
+          "end": 3.64,
+          "prob": 0.603
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 9,
+          "text": "she",
+          "start": 3.64,
+          "end": 3.86,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 10,
+          "text": "swings",
+          "start": 3.86,
+          "end": 4.46,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 11,
+          "text": "like",
+          "start": 4.46,
+          "end": 4.72,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 12,
+          "text": "Babe",
+          "start": 4.72,
+          "end": 5.14,
+          "prob": 0.531
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 13,
+          "text": "Ruth",
+          "start": 5.14,
+          "end": 5.48,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 14,
+          "text": "hitting",
+          "start": 5.48,
+          "end": 6.06,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 15,
+          "text": "home",
+          "start": 6.06,
+          "end": 6.42,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c40-st01-s01",
+          "word": 16,
+          "text": "runs",
+          "start": 6.42,
+          "end": 6.76,
+          "prob": 0.952
+        }
+      ]
+    }
+  ]
+}

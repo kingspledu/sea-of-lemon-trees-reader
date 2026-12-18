@@ -1,0 +1,243 @@
+{
+  "chapter": 35,
+  "title": "WHEN WE FINISH SINGING,",
+  "duration": 10.08,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 323,
+      "chapter": 35,
+      "sentence_id": "c35-st01-s01",
+      "paragraph_id": "c35-st01",
+      "scene_ids": [
+        "s180"
+      ],
+      "pages": [
+        47
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHEN WE FINISH SINGING, I turn to Mary, and she gives me a shy smile before disappearing through the doors of la iglesia for Midnight Mass.",
+      "src": "audio/clips/SOLT_C35_V02_0323_S180_ROBERTO_165f91c7ee0c.mp3",
+      "original_duration": 10.08,
+      "trim_start": 0.0,
+      "trim_end": 10.08,
+      "duration": 10.08,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c35-st01-s01",
+          "word": 0,
+          "text": "WHEN",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.46
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 1,
+          "text": "WE",
+          "start": 0.46,
+          "end": 0.64,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 2,
+          "text": "FINISH",
+          "start": 0.64,
+          "end": 1.04,
+          "prob": 0.789
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 3,
+          "text": "SINGING",
+          "start": 1.04,
+          "end": 1.42,
+          "prob": 0.247
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 4,
+          "text": "I",
+          "start": 1.96,
+          "end": 2.04,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 5,
+          "text": "turn",
+          "start": 2.04,
+          "end": 2.32,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.32,
+          "end": 2.56,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 7,
+          "text": "Mary",
+          "start": 2.56,
+          "end": 2.86,
+          "prob": 0.662
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 8,
+          "text": "and",
+          "start": 3.42,
+          "end": 3.52,
+          "prob": 0.848
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 9,
+          "text": "she",
+          "start": 3.52,
+          "end": 3.68,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 10,
+          "text": "gives",
+          "start": 3.68,
+          "end": 3.9,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 11,
+          "text": "me",
+          "start": 3.9,
+          "end": 4.12,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 12,
+          "text": "a",
+          "start": 4.12,
+          "end": 4.24,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 13,
+          "text": "shy",
+          "start": 4.24,
+          "end": 4.5,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 14,
+          "text": "smile",
+          "start": 4.5,
+          "end": 5.06,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 15,
+          "text": "before",
+          "start": 5.06,
+          "end": 5.78,
+          "prob": 0.547
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 16,
+          "text": "disappearing",
+          "start": 5.78,
+          "end": 6.56,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 17,
+          "text": "through",
+          "start": 6.56,
+          "end": 6.86,
+          "prob": 0.752
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 18,
+          "text": "the",
+          "start": 6.86,
+          "end": 7.0,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 19,
+          "text": "doors",
+          "start": 7.0,
+          "end": 7.34,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 20,
+          "text": "of",
+          "start": 7.34,
+          "end": 7.56,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 21,
+          "text": "la",
+          "start": 7.56,
+          "end": 7.68,
+          "prob": 0.277
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 22,
+          "text": "iglesia",
+          "start": 7.68,
+          "end": 8.16,
+          "prob": 0.889
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 23,
+          "text": "for",
+          "start": 8.16,
+          "end": 8.72,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 24,
+          "text": "Midnight",
+          "start": 8.72,
+          "end": 9.14,
+          "prob": 0.863
+        },
+        {
+          "sentence": "c35-st01-s01",
+          "word": 25,
+          "text": "Mass",
+          "start": 9.14,
+          "end": 9.5,
+          "prob": 0.973
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "chapter": 49,
+  "title": "WE BURST THROUGH THE TREES",
+  "duration": 11.544,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 413,
+      "chapter": 49,
+      "sentence_id": "c49-st01-s01",
+      "paragraph_id": "c49-st01",
+      "scene_ids": [
+        "s232"
+      ],
+      "pages": [
+        64
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WE BURST THROUGH THE TREES and find everyone already playing, even Manuela and Dominga, at the lot on the corner of Olive Street and North Avenue, on the edge of la colonia.",
+      "src": "audio/clips/SOLT_C49_V02_0413_S232_ROBERTO_6c9ae258156d.mp3",
+      "original_duration": 11.544,
+      "trim_start": 0.0,
+      "trim_end": 11.544,
+      "duration": 11.544,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c49-st01-s01",
+          "word": 0,
+          "text": "WE",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 1,
+          "text": "BURST",
+          "start": 0.42,
+          "end": 0.96,
+          "prob": 0.175
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 2,
+          "text": "THROUGH",
+          "start": 0.96,
+          "end": 1.14,
+          "prob": 0.887
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 3,
+          "text": "THE",
+          "start": 1.14,
+          "end": 1.28,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 4,
+          "text": "TREES",
+          "start": 1.28,
+          "end": 1.9,
+          "prob": 0.559
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 1.9,
+          "end": 2.24,
+          "prob": 0.116
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 6,
+          "text": "find",
+          "start": 2.24,
+          "end": 2.46,
+          "prob": 0.093
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 7,
+          "text": "everyone",
+          "start": 2.46,
+          "end": 3.06,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 8,
+          "text": "already",
+          "start": 3.06,
+          "end": 3.46,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 9,
+          "text": "playing",
+          "start": 3.46,
+          "end": 3.96,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 10,
+          "text": "even",
+          "start": 4.36,
+          "end": 4.68,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 11,
+          "text": "Manuela",
+          "start": 4.68,
+          "end": 5.2,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 12,
+          "text": "and",
+          "start": 5.2,
+          "end": 5.46,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 13,
+          "text": "Dominga",
+          "start": 5.46,
+          "end": 5.96,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 14,
+          "text": "at",
+          "start": 6.34,
+          "end": 6.52,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 15,
+          "text": "the",
+          "start": 6.52,
+          "end": 6.62,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 16,
+          "text": "lot",
+          "start": 6.62,
+          "end": 6.88,
+          "prob": 0.884
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 17,
+          "text": "on",
+          "start": 6.88,
+          "end": 7.12,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 18,
+          "text": "the",
+          "start": 7.12,
+          "end": 7.22,
+          "prob": 0.025
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 19,
+          "text": "corner",
+          "start": 7.22,
+          "end": 7.6,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 20,
+          "text": "of",
+          "start": 7.6,
+          "end": 7.9,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 21,
+          "text": "Olive",
+          "start": 7.9,
+          "end": 8.22,
+          "prob": 0.664
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 22,
+          "text": "Street",
+          "start": 8.22,
+          "end": 8.56,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 23,
+          "text": "and",
+          "start": 8.56,
+          "end": 8.84,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 24,
+          "text": "North",
+          "start": 8.84,
+          "end": 9.1,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 25,
+          "text": "Avenue",
+          "start": 9.1,
+          "end": 9.56,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 26,
+          "text": "on",
+          "start": 10.02,
+          "end": 10.12,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 27,
+          "text": "the",
+          "start": 10.12,
+          "end": 10.24,
+          "prob": 0.28
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 28,
+          "text": "edge",
+          "start": 10.24,
+          "end": 10.48,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 29,
+          "text": "of",
+          "start": 10.48,
+          "end": 10.68,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 30,
+          "text": "la",
+          "start": 10.68,
+          "end": 10.78,
+          "prob": 0.101
+        },
+        {
+          "sentence": "c49-st01-s01",
+          "word": 31,
+          "text": "colonia",
+          "start": 10.78,
+          "end": 11.28,
+          "prob": 0.501
+        }
+      ]
+    }
+  ]
+}

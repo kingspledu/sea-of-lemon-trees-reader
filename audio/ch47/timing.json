@@ -1,0 +1,902 @@
+{
+  "chapter": 47,
+  "title": "TAP! TAP!",
+  "duration": 22.822,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 388,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s01",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "TAP!",
+      "src": "audio/clips/SOLT_C47_V02_0388_S222_ROBERTO_7a11660de69e.mp3",
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.84,
+      "duration": 0.84,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c47-st01-s01",
+          "word": 0,
+          "text": "TAP",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.297
+        }
+      ]
+    },
+    {
+      "order": 389,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s02",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "TAP!",
+      "src": "audio/clips/SOLT_C47_V02_0389_S222_ROBERTO_8ae1d9e4c47f.mp3",
+      "original_duration": 0.96,
+      "trim_start": 0.23,
+      "trim_end": 0.85,
+      "duration": 0.62,
+      "offset": 0.84,
+      "words": [
+        {
+          "sentence": "c47-st01-s02",
+          "word": 0,
+          "text": "TAP",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.406
+        }
+      ]
+    },
+    {
+      "order": 390,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s03",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David, Carter, and Pancho are outside.",
+      "src": "audio/clips/SOLT_C47_V02_0390_S222_ROBERTO_5e1be917e5a7.mp3",
+      "original_duration": 3.624,
+      "trim_start": 0.29,
+      "trim_end": 3.4,
+      "duration": 3.11,
+      "offset": 1.46,
+      "words": [
+        {
+          "sentence": "c47-st01-s03",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c47-st01-s03",
+          "word": 1,
+          "text": "Carter",
+          "start": 1.2,
+          "end": 1.62,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c47-st01-s03",
+          "word": 2,
+          "text": "and",
+          "start": 1.9,
+          "end": 1.94,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c47-st01-s03",
+          "word": 3,
+          "text": "Pancho",
+          "start": 1.94,
+          "end": 2.36,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c47-st01-s03",
+          "word": 4,
+          "text": "are",
+          "start": 2.36,
+          "end": 2.7,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c47-st01-s03",
+          "word": 5,
+          "text": "outside",
+          "start": 2.7,
+          "end": 3.16,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 391,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s04",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Let’s go play!",
+      "src": "audio/clips/SOLT_C47_V02_0391_S222_PANCHO_2bd73bc78de5.mp3",
+      "original_duration": 1.68,
+      "trim_start": 0.24,
+      "trim_end": 1.34,
+      "duration": 1.1,
+      "offset": 4.57,
+      "words": [
+        {
+          "sentence": "c47-st01-s04",
+          "word": 0,
+          "text": "Let’s",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.454
+        },
+        {
+          "sentence": "c47-st01-s04",
+          "word": 1,
+          "text": "go",
+          "start": 0.58,
+          "end": 0.64,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c47-st01-s04",
+          "word": 2,
+          "text": "play",
+          "start": 0.64,
+          "end": 0.94,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "order": 392,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s05",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Pancho.",
+      "src": "audio/clips/SOLT_C47_V02_0392_S222_ROBERTO_cc7e1de4d979.mp3",
+      "original_duration": 1.224,
+      "trim_start": 0.23,
+      "trim_end": 1.13,
+      "duration": 0.9,
+      "offset": 5.67,
+      "words": [
+        {
+          "sentence": "c47-st01-s05",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.026
+        },
+        {
+          "sentence": "c47-st01-s05",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.52,
+          "end": 1.0,
+          "prob": 0.465
+        }
+      ]
+    },
+    {
+      "order": 393,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s06",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "I got a new ball,",
+      "src": "audio/clips/SOLT_C47_V02_0393_S222_CARTER_9bed1873c97d.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.15,
+      "trim_end": 1.25,
+      "duration": 1.1,
+      "offset": 6.57,
+      "words": [
+        {
+          "sentence": "c47-st01-s06",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.7
+        },
+        {
+          "sentence": "c47-st01-s06",
+          "word": 1,
+          "text": "got",
+          "start": 0.32,
+          "end": 0.46,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c47-st01-s06",
+          "word": 2,
+          "text": "a",
+          "start": 0.46,
+          "end": 0.56,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c47-st01-s06",
+          "word": 3,
+          "text": "new",
+          "start": 0.56,
+          "end": 0.7,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c47-st01-s06",
+          "word": 4,
+          "text": "ball",
+          "start": 0.7,
+          "end": 1.0,
+          "prob": 0.338
+        }
+      ]
+    },
+    {
+      "order": 394,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s07",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Carter.",
+      "src": "audio/clips/SOLT_C47_V02_0394_S222_ROBERTO_a01d9d85d2dd.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.25,
+      "trim_end": 1.23,
+      "duration": 0.98,
+      "offset": 7.67,
+      "words": [
+        {
+          "sentence": "c47-st01-s07",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.182
+        },
+        {
+          "sentence": "c47-st01-s07",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.54,
+          "end": 0.96,
+          "prob": 0.835
+        }
+      ]
+    },
+    {
+      "order": 395,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s08",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Buenos días, Señora Alvarez,",
+      "src": "audio/clips/SOLT_C47_V02_0395_S222_DAVID_d515eb46437c.mp3",
+      "original_duration": 2.232,
+      "trim_start": 0.27,
+      "trim_end": 2.05,
+      "duration": 1.78,
+      "offset": 8.65,
+      "words": [
+        {
+          "sentence": "c47-st01-s08",
+          "word": 0,
+          "text": "Buenos",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c47-st01-s08",
+          "word": 1,
+          "text": "días",
+          "start": 0.52,
+          "end": 0.86,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c47-st01-s08",
+          "word": 2,
+          "text": "Señora",
+          "start": 1.08,
+          "end": 1.34,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c47-st01-s08",
+          "word": 3,
+          "text": "Alvarez",
+          "start": 1.34,
+          "end": 1.88,
+          "prob": 0.323
+        }
+      ]
+    },
+    {
+      "order": 396,
+      "chapter": 47,
+      "sentence_id": "c47-st01-s09",
+      "paragraph_id": "c47-st01",
+      "scene_ids": [
+        "s222",
+        "s223"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says David to Mamá.",
+      "src": "audio/clips/SOLT_C47_V02_0396_S222_ROBERTO_53b3016d67e9.mp3",
+      "original_duration": 1.512,
+      "trim_start": 0.19,
+      "trim_end": 1.512,
+      "duration": 1.322,
+      "offset": 10.43,
+      "words": [
+        {
+          "sentence": "c47-st01-s09",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.675
+        },
+        {
+          "sentence": "c47-st01-s09",
+          "word": 1,
+          "text": "David",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c47-st01-s09",
+          "word": 2,
+          "text": "to",
+          "start": 0.8,
+          "end": 0.98,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c47-st01-s09",
+          "word": 3,
+          "text": "Mamá",
+          "start": 0.98,
+          "end": 1.26,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "order": 397,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s01",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I turn to Mamá with a hopeful smile.",
+      "src": "audio/clips/SOLT_C47_V02_0397_S224_ROBERTO_0762818fa314.mp3",
+      "original_duration": 2.952,
+      "trim_start": 0.0,
+      "trim_end": 2.81,
+      "duration": 2.81,
+      "offset": 11.752,
+      "words": [
+        {
+          "sentence": "c47-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 1,
+          "text": "turn",
+          "start": 0.32,
+          "end": 0.6,
+          "prob": 0.52
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 2,
+          "text": "to",
+          "start": 0.6,
+          "end": 0.84,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 3,
+          "text": "Mamá",
+          "start": 0.84,
+          "end": 1.24,
+          "prob": 0.078
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 4,
+          "text": "with",
+          "start": 1.24,
+          "end": 1.64,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 5,
+          "text": "a",
+          "start": 1.64,
+          "end": 1.8,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 6,
+          "text": "hopeful",
+          "start": 1.8,
+          "end": 2.14,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c47-st02-s01",
+          "word": 7,
+          "text": "smile",
+          "start": 2.14,
+          "end": 2.6,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 398,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s02",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Please?",
+      "src": "audio/clips/SOLT_C47_V02_0398_S224_ROBERTO_7df74e6f7f99.mp3",
+      "original_duration": 0.912,
+      "trim_start": 0.11,
+      "trim_end": 0.8,
+      "duration": 0.69,
+      "offset": 14.562,
+      "words": [
+        {
+          "sentence": "c47-st02-s02",
+          "word": 0,
+          "text": "Please",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.523
+        }
+      ]
+    },
+    {
+      "order": 399,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s03",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C47_V02_0399_S224_ROBERTO_310ea6592dfd.mp3",
+      "original_duration": 0.792,
+      "trim_start": 0.12,
+      "trim_end": 0.78,
+      "duration": 0.66,
+      "offset": 15.252,
+      "words": [
+        {
+          "sentence": "c47-st02-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.28,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c47-st02-s03",
+          "word": 1,
+          "text": "ask",
+          "start": 0.28,
+          "end": 0.56,
+          "prob": 0.903
+        }
+      ]
+    },
+    {
+      "order": 400,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s04",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Did you do all your quehaceres?",
+      "src": "audio/clips/SOLT_C47_V02_0400_S224_MAMA_762c78b22cca.mp3",
+      "original_duration": 2.712,
+      "trim_start": 0.22,
+      "trim_end": 2.53,
+      "duration": 2.31,
+      "offset": 15.912,
+      "words": [
+        {
+          "sentence": "c47-st02-s04",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c47-st02-s04",
+          "word": 1,
+          "text": "you",
+          "start": 0.48,
+          "end": 0.74,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c47-st02-s04",
+          "word": 2,
+          "text": "do",
+          "start": 0.74,
+          "end": 0.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c47-st02-s04",
+          "word": 3,
+          "text": "all",
+          "start": 0.92,
+          "end": 1.24,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c47-st02-s04",
+          "word": 4,
+          "text": "your",
+          "start": 1.24,
+          "end": 1.48,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c47-st02-s04",
+          "word": 5,
+          "text": "quehaceres",
+          "start": 1.48,
+          "end": 2.12,
+          "prob": 0.274
+        }
+      ]
+    },
+    {
+      "order": 401,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s05",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she asks.",
+      "src": "audio/clips/SOLT_C47_V02_0401_S224_ROBERTO_44a6fff02f3b.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.28,
+      "trim_end": 1.16,
+      "duration": 0.88,
+      "offset": 18.222,
+      "words": [
+        {
+          "sentence": "c47-st02-s05",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.695
+        },
+        {
+          "sentence": "c47-st02-s05",
+          "word": 1,
+          "text": "asks",
+          "start": 0.5,
+          "end": 0.84,
+          "prob": 0.968
+        }
+      ]
+    },
+    {
+      "order": 402,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s06",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Sí,",
+      "src": "audio/clips/SOLT_C47_V02_0402_S224_ROBERTO_fcf0ed71e7e9.mp3",
+      "original_duration": 0.96,
+      "trim_start": 0.24,
+      "trim_end": 0.86,
+      "duration": 0.62,
+      "offset": 19.102,
+      "words": [
+        {
+          "sentence": "c47-st02-s06",
+          "word": 0,
+          "text": "Sí",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "order": 403,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s07",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C47_V02_0403_S224_ROBERTO_44642746a41c.mp3",
+      "original_duration": 1.032,
+      "trim_start": 0.17,
+      "trim_end": 0.82,
+      "duration": 0.65,
+      "offset": 19.722,
+      "words": [
+        {
+          "sentence": "c47-st02-s07",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.798
+        },
+        {
+          "sentence": "c47-st02-s07",
+          "word": 1,
+          "text": "say",
+          "start": 0.36,
+          "end": 0.64,
+          "prob": 0.948
+        }
+      ]
+    },
+    {
+      "order": 404,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s08",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Ándale, pues.",
+      "src": "audio/clips/SOLT_C47_V02_0404_S224_MAMA_db6f3c40b49d.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.13,
+      "trim_end": 1.31,
+      "duration": 1.18,
+      "offset": 20.372,
+      "words": [
+        {
+          "sentence": "c47-st02-s08",
+          "word": 0,
+          "text": "Ándale",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.36
+        },
+        {
+          "sentence": "c47-st02-s08",
+          "word": 1,
+          "text": "pues",
+          "start": 0.76,
+          "end": 0.92,
+          "prob": 0.006
+        }
+      ]
+    },
+    {
+      "order": 405,
+      "chapter": 47,
+      "sentence_id": "c47-st02-s09",
+      "paragraph_id": "c47-st02",
+      "scene_ids": [
+        "s224",
+        "s225"
+      ],
+      "pages": [
+        61
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Yes!",
+      "src": "audio/clips/SOLT_C47_V02_0405_S224_ROBERTO_63b24b791938.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.29,
+      "trim_end": 1.56,
+      "duration": 1.27,
+      "offset": 21.552,
+      "words": [
+        {
+          "sentence": "c47-st02-s09",
+          "word": 0,
+          "text": "Yes",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.745
+        }
+      ]
+    }
+  ]
+}

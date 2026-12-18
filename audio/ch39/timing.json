@@ -1,0 +1,107 @@
+{
+  "chapter": 39,
+  "title": "THE PIÑATA SWINGS",
+  "duration": 5.28,
+  "timing_coverage": 0.8889,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 332,
+      "chapter": 39,
+      "sentence_id": "c39-st01-s01",
+      "paragraph_id": "c39-st01",
+      "scene_ids": [
+        "s187",
+        "s188"
+      ],
+      "pages": [
+        51
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE PIÑATA SWINGS around and around up and down.",
+      "src": "audio/clips/SOLT_C39_V02_0332_S187_ROBERTO_35def2ccfd8d.mp3",
+      "original_duration": 5.28,
+      "trim_start": 0.0,
+      "trim_end": 5.28,
+      "duration": 5.28,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c39-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 1,
+          "text": "PIÑATA",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.075
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 2,
+          "text": "SWINGS",
+          "start": 0.9,
+          "end": 1.84,
+          "prob": 0.426
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 3,
+          "text": "around",
+          "start": 1.84,
+          "end": 2.3,
+          "prob": 0.028
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.3,
+          "end": 2.78,
+          "prob": 0.88
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 5,
+          "text": "around",
+          "start": 2.78,
+          "end": 3.28,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 6,
+          "text": "up",
+          "start": 3.28,
+          "end": 3.98,
+          "prob": 0.477
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.98,
+          "end": 4.36,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c39-st01-s01",
+          "word": 8,
+          "text": "down",
+          "start": 4.36,
+          "end": 4.78,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

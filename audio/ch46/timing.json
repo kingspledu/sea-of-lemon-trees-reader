@@ -1,0 +1,478 @@
+{
+  "chapter": 46,
+  "title": "MERCEDES AND BEATRICE",
+  "duration": 18.36,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 384,
+      "chapter": 46,
+      "sentence_id": "c46-st01-s01",
+      "paragraph_id": "c46-st01",
+      "scene_ids": [
+        "s218"
+      ],
+      "pages": [
+        60
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MERCEDES AND BEATRICE cut fabric scraps into bows on the kitchen table.",
+      "src": "audio/clips/SOLT_C46_V02_0384_S218_ROBERTO_6acbef18cab6.mp3",
+      "original_duration": 6.192,
+      "trim_start": 0.0,
+      "trim_end": 6.192,
+      "duration": 6.192,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c46-st01-s01",
+          "word": 0,
+          "text": "MERCEDES",
+          "start": 0.0,
+          "end": 1.24,
+          "prob": 0.383
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 1,
+          "text": "AND",
+          "start": 1.24,
+          "end": 1.52,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 2,
+          "text": "BEATRICE",
+          "start": 1.52,
+          "end": 2.2,
+          "prob": 0.156
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 3,
+          "text": "cut",
+          "start": 2.2,
+          "end": 2.94,
+          "prob": 0.522
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 4,
+          "text": "fabric",
+          "start": 2.94,
+          "end": 3.4,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 5,
+          "text": "scraps",
+          "start": 3.4,
+          "end": 3.8,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 6,
+          "text": "into",
+          "start": 3.8,
+          "end": 4.26,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 7,
+          "text": "bows",
+          "start": 4.26,
+          "end": 4.6,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 8,
+          "text": "on",
+          "start": 4.6,
+          "end": 4.92,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 9,
+          "text": "the",
+          "start": 4.92,
+          "end": 5.06,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 10,
+          "text": "kitchen",
+          "start": 5.06,
+          "end": 5.34,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c46-st01-s01",
+          "word": 11,
+          "text": "table",
+          "start": 5.34,
+          "end": 5.76,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 385,
+      "chapter": 46,
+      "sentence_id": "c46-st02-s01",
+      "paragraph_id": "c46-st02",
+      "scene_ids": [
+        "s219"
+      ],
+      "pages": [
+        60
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Antonio polishes his shoes with an old rag.",
+      "src": "audio/clips/SOLT_C46_V02_0385_S219_ROBERTO_4d1785dbc6d1.mp3",
+      "original_duration": 3.432,
+      "trim_start": 0.0,
+      "trim_end": 3.432,
+      "duration": 3.432,
+      "offset": 6.192,
+      "words": [
+        {
+          "sentence": "c46-st02-s01",
+          "word": 0,
+          "text": "Antonio",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 1,
+          "text": "polishes",
+          "start": 0.78,
+          "end": 1.48,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 2,
+          "text": "his",
+          "start": 1.48,
+          "end": 1.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 3,
+          "text": "shoes",
+          "start": 1.74,
+          "end": 2.08,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 4,
+          "text": "with",
+          "start": 2.08,
+          "end": 2.38,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 5,
+          "text": "an",
+          "start": 2.38,
+          "end": 2.54,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 6,
+          "text": "old",
+          "start": 2.54,
+          "end": 2.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c46-st02-s01",
+          "word": 7,
+          "text": "rag",
+          "start": 2.72,
+          "end": 3.0,
+          "prob": 0.969
+        }
+      ]
+    },
+    {
+      "order": 386,
+      "chapter": 46,
+      "sentence_id": "c46-st03-s01",
+      "paragraph_id": "c46-st03",
+      "scene_ids": [
+        "s220"
+      ],
+      "pages": [
+        60
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I search for the Sunday funnies in the stack of old newspapers Papá keeps on the kitchen table.",
+      "src": "audio/clips/SOLT_C46_V02_0386_S220_ROBERTO_4aa1135b6bca.mp3",
+      "original_duration": 5.904,
+      "trim_start": 0.0,
+      "trim_end": 5.904,
+      "duration": 5.904,
+      "offset": 9.624,
+      "words": [
+        {
+          "sentence": "c46-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 1,
+          "text": "search",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 0.648
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 2,
+          "text": "for",
+          "start": 0.72,
+          "end": 1.0,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.0,
+          "end": 1.16,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 4,
+          "text": "Sunday",
+          "start": 1.16,
+          "end": 1.5,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 5,
+          "text": "funnies",
+          "start": 1.5,
+          "end": 2.0,
+          "prob": 0.622
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 6,
+          "text": "in",
+          "start": 2.0,
+          "end": 2.2,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.2,
+          "end": 2.34,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 8,
+          "text": "stack",
+          "start": 2.34,
+          "end": 2.62,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 9,
+          "text": "of",
+          "start": 2.62,
+          "end": 2.84,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 10,
+          "text": "old",
+          "start": 2.84,
+          "end": 2.98,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 11,
+          "text": "newspapers",
+          "start": 2.98,
+          "end": 3.6,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 12,
+          "text": "Papá",
+          "start": 4.02,
+          "end": 4.26,
+          "prob": 0.071
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 13,
+          "text": "keeps",
+          "start": 4.26,
+          "end": 4.52,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 14,
+          "text": "on",
+          "start": 4.52,
+          "end": 4.74,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 15,
+          "text": "the",
+          "start": 4.74,
+          "end": 4.86,
+          "prob": 0.07
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 16,
+          "text": "kitchen",
+          "start": 4.86,
+          "end": 5.08,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c46-st03-s01",
+          "word": 17,
+          "text": "table",
+          "start": 5.08,
+          "end": 5.52,
+          "prob": 0.115
+        }
+      ]
+    },
+    {
+      "order": 387,
+      "chapter": 46,
+      "sentence_id": "c46-st04-s01",
+      "paragraph_id": "c46-st04",
+      "scene_ids": [
+        "s221"
+      ],
+      "pages": [
+        60
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A knock at the door surprises us all.",
+      "src": "audio/clips/SOLT_C46_V02_0387_S221_ROBERTO_654fa965e31d.mp3",
+      "original_duration": 2.832,
+      "trim_start": 0.0,
+      "trim_end": 2.832,
+      "duration": 2.832,
+      "offset": 15.528,
+      "words": [
+        {
+          "sentence": "c46-st04-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.616
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 1,
+          "text": "knock",
+          "start": 0.4,
+          "end": 0.66,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 2,
+          "text": "at",
+          "start": 0.66,
+          "end": 0.9,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.9,
+          "end": 1.04,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 4,
+          "text": "door",
+          "start": 1.04,
+          "end": 1.32,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 5,
+          "text": "surprises",
+          "start": 1.32,
+          "end": 2.0,
+          "prob": 0.885
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 6,
+          "text": "us",
+          "start": 2.0,
+          "end": 2.26,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c46-st04-s01",
+          "word": 7,
+          "text": "all",
+          "start": 2.26,
+          "end": 2.54,
+          "prob": 0.995
+        }
+      ]
+    }
+  ]
+}

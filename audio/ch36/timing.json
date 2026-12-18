@@ -1,0 +1,292 @@
+{
+  "chapter": 36,
+  "title": "AFTER MIDNIGHT MASS",
+  "duration": 14.07,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 324,
+      "chapter": 36,
+      "sentence_id": "c36-st01-s01",
+      "paragraph_id": "c36-st01",
+      "scene_ids": [
+        "s181"
+      ],
+      "pages": [
+        48
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "AFTER MIDNIGHT MASS is the party.",
+      "src": "audio/clips/SOLT_C36_V02_0324_S181_ROBERTO_312679672038.mp3",
+      "original_duration": 3.024,
+      "trim_start": 0.0,
+      "trim_end": 2.78,
+      "duration": 2.78,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c36-st01-s01",
+          "word": 0,
+          "text": "AFTER",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.492
+        },
+        {
+          "sentence": "c36-st01-s01",
+          "word": 1,
+          "text": "MIDNIGHT",
+          "start": 0.7,
+          "end": 1.12,
+          "prob": 0.455
+        },
+        {
+          "sentence": "c36-st01-s01",
+          "word": 2,
+          "text": "MASS",
+          "start": 1.12,
+          "end": 1.56,
+          "prob": 0.628
+        },
+        {
+          "sentence": "c36-st01-s01",
+          "word": 3,
+          "text": "is",
+          "start": 1.56,
+          "end": 1.98,
+          "prob": 0.102
+        },
+        {
+          "sentence": "c36-st01-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.98,
+          "end": 2.16,
+          "prob": 0.664
+        },
+        {
+          "sentence": "c36-st01-s01",
+          "word": 5,
+          "text": "party",
+          "start": 2.16,
+          "end": 2.54,
+          "prob": 0.724
+        }
+      ]
+    },
+    {
+      "order": 325,
+      "chapter": 36,
+      "sentence_id": "c36-st01-s02",
+      "paragraph_id": "c36-st01",
+      "scene_ids": [
+        "s181"
+      ],
+      "pages": [
+        48
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We eat crispy buñuelos dusted with sugar and drink ponche navideño, with piloncillo, cinnamon, and tejocote, until it is time for la piñata!",
+      "src": "audio/clips/SOLT_C36_V02_0325_S181_ROBERTO_732836de91d6.mp3",
+      "original_duration": 11.52,
+      "trim_start": 0.23,
+      "trim_end": 11.52,
+      "duration": 11.29,
+      "offset": 2.78,
+      "words": [
+        {
+          "sentence": "c36-st01-s02",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.866
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 1,
+          "text": "eat",
+          "start": 0.42,
+          "end": 0.68,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 2,
+          "text": "crispy",
+          "start": 0.68,
+          "end": 1.12,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 3,
+          "text": "buñuelos",
+          "start": 1.12,
+          "end": 1.88,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 4,
+          "text": "dusted",
+          "start": 1.88,
+          "end": 2.46,
+          "prob": 0.564
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 5,
+          "text": "with",
+          "start": 2.46,
+          "end": 2.74,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 6,
+          "text": "sugar",
+          "start": 2.74,
+          "end": 3.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 7,
+          "text": "and",
+          "start": 3.12,
+          "end": 3.66,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 8,
+          "text": "drink",
+          "start": 3.66,
+          "end": 3.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 9,
+          "text": "ponche",
+          "start": 3.92,
+          "end": 4.4,
+          "prob": 0.294
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 10,
+          "text": "navideño",
+          "start": 4.4,
+          "end": 5.12,
+          "prob": 0.792
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 11,
+          "text": "with",
+          "start": 5.6,
+          "end": 5.72,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 12,
+          "text": "piloncillo",
+          "start": 5.72,
+          "end": 6.7,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 13,
+          "text": "cinnamon",
+          "start": 7.18,
+          "end": 7.36,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 14,
+          "text": "and",
+          "start": 7.86,
+          "end": 7.96,
+          "prob": 0.599
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 15,
+          "text": "tejocote",
+          "start": 7.96,
+          "end": 8.68,
+          "prob": 0.404
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 16,
+          "text": "until",
+          "start": 9.12,
+          "end": 9.52,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 17,
+          "text": "it",
+          "start": 9.52,
+          "end": 9.68,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 18,
+          "text": "is",
+          "start": 9.68,
+          "end": 9.84,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 19,
+          "text": "time",
+          "start": 9.84,
+          "end": 10.14,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 20,
+          "text": "for",
+          "start": 10.14,
+          "end": 10.38,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 21,
+          "text": "la",
+          "start": 10.38,
+          "end": 10.52,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c36-st01-s02",
+          "word": 22,
+          "text": "piñata",
+          "start": 10.52,
+          "end": 11.12,
+          "prob": 0.919
+        }
+      ]
+    }
+  ]
+}

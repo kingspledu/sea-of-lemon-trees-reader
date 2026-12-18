@@ -1,0 +1,348 @@
+{
+  "chapter": 45,
+  "title": "CHRISTMAS DAY IN LA COLONIA",
+  "duration": 14.712,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 382,
+      "chapter": 45,
+      "sentence_id": "c45-st01-s01",
+      "paragraph_id": "c45-st01",
+      "scene_ids": [
+        "s216"
+      ],
+      "pages": [
+        59
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "CHRISTMAS DAY IN LA COLONIA is sleepy and quiet because everyone is tired from las posadas and Midnight Mass.",
+      "src": "audio/clips/SOLT_C45_V02_0382_S216_ROBERTO_d61e0111fce9.mp3",
+      "original_duration": 9.0,
+      "trim_start": 0.0,
+      "trim_end": 9.0,
+      "duration": 9.0,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c45-st01-s01",
+          "word": 0,
+          "text": "CHRISTMAS",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.622
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 1,
+          "text": "DAY",
+          "start": 0.82,
+          "end": 1.08,
+          "prob": 0.733
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 2,
+          "text": "IN",
+          "start": 1.08,
+          "end": 1.4,
+          "prob": 0.559
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 3,
+          "text": "LA",
+          "start": 1.4,
+          "end": 1.52,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 4,
+          "text": "COLONIA",
+          "start": 1.52,
+          "end": 2.1,
+          "prob": 0.491
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 5,
+          "text": "is",
+          "start": 2.1,
+          "end": 2.52,
+          "prob": 0.114
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 6,
+          "text": "sleepy",
+          "start": 2.52,
+          "end": 2.96,
+          "prob": 0.39
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 2.96,
+          "end": 3.48,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 8,
+          "text": "quiet",
+          "start": 3.48,
+          "end": 4.0,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 9,
+          "text": "because",
+          "start": 4.0,
+          "end": 4.78,
+          "prob": 0.565
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 10,
+          "text": "everyone",
+          "start": 4.78,
+          "end": 5.28,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 11,
+          "text": "is",
+          "start": 5.28,
+          "end": 5.52,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 12,
+          "text": "tired",
+          "start": 5.52,
+          "end": 5.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 13,
+          "text": "from",
+          "start": 5.94,
+          "end": 6.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 14,
+          "text": "las",
+          "start": 6.2,
+          "end": 6.4,
+          "prob": 0.51
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 15,
+          "text": "posadas",
+          "start": 6.4,
+          "end": 6.96,
+          "prob": 0.566
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 16,
+          "text": "and",
+          "start": 6.96,
+          "end": 7.44,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 17,
+          "text": "Midnight",
+          "start": 7.44,
+          "end": 7.9,
+          "prob": 0.48
+        },
+        {
+          "sentence": "c45-st01-s01",
+          "word": 18,
+          "text": "Mass",
+          "start": 7.9,
+          "end": 8.26,
+          "prob": 0.833
+        }
+      ]
+    },
+    {
+      "order": 383,
+      "chapter": 45,
+      "sentence_id": "c45-st02-s01",
+      "paragraph_id": "c45-st02",
+      "scene_ids": [
+        "s217"
+      ],
+      "pages": [
+        59
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sometimes I wonder what Christmas on the other side of the sea of lemon trees is like.",
+      "src": "audio/clips/SOLT_C45_V02_0383_S217_ROBERTO_1e4be2f047b9.mp3",
+      "original_duration": 5.712,
+      "trim_start": 0.0,
+      "trim_end": 5.712,
+      "duration": 5.712,
+      "offset": 9.0,
+      "words": [
+        {
+          "sentence": "c45-st02-s01",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.84,
+          "end": 1.34,
+          "prob": 0.384
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 2,
+          "text": "wonder",
+          "start": 1.34,
+          "end": 1.74,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 3,
+          "text": "what",
+          "start": 1.74,
+          "end": 2.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 4,
+          "text": "Christmas",
+          "start": 2.0,
+          "end": 2.44,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 5,
+          "text": "on",
+          "start": 2.44,
+          "end": 2.72,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.72,
+          "end": 2.84,
+          "prob": 0.013
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 7,
+          "text": "other",
+          "start": 2.84,
+          "end": 3.1,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 8,
+          "text": "side",
+          "start": 3.1,
+          "end": 3.5,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 9,
+          "text": "of",
+          "start": 3.5,
+          "end": 3.64,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.64,
+          "end": 3.78,
+          "prob": 0.107
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 11,
+          "text": "sea",
+          "start": 3.78,
+          "end": 4.02,
+          "prob": 0.478
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 12,
+          "text": "of",
+          "start": 4.02,
+          "end": 4.2,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 13,
+          "text": "lemon",
+          "start": 4.2,
+          "end": 4.46,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 14,
+          "text": "trees",
+          "start": 4.46,
+          "end": 4.9,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 15,
+          "text": "is",
+          "start": 4.9,
+          "end": 5.02,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c45-st02-s01",
+          "word": 16,
+          "text": "like",
+          "start": 5.02,
+          "end": 5.28,
+          "prob": 0.967
+        }
+      ]
+    }
+  ]
+}

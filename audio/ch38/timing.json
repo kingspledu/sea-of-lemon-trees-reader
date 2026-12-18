@@ -1,0 +1,268 @@
+{
+  "chapter": 38,
+  "title": "ANASTÁCIO PLUCKS GUITAR STRINGS",
+  "duration": 11.212,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 330,
+      "chapter": 38,
+      "sentence_id": "c38-st01-s01",
+      "paragraph_id": "c38-st01",
+      "scene_ids": [
+        "s186"
+      ],
+      "pages": [
+        50
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "ANASTÁCIO PLUCKS GUITAR STRINGS and musical notes float through the night air.",
+      "src": "audio/clips/SOLT_C38_V02_0330_S186_ROBERTO_21f65b27a339.mp3",
+      "original_duration": 6.192,
+      "trim_start": 0.0,
+      "trim_end": 6.03,
+      "duration": 6.03,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c38-st01-s01",
+          "word": 0,
+          "text": "ANASTÁCIO",
+          "start": 0.0,
+          "end": 1.1,
+          "prob": 0.38
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 1,
+          "text": "PLUCKS",
+          "start": 1.1,
+          "end": 1.64,
+          "prob": 0.293
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 2,
+          "text": "GUITAR",
+          "start": 1.64,
+          "end": 2.0,
+          "prob": 0.645
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 3,
+          "text": "STRINGS",
+          "start": 2.0,
+          "end": 2.54,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.54,
+          "end": 3.16,
+          "prob": 0.388
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 5,
+          "text": "musical",
+          "start": 3.16,
+          "end": 3.62,
+          "prob": 0.68
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 6,
+          "text": "notes",
+          "start": 3.62,
+          "end": 4.12,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 7,
+          "text": "float",
+          "start": 4.12,
+          "end": 4.54,
+          "prob": 0.595
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 8,
+          "text": "through",
+          "start": 4.54,
+          "end": 4.92,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 9,
+          "text": "the",
+          "start": 4.92,
+          "end": 5.08,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 10,
+          "text": "night",
+          "start": 5.08,
+          "end": 5.36,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c38-st01-s01",
+          "word": 11,
+          "text": "air",
+          "start": 5.36,
+          "end": 5.78,
+          "prob": 0.95
+        }
+      ]
+    },
+    {
+      "order": 331,
+      "chapter": 38,
+      "sentence_id": "c38-st01-s02",
+      "paragraph_id": "c38-st01",
+      "scene_ids": [
+        "s186"
+      ],
+      "pages": [
+        50
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "¡No quiero oro, no quiero plata, yo lo que quiero es romper la piñata!",
+      "src": "audio/clips/SOLT_C38_V02_0331_S186_ROBERTO_4bc71e0cd2af.mp3",
+      "original_duration": 5.352,
+      "trim_start": 0.17,
+      "trim_end": 5.352,
+      "duration": 5.182,
+      "offset": 6.03,
+      "words": [
+        {
+          "sentence": "c38-st01-s02",
+          "word": 0,
+          "text": "No",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.48
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 1,
+          "text": "quiero",
+          "start": 0.38,
+          "end": 0.72,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 2,
+          "text": "oro",
+          "start": 0.72,
+          "end": 1.14,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 3,
+          "text": "no",
+          "start": 1.56,
+          "end": 1.68,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 4,
+          "text": "quiero",
+          "start": 1.68,
+          "end": 1.96,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 5,
+          "text": "plata",
+          "start": 1.96,
+          "end": 2.32,
+          "prob": 0.851
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 6,
+          "text": "yo",
+          "start": 2.92,
+          "end": 3.02,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 7,
+          "text": "lo",
+          "start": 3.02,
+          "end": 3.14,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 8,
+          "text": "que",
+          "start": 3.14,
+          "end": 3.3,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 9,
+          "text": "quiero",
+          "start": 3.3,
+          "end": 3.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 10,
+          "text": "es",
+          "start": 3.62,
+          "end": 4.04,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 11,
+          "text": "romper",
+          "start": 4.04,
+          "end": 4.4,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 12,
+          "text": "la",
+          "start": 4.4,
+          "end": 4.6,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c38-st01-s02",
+          "word": 13,
+          "text": "piñata",
+          "start": 4.6,
+          "end": 5.1,
+          "prob": 0.955
+        }
+      ]
+    }
+  ]
+}

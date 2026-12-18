@@ -1,0 +1,961 @@
+{
+  "chapter": 48,
+  "title": "TWO MEN GLANCE AT EACH OTHER",
+  "duration": 44.394,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 406,
+      "chapter": 48,
+      "sentence_id": "c48-st01-s01",
+      "paragraph_id": "c48-st01",
+      "scene_ids": [
+        "s226"
+      ],
+      "pages": [
+        62
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "TWO MEN GLANCE AT EACH OTHER when Carter, Pancho, David, and me run down Buena Vista Avenue to the lot.",
+      "src": "audio/clips/SOLT_C48_V02_0406_S226_ROBERTO_b56f63cfcedd.mp3",
+      "original_duration": 9.36,
+      "trim_start": 0.0,
+      "trim_end": 9.36,
+      "duration": 9.36,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c48-st01-s01",
+          "word": 0,
+          "text": "TWO",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 1,
+          "text": "MEN",
+          "start": 0.54,
+          "end": 0.94,
+          "prob": 0.503
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 2,
+          "text": "GLANCE",
+          "start": 0.94,
+          "end": 1.54,
+          "prob": 0.59
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 3,
+          "text": "AT",
+          "start": 1.54,
+          "end": 1.66,
+          "prob": 0.569
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 4,
+          "text": "EACH",
+          "start": 1.66,
+          "end": 1.9,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 5,
+          "text": "OTHER",
+          "start": 1.9,
+          "end": 2.18,
+          "prob": 0.782
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 6,
+          "text": "when",
+          "start": 2.18,
+          "end": 2.66,
+          "prob": 0.047
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 7,
+          "text": "Carter",
+          "start": 2.66,
+          "end": 3.16,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 8,
+          "text": "Pancho",
+          "start": 3.7,
+          "end": 4.2,
+          "prob": 0.716
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 9,
+          "text": "David",
+          "start": 4.64,
+          "end": 4.92,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 10,
+          "text": "and",
+          "start": 5.32,
+          "end": 5.42,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 11,
+          "text": "me",
+          "start": 5.42,
+          "end": 5.78,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 12,
+          "text": "run",
+          "start": 5.78,
+          "end": 6.44,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 13,
+          "text": "down",
+          "start": 6.44,
+          "end": 6.8,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 14,
+          "text": "Buena",
+          "start": 6.8,
+          "end": 7.16,
+          "prob": 0.192
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 15,
+          "text": "Vista",
+          "start": 7.16,
+          "end": 7.58,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 16,
+          "text": "Avenue",
+          "start": 7.58,
+          "end": 8.1,
+          "prob": 0.87
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 17,
+          "text": "to",
+          "start": 8.1,
+          "end": 8.44,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 18,
+          "text": "the",
+          "start": 8.44,
+          "end": 8.58,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c48-st01-s01",
+          "word": 19,
+          "text": "lot",
+          "start": 8.58,
+          "end": 8.82,
+          "prob": 0.472
+        }
+      ]
+    },
+    {
+      "order": 407,
+      "chapter": 48,
+      "sentence_id": "c48-st02-s01",
+      "paragraph_id": "c48-st02",
+      "scene_ids": [
+        "s227"
+      ],
+      "pages": [
+        62
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I hear the words: greaser, wetback, beaner.",
+      "src": "audio/clips/SOLT_C48_V02_0407_S227_ROBERTO_960d32d6088b.mp3",
+      "original_duration": 5.544,
+      "trim_start": 0.0,
+      "trim_end": 5.544,
+      "duration": 5.544,
+      "offset": 9.36,
+      "words": [
+        {
+          "sentence": "c48-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.854
+        },
+        {
+          "sentence": "c48-st02-s01",
+          "word": 1,
+          "text": "hear",
+          "start": 0.46,
+          "end": 0.76,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c48-st02-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.76,
+          "end": 0.96,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c48-st02-s01",
+          "word": 3,
+          "text": "words",
+          "start": 0.96,
+          "end": 1.46,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c48-st02-s01",
+          "word": 4,
+          "text": "greaser",
+          "start": 1.96,
+          "end": 2.78,
+          "prob": 0.581
+        },
+        {
+          "sentence": "c48-st02-s01",
+          "word": 5,
+          "text": "wetback",
+          "start": 3.34,
+          "end": 4.02,
+          "prob": 0.544
+        },
+        {
+          "sentence": "c48-st02-s01",
+          "word": 6,
+          "text": "beaner",
+          "start": 4.74,
+          "end": 5.12,
+          "prob": 0.354
+        }
+      ]
+    },
+    {
+      "order": 408,
+      "chapter": 48,
+      "sentence_id": "c48-st03-s01",
+      "paragraph_id": "c48-st03",
+      "scene_ids": [
+        "s228"
+      ],
+      "pages": [
+        62
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Those words flow so easily from their mouths, carelessly, casually, like we don’t understand.",
+      "src": "audio/clips/SOLT_C48_V02_0408_S228_ROBERTO_66bfd1a6e14e.mp3",
+      "original_duration": 8.352,
+      "trim_start": 0.0,
+      "trim_end": 8.352,
+      "duration": 8.352,
+      "offset": 14.904,
+      "words": [
+        {
+          "sentence": "c48-st03-s01",
+          "word": 0,
+          "text": "Those",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 1,
+          "text": "words",
+          "start": 0.56,
+          "end": 1.16,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 2,
+          "text": "flow",
+          "start": 1.16,
+          "end": 1.58,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 3,
+          "text": "so",
+          "start": 1.58,
+          "end": 1.96,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 4,
+          "text": "easily",
+          "start": 1.96,
+          "end": 2.68,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 5,
+          "text": "from",
+          "start": 2.68,
+          "end": 3.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 6,
+          "text": "their",
+          "start": 3.02,
+          "end": 3.22,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 7,
+          "text": "mouths",
+          "start": 3.22,
+          "end": 3.78,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 8,
+          "text": "carelessly",
+          "start": 4.02,
+          "end": 5.06,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 9,
+          "text": "casually",
+          "start": 5.42,
+          "end": 6.14,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 10,
+          "text": "like",
+          "start": 6.76,
+          "end": 6.86,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 11,
+          "text": "we",
+          "start": 6.86,
+          "end": 7.04,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 12,
+          "text": "don’t",
+          "start": 7.04,
+          "end": 7.2,
+          "prob": 0.495
+        },
+        {
+          "sentence": "c48-st03-s01",
+          "word": 13,
+          "text": "understand",
+          "start": 7.2,
+          "end": 7.76,
+          "prob": 0.889
+        }
+      ]
+    },
+    {
+      "order": 409,
+      "chapter": 48,
+      "sentence_id": "c48-st04-s01",
+      "paragraph_id": "c48-st04",
+      "scene_ids": [
+        "s229"
+      ],
+      "pages": [
+        62
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This is not the first time, but it still trips my feet, and twists my stomach into a thousand tangled knots.",
+      "src": "audio/clips/SOLT_C48_V02_0409_S229_ROBERTO_2db29ba73cc8.mp3",
+      "original_duration": 8.112,
+      "trim_start": 0.0,
+      "trim_end": 8.112,
+      "duration": 8.112,
+      "offset": 23.256,
+      "words": [
+        {
+          "sentence": "c48-st04-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.54,
+          "end": 0.7,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.7,
+          "end": 0.96,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.96,
+          "end": 1.18,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 4,
+          "text": "first",
+          "start": 1.18,
+          "end": 1.46,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 5,
+          "text": "time",
+          "start": 1.46,
+          "end": 1.9,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 6,
+          "text": "but",
+          "start": 2.38,
+          "end": 2.56,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 7,
+          "text": "it",
+          "start": 2.56,
+          "end": 2.68,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 8,
+          "text": "still",
+          "start": 2.68,
+          "end": 2.96,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 9,
+          "text": "trips",
+          "start": 2.96,
+          "end": 3.34,
+          "prob": 0.489
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 10,
+          "text": "my",
+          "start": 3.34,
+          "end": 3.52,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 11,
+          "text": "feet",
+          "start": 3.52,
+          "end": 3.84,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.32,
+          "end": 4.56,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 13,
+          "text": "twists",
+          "start": 4.56,
+          "end": 5.0,
+          "prob": 0.155
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 14,
+          "text": "my",
+          "start": 5.0,
+          "end": 5.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 15,
+          "text": "stomach",
+          "start": 5.18,
+          "end": 5.58,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 16,
+          "text": "into",
+          "start": 5.58,
+          "end": 5.98,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 17,
+          "text": "a",
+          "start": 5.98,
+          "end": 6.16,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 18,
+          "text": "thousand",
+          "start": 6.16,
+          "end": 6.8,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 19,
+          "text": "tangled",
+          "start": 6.8,
+          "end": 7.28,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c48-st04-s01",
+          "word": 20,
+          "text": "knots",
+          "start": 7.28,
+          "end": 7.56,
+          "prob": 0.679
+        }
+      ]
+    },
+    {
+      "order": 410,
+      "chapter": 48,
+      "sentence_id": "c48-st05-s01",
+      "paragraph_id": "c48-st05",
+      "scene_ids": [
+        "s230"
+      ],
+      "pages": [
+        62
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But my lips stay sealed shut.",
+      "src": "audio/clips/SOLT_C48_V02_0410_S230_ROBERTO_6ba2e80c27d6.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.0,
+      "trim_end": 2.26,
+      "duration": 2.26,
+      "offset": 31.368,
+      "words": [
+        {
+          "sentence": "c48-st05-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.452
+        },
+        {
+          "sentence": "c48-st05-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.38,
+          "end": 0.58,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c48-st05-s01",
+          "word": 2,
+          "text": "lips",
+          "start": 0.58,
+          "end": 0.98,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c48-st05-s01",
+          "word": 3,
+          "text": "stay",
+          "start": 0.98,
+          "end": 1.34,
+          "prob": 0.831
+        },
+        {
+          "sentence": "c48-st05-s01",
+          "word": 4,
+          "text": "sealed",
+          "start": 1.34,
+          "end": 1.74,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c48-st05-s01",
+          "word": 5,
+          "text": "shut",
+          "start": 1.74,
+          "end": 2.1,
+          "prob": 0.748
+        }
+      ]
+    },
+    {
+      "order": 411,
+      "chapter": 48,
+      "sentence_id": "c48-st05-s02",
+      "paragraph_id": "c48-st05",
+      "scene_ids": [
+        "s230"
+      ],
+      "pages": [
+        62
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I act like I did not hear anything and those words do not hurt my soul.",
+      "src": "audio/clips/SOLT_C48_V02_0411_S230_ROBERTO_e1a423581271.mp3",
+      "original_duration": 5.352,
+      "trim_start": 0.25,
+      "trim_end": 5.352,
+      "duration": 5.102,
+      "offset": 33.628,
+      "words": [
+        {
+          "sentence": "c48-st05-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.83
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 1,
+          "text": "act",
+          "start": 0.42,
+          "end": 0.64,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 2,
+          "text": "like",
+          "start": 0.64,
+          "end": 0.82,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 3,
+          "text": "I",
+          "start": 0.82,
+          "end": 0.98,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 4,
+          "text": "did",
+          "start": 0.98,
+          "end": 1.14,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 5,
+          "text": "not",
+          "start": 1.14,
+          "end": 1.3,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 6,
+          "text": "hear",
+          "start": 1.3,
+          "end": 1.58,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 7,
+          "text": "anything",
+          "start": 1.58,
+          "end": 2.06,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 8,
+          "text": "and",
+          "start": 2.06,
+          "end": 2.74,
+          "prob": 0.194
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 9,
+          "text": "those",
+          "start": 2.74,
+          "end": 3.0,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 10,
+          "text": "words",
+          "start": 3.0,
+          "end": 3.4,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 11,
+          "text": "do",
+          "start": 3.4,
+          "end": 3.84,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 12,
+          "text": "not",
+          "start": 3.84,
+          "end": 4.14,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 13,
+          "text": "hurt",
+          "start": 4.14,
+          "end": 4.42,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 14,
+          "text": "my",
+          "start": 4.42,
+          "end": 4.64,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c48-st05-s02",
+          "word": 15,
+          "text": "soul",
+          "start": 4.64,
+          "end": 4.96,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 412,
+      "chapter": 48,
+      "sentence_id": "c48-st06-s01",
+      "paragraph_id": "c48-st06",
+      "scene_ids": [
+        "s231"
+      ],
+      "pages": [
+        63
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I pretend I am a sparrow soaring far away from those ugly words.",
+      "src": "audio/clips/SOLT_C48_V02_0412_S231_ROBERTO_84b2f689e2ac.mp3",
+      "original_duration": 5.664,
+      "trim_start": 0.0,
+      "trim_end": 5.664,
+      "duration": 5.664,
+      "offset": 38.73,
+      "words": [
+        {
+          "sentence": "c48-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.694
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 1,
+          "text": "pretend",
+          "start": 0.46,
+          "end": 0.94,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 2,
+          "text": "I",
+          "start": 0.94,
+          "end": 1.38,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 3,
+          "text": "am",
+          "start": 1.38,
+          "end": 1.54,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.54,
+          "end": 1.64,
+          "prob": 0.858
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 5,
+          "text": "sparrow",
+          "start": 1.64,
+          "end": 2.24,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 6,
+          "text": "soaring",
+          "start": 2.24,
+          "end": 2.88,
+          "prob": 0.611
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 7,
+          "text": "far",
+          "start": 2.88,
+          "end": 3.3,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 8,
+          "text": "away",
+          "start": 3.3,
+          "end": 3.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 9,
+          "text": "from",
+          "start": 3.7,
+          "end": 4.06,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 10,
+          "text": "those",
+          "start": 4.06,
+          "end": 4.3,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 11,
+          "text": "ugly",
+          "start": 4.3,
+          "end": 4.72,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c48-st06-s01",
+          "word": 12,
+          "text": "words",
+          "start": 4.72,
+          "end": 5.08,
+          "prob": 0.958
+        }
+      ]
+    }
+  ]
+}

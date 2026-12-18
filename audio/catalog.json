@@ -1,6 +1,6 @@
 {
-  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–42)",
-  "max_page": 42,
+  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–65)",
+  "max_page": 65,
   "chapters": [
     {
       "chapter": 1,
@@ -395,9 +395,230 @@
       "pages": [
         42
       ]
+    },
+    {
+      "chapter": 33,
+      "title": "MAMÁ DOES NOT WANT TO TALK",
+      "start_segment_index": 295,
+      "timing": "audio/ch33/timing.json",
+      "segments": 21,
+      "duration": 63.692,
+      "word_timing_coverage": 0.9937,
+      "pages": [
+        43,
+        44
+      ]
+    },
+    {
+      "chapter": 34,
+      "title": "ON THE NINTH NIGHT",
+      "start_segment_index": 316,
+      "timing": "audio/ch34/timing.json",
+      "segments": 7,
+      "duration": 58.706,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        45,
+        46
+      ]
+    },
+    {
+      "chapter": 35,
+      "title": "WHEN WE FINISH SINGING,",
+      "start_segment_index": 323,
+      "timing": "audio/ch35/timing.json",
+      "segments": 1,
+      "duration": 10.08,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        47
+      ]
+    },
+    {
+      "chapter": 36,
+      "title": "AFTER MIDNIGHT MASS",
+      "start_segment_index": 324,
+      "timing": "audio/ch36/timing.json",
+      "segments": 2,
+      "duration": 14.07,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        48
+      ]
+    },
+    {
+      "chapter": 37,
+      "title": "EVERYONE LINES UP",
+      "start_segment_index": 326,
+      "timing": "audio/ch37/timing.json",
+      "segments": 4,
+      "duration": 32.016,
+      "word_timing_coverage": 0.9859,
+      "pages": [
+        49
+      ]
+    },
+    {
+      "chapter": 38,
+      "title": "ANASTÁCIO PLUCKS GUITAR STRINGS",
+      "start_segment_index": 330,
+      "timing": "audio/ch38/timing.json",
+      "segments": 2,
+      "duration": 11.212,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        50
+      ]
+    },
+    {
+      "chapter": 39,
+      "title": "THE PIÑATA SWINGS",
+      "start_segment_index": 332,
+      "timing": "audio/ch39/timing.json",
+      "segments": 1,
+      "duration": 5.28,
+      "word_timing_coverage": 0.8889,
+      "pages": [
+        51
+      ]
+    },
+    {
+      "chapter": 40,
+      "title": "MY HEART POUNDS",
+      "start_segment_index": 333,
+      "timing": "audio/ch40/timing.json",
+      "segments": 1,
+      "duration": 7.32,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        52
+      ]
+    },
+    {
+      "chapter": 41,
+      "title": "BOOM!",
+      "start_segment_index": 334,
+      "timing": "audio/ch41/timing.json",
+      "segments": 2,
+      "duration": 5.81,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        53
+      ]
+    },
+    {
+      "chapter": 42,
+      "title": "DISAPPOINTMENT IS BITTER",
+      "start_segment_index": 336,
+      "timing": "audio/ch42/timing.json",
+      "segments": 2,
+      "duration": 6.312,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        54
+      ]
+    },
+    {
+      "chapter": 43,
+      "title": "I DISAPPEAR INTO",
+      "start_segment_index": 338,
+      "timing": "audio/ch43/timing.json",
+      "segments": 25,
+      "duration": 79.77,
+      "word_timing_coverage": 0.99,
+      "pages": [
+        55,
+        56
+      ]
+    },
+    {
+      "chapter": 44,
+      "title": "PAPÁ WALKS ME BACK TO THE PARTY",
+      "start_segment_index": 363,
+      "timing": "audio/ch44/timing.json",
+      "segments": 19,
+      "duration": 64.192,
+      "word_timing_coverage": 0.987,
+      "pages": [
+        57,
+        58
+      ]
+    },
+    {
+      "chapter": 45,
+      "title": "CHRISTMAS DAY IN LA COLONIA",
+      "start_segment_index": 382,
+      "timing": "audio/ch45/timing.json",
+      "segments": 2,
+      "duration": 14.712,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        59
+      ]
+    },
+    {
+      "chapter": 46,
+      "title": "MERCEDES AND BEATRICE",
+      "start_segment_index": 384,
+      "timing": "audio/ch46/timing.json",
+      "segments": 4,
+      "duration": 18.36,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        60
+      ]
+    },
+    {
+      "chapter": 47,
+      "title": "TAP! TAP!",
+      "start_segment_index": 388,
+      "timing": "audio/ch47/timing.json",
+      "segments": 18,
+      "duration": 22.822,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        61
+      ]
+    },
+    {
+      "chapter": 48,
+      "title": "TWO MEN GLANCE AT EACH OTHER",
+      "start_segment_index": 406,
+      "timing": "audio/ch48/timing.json",
+      "segments": 7,
+      "duration": 44.394,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        62,
+        63
+      ]
+    },
+    {
+      "chapter": 49,
+      "title": "WE BURST THROUGH THE TREES",
+      "start_segment_index": 413,
+      "timing": "audio/ch49/timing.json",
+      "segments": 1,
+      "duration": 11.544,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        64
+      ]
+    },
+    {
+      "chapter": 50,
+      "title": "EVERYONE WHOOPS",
+      "start_segment_index": 414,
+      "timing": "audio/ch50/timing.json",
+      "segments": 2,
+      "duration": 5.994,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        65
+      ]
     }
   ],
-  "total_segments": 295,
-  "total_duration": 1094.6,
-  "word_timing_coverage": 0.9912
+  "total_segments": 416,
+  "total_duration": 1570.886,
+  "word_timing_coverage": 0.992
 }
