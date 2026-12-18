@@ -1,0 +1,1705 @@
+{
+  "chapter": 13,
+  "title": "WORDS SPILL FROM MAMÁ’S MOUTH",
+  "duration": 56.336,
+  "timing_coverage": 0.9792,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 99,
+      "chapter": 13,
+      "sentence_id": "c13-st01-s01",
+      "paragraph_id": "c13-st01",
+      "scene_ids": [
+        "s049"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WORDS SPILL FROM MAMÁ’S MOUTH in a fast-moving stream.",
+      "src": "audio/clips/SOLT_C13_V02_0099_S049_ROBERTO_9c65f9f36aa9.mp3",
+      "original_duration": 4.752,
+      "trim_start": 0.0,
+      "trim_end": 4.46,
+      "duration": 4.46,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c13-st01-s01",
+          "word": 0,
+          "text": "WORDS",
+          "start": 0.0,
+          "end": 0.86,
+          "prob": 0.48
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 1,
+          "text": "SPILL",
+          "start": 0.86,
+          "end": 1.26,
+          "prob": 0.69
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 2,
+          "text": "FROM",
+          "start": 1.26,
+          "end": 1.56,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 3,
+          "text": "MAMÁ’S",
+          "start": 1.56,
+          "end": 2.04,
+          "prob": 0.101
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 4,
+          "text": "MOUTH",
+          "start": 2.04,
+          "end": 2.52,
+          "prob": 0.799
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 5,
+          "text": "in",
+          "start": 2.52,
+          "end": 2.76,
+          "prob": 0.087
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 6,
+          "text": "a",
+          "start": 2.76,
+          "end": 2.88,
+          "prob": 0.752
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 7,
+          "text": "fast-moving",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c13-st01-s01",
+          "word": 8,
+          "text": "stream",
+          "start": 3.76,
+          "end": 4.16,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 100,
+      "chapter": 13,
+      "sentence_id": "c13-st01-s02",
+      "paragraph_id": "c13-st01",
+      "scene_ids": [
+        "s049"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Today we have Mass and the feast for el Día de la Virgen de Guadalupe,",
+      "src": "audio/clips/SOLT_C13_V02_0100_S049_MAMA_f53e7a606861.mp3",
+      "original_duration": 5.4,
+      "trim_start": 0.23,
+      "trim_end": 5.21,
+      "duration": 4.98,
+      "offset": 4.46,
+      "words": [
+        {
+          "sentence": "c13-st01-s02",
+          "word": 0,
+          "text": "Today",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.013
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 1,
+          "text": "we",
+          "start": 0.64,
+          "end": 1.1,
+          "prob": 0.651
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 2,
+          "text": "have",
+          "start": 1.1,
+          "end": 1.34,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 3,
+          "text": "Mass",
+          "start": 1.34,
+          "end": 1.72,
+          "prob": 0.137
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 4,
+          "text": "and",
+          "start": 1.72,
+          "end": 2.28,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 5,
+          "text": "the",
+          "start": 2.28,
+          "end": 2.4,
+          "prob": 0.148
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 6,
+          "text": "feast",
+          "start": 2.4,
+          "end": 2.9,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 7,
+          "text": "for",
+          "start": 2.9,
+          "end": 3.1,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 8,
+          "text": "el",
+          "start": 3.1,
+          "end": 3.28,
+          "prob": 0.078
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 9,
+          "text": "Día",
+          "start": 3.28,
+          "end": 3.58,
+          "prob": 0.721
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 10,
+          "text": "de",
+          "start": 3.58,
+          "end": 3.72,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 11,
+          "text": "la",
+          "start": 3.72,
+          "end": 3.86,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 12,
+          "text": "Virgen",
+          "start": 3.86,
+          "end": 4.26,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 13,
+          "text": "de",
+          "start": 4.26,
+          "end": 4.44,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st01-s02",
+          "word": 14,
+          "text": "Guadalupe",
+          "start": 4.44,
+          "end": 5.08,
+          "prob": 0.965
+        }
+      ]
+    },
+    {
+      "order": 101,
+      "chapter": 13,
+      "sentence_id": "c13-st01-s03",
+      "paragraph_id": "c13-st01",
+      "scene_ids": [
+        "s049"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she says.",
+      "src": "audio/clips/SOLT_C13_V02_0101_S049_ROBERTO_477b22421ead.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.24,
+      "trim_end": 1.02,
+      "duration": 0.78,
+      "offset": 9.44,
+      "words": [
+        {
+          "sentence": "c13-st01-s03",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.728
+        },
+        {
+          "sentence": "c13-st01-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.46,
+          "end": 0.78,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 102,
+      "chapter": 13,
+      "sentence_id": "c13-st01-s04",
+      "paragraph_id": "c13-st01",
+      "scene_ids": [
+        "s049"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "I still have so many things to do.",
+      "src": "audio/clips/SOLT_C13_V02_0102_S049_MAMA_a1f4675cc196.mp3",
+      "original_duration": 3.264,
+      "trim_start": 0.23,
+      "trim_end": 3.264,
+      "duration": 3.034,
+      "offset": 10.22,
+      "words": [
+        {
+          "sentence": "c13-st01-s04",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 1,
+          "text": "still",
+          "start": 0.4,
+          "end": 0.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 2,
+          "text": "have",
+          "start": 0.78,
+          "end": 1.08,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 3,
+          "text": "so",
+          "start": 1.08,
+          "end": 1.38,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 4,
+          "text": "many",
+          "start": 1.38,
+          "end": 1.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 5,
+          "text": "things",
+          "start": 1.84,
+          "end": 2.42,
+          "prob": 0.332
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 6,
+          "text": "to",
+          "start": 2.42,
+          "end": 2.5,
+          "prob": 0.018
+        },
+        {
+          "sentence": "c13-st01-s04",
+          "word": 7,
+          "text": "do",
+          "start": 2.5,
+          "end": 2.74,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 103,
+      "chapter": 13,
+      "sentence_id": "c13-st02-s01",
+      "paragraph_id": "c13-st02",
+      "scene_ids": [
+        "s050"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She thrusts a handful of clothespins at me and goes back to the house.",
+      "src": "audio/clips/SOLT_C13_V02_0103_S050_ROBERTO_fb861cbd497e.mp3",
+      "original_duration": 5.16,
+      "trim_start": 0.0,
+      "trim_end": 5.16,
+      "duration": 5.16,
+      "offset": 13.254,
+      "words": [
+        {
+          "sentence": "c13-st02-s01",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.897
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 1,
+          "text": "thrusts",
+          "start": 0.54,
+          "end": 1.22,
+          "prob": 0.396
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 2,
+          "text": "a",
+          "start": 1.22,
+          "end": 1.32,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 3,
+          "text": "handful",
+          "start": 1.32,
+          "end": 1.8,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 4,
+          "text": "of",
+          "start": 1.8,
+          "end": 2.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 5,
+          "text": "clothespins",
+          "start": 2.02,
+          "end": 2.74,
+          "prob": 0.694
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 6,
+          "text": "at",
+          "start": 2.74,
+          "end": 2.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 7,
+          "text": "me",
+          "start": 2.88,
+          "end": 3.08,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 8,
+          "text": "and",
+          "start": 3.08,
+          "end": 3.6,
+          "prob": 0.814
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 9,
+          "text": "goes",
+          "start": 3.6,
+          "end": 3.8,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 10,
+          "text": "back",
+          "start": 3.8,
+          "end": 4.12,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 11,
+          "text": "to",
+          "start": 4.12,
+          "end": 4.34,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.34,
+          "end": 4.5,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c13-st02-s01",
+          "word": 13,
+          "text": "house",
+          "start": 4.5,
+          "end": 4.76,
+          "prob": 0.954
+        }
+      ]
+    },
+    {
+      "order": 104,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s01",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mercedes and Beatrice bicker over the basket of wet clothes.",
+      "src": "audio/clips/SOLT_C13_V02_0104_S051_ROBERTO_1974d47ee59d.mp3",
+      "original_duration": 5.28,
+      "trim_start": 0.0,
+      "trim_end": 4.95,
+      "duration": 4.95,
+      "offset": 18.414,
+      "words": [
+        {
+          "sentence": "c13-st03-s01",
+          "word": 0,
+          "text": "Mercedes",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.84,
+          "end": 1.38,
+          "prob": 0.848
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 2,
+          "text": "Beatrice",
+          "start": 1.38,
+          "end": 2.04,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 3,
+          "text": "bicker",
+          "start": 2.04,
+          "end": 2.62,
+          "prob": 0.399
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 4,
+          "text": "over",
+          "start": 2.62,
+          "end": 3.04,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 5,
+          "text": "the",
+          "start": 3.04,
+          "end": 3.2,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 6,
+          "text": "basket",
+          "start": 3.2,
+          "end": 3.66,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 7,
+          "text": "of",
+          "start": 3.66,
+          "end": 3.98,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 8,
+          "text": "wet",
+          "start": 3.98,
+          "end": 4.18,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c13-st03-s01",
+          "word": 9,
+          "text": "clothes",
+          "start": 4.18,
+          "end": 4.62,
+          "prob": 0.946
+        }
+      ]
+    },
+    {
+      "order": 105,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s02",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "mercedes",
+      "speaker": "Mercedes Alvarez",
+      "voice": "Aoede",
+      "kind": "dialogue",
+      "text": "I’m hanging much more,",
+      "src": "audio/clips/SOLT_C13_V02_0105_S051_MERCEDES_b84dce025ff6.mp3",
+      "original_duration": 2.232,
+      "trim_start": 0.23,
+      "trim_end": 2.0,
+      "duration": 1.77,
+      "offset": 23.364,
+      "words": [
+        {
+          "sentence": "c13-st03-s02",
+          "word": 0,
+          "text": "I’m",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.321
+        },
+        {
+          "sentence": "c13-st03-s02",
+          "word": 1,
+          "text": "hanging",
+          "start": 0.5,
+          "end": 0.86,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c13-st03-s02",
+          "word": 2,
+          "text": "much",
+          "start": 0.86,
+          "end": 1.2,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c13-st03-s02",
+          "word": 3,
+          "text": "more",
+          "start": 1.2,
+          "end": 1.66,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 106,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s03",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Mercedes.",
+      "src": "audio/clips/SOLT_C13_V02_0106_S051_ROBERTO_1f0fd761e5a8.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.27,
+      "trim_end": 1.44,
+      "duration": 1.17,
+      "offset": 25.134,
+      "words": [
+        {
+          "sentence": "c13-st03-s03",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.206
+        },
+        {
+          "sentence": "c13-st03-s03",
+          "word": 1,
+          "text": "Mercedes",
+          "start": 0.58,
+          "end": 0.9,
+          "prob": 0.83
+        }
+      ]
+    },
+    {
+      "order": 107,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s04",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "beatrice",
+      "speaker": "Beatrice Alvarez",
+      "voice": "Autonoe",
+      "kind": "dialogue",
+      "text": "No, I am,",
+      "src": "audio/clips/SOLT_C13_V02_0107_S051_BEATRICE_25e7eb0306bd.mp3",
+      "original_duration": 1.68,
+      "trim_start": 0.21,
+      "trim_end": 1.5,
+      "duration": 1.29,
+      "offset": 26.304,
+      "words": [
+        {
+          "sentence": "c13-st03-s04",
+          "word": 0,
+          "text": "No",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.696
+        },
+        {
+          "sentence": "c13-st03-s04",
+          "word": 1,
+          "text": "I",
+          "start": 0.7,
+          "end": 0.84,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c13-st03-s04",
+          "word": 2,
+          "text": "am",
+          "start": 0.84,
+          "end": 1.12,
+          "prob": 0.792
+        }
+      ]
+    },
+    {
+      "order": 108,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s05",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Beatrice.",
+      "src": "audio/clips/SOLT_C13_V02_0108_S051_ROBERTO_c344a040b2c0.mp3",
+      "original_duration": 1.512,
+      "trim_start": 0.26,
+      "trim_end": 1.36,
+      "duration": 1.1,
+      "offset": 27.594,
+      "words": [
+        {
+          "sentence": "c13-st03-s05",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.592
+        },
+        {
+          "sentence": "c13-st03-s05",
+          "word": 1,
+          "text": "Beatrice",
+          "start": 0.56,
+          "end": 1.22,
+          "prob": 0.269
+        }
+      ]
+    },
+    {
+      "order": 109,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s06",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Where is Antonio?",
+      "src": "audio/clips/SOLT_C13_V02_0109_S051_ROBERTO_0d9c97fb5091.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.25,
+      "trim_end": 1.45,
+      "duration": 1.2,
+      "offset": 28.694,
+      "words": [
+        {
+          "sentence": "c13-st03-s06",
+          "word": 0,
+          "text": "Where",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.495
+        },
+        {
+          "sentence": "c13-st03-s06",
+          "word": 1,
+          "text": "is",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c13-st03-s06",
+          "word": 2,
+          "text": "Antonio",
+          "start": 0.68,
+          "end": 1.04,
+          "prob": 0.932
+        }
+      ]
+    },
+    {
+      "order": 110,
+      "chapter": 13,
+      "sentence_id": "c13-st03-s07",
+      "paragraph_id": "c13-st03",
+      "scene_ids": [
+        "s051",
+        "s052"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask, but they both ignore me.",
+      "src": "audio/clips/SOLT_C13_V02_0110_S051_ROBERTO_35c6ffc46d6c.mp3",
+      "original_duration": 3.024,
+      "trim_start": 0.22,
+      "trim_end": 3.024,
+      "duration": 2.804,
+      "offset": 29.894,
+      "words": [
+        {
+          "sentence": "c13-st03-s07",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.853
+        },
+        {
+          "sentence": "c13-st03-s07",
+          "word": 1,
+          "text": "ask",
+          "start": 0.44,
+          "end": 0.9,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c13-st03-s07",
+          "word": 2,
+          "text": "but",
+          "start": 1.22,
+          "end": 1.52,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c13-st03-s07",
+          "word": 3,
+          "text": "they",
+          "start": 1.52,
+          "end": 1.7,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c13-st03-s07",
+          "word": 4,
+          "text": "both",
+          "start": 1.7,
+          "end": 2.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c13-st03-s07",
+          "word": 5,
+          "text": "ignore",
+          "start": 2.0,
+          "end": 2.4,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st03-s07",
+          "word": 6,
+          "text": "me",
+          "start": 2.4,
+          "end": 2.68,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 111,
+      "chapter": 13,
+      "sentence_id": "c13-st04-s01",
+      "paragraph_id": "c13-st04",
+      "scene_ids": [
+        "s053"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I do not want to hang dripping clothes in the cold December sun when there are books in my bag calling me.",
+      "src": "audio/clips/SOLT_C13_V02_0111_S053_ROBERTO_18186e55fef2.mp3",
+      "original_duration": 6.792,
+      "trim_start": 0.0,
+      "trim_end": 6.792,
+      "duration": 6.792,
+      "offset": 32.698,
+      "words": [
+        {
+          "sentence": "c13-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 1,
+          "text": "do",
+          "start": 0.44,
+          "end": 0.68,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.68,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 3,
+          "text": "want",
+          "start": 0.88,
+          "end": 1.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.12,
+          "end": 1.36,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 5,
+          "text": "hang",
+          "start": 1.36,
+          "end": 1.6,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 6,
+          "text": "dripping",
+          "start": 1.6,
+          "end": 2.0,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 7,
+          "text": "clothes",
+          "start": 2.0,
+          "end": 2.46,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 8,
+          "text": "in",
+          "start": 2.46,
+          "end": 2.76,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 9,
+          "text": "the",
+          "start": 2.76,
+          "end": 2.88,
+          "prob": 0.043
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 10,
+          "text": "cold",
+          "start": 2.88,
+          "end": 3.12,
+          "prob": 0.858
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 11,
+          "text": "December",
+          "start": 3.12,
+          "end": 3.54,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 12,
+          "text": "sun",
+          "start": 3.54,
+          "end": 4.04,
+          "prob": 0.808
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 13,
+          "text": "when",
+          "start": 4.04,
+          "end": 4.62,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 14,
+          "text": "there",
+          "start": 4.62,
+          "end": 4.76,
+          "prob": 0.027
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 15,
+          "text": "are",
+          "start": 4.76,
+          "end": 4.86,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 16,
+          "text": "books",
+          "start": 4.86,
+          "end": 5.14,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 17,
+          "text": "in",
+          "start": 5.14,
+          "end": 5.34,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 18,
+          "text": "my",
+          "start": 5.34,
+          "end": 5.48,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 19,
+          "text": "bag",
+          "start": 5.48,
+          "end": 5.7,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 20,
+          "text": "calling",
+          "start": 5.7,
+          "end": 6.16,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c13-st04-s01",
+          "word": 21,
+          "text": "me",
+          "start": 6.16,
+          "end": 6.4,
+          "prob": 0.906
+        }
+      ]
+    },
+    {
+      "order": 112,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s01",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I squeeze the clothespin open and grab a shirt from the basket.",
+      "src": "audio/clips/SOLT_C13_V02_0112_S054_ROBERTO_4fa4468cf149.mp3",
+      "original_duration": 4.56,
+      "trim_start": 0.0,
+      "trim_end": 4.39,
+      "duration": 4.39,
+      "offset": 39.49,
+      "words": [
+        {
+          "sentence": "c13-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 1,
+          "text": "squeeze",
+          "start": 0.42,
+          "end": 0.82,
+          "prob": 0.57
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.82,
+          "end": 1.16,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 3,
+          "text": "clothespin",
+          "start": 1.16,
+          "end": 1.82,
+          "prob": 0.624
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 4,
+          "text": "open",
+          "start": 1.82,
+          "end": 2.28,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.28,
+          "end": 2.78,
+          "prob": 0.889
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 6,
+          "text": "grab",
+          "start": 2.78,
+          "end": 3.02,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 7,
+          "text": "a",
+          "start": 3.02,
+          "end": 3.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 8,
+          "text": "shirt",
+          "start": 3.2,
+          "end": 3.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 9,
+          "text": "from",
+          "start": 3.46,
+          "end": 3.68,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.68,
+          "end": 3.82,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c13-st05-s01",
+          "word": 11,
+          "text": "basket",
+          "start": 3.82,
+          "end": 4.2,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 113,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s02",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "They are building something on Olive Street,",
+      "src": "audio/clips/SOLT_C13_V02_0113_S054_ROBERTO_5a49988fda16.mp3",
+      "original_duration": 2.784,
+      "trim_start": 0.24,
+      "trim_end": 2.67,
+      "duration": 2.43,
+      "offset": 43.88,
+      "words": [
+        {
+          "sentence": "c13-st05-s02",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c13-st05-s02",
+          "word": 1,
+          "text": "are",
+          "start": 0.5,
+          "end": 0.62,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c13-st05-s02",
+          "word": 2,
+          "text": "building",
+          "start": 0.62,
+          "end": 0.98,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st05-s02",
+          "word": 3,
+          "text": "something",
+          "start": 0.98,
+          "end": 1.46,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c13-st05-s02",
+          "word": 4,
+          "text": "on",
+          "start": 1.46,
+          "end": 1.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c13-st05-s02",
+          "word": 5,
+          "text": "Olive",
+          "start": 1.72,
+          "end": 2.04,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c13-st05-s02",
+          "word": 6,
+          "text": "Street",
+          "start": 2.04,
+          "end": 2.44,
+          "prob": 0.956
+        }
+      ]
+    },
+    {
+      "order": 114,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s03",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I tell them.",
+      "src": "audio/clips/SOLT_C13_V02_0114_S054_ROBERTO_724b09c24d9c.mp3",
+      "original_duration": 1.152,
+      "trim_start": 0.2,
+      "trim_end": 1.01,
+      "duration": 0.81,
+      "offset": 46.31,
+      "words": [
+        {
+          "sentence": "c13-st05-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c13-st05-s03",
+          "word": 1,
+          "text": "tell",
+          "start": 0.38,
+          "end": 0.66,
+          "prob": 0.287
+        },
+        {
+          "sentence": "c13-st05-s03",
+          "word": 2,
+          "text": "them",
+          "start": 0.66,
+          "end": 0.9,
+          "prob": 0.016
+        }
+      ]
+    },
+    {
+      "order": 115,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s04",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "beatrice",
+      "speaker": "Beatrice Alvarez",
+      "voice": "Autonoe",
+      "kind": "dialogue",
+      "text": "Building what?",
+      "src": "audio/clips/SOLT_C13_V02_0115_S054_BEATRICE_c16867308b67.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.13,
+      "trim_end": 1.09,
+      "duration": 0.96,
+      "offset": 47.12,
+      "words": [
+        {
+          "sentence": "c13-st05-s04",
+          "word": 0,
+          "text": "Building",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c13-st05-s04",
+          "word": 1,
+          "text": "what",
+          "start": 0.58,
+          "end": 0.9,
+          "prob": 0.618
+        }
+      ]
+    },
+    {
+      "order": 116,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s05",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Beatrice.",
+      "src": "audio/clips/SOLT_C13_V02_0116_S054_ROBERTO_9772809eb3bf.mp3",
+      "original_duration": 1.752,
+      "trim_start": 0.25,
+      "trim_end": 1.57,
+      "duration": 1.32,
+      "offset": 48.08,
+      "words": [
+        {
+          "sentence": "c13-st05-s05",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.31
+        },
+        {
+          "sentence": "c13-st05-s05",
+          "word": 1,
+          "text": "Beatrice",
+          "start": 0.6,
+          "end": 1.38,
+          "prob": 0.501
+        }
+      ]
+    },
+    {
+      "order": 117,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s06",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "mercedes",
+      "speaker": "Mercedes Alvarez",
+      "voice": "Aoede",
+      "kind": "dialogue",
+      "text": "Let’s just finish this,",
+      "src": "audio/clips/SOLT_C13_V02_0117_S054_MERCEDES_e3d739485bd8.mp3",
+      "original_duration": 1.8,
+      "trim_start": 0.21,
+      "trim_end": 1.61,
+      "duration": 1.4,
+      "offset": 49.4,
+      "words": [
+        {
+          "sentence": "c13-st05-s06",
+          "word": 0,
+          "text": "Let’s",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.413
+        },
+        {
+          "sentence": "c13-st05-s06",
+          "word": 1,
+          "text": "just",
+          "start": 0.44,
+          "end": 0.54,
+          "prob": 0.799
+        },
+        {
+          "sentence": "c13-st05-s06",
+          "word": 2,
+          "text": "finish",
+          "start": 0.54,
+          "end": 0.88,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c13-st05-s06",
+          "word": 3,
+          "text": "this",
+          "start": 1.18,
+          "end": 1.44,
+          "prob": 0.015
+        }
+      ]
+    },
+    {
+      "order": 118,
+      "chapter": 13,
+      "sentence_id": "c13-st05-s07",
+      "paragraph_id": "c13-st05",
+      "scene_ids": [
+        "s054",
+        "s055",
+        "s056"
+      ],
+      "pages": [
+        16
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Mercedes.",
+      "src": "audio/clips/SOLT_C13_V02_0118_S054_ROBERTO_818703fd6191.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.2,
+      "trim_end": 1.464,
+      "duration": 1.264,
+      "offset": 50.8,
+      "words": [
+        {
+          "sentence": "c13-st05-s07",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c13-st05-s07",
+          "word": 1,
+          "text": "Mercedes",
+          "start": 0.7,
+          "end": 1.08,
+          "prob": 0.117
+        }
+      ]
+    },
+    {
+      "order": 119,
+      "chapter": 13,
+      "sentence_id": "c13-st06-s01",
+      "paragraph_id": "c13-st06",
+      "scene_ids": [
+        "s057"
+      ],
+      "pages": [
+        17
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Being the youngest means being talked over most of the time.",
+      "src": "audio/clips/SOLT_C13_V02_0119_S057_ROBERTO_93647f93284b.mp3",
+      "original_duration": 4.272,
+      "trim_start": 0.0,
+      "trim_end": 4.272,
+      "duration": 4.272,
+      "offset": 52.064,
+      "words": [
+        {
+          "sentence": "c13-st06-s01",
+          "word": 0,
+          "text": "Being",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.7
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.68,
+          "end": 0.92,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 2,
+          "text": "youngest",
+          "start": 0.92,
+          "end": 1.48,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 3,
+          "text": "means",
+          "start": 1.48,
+          "end": 1.92,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 4,
+          "text": "being",
+          "start": 1.92,
+          "end": 2.26,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 5,
+          "text": "talked",
+          "start": 2.26,
+          "end": 2.74,
+          "prob": 0.33
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 6,
+          "text": "over",
+          "start": 2.74,
+          "end": 3.02,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 7,
+          "text": "most",
+          "start": 3.02,
+          "end": 3.3,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 8,
+          "text": "of",
+          "start": 3.3,
+          "end": 3.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.48,
+          "end": 3.58,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c13-st06-s01",
+          "word": 10,
+          "text": "time",
+          "start": 3.58,
+          "end": 3.88,
+          "prob": 0.107
+        }
+      ]
+    }
+  ]
+}

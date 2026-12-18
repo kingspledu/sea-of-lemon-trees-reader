@@ -1,0 +1,1180 @@
+{
+  "chapter": 16,
+  "title": "MAMÁ TALKS IN A SOFT VOICE",
+  "duration": 61.326,
+  "timing_coverage": 0.9915,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 124,
+      "chapter": 16,
+      "sentence_id": "c16-st01-s01",
+      "paragraph_id": "c16-st01",
+      "scene_ids": [
+        "s062",
+        "s063"
+      ],
+      "pages": [
+        20
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MAMÁ TALKS IN A SOFT VOICE about when they —mis tíos y tías, padrinos y madrinas— came from Baja California.",
+      "src": "audio/clips/SOLT_C16_V02_0124_S062_ROBERTO_acbaed1c4b3c.mp3",
+      "original_duration": 12.024,
+      "trim_start": 0.0,
+      "trim_end": 11.55,
+      "duration": 11.55,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c16-st01-s01",
+          "word": 0,
+          "text": "MAMÁ",
+          "start": 1.82,
+          "end": 2.62,
+          "prob": 0.03
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 1,
+          "text": "TALKS",
+          "start": 2.62,
+          "end": 3.26,
+          "prob": 0.405
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 2,
+          "text": "IN",
+          "start": 3.26,
+          "end": 3.34,
+          "prob": 0.44
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 3,
+          "text": "A",
+          "start": 3.34,
+          "end": 3.44,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 4,
+          "text": "SOFT",
+          "start": 3.44,
+          "end": 3.86,
+          "prob": 0.649
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 5,
+          "text": "VOICE",
+          "start": 3.86,
+          "end": 4.2,
+          "prob": 0.063
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 6,
+          "text": "about",
+          "start": 4.2,
+          "end": 5.12,
+          "prob": 0.307
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 7,
+          "text": "when",
+          "start": 5.12,
+          "end": 5.38,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 8,
+          "text": "they",
+          "start": 5.38,
+          "end": 5.82,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 9,
+          "text": "mis",
+          "start": 5.82,
+          "end": 6.36,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 10,
+          "text": "tíos",
+          "start": 6.36,
+          "end": 6.94,
+          "prob": 0.407
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 11,
+          "text": "y",
+          "start": 6.94,
+          "end": 7.06,
+          "prob": 0.224
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 12,
+          "text": "tías",
+          "start": 7.06,
+          "end": 7.44,
+          "prob": 0.102
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 13,
+          "text": "padrinos",
+          "start": 7.98,
+          "end": 8.46,
+          "prob": 0.642
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 14,
+          "text": "y",
+          "start": 8.46,
+          "end": 8.62,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 15,
+          "text": "madrinas",
+          "start": 8.62,
+          "end": 9.9,
+          "prob": 0.721
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 16,
+          "text": "came",
+          "start": 9.9,
+          "end": 10.06,
+          "prob": 0.215
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 17,
+          "text": "from",
+          "start": 10.06,
+          "end": 10.32,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 18,
+          "text": "Baja",
+          "start": 10.32,
+          "end": 10.68,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c16-st01-s01",
+          "word": 19,
+          "text": "California",
+          "start": 10.68,
+          "end": 11.3,
+          "prob": 0.893
+        }
+      ]
+    },
+    {
+      "order": 125,
+      "chapter": 16,
+      "sentence_id": "c16-st01-s02",
+      "paragraph_id": "c16-st01",
+      "scene_ids": [
+        "s062",
+        "s063"
+      ],
+      "pages": [
+        20
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Some of them crossed mountains, rivers, deserts, riding horses and wagons.",
+      "src": "audio/clips/SOLT_C16_V02_0125_S062_ROBERTO_dbf08eb04a2e.mp3",
+      "original_duration": 6.6,
+      "trim_start": 0.24,
+      "trim_end": 6.6,
+      "duration": 6.36,
+      "offset": 11.55,
+      "words": [
+        {
+          "sentence": "c16-st01-s02",
+          "word": 0,
+          "text": "Some",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 1,
+          "text": "of",
+          "start": 0.56,
+          "end": 0.7,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 2,
+          "text": "them",
+          "start": 0.7,
+          "end": 0.98,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 3,
+          "text": "crossed",
+          "start": 0.98,
+          "end": 1.42,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 4,
+          "text": "mountains",
+          "start": 1.42,
+          "end": 2.08,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 5,
+          "text": "rivers",
+          "start": 2.76,
+          "end": 2.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 6,
+          "text": "deserts",
+          "start": 3.58,
+          "end": 4.46,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 7,
+          "text": "riding",
+          "start": 4.5,
+          "end": 4.88,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 8,
+          "text": "horses",
+          "start": 4.88,
+          "end": 5.34,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 9,
+          "text": "and",
+          "start": 5.34,
+          "end": 5.7,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c16-st01-s02",
+          "word": 10,
+          "text": "wagons",
+          "start": 5.7,
+          "end": 6.26,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 126,
+      "chapter": 16,
+      "sentence_id": "c16-st02-s01",
+      "paragraph_id": "c16-st02",
+      "scene_ids": [
+        "s064"
+      ],
+      "pages": [
+        20
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Still others sailed across an ocean stretching out to infinity on a steamboat.",
+      "src": "audio/clips/SOLT_C16_V02_0126_S064_ROBERTO_3a43dfc8a261.mp3",
+      "original_duration": 6.84,
+      "trim_start": 0.0,
+      "trim_end": 6.84,
+      "duration": 6.84,
+      "offset": 17.91,
+      "words": [
+        {
+          "sentence": "c16-st02-s01",
+          "word": 0,
+          "text": "Still",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 1,
+          "text": "others",
+          "start": 0.66,
+          "end": 1.2,
+          "prob": 0.591
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 2,
+          "text": "sailed",
+          "start": 1.2,
+          "end": 1.7,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 3,
+          "text": "across",
+          "start": 1.7,
+          "end": 2.14,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 4,
+          "text": "an",
+          "start": 2.14,
+          "end": 2.46,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 5,
+          "text": "ocean",
+          "start": 2.46,
+          "end": 2.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 6,
+          "text": "stretching",
+          "start": 2.86,
+          "end": 3.78,
+          "prob": 0.374
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 7,
+          "text": "out",
+          "start": 3.78,
+          "end": 4.12,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 8,
+          "text": "to",
+          "start": 4.12,
+          "end": 4.36,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 9,
+          "text": "infinity",
+          "start": 4.36,
+          "end": 4.86,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 10,
+          "text": "on",
+          "start": 4.86,
+          "end": 5.62,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 11,
+          "text": "a",
+          "start": 5.62,
+          "end": 5.76,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c16-st02-s01",
+          "word": 12,
+          "text": "steamboat",
+          "start": 5.76,
+          "end": 6.4,
+          "prob": 0.901
+        }
+      ]
+    },
+    {
+      "order": 127,
+      "chapter": 16,
+      "sentence_id": "c16-st03-s01",
+      "paragraph_id": "c16-st03",
+      "scene_ids": [
+        "s065"
+      ],
+      "pages": [
+        20
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Fleeing the dictatorship of Porfirio Díaz, and the orange-red fire of the Mexican Revolution licking at their heels.",
+      "src": "audio/clips/SOLT_C16_V02_0127_S065_ROBERTO_874a6187bbdf.mp3",
+      "original_duration": 9.192,
+      "trim_start": 0.0,
+      "trim_end": 9.192,
+      "duration": 9.192,
+      "offset": 24.75,
+      "words": [
+        {
+          "sentence": "c16-st03-s01",
+          "word": 0,
+          "text": "Fleeing",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.61
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.8,
+          "end": 0.98,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 2,
+          "text": "dictatorship",
+          "start": 0.98,
+          "end": 1.58,
+          "prob": 0.868
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 3,
+          "text": "of",
+          "start": 1.58,
+          "end": 2.1,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 4,
+          "text": "Porfirio",
+          "start": 2.1,
+          "end": 2.76,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 5,
+          "text": "Díaz",
+          "start": 2.76,
+          "end": 3.26,
+          "prob": 0.468
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 6,
+          "text": "and",
+          "start": 3.8,
+          "end": 3.94,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 7,
+          "text": "the",
+          "start": 3.94,
+          "end": 4.08,
+          "prob": 0.095
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 8,
+          "text": "orange-red",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 9,
+          "text": "fire",
+          "start": 4.88,
+          "end": 5.42,
+          "prob": 0.863
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 10,
+          "text": "of",
+          "start": 5.42,
+          "end": 5.74,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 11,
+          "text": "the",
+          "start": 5.74,
+          "end": 5.88,
+          "prob": 0.111
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 12,
+          "text": "Mexican",
+          "start": 5.88,
+          "end": 6.32,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 13,
+          "text": "Revolution",
+          "start": 6.32,
+          "end": 7.1,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 14,
+          "text": "licking",
+          "start": 7.1,
+          "end": 8.08,
+          "prob": 0.549
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 15,
+          "text": "at",
+          "start": 8.08,
+          "end": 8.3,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 16,
+          "text": "their",
+          "start": 8.3,
+          "end": 8.48,
+          "prob": 0.416
+        },
+        {
+          "sentence": "c16-st03-s01",
+          "word": 17,
+          "text": "heels",
+          "start": 8.48,
+          "end": 8.82,
+          "prob": 0.846
+        }
+      ]
+    },
+    {
+      "order": 128,
+      "chapter": 16,
+      "sentence_id": "c16-st04-s01",
+      "paragraph_id": "c16-st04",
+      "scene_ids": [
+        "s066"
+      ],
+      "pages": [
+        20
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá talks in a soft voice about when there was only a road from there to here, and the border only existed in people’s minds.",
+      "src": "audio/clips/SOLT_C16_V02_0128_S066_ROBERTO_2d8f67520eb6.mp3",
+      "original_duration": 10.08,
+      "trim_start": 0.0,
+      "trim_end": 10.08,
+      "duration": 10.08,
+      "offset": 33.942,
+      "words": [
+        {
+          "sentence": "c16-st04-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.076
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 1,
+          "text": "talks",
+          "start": 0.82,
+          "end": 1.5,
+          "prob": 0.327
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 2,
+          "text": "in",
+          "start": 1.5,
+          "end": 1.56,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.56,
+          "end": 1.7,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 4,
+          "text": "soft",
+          "start": 1.7,
+          "end": 2.12,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 5,
+          "text": "voice",
+          "start": 2.12,
+          "end": 2.56,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 6,
+          "text": "about",
+          "start": 2.56,
+          "end": 3.0,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 7,
+          "text": "when",
+          "start": 3.0,
+          "end": 3.28,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 8,
+          "text": "there",
+          "start": 3.28,
+          "end": 3.44,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 9,
+          "text": "was",
+          "start": 3.44,
+          "end": 3.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 10,
+          "text": "only",
+          "start": 3.6,
+          "end": 4.02,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 11,
+          "text": "a",
+          "start": 4.02,
+          "end": 4.22,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 12,
+          "text": "road",
+          "start": 4.22,
+          "end": 4.58,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 13,
+          "text": "from",
+          "start": 4.58,
+          "end": 4.9,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 14,
+          "text": "there",
+          "start": 4.9,
+          "end": 5.28,
+          "prob": 0.159
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 15,
+          "text": "to",
+          "start": 5.28,
+          "end": 5.62,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 16,
+          "text": "here",
+          "start": 5.62,
+          "end": 5.98,
+          "prob": 0.476
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 17,
+          "text": "and",
+          "start": 6.5,
+          "end": 6.74,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 18,
+          "text": "the",
+          "start": 6.74,
+          "end": 6.86,
+          "prob": 0.142
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 19,
+          "text": "border",
+          "start": 6.86,
+          "end": 7.2,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 20,
+          "text": "only",
+          "start": 7.2,
+          "end": 7.74,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 21,
+          "text": "existed",
+          "start": 7.74,
+          "end": 8.38,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 22,
+          "text": "in",
+          "start": 8.38,
+          "end": 8.64,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 23,
+          "text": "people’s",
+          "start": 8.64,
+          "end": 9.18,
+          "prob": 0.171
+        },
+        {
+          "sentence": "c16-st04-s01",
+          "word": 24,
+          "text": "minds",
+          "start": 9.18,
+          "end": 9.54,
+          "prob": 0.633
+        }
+      ]
+    },
+    {
+      "order": 129,
+      "chapter": 16,
+      "sentence_id": "c16-st05-s01",
+      "paragraph_id": "c16-st05",
+      "scene_ids": [
+        "s067"
+      ],
+      "pages": [
+        21
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "For generations, people crossed back and forth over that invisible line.",
+      "src": "audio/clips/SOLT_C16_V02_0129_S067_ROBERTO_f07a79b943a8.mp3",
+      "original_duration": 6.24,
+      "trim_start": 0.0,
+      "trim_end": 6.24,
+      "duration": 6.24,
+      "offset": 44.022,
+      "words": [
+        {
+          "sentence": "c16-st05-s01",
+          "word": 0,
+          "text": "For",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.617
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 1,
+          "text": "generations",
+          "start": 0.44,
+          "end": 1.4,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 2,
+          "text": "people",
+          "start": 2.0,
+          "end": 2.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 3,
+          "text": "crossed",
+          "start": 2.22,
+          "end": 2.74,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 4,
+          "text": "back",
+          "start": 2.74,
+          "end": 3.14,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.14,
+          "end": 3.58,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 6,
+          "text": "forth",
+          "start": 3.58,
+          "end": 4.1,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 7,
+          "text": "over",
+          "start": 4.1,
+          "end": 4.68,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 8,
+          "text": "that",
+          "start": 4.68,
+          "end": 4.94,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 9,
+          "text": "invisible",
+          "start": 4.94,
+          "end": 5.38,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c16-st05-s01",
+          "word": 10,
+          "text": "line",
+          "start": 5.38,
+          "end": 5.86,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 130,
+      "chapter": 16,
+      "sentence_id": "c16-st06-s01",
+      "paragraph_id": "c16-st06",
+      "scene_ids": [
+        "s068"
+      ],
+      "pages": [
+        21
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But those days are gone.",
+      "src": "audio/clips/SOLT_C16_V02_0130_S068_ROBERTO_41e03eb59df0.mp3",
+      "original_duration": 2.76,
+      "trim_start": 0.0,
+      "trim_end": 2.76,
+      "duration": 2.76,
+      "offset": 50.262,
+      "words": [
+        {
+          "sentence": "c16-st06-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c16-st06-s01",
+          "word": 1,
+          "text": "those",
+          "start": 0.56,
+          "end": 1.22,
+          "prob": 0.658
+        },
+        {
+          "sentence": "c16-st06-s01",
+          "word": 2,
+          "text": "days",
+          "start": 1.22,
+          "end": 1.58,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c16-st06-s01",
+          "word": 3,
+          "text": "are",
+          "start": 1.58,
+          "end": 2.02,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c16-st06-s01",
+          "word": 4,
+          "text": "gone",
+          "start": 2.02,
+          "end": 2.4,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 131,
+      "chapter": 16,
+      "sentence_id": "c16-st07-s01",
+      "paragraph_id": "c16-st07",
+      "scene_ids": [
+        "s069"
+      ],
+      "pages": [
+        21
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "There are: patrols, taxes, fences.",
+      "src": "audio/clips/SOLT_C16_V02_0131_S069_ROBERTO_3fafa241b06b.mp3",
+      "original_duration": 4.104,
+      "trim_start": 0.0,
+      "trim_end": 4.104,
+      "duration": 4.104,
+      "offset": 53.022,
+      "words": [
+        {
+          "sentence": "c16-st07-s01",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c16-st07-s01",
+          "word": 1,
+          "text": "are",
+          "start": 0.56,
+          "end": 0.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c16-st07-s01",
+          "word": 2,
+          "text": "patrols",
+          "start": 0.84,
+          "end": 2.08,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c16-st07-s01",
+          "word": 3,
+          "text": "taxes",
+          "start": 2.18,
+          "end": 2.66,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c16-st07-s01",
+          "word": 4,
+          "text": "fences",
+          "start": 3.22,
+          "end": 3.54,
+          "prob": 0.961
+        }
+      ]
+    },
+    {
+      "order": 132,
+      "chapter": 16,
+      "sentence_id": "c16-st08-s01",
+      "paragraph_id": "c16-st08",
+      "scene_ids": [
+        "s070"
+      ],
+      "pages": [
+        21
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She tells me how the border is no longer imaginary.",
+      "src": "audio/clips/SOLT_C16_V02_0132_S070_ROBERTO_0b9944c5e677.mp3",
+      "original_duration": 4.2,
+      "trim_start": 0.0,
+      "trim_end": 4.2,
+      "duration": 4.2,
+      "offset": 57.126,
+      "words": [
+        {
+          "sentence": "c16-st08-s01",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.891
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 1,
+          "text": "tells",
+          "start": 0.5,
+          "end": 0.88,
+          "prob": 0.238
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 2,
+          "text": "me",
+          "start": 0.88,
+          "end": 1.08,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 3,
+          "text": "how",
+          "start": 1.08,
+          "end": 1.34,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.34,
+          "end": 1.46,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 5,
+          "text": "border",
+          "start": 1.46,
+          "end": 1.84,
+          "prob": 0.909
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 6,
+          "text": "is",
+          "start": 1.84,
+          "end": 2.3,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 7,
+          "text": "no",
+          "start": 2.3,
+          "end": 2.5,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 8,
+          "text": "longer",
+          "start": 2.5,
+          "end": 2.92,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c16-st08-s01",
+          "word": 9,
+          "text": "imaginary",
+          "start": 2.92,
+          "end": 3.62,
+          "prob": 0.97
+        }
+      ]
+    }
+  ]
+}

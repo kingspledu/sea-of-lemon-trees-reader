@@ -1,0 +1,292 @@
+{
+  "chapter": 7,
+  "title": "I HAVE",
+  "duration": 13.488,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 86,
+      "chapter": 7,
+      "sentence_id": "c07-st01-s01",
+      "paragraph_id": "c07-st01",
+      "scene_ids": [
+        "s037"
+      ],
+      "pages": [
+        10
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I HAVE two sisters, Mercedes and Beatrice, and one brother, Antonio.",
+      "src": "audio/clips/SOLT_C07_V02_0086_S037_ROBERTO_d0520682bc95.mp3",
+      "original_duration": 6.264,
+      "trim_start": 0.0,
+      "trim_end": 6.264,
+      "duration": 6.264,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c07-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 1,
+          "text": "HAVE",
+          "start": 0.44,
+          "end": 0.72,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 2,
+          "text": "two",
+          "start": 0.72,
+          "end": 1.06,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 3,
+          "text": "sisters",
+          "start": 1.06,
+          "end": 1.64,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 4,
+          "text": "Mercedes",
+          "start": 2.22,
+          "end": 2.56,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.56,
+          "end": 3.24,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 6,
+          "text": "Beatrice",
+          "start": 3.24,
+          "end": 3.74,
+          "prob": 0.478
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 4.34,
+          "end": 4.44,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 8,
+          "text": "one",
+          "start": 4.44,
+          "end": 4.64,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 9,
+          "text": "brother",
+          "start": 4.64,
+          "end": 5.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c07-st01-s01",
+          "word": 10,
+          "text": "Antonio",
+          "start": 5.52,
+          "end": 5.84,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 87,
+      "chapter": 7,
+      "sentence_id": "c07-st02-s01",
+      "paragraph_id": "c07-st02",
+      "scene_ids": [
+        "s038"
+      ],
+      "pages": [
+        10
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am the youngest (el bebé, according to Mamá) and the only one at Lemon Grove Grammar School.",
+      "src": "audio/clips/SOLT_C07_V02_0087_S038_ROBERTO_51f9264d40b9.mp3",
+      "original_duration": 7.224,
+      "trim_start": 0.0,
+      "trim_end": 7.224,
+      "duration": 7.224,
+      "offset": 6.264,
+      "words": [
+        {
+          "sentence": "c07-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.87
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 1,
+          "text": "am",
+          "start": 0.54,
+          "end": 0.86,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.86,
+          "end": 1.0,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 3,
+          "text": "youngest",
+          "start": 1.0,
+          "end": 1.44,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 4,
+          "text": "el",
+          "start": 1.94,
+          "end": 2.04,
+          "prob": 0.218
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 5,
+          "text": "bebé",
+          "start": 2.04,
+          "end": 2.34,
+          "prob": 0.516
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 6,
+          "text": "according",
+          "start": 2.8,
+          "end": 3.08,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 3.08,
+          "end": 3.32,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 8,
+          "text": "Mamá",
+          "start": 3.32,
+          "end": 3.74,
+          "prob": 0.296
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 9,
+          "text": "and",
+          "start": 3.98,
+          "end": 4.32,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.32,
+          "end": 4.46,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 11,
+          "text": "only",
+          "start": 4.46,
+          "end": 4.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 12,
+          "text": "one",
+          "start": 4.8,
+          "end": 5.16,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 13,
+          "text": "at",
+          "start": 5.16,
+          "end": 5.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 14,
+          "text": "Lemon",
+          "start": 5.36,
+          "end": 5.66,
+          "prob": 0.221
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 15,
+          "text": "Grove",
+          "start": 5.66,
+          "end": 6.06,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 16,
+          "text": "Grammar",
+          "start": 6.06,
+          "end": 6.52,
+          "prob": 0.727
+        },
+        {
+          "sentence": "c07-st02-s01",
+          "word": 17,
+          "text": "School",
+          "start": 6.52,
+          "end": 6.78,
+          "prob": 0.953
+        }
+      ]
+    }
+  ]
+}

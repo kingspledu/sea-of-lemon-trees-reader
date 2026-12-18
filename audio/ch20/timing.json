@@ -1,0 +1,699 @@
+{
+  "chapter": 20,
+  "title": "I WAS THE LAST ONE",
+  "duration": 27.954,
+  "timing_coverage": 0.9828,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 151,
+      "chapter": 20,
+      "sentence_id": "c20-st01-s01",
+      "paragraph_id": "c20-st01",
+      "scene_ids": [
+        "s084"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I WAS THE LAST ONE born on United States soil.",
+      "src": "audio/clips/SOLT_C20_V02_0151_S084_ROBERTO_5dad3fe29167.mp3",
+      "original_duration": 4.104,
+      "trim_start": 0.0,
+      "trim_end": 4.1,
+      "duration": 4.1,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c20-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 1,
+          "text": "WAS",
+          "start": 0.46,
+          "end": 0.66,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 2,
+          "text": "THE",
+          "start": 0.66,
+          "end": 0.82,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 3,
+          "text": "LAST",
+          "start": 0.82,
+          "end": 1.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 4,
+          "text": "ONE",
+          "start": 1.18,
+          "end": 1.68,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 5,
+          "text": "born",
+          "start": 1.68,
+          "end": 2.12,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 6,
+          "text": "on",
+          "start": 2.12,
+          "end": 2.46,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 7,
+          "text": "United",
+          "start": 2.46,
+          "end": 2.84,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 8,
+          "text": "States",
+          "start": 2.84,
+          "end": 3.26,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c20-st01-s01",
+          "word": 9,
+          "text": "soil",
+          "start": 3.26,
+          "end": 3.7,
+          "prob": 0.958
+        }
+      ]
+    },
+    {
+      "order": 152,
+      "chapter": 20,
+      "sentence_id": "c20-st01-s02",
+      "paragraph_id": "c20-st01",
+      "scene_ids": [
+        "s084"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Eres el futuro, Roberto,",
+      "src": "audio/clips/SOLT_C20_V02_0152_S084_PAPA_bf399cf5b0c1.mp3",
+      "original_duration": 2.424,
+      "trim_start": 0.2,
+      "trim_end": 2.36,
+      "duration": 2.16,
+      "offset": 4.1,
+      "words": [
+        {
+          "sentence": "c20-st01-s02",
+          "word": 0,
+          "text": "Eres",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.588
+        },
+        {
+          "sentence": "c20-st01-s02",
+          "word": 1,
+          "text": "el",
+          "start": 0.68,
+          "end": 0.9,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c20-st01-s02",
+          "word": 2,
+          "text": "futuro",
+          "start": 0.9,
+          "end": 1.42,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c20-st01-s02",
+          "word": 3,
+          "text": "Roberto",
+          "start": 1.66,
+          "end": 2.4,
+          "prob": 0.497
+        }
+      ]
+    },
+    {
+      "order": 153,
+      "chapter": 20,
+      "sentence_id": "c20-st01-s03",
+      "paragraph_id": "c20-st01",
+      "scene_ids": [
+        "s084"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá says while we eat.",
+      "src": "audio/clips/SOLT_C20_V02_0153_S084_ROBERTO_e14ce2d5ba96.mp3",
+      "original_duration": 2.04,
+      "trim_start": 0.25,
+      "trim_end": 1.89,
+      "duration": 1.64,
+      "offset": 6.26,
+      "words": [
+        {
+          "sentence": "c20-st01-s03",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c20-st01-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.6,
+          "end": 0.9,
+          "prob": 0.266
+        },
+        {
+          "sentence": "c20-st01-s03",
+          "word": 2,
+          "text": "while",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c20-st01-s03",
+          "word": 3,
+          "text": "we",
+          "start": 1.18,
+          "end": 1.34,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c20-st01-s03",
+          "word": 4,
+          "text": "eat",
+          "start": 1.34,
+          "end": 1.54,
+          "prob": 0.027
+        }
+      ]
+    },
+    {
+      "order": 154,
+      "chapter": 20,
+      "sentence_id": "c20-st01-s04",
+      "paragraph_id": "c20-st01",
+      "scene_ids": [
+        "s084"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Do good in school.",
+      "src": "audio/clips/SOLT_C20_V02_0154_S084_PAPA_4d13a8f7df16.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.25,
+      "trim_end": 1.56,
+      "duration": 1.31,
+      "offset": 7.9,
+      "words": [
+        {
+          "sentence": "c20-st01-s04",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c20-st01-s04",
+          "word": 1,
+          "text": "good",
+          "start": 0.5,
+          "end": 0.68,
+          "prob": 0.009
+        },
+        {
+          "sentence": "c20-st01-s04",
+          "word": 2,
+          "text": "in",
+          "start": 0.68,
+          "end": 0.9,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c20-st01-s04",
+          "word": 3,
+          "text": "school",
+          "start": 0.9,
+          "end": 1.18,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 155,
+      "chapter": 20,
+      "sentence_id": "c20-st02-s01",
+      "paragraph_id": "c20-st02",
+      "scene_ids": [
+        "s085"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am their dream.",
+      "src": "audio/clips/SOLT_C20_V02_0155_S085_ROBERTO_e55ed0f8f59f.mp3",
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 9.21,
+      "words": [
+        {
+          "sentence": "c20-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c20-st02-s01",
+          "word": 1,
+          "text": "am",
+          "start": 0.66,
+          "end": 1.18,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c20-st02-s01",
+          "word": 2,
+          "text": "their",
+          "start": 1.18,
+          "end": 1.4,
+          "prob": 0.188
+        },
+        {
+          "sentence": "c20-st02-s01",
+          "word": 3,
+          "text": "dream",
+          "start": 1.4,
+          "end": 1.76,
+          "prob": 0.745
+        }
+      ]
+    },
+    {
+      "order": 156,
+      "chapter": 20,
+      "sentence_id": "c20-st03-s01",
+      "paragraph_id": "c20-st03",
+      "scene_ids": [
+        "s086",
+        "s087"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The ones before me, mis antepasados, sometimes I can feel their hands holding me up.",
+      "src": "audio/clips/SOLT_C20_V02_0156_S086_ROBERTO_e74397aac98c.mp3",
+      "original_duration": 7.104,
+      "trim_start": 0.0,
+      "trim_end": 7.104,
+      "duration": 7.104,
+      "offset": 11.514,
+      "words": [
+        {
+          "sentence": "c20-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.673
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 1,
+          "text": "ones",
+          "start": 0.4,
+          "end": 0.76,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 2,
+          "text": "before",
+          "start": 0.76,
+          "end": 1.22,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 3,
+          "text": "me",
+          "start": 1.22,
+          "end": 1.74,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 4,
+          "text": "mis",
+          "start": 2.18,
+          "end": 2.26,
+          "prob": 0.522
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 5,
+          "text": "antepasados",
+          "start": 2.26,
+          "end": 3.24,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 6,
+          "text": "sometimes",
+          "start": 3.84,
+          "end": 4.42,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 7,
+          "text": "I",
+          "start": 4.42,
+          "end": 4.88,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 8,
+          "text": "can",
+          "start": 4.88,
+          "end": 5.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 9,
+          "text": "feel",
+          "start": 5.02,
+          "end": 5.28,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 10,
+          "text": "their",
+          "start": 5.28,
+          "end": 5.5,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 11,
+          "text": "hands",
+          "start": 5.5,
+          "end": 5.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 12,
+          "text": "holding",
+          "start": 5.88,
+          "end": 6.38,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 13,
+          "text": "me",
+          "start": 6.38,
+          "end": 6.64,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c20-st03-s01",
+          "word": 14,
+          "text": "up",
+          "start": 6.64,
+          "end": 6.88,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 157,
+      "chapter": 20,
+      "sentence_id": "c20-st04-s01",
+      "paragraph_id": "c20-st04",
+      "scene_ids": [
+        "s088"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sometimes I feel their fears haunting me.",
+      "src": "audio/clips/SOLT_C20_V02_0157_S088_ROBERTO_3a5a89067173.mp3",
+      "original_duration": 3.912,
+      "trim_start": 0.0,
+      "trim_end": 3.912,
+      "duration": 3.912,
+      "offset": 18.618,
+      "words": [
+        {
+          "sentence": "c20-st04-s01",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.92,
+          "prob": 0.758
+        },
+        {
+          "sentence": "c20-st04-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.92,
+          "end": 1.52,
+          "prob": 0.652
+        },
+        {
+          "sentence": "c20-st04-s01",
+          "word": 2,
+          "text": "feel",
+          "start": 1.52,
+          "end": 1.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c20-st04-s01",
+          "word": 3,
+          "text": "their",
+          "start": 1.84,
+          "end": 2.14,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c20-st04-s01",
+          "word": 4,
+          "text": "fears",
+          "start": 2.14,
+          "end": 2.52,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c20-st04-s01",
+          "word": 5,
+          "text": "haunting",
+          "start": 2.52,
+          "end": 3.06,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c20-st04-s01",
+          "word": 6,
+          "text": "me",
+          "start": 3.06,
+          "end": 3.42,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "order": 158,
+      "chapter": 20,
+      "sentence_id": "c20-st05-s01",
+      "paragraph_id": "c20-st05",
+      "scene_ids": [
+        "s089"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am never alone.",
+      "src": "audio/clips/SOLT_C20_V02_0158_S089_ROBERTO_090ec6fc00ad.mp3",
+      "original_duration": 2.04,
+      "trim_start": 0.0,
+      "trim_end": 2.04,
+      "duration": 2.04,
+      "offset": 22.53,
+      "words": [
+        {
+          "sentence": "c20-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.869
+        },
+        {
+          "sentence": "c20-st05-s01",
+          "word": 1,
+          "text": "am",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c20-st05-s01",
+          "word": 2,
+          "text": "never",
+          "start": 0.66,
+          "end": 1.2,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c20-st05-s01",
+          "word": 3,
+          "text": "alone",
+          "start": 1.2,
+          "end": 1.72,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 159,
+      "chapter": 20,
+      "sentence_id": "c20-st06-s01",
+      "paragraph_id": "c20-st06",
+      "scene_ids": [
+        "s090"
+      ],
+      "pages": [
+        25
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But sometimes I am lonely.",
+      "src": "audio/clips/SOLT_C20_V02_0159_S090_ROBERTO_def5bfed28d6.mp3",
+      "original_duration": 3.384,
+      "trim_start": 0.0,
+      "trim_end": 3.384,
+      "duration": 3.384,
+      "offset": 24.57,
+      "words": [
+        {
+          "sentence": "c20-st06-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.702
+        },
+        {
+          "sentence": "c20-st06-s01",
+          "word": 1,
+          "text": "sometimes",
+          "start": 0.56,
+          "end": 1.3,
+          "prob": 0.886
+        },
+        {
+          "sentence": "c20-st06-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.3,
+          "end": 2.1,
+          "prob": 0.54
+        },
+        {
+          "sentence": "c20-st06-s01",
+          "word": 3,
+          "text": "am",
+          "start": 2.1,
+          "end": 2.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c20-st06-s01",
+          "word": 4,
+          "text": "lonely",
+          "start": 2.44,
+          "end": 2.94,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

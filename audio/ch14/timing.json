@@ -1,0 +1,583 @@
+{
+  "chapter": 14,
+  "title": "THE WOVEN FIBERS",
+  "duration": 22.088,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 120,
+      "chapter": 14,
+      "sentence_id": "c14-st01-s01",
+      "paragraph_id": "c14-st01",
+      "scene_ids": [
+        "s058",
+        "s059"
+      ],
+      "pages": [
+        18
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE WOVEN FIBERS of the laundry basket are rough and damp.",
+      "src": "audio/clips/SOLT_C14_V02_0120_S058_ROBERTO_eaf6004c571b.mp3",
+      "original_duration": 4.992,
+      "trim_start": 0.0,
+      "trim_end": 4.79,
+      "duration": 4.79,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c14-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.817
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 1,
+          "text": "WOVEN",
+          "start": 0.44,
+          "end": 0.94,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 2,
+          "text": "FIBERS",
+          "start": 0.94,
+          "end": 1.54,
+          "prob": 0.858
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 3,
+          "text": "of",
+          "start": 1.54,
+          "end": 1.92,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.92,
+          "end": 2.12,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 5,
+          "text": "laundry",
+          "start": 2.12,
+          "end": 2.46,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 6,
+          "text": "basket",
+          "start": 2.46,
+          "end": 2.96,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 7,
+          "text": "are",
+          "start": 2.96,
+          "end": 3.46,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 8,
+          "text": "rough",
+          "start": 3.46,
+          "end": 3.98,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 9,
+          "text": "and",
+          "start": 3.98,
+          "end": 4.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c14-st01-s01",
+          "word": 10,
+          "text": "damp",
+          "start": 4.18,
+          "end": 4.46,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 121,
+      "chapter": 14,
+      "sentence_id": "c14-st01-s02",
+      "paragraph_id": "c14-st01",
+      "scene_ids": [
+        "s058",
+        "s059"
+      ],
+      "pages": [
+        18
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I press it against me to open the door with one hand, and it leaves behind a pattern of Morse code, a series of dashes and dots on my pants.",
+      "src": "audio/clips/SOLT_C14_V02_0121_S058_ROBERTO_95caa30e14f3.mp3",
+      "original_duration": 10.704,
+      "trim_start": 0.27,
+      "trim_end": 10.704,
+      "duration": 10.434,
+      "offset": 4.79,
+      "words": [
+        {
+          "sentence": "c14-st01-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 1,
+          "text": "press",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 2,
+          "text": "it",
+          "start": 0.8,
+          "end": 1.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 3,
+          "text": "against",
+          "start": 1.02,
+          "end": 1.3,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 4,
+          "text": "me",
+          "start": 1.3,
+          "end": 1.66,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 5,
+          "text": "to",
+          "start": 1.66,
+          "end": 1.96,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 6,
+          "text": "open",
+          "start": 1.96,
+          "end": 2.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 7,
+          "text": "the",
+          "start": 2.34,
+          "end": 2.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 8,
+          "text": "door",
+          "start": 2.54,
+          "end": 2.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 9,
+          "text": "with",
+          "start": 2.8,
+          "end": 3.02,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 10,
+          "text": "one",
+          "start": 3.02,
+          "end": 3.26,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 11,
+          "text": "hand",
+          "start": 3.26,
+          "end": 3.74,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 12,
+          "text": "and",
+          "start": 4.2,
+          "end": 4.5,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 13,
+          "text": "it",
+          "start": 4.5,
+          "end": 4.64,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 14,
+          "text": "leaves",
+          "start": 4.64,
+          "end": 4.84,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 15,
+          "text": "behind",
+          "start": 4.84,
+          "end": 5.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 16,
+          "text": "a",
+          "start": 5.38,
+          "end": 5.72,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 17,
+          "text": "pattern",
+          "start": 5.72,
+          "end": 6.12,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 18,
+          "text": "of",
+          "start": 6.12,
+          "end": 6.36,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 19,
+          "text": "Morse",
+          "start": 6.36,
+          "end": 6.66,
+          "prob": 0.802
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 20,
+          "text": "code",
+          "start": 6.66,
+          "end": 6.94,
+          "prob": 0.787
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 21,
+          "text": "a",
+          "start": 7.58,
+          "end": 7.72,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 22,
+          "text": "series",
+          "start": 7.72,
+          "end": 8.12,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 23,
+          "text": "of",
+          "start": 8.12,
+          "end": 8.4,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 24,
+          "text": "dashes",
+          "start": 8.4,
+          "end": 8.9,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 25,
+          "text": "and",
+          "start": 8.9,
+          "end": 9.2,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 26,
+          "text": "dots",
+          "start": 9.2,
+          "end": 9.4,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 27,
+          "text": "on",
+          "start": 9.4,
+          "end": 9.66,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 28,
+          "text": "my",
+          "start": 9.66,
+          "end": 9.82,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c14-st01-s02",
+          "word": 29,
+          "text": "pants",
+          "start": 9.82,
+          "end": 10.18,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 122,
+      "chapter": 14,
+      "sentence_id": "c14-st02-s01",
+      "paragraph_id": "c14-st02",
+      "scene_ids": [
+        "s060"
+      ],
+      "pages": [
+        18
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mercedes and Beatrice rush past me toward their room, probably to curl their hair or do whatever it is girls do.",
+      "src": "audio/clips/SOLT_C14_V02_0122_S060_ROBERTO_fa9402e9dc4d.mp3",
+      "original_duration": 6.864,
+      "trim_start": 0.0,
+      "trim_end": 6.864,
+      "duration": 6.864,
+      "offset": 15.224,
+      "words": [
+        {
+          "sentence": "c14-st02-s01",
+          "word": 0,
+          "text": "Mercedes",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.6,
+          "end": 0.94,
+          "prob": 0.649
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 2,
+          "text": "Beatrice",
+          "start": 0.94,
+          "end": 1.34,
+          "prob": 0.467
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 3,
+          "text": "rush",
+          "start": 1.34,
+          "end": 1.7,
+          "prob": 0.849
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 4,
+          "text": "past",
+          "start": 1.7,
+          "end": 2.04,
+          "prob": 0.745
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 5,
+          "text": "me",
+          "start": 2.04,
+          "end": 2.24,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 6,
+          "text": "toward",
+          "start": 2.24,
+          "end": 2.5,
+          "prob": 0.322
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 7,
+          "text": "their",
+          "start": 2.5,
+          "end": 2.78,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 8,
+          "text": "room",
+          "start": 2.78,
+          "end": 2.92,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 9,
+          "text": "probably",
+          "start": 3.4,
+          "end": 3.86,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 10,
+          "text": "to",
+          "start": 3.86,
+          "end": 4.12,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 11,
+          "text": "curl",
+          "start": 4.12,
+          "end": 4.32,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 12,
+          "text": "their",
+          "start": 4.32,
+          "end": 4.54,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 13,
+          "text": "hair",
+          "start": 4.54,
+          "end": 4.88,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 14,
+          "text": "or",
+          "start": 4.88,
+          "end": 5.14,
+          "prob": 0.736
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 15,
+          "text": "do",
+          "start": 5.14,
+          "end": 5.46,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 16,
+          "text": "whatever",
+          "start": 5.46,
+          "end": 5.74,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 17,
+          "text": "it",
+          "start": 5.74,
+          "end": 6.02,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 18,
+          "text": "is",
+          "start": 6.02,
+          "end": 6.18,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 19,
+          "text": "girls",
+          "start": 6.18,
+          "end": 6.38,
+          "prob": 0.626
+        },
+        {
+          "sentence": "c14-st02-s01",
+          "word": 20,
+          "text": "do",
+          "start": 6.38,
+          "end": 6.66,
+          "prob": 0.775
+        }
+      ]
+    }
+  ]
+}

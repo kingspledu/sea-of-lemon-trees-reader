@@ -1,0 +1,285 @@
+{
+  "chapter": 12,
+  "title": "MAMÁ IS OUTSIDE",
+  "duration": 12.744,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 96,
+      "chapter": 12,
+      "sentence_id": "c12-st01-s01",
+      "paragraph_id": "c12-st01",
+      "scene_ids": [
+        "s046"
+      ],
+      "pages": [
+        15
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MAMÁ IS OUTSIDE hanging laundry with Mercedes and Beatrice.",
+      "src": "audio/clips/SOLT_C12_V02_0096_S046_ROBERTO_00ee162f1f6b.mp3",
+      "original_duration": 4.92,
+      "trim_start": 0.0,
+      "trim_end": 4.92,
+      "duration": 4.92,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c12-st01-s01",
+          "word": 0,
+          "text": "MAMÁ",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.067
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 1,
+          "text": "IS",
+          "start": 0.76,
+          "end": 1.14,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 2,
+          "text": "OUTSIDE",
+          "start": 1.14,
+          "end": 1.72,
+          "prob": 0.798
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 3,
+          "text": "hanging",
+          "start": 1.72,
+          "end": 2.16,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 4,
+          "text": "laundry",
+          "start": 2.16,
+          "end": 2.68,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 5,
+          "text": "with",
+          "start": 2.68,
+          "end": 3.08,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 6,
+          "text": "Mercedes",
+          "start": 3.08,
+          "end": 3.48,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.48,
+          "end": 3.92,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c12-st01-s01",
+          "word": 8,
+          "text": "Beatrice",
+          "start": 3.92,
+          "end": 4.54,
+          "prob": 0.541
+        }
+      ]
+    },
+    {
+      "order": 97,
+      "chapter": 12,
+      "sentence_id": "c12-st02-s01",
+      "paragraph_id": "c12-st02",
+      "scene_ids": [
+        "s047"
+      ],
+      "pages": [
+        15
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I hold back my groan when Mamá waves me over.",
+      "src": "audio/clips/SOLT_C12_V02_0097_S047_ROBERTO_69ef7de46b8c.mp3",
+      "original_duration": 3.864,
+      "trim_start": 0.0,
+      "trim_end": 3.864,
+      "duration": 3.864,
+      "offset": 4.92,
+      "words": [
+        {
+          "sentence": "c12-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 1,
+          "text": "hold",
+          "start": 0.58,
+          "end": 0.86,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 2,
+          "text": "back",
+          "start": 0.86,
+          "end": 1.1,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 3,
+          "text": "my",
+          "start": 1.1,
+          "end": 1.36,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 4,
+          "text": "groan",
+          "start": 1.36,
+          "end": 1.84,
+          "prob": 0.66
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 5,
+          "text": "when",
+          "start": 1.84,
+          "end": 1.98,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 6,
+          "text": "Mamá",
+          "start": 1.98,
+          "end": 2.32,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 7,
+          "text": "waves",
+          "start": 2.32,
+          "end": 2.64,
+          "prob": 0.435
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 8,
+          "text": "me",
+          "start": 2.64,
+          "end": 2.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c12-st02-s01",
+          "word": 9,
+          "text": "over",
+          "start": 2.84,
+          "end": 3.18,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 98,
+      "chapter": 12,
+      "sentence_id": "c12-st03-s01",
+      "paragraph_id": "c12-st03",
+      "scene_ids": [
+        "s048"
+      ],
+      "pages": [
+        15
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sometimes school and chores never end.",
+      "src": "audio/clips/SOLT_C12_V02_0098_S048_ROBERTO_72f5b22614ea.mp3",
+      "original_duration": 3.96,
+      "trim_start": 0.0,
+      "trim_end": 3.96,
+      "duration": 3.96,
+      "offset": 8.784,
+      "words": [
+        {
+          "sentence": "c12-st03-s01",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 1.0,
+          "prob": 0.692
+        },
+        {
+          "sentence": "c12-st03-s01",
+          "word": 1,
+          "text": "school",
+          "start": 1.0,
+          "end": 1.6,
+          "prob": 0.43
+        },
+        {
+          "sentence": "c12-st03-s01",
+          "word": 2,
+          "text": "and",
+          "start": 1.6,
+          "end": 2.0,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c12-st03-s01",
+          "word": 3,
+          "text": "chores",
+          "start": 2.0,
+          "end": 2.5,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c12-st03-s01",
+          "word": 4,
+          "text": "never",
+          "start": 2.5,
+          "end": 3.12,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c12-st03-s01",
+          "word": 5,
+          "text": "end",
+          "start": 3.12,
+          "end": 3.58,
+          "prob": 0.991
+        }
+      ]
+    }
+  ]
+}

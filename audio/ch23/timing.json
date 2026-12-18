@@ -1,0 +1,1634 @@
+{
+  "chapter": 23,
+  "title": "DAVID STANDS NEXT TO FATHER MESNY",
+  "duration": 54.146,
+  "timing_coverage": 0.9774,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 184,
+      "chapter": 23,
+      "sentence_id": "c23-st01-s01",
+      "paragraph_id": "c23-st01",
+      "scene_ids": [
+        "s103"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "DAVID STANDS NEXT TO FATHER MESNY at St. Theresa of the Child Jesus on Lemon Avenue, one eye on his brothers and the other on everyone passing through the doors.",
+      "src": "audio/clips/SOLT_C23_V02_0184_S103_ROBERTO_5e2e466bd803.mp3",
+      "original_duration": 12.24,
+      "trim_start": 0.0,
+      "trim_end": 12.24,
+      "duration": 12.24,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c23-st01-s01",
+          "word": 0,
+          "text": "DAVID",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 1,
+          "text": "STANDS",
+          "start": 0.66,
+          "end": 1.44,
+          "prob": 0.434
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 2,
+          "text": "NEXT",
+          "start": 1.44,
+          "end": 1.72,
+          "prob": 0.787
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 3,
+          "text": "TO",
+          "start": 1.72,
+          "end": 1.88,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 4,
+          "text": "FATHER",
+          "start": 1.88,
+          "end": 2.2,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 5,
+          "text": "MESNY",
+          "start": 2.2,
+          "end": 2.7,
+          "prob": 0.425
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 6,
+          "text": "at",
+          "start": 2.7,
+          "end": 3.14,
+          "prob": 0.066
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 7,
+          "text": "St",
+          "start": 3.14,
+          "end": 3.36,
+          "prob": 0.726
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 8,
+          "text": "Theresa",
+          "start": 3.56,
+          "end": 3.76,
+          "prob": 0.296
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 9,
+          "text": "of",
+          "start": 3.76,
+          "end": 4.28,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.28,
+          "end": 4.4,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 11,
+          "text": "Child",
+          "start": 4.4,
+          "end": 4.68,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 12,
+          "text": "Jesus",
+          "start": 4.68,
+          "end": 5.22,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 13,
+          "text": "on",
+          "start": 5.22,
+          "end": 5.68,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 14,
+          "text": "Lemon",
+          "start": 5.68,
+          "end": 5.9,
+          "prob": 0.604
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 15,
+          "text": "Avenue",
+          "start": 5.9,
+          "end": 6.38,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 16,
+          "text": "one",
+          "start": 6.82,
+          "end": 7.36,
+          "prob": 0.78
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 17,
+          "text": "eye",
+          "start": 7.36,
+          "end": 7.68,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 18,
+          "text": "on",
+          "start": 7.68,
+          "end": 7.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 19,
+          "text": "his",
+          "start": 7.92,
+          "end": 8.1,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 20,
+          "text": "brothers",
+          "start": 8.1,
+          "end": 8.46,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 21,
+          "text": "and",
+          "start": 8.46,
+          "end": 9.14,
+          "prob": 0.576
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 22,
+          "text": "the",
+          "start": 9.14,
+          "end": 9.26,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 23,
+          "text": "other",
+          "start": 9.26,
+          "end": 9.64,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 24,
+          "text": "on",
+          "start": 9.64,
+          "end": 9.9,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 25,
+          "text": "everyone",
+          "start": 9.9,
+          "end": 10.46,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 26,
+          "text": "passing",
+          "start": 10.46,
+          "end": 10.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 27,
+          "text": "through",
+          "start": 10.94,
+          "end": 11.22,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 28,
+          "text": "the",
+          "start": 11.22,
+          "end": 11.36,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c23-st01-s01",
+          "word": 29,
+          "text": "doors",
+          "start": 11.36,
+          "end": 11.64,
+          "prob": 0.977
+        }
+      ]
+    },
+    {
+      "order": 185,
+      "chapter": 23,
+      "sentence_id": "c23-st02-s01",
+      "paragraph_id": "c23-st02",
+      "scene_ids": [
+        "s104"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "When he sees me he smiles like he used to.",
+      "src": "audio/clips/SOLT_C23_V02_0185_S104_ROBERTO_263987dc2216.mp3",
+      "original_duration": 3.96,
+      "trim_start": 0.0,
+      "trim_end": 3.96,
+      "duration": 3.96,
+      "offset": 12.24,
+      "words": [
+        {
+          "sentence": "c23-st02-s01",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.71
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 1,
+          "text": "he",
+          "start": 0.44,
+          "end": 0.6,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 2,
+          "text": "sees",
+          "start": 0.6,
+          "end": 0.94,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 3,
+          "text": "me",
+          "start": 0.94,
+          "end": 1.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 4,
+          "text": "he",
+          "start": 1.78,
+          "end": 2.0,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 5,
+          "text": "smiles",
+          "start": 2.0,
+          "end": 2.6,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 6,
+          "text": "like",
+          "start": 2.6,
+          "end": 2.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 7,
+          "text": "he",
+          "start": 2.88,
+          "end": 3.04,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 8,
+          "text": "used",
+          "start": 3.04,
+          "end": 3.3,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c23-st02-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.3,
+          "end": 3.56,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 186,
+      "chapter": 23,
+      "sentence_id": "c23-st03-s01",
+      "paragraph_id": "c23-st03",
+      "scene_ids": [
+        "s105"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It’s gone before he walks over to me.",
+      "src": "audio/clips/SOLT_C23_V02_0186_S105_ROBERTO_7455dc56b735.mp3",
+      "original_duration": 2.88,
+      "trim_start": 0.0,
+      "trim_end": 2.51,
+      "duration": 2.51,
+      "offset": 16.2,
+      "words": [
+        {
+          "sentence": "c23-st03-s01",
+          "word": 0,
+          "text": "It’s",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.37
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 1,
+          "text": "gone",
+          "start": 0.52,
+          "end": 0.82,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 2,
+          "text": "before",
+          "start": 0.82,
+          "end": 1.3,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 3,
+          "text": "he",
+          "start": 1.3,
+          "end": 1.48,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 4,
+          "text": "walks",
+          "start": 1.48,
+          "end": 1.72,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 5,
+          "text": "over",
+          "start": 1.72,
+          "end": 2.0,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.0,
+          "end": 2.18,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st03-s01",
+          "word": 7,
+          "text": "me",
+          "start": 2.18,
+          "end": 2.34,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 187,
+      "chapter": 23,
+      "sentence_id": "c23-st03-s02",
+      "paragraph_id": "c23-st03",
+      "scene_ids": [
+        "s105"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Socorro’s family is there,",
+      "src": "audio/clips/SOLT_C23_V02_0187_S105_DAVID_65956cd30965.mp3",
+      "original_duration": 2.064,
+      "trim_start": 0.27,
+      "trim_end": 1.93,
+      "duration": 1.66,
+      "offset": 18.71,
+      "words": [
+        {
+          "sentence": "c23-st03-s02",
+          "word": 0,
+          "text": "Socorro’s",
+          "start": 0.0,
+          "end": 0.98,
+          "prob": 0.145
+        },
+        {
+          "sentence": "c23-st03-s02",
+          "word": 1,
+          "text": "family",
+          "start": 0.98,
+          "end": 1.3,
+          "prob": 0.126
+        },
+        {
+          "sentence": "c23-st03-s02",
+          "word": 2,
+          "text": "is",
+          "start": 1.3,
+          "end": 1.58,
+          "prob": 0.491
+        },
+        {
+          "sentence": "c23-st03-s02",
+          "word": 3,
+          "text": "there",
+          "start": 1.58,
+          "end": 1.8,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "order": 188,
+      "chapter": 23,
+      "sentence_id": "c23-st03-s03",
+      "paragraph_id": "c23-st03",
+      "scene_ids": [
+        "s105"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he says, pointing with his chin.",
+      "src": "audio/clips/SOLT_C23_V02_0188_S105_ROBERTO_a8bcf6bc432c.mp3",
+      "original_duration": 2.832,
+      "trim_start": 0.15,
+      "trim_end": 2.832,
+      "duration": 2.682,
+      "offset": 20.37,
+      "words": [
+        {
+          "sentence": "c23-st03-s03",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.724
+        },
+        {
+          "sentence": "c23-st03-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.32,
+          "end": 0.74,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c23-st03-s03",
+          "word": 2,
+          "text": "pointing",
+          "start": 1.4,
+          "end": 1.66,
+          "prob": 0.537
+        },
+        {
+          "sentence": "c23-st03-s03",
+          "word": 3,
+          "text": "with",
+          "start": 1.66,
+          "end": 2.04,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st03-s03",
+          "word": 4,
+          "text": "his",
+          "start": 2.04,
+          "end": 2.22,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c23-st03-s03",
+          "word": 5,
+          "text": "chin",
+          "start": 2.22,
+          "end": 2.46,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 189,
+      "chapter": 23,
+      "sentence_id": "c23-st04-s01",
+      "paragraph_id": "c23-st04",
+      "scene_ids": [
+        "s106",
+        "s107"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A papá, mamá, and two daughters with clear brown eyes are the center of attention from everyone in la colonia.",
+      "src": "audio/clips/SOLT_C23_V02_0189_S106_ROBERTO_d548bd162777.mp3",
+      "original_duration": 8.424,
+      "trim_start": 0.0,
+      "trim_end": 8.2,
+      "duration": 8.2,
+      "offset": 23.052,
+      "words": [
+        {
+          "sentence": "c23-st04-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.197
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 1,
+          "text": "papá",
+          "start": 0.44,
+          "end": 0.98,
+          "prob": 0.042
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 2,
+          "text": "mamá",
+          "start": 1.4,
+          "end": 1.9,
+          "prob": 0.826
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 3,
+          "text": "and",
+          "start": 2.1,
+          "end": 2.54,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 4,
+          "text": "two",
+          "start": 2.54,
+          "end": 2.8,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 5,
+          "text": "daughters",
+          "start": 2.8,
+          "end": 3.14,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 6,
+          "text": "with",
+          "start": 3.14,
+          "end": 3.5,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 7,
+          "text": "clear",
+          "start": 3.5,
+          "end": 3.84,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 8,
+          "text": "brown",
+          "start": 3.84,
+          "end": 4.22,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 9,
+          "text": "eyes",
+          "start": 4.22,
+          "end": 4.68,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 10,
+          "text": "are",
+          "start": 4.68,
+          "end": 5.06,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 11,
+          "text": "the",
+          "start": 5.06,
+          "end": 5.2,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 12,
+          "text": "center",
+          "start": 5.2,
+          "end": 5.6,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 13,
+          "text": "of",
+          "start": 5.6,
+          "end": 5.82,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 14,
+          "text": "attention",
+          "start": 5.82,
+          "end": 6.26,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 15,
+          "text": "from",
+          "start": 6.26,
+          "end": 6.58,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 16,
+          "text": "everyone",
+          "start": 6.58,
+          "end": 7.26,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 17,
+          "text": "in",
+          "start": 7.26,
+          "end": 7.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 18,
+          "text": "la",
+          "start": 7.4,
+          "end": 7.54,
+          "prob": 0.13
+        },
+        {
+          "sentence": "c23-st04-s01",
+          "word": 19,
+          "text": "colonia",
+          "start": 7.54,
+          "end": 8.06,
+          "prob": 0.584
+        }
+      ]
+    },
+    {
+      "order": 190,
+      "chapter": 23,
+      "sentence_id": "c23-st04-s02",
+      "paragraph_id": "c23-st04",
+      "scene_ids": [
+        "s106",
+        "s107"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "The Okies?",
+      "src": "audio/clips/SOLT_C23_V02_0190_S106_ROBERTO_69ff92e647d2.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.23,
+      "trim_end": 1.25,
+      "duration": 1.02,
+      "offset": 31.252,
+      "words": [
+        {
+          "sentence": "c23-st04-s02",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.477
+        },
+        {
+          "sentence": "c23-st04-s02",
+          "word": 1,
+          "text": "Okies",
+          "start": 0.5,
+          "end": 1.08,
+          "prob": 0.317
+        }
+      ]
+    },
+    {
+      "order": 191,
+      "chapter": 23,
+      "sentence_id": "c23-st04-s03",
+      "paragraph_id": "c23-st04",
+      "scene_ids": [
+        "s106",
+        "s107"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C23_V02_0191_S106_ROBERTO_0ee667b8da69.mp3",
+      "original_duration": 0.96,
+      "trim_start": 0.14,
+      "trim_end": 0.89,
+      "duration": 0.75,
+      "offset": 32.272,
+      "words": [
+        {
+          "sentence": "c23-st04-s03",
+          "word": 0,
+          "text": "I",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c23-st04-s03",
+          "word": 1,
+          "text": "ask",
+          "start": 0.34,
+          "end": 0.74,
+          "prob": 0.901
+        }
+      ]
+    },
+    {
+      "order": 192,
+      "chapter": 23,
+      "sentence_id": "c23-st04-s04",
+      "paragraph_id": "c23-st04",
+      "scene_ids": [
+        "s106",
+        "s107"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Not Okies,",
+      "src": "audio/clips/SOLT_C23_V02_0192_S106_DAVID_40c38855ca39.mp3",
+      "original_duration": 1.344,
+      "trim_start": 0.1,
+      "trim_end": 1.3,
+      "duration": 1.2,
+      "offset": 33.022,
+      "words": [
+        {
+          "sentence": "c23-st04-s04",
+          "word": 0,
+          "text": "Not",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.43
+        },
+        {
+          "sentence": "c23-st04-s04",
+          "word": 1,
+          "text": "Okies",
+          "start": 0.44,
+          "end": 1.14,
+          "prob": 0.508
+        }
+      ]
+    },
+    {
+      "order": 193,
+      "chapter": 23,
+      "sentence_id": "c23-st04-s05",
+      "paragraph_id": "c23-st04",
+      "scene_ids": [
+        "s106",
+        "s107"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he reminds me.",
+      "src": "audio/clips/SOLT_C23_V02_0193_S106_ROBERTO_e9a16320e58a.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.25,
+      "trim_end": 1.31,
+      "duration": 1.06,
+      "offset": 34.222,
+      "words": [
+        {
+          "sentence": "c23-st04-s05",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.777
+        },
+        {
+          "sentence": "c23-st04-s05",
+          "word": 1,
+          "text": "reminds",
+          "start": 0.46,
+          "end": 0.82,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c23-st04-s05",
+          "word": 2,
+          "text": "me",
+          "start": 0.82,
+          "end": 1.16,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 194,
+      "chapter": 23,
+      "sentence_id": "c23-st04-s06",
+      "paragraph_id": "c23-st04",
+      "scene_ids": [
+        "s106",
+        "s107"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Mexican, like us.",
+      "src": "audio/clips/SOLT_C23_V02_0194_S106_DAVID_a6493c0d5413.mp3",
+      "original_duration": 1.872,
+      "trim_start": 0.24,
+      "trim_end": 1.872,
+      "duration": 1.632,
+      "offset": 35.282,
+      "words": [
+        {
+          "sentence": "c23-st04-s06",
+          "word": 0,
+          "text": "Mexican",
+          "start": 0.42,
+          "end": 0.78,
+          "prob": 0.531
+        },
+        {
+          "sentence": "c23-st04-s06",
+          "word": 1,
+          "text": "like",
+          "start": 0.92,
+          "end": 1.04,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c23-st04-s06",
+          "word": 2,
+          "text": "us",
+          "start": 1.04,
+          "end": 1.46,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 195,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s01",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The rebuttal is on my tongue, but I swallow it.",
+      "src": "audio/clips/SOLT_C23_V02_0195_S108_ROBERTO_3b91cba13c50.mp3",
+      "original_duration": 3.624,
+      "trim_start": 0.0,
+      "trim_end": 3.45,
+      "duration": 3.45,
+      "offset": 36.914,
+      "words": [
+        {
+          "sentence": "c23-st05-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 1,
+          "text": "rebuttal",
+          "start": 0.42,
+          "end": 1.02,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.02,
+          "end": 1.32,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 3,
+          "text": "on",
+          "start": 1.32,
+          "end": 1.44,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.44,
+          "end": 1.6,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 5,
+          "text": "tongue",
+          "start": 1.6,
+          "end": 1.94,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 6,
+          "text": "but",
+          "start": 2.38,
+          "end": 2.56,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 7,
+          "text": "I",
+          "start": 2.56,
+          "end": 2.68,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 8,
+          "text": "swallow",
+          "start": 2.68,
+          "end": 3.08,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c23-st05-s01",
+          "word": 9,
+          "text": "it",
+          "start": 3.08,
+          "end": 3.32,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "order": 196,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s02",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Have you met them?",
+      "src": "audio/clips/SOLT_C23_V02_0196_S108_ROBERTO_6e814784b315.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.28,
+      "trim_end": 1.23,
+      "duration": 0.95,
+      "offset": 40.364,
+      "words": [
+        {
+          "sentence": "c23-st05-s02",
+          "word": 0,
+          "text": "Have",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.816
+        },
+        {
+          "sentence": "c23-st05-s02",
+          "word": 1,
+          "text": "you",
+          "start": 0.48,
+          "end": 0.62,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c23-st05-s02",
+          "word": 2,
+          "text": "met",
+          "start": 0.62,
+          "end": 0.86,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c23-st05-s02",
+          "word": 3,
+          "text": "them",
+          "start": 0.86,
+          "end": 1.06,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "order": 197,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s03",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C23_V02_0197_S108_ROBERTO_4903c332a28d.mp3",
+      "original_duration": 1.584,
+      "trim_start": 0.25,
+      "trim_end": 1.06,
+      "duration": 0.81,
+      "offset": 41.314,
+      "words": [
+        {
+          "sentence": "c23-st05-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c23-st05-s03",
+          "word": 1,
+          "text": "ask",
+          "start": 0.44,
+          "end": 0.88,
+          "prob": 0.917
+        }
+      ]
+    },
+    {
+      "order": 198,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s04",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Roberto!",
+      "src": "audio/clips/SOLT_C23_V02_0198_S108_PANCHO_926365533c86.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.24,
+      "trim_end": 1.17,
+      "duration": 0.93,
+      "offset": 42.124,
+      "words": [
+        {
+          "sentence": "c23-st05-s04",
+          "word": 0,
+          "text": "Roberto",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.047
+        }
+      ]
+    },
+    {
+      "order": 199,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s05",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "David!",
+      "src": "audio/clips/SOLT_C23_V02_0199_S108_PANCHO_4597500160ce.mp3",
+      "original_duration": 1.272,
+      "trim_start": 0.26,
+      "trim_end": 1.08,
+      "duration": 0.82,
+      "offset": 43.054,
+      "words": [
+        {
+          "sentence": "c23-st05-s05",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.898
+        }
+      ]
+    },
+    {
+      "order": 200,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s06",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Come here.",
+      "src": "audio/clips/SOLT_C23_V02_0200_S108_PANCHO_12556ff528a4.mp3",
+      "original_duration": 0.912,
+      "trim_start": 0.13,
+      "trim_end": 0.86,
+      "duration": 0.73,
+      "offset": 43.874,
+      "words": [
+        {
+          "sentence": "c23-st05-s06",
+          "word": 0,
+          "text": "Come",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.792
+        },
+        {
+          "sentence": "c23-st05-s06",
+          "word": 1,
+          "text": "here",
+          "start": 0.34,
+          "end": 0.6,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 201,
+      "chapter": 23,
+      "sentence_id": "c23-st05-s07",
+      "paragraph_id": "c23-st05",
+      "scene_ids": [
+        "s108",
+        "s109"
+      ],
+      "pages": [
+        28
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Pancho waves us over.",
+      "src": "audio/clips/SOLT_C23_V02_0201_S108_ROBERTO_5dfdf7544925.mp3",
+      "original_duration": 1.992,
+      "trim_start": 0.26,
+      "trim_end": 1.992,
+      "duration": 1.732,
+      "offset": 44.604,
+      "words": [
+        {
+          "sentence": "c23-st05-s07",
+          "word": 0,
+          "text": "Pancho",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.631
+        },
+        {
+          "sentence": "c23-st05-s07",
+          "word": 1,
+          "text": "waves",
+          "start": 0.76,
+          "end": 1.04,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c23-st05-s07",
+          "word": 2,
+          "text": "us",
+          "start": 1.04,
+          "end": 1.2,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c23-st05-s07",
+          "word": 3,
+          "text": "over",
+          "start": 1.2,
+          "end": 1.54,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 202,
+      "chapter": 23,
+      "sentence_id": "c23-st06-s01",
+      "paragraph_id": "c23-st06",
+      "scene_ids": [
+        "s110"
+      ],
+      "pages": [
+        29
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Pancho and Carter stand next to Socorro and her cousins.",
+      "src": "audio/clips/SOLT_C23_V02_0202_S110_ROBERTO_66bb91d88664.mp3",
+      "original_duration": 4.392,
+      "trim_start": 0.0,
+      "trim_end": 4.16,
+      "duration": 4.16,
+      "offset": 46.336,
+      "words": [
+        {
+          "sentence": "c23-st06-s01",
+          "word": 0,
+          "text": "Pancho",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.76,
+          "end": 1.02,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 2,
+          "text": "Carter",
+          "start": 1.02,
+          "end": 1.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 3,
+          "text": "stand",
+          "start": 1.44,
+          "end": 1.9,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 4,
+          "text": "next",
+          "start": 1.9,
+          "end": 2.12,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 5,
+          "text": "to",
+          "start": 2.12,
+          "end": 2.38,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 6,
+          "text": "Socorro",
+          "start": 2.38,
+          "end": 3.08,
+          "prob": 0.714
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.08,
+          "end": 3.3,
+          "prob": 0.63
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 8,
+          "text": "her",
+          "start": 3.3,
+          "end": 3.46,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c23-st06-s01",
+          "word": 9,
+          "text": "cousins",
+          "start": 3.46,
+          "end": 3.8,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 203,
+      "chapter": 23,
+      "sentence_id": "c23-st06-s02",
+      "paragraph_id": "c23-st06",
+      "scene_ids": [
+        "s110"
+      ],
+      "pages": [
+        29
+      ],
+      "cast_id": "socorro",
+      "speaker": "Socorro",
+      "voice": "Zephyr",
+      "kind": "dialogue",
+      "text": "This is Dominga,",
+      "src": "audio/clips/SOLT_C23_V02_0203_S110_SOCORRO_db849ecd96d1.mp3",
+      "original_duration": 1.584,
+      "trim_start": 0.25,
+      "trim_end": 1.41,
+      "duration": 1.16,
+      "offset": 50.496,
+      "words": [
+        {
+          "sentence": "c23-st06-s02",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c23-st06-s02",
+          "word": 1,
+          "text": "is",
+          "start": 0.44,
+          "end": 0.6,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c23-st06-s02",
+          "word": 2,
+          "text": "Dominga",
+          "start": 0.6,
+          "end": 1.28,
+          "prob": 0.228
+        }
+      ]
+    },
+    {
+      "order": 204,
+      "chapter": 23,
+      "sentence_id": "c23-st06-s03",
+      "paragraph_id": "c23-st06",
+      "scene_ids": [
+        "s110"
+      ],
+      "pages": [
+        29
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Socorro.",
+      "src": "audio/clips/SOLT_C23_V02_0204_S110_ROBERTO_b5567324f113.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.25,
+      "trim_end": 1.27,
+      "duration": 1.02,
+      "offset": 51.656,
+      "words": [
+        {
+          "sentence": "c23-st06-s03",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c23-st06-s03",
+          "word": 1,
+          "text": "Socorro",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 205,
+      "chapter": 23,
+      "sentence_id": "c23-st06-s04",
+      "paragraph_id": "c23-st06",
+      "scene_ids": [
+        "s110"
+      ],
+      "pages": [
+        29
+      ],
+      "cast_id": "socorro",
+      "speaker": "Socorro",
+      "voice": "Zephyr",
+      "kind": "dialogue",
+      "text": "And this is Manuela.",
+      "src": "audio/clips/SOLT_C23_V02_0205_S110_SOCORRO_69d7cad6f8ed.mp3",
+      "original_duration": 1.68,
+      "trim_start": 0.21,
+      "trim_end": 1.68,
+      "duration": 1.47,
+      "offset": 52.676,
+      "words": [
+        {
+          "sentence": "c23-st06-s04",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.54
+        },
+        {
+          "sentence": "c23-st06-s04",
+          "word": 1,
+          "text": "this",
+          "start": 0.38,
+          "end": 0.58,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c23-st06-s04",
+          "word": 2,
+          "text": "is",
+          "start": 0.58,
+          "end": 0.76,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c23-st06-s04",
+          "word": 3,
+          "text": "Manuela",
+          "start": 0.76,
+          "end": 1.22,
+          "prob": 0.041
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1262 @@
+{
+  "chapter": 22,
+  "title": "THE SUN IS TURNING GOLDEN",
+  "duration": 48.16,
+  "timing_coverage": 0.9914,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 171,
+      "chapter": 22,
+      "sentence_id": "c22-st01-s01",
+      "paragraph_id": "c22-st01",
+      "scene_ids": [
+        "s096"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE SUN IS TURNING GOLDEN when Papá closes the door behind him.",
+      "src": "audio/clips/SOLT_C22_V02_0171_S096_ROBERTO_192b7d9002c8.mp3",
+      "original_duration": 4.872,
+      "trim_start": 0.0,
+      "trim_end": 4.872,
+      "duration": 4.872,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c22-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 1,
+          "text": "SUN",
+          "start": 0.5,
+          "end": 0.9,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 2,
+          "text": "IS",
+          "start": 0.9,
+          "end": 1.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 3,
+          "text": "TURNING",
+          "start": 1.12,
+          "end": 1.44,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 4,
+          "text": "GOLDEN",
+          "start": 1.44,
+          "end": 1.94,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 5,
+          "text": "when",
+          "start": 1.94,
+          "end": 2.56,
+          "prob": 0.76
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 6,
+          "text": "Papá",
+          "start": 2.56,
+          "end": 2.86,
+          "prob": 0.14
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 7,
+          "text": "closes",
+          "start": 2.86,
+          "end": 3.36,
+          "prob": 0.856
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.36,
+          "end": 3.6,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 9,
+          "text": "door",
+          "start": 3.6,
+          "end": 3.84,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 10,
+          "text": "behind",
+          "start": 3.84,
+          "end": 4.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c22-st01-s01",
+          "word": 11,
+          "text": "him",
+          "start": 4.18,
+          "end": 4.52,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 172,
+      "chapter": 22,
+      "sentence_id": "c22-st02-s01",
+      "paragraph_id": "c22-st02",
+      "scene_ids": [
+        "s097"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We are a parade of six walking to la iglesia.",
+      "src": "audio/clips/SOLT_C22_V02_0172_S097_ROBERTO_2f5c66e8f97a.mp3",
+      "original_duration": 4.68,
+      "trim_start": 0.0,
+      "trim_end": 4.68,
+      "duration": 4.68,
+      "offset": 4.872,
+      "words": [
+        {
+          "sentence": "c22-st02-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.837
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 1,
+          "text": "are",
+          "start": 0.52,
+          "end": 0.96,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 2,
+          "text": "a",
+          "start": 0.96,
+          "end": 1.14,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 3,
+          "text": "parade",
+          "start": 1.14,
+          "end": 1.48,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 4,
+          "text": "of",
+          "start": 1.48,
+          "end": 1.78,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 5,
+          "text": "six",
+          "start": 1.78,
+          "end": 2.32,
+          "prob": 0.613
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 6,
+          "text": "walking",
+          "start": 2.32,
+          "end": 3.16,
+          "prob": 0.345
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 3.16,
+          "end": 3.6,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 8,
+          "text": "la",
+          "start": 3.6,
+          "end": 3.74,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c22-st02-s01",
+          "word": 9,
+          "text": "iglesia",
+          "start": 3.74,
+          "end": 4.22,
+          "prob": 0.768
+        }
+      ]
+    },
+    {
+      "order": 173,
+      "chapter": 22,
+      "sentence_id": "c22-st03-s01",
+      "paragraph_id": "c22-st03",
+      "scene_ids": [
+        "s098"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mercedes carries una olla, and Beatrice carries a basket full of food to share with nuestros vecinos for the feast of la Virgen de Guadalupe.",
+      "src": "audio/clips/SOLT_C22_V02_0173_S098_ROBERTO_f1d5ededa110.mp3",
+      "original_duration": 10.08,
+      "trim_start": 0.0,
+      "trim_end": 10.08,
+      "duration": 10.08,
+      "offset": 9.552,
+      "words": [
+        {
+          "sentence": "c22-st03-s01",
+          "word": 0,
+          "text": "Mercedes",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 1,
+          "text": "carries",
+          "start": 0.78,
+          "end": 1.32,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 2,
+          "text": "una",
+          "start": 1.32,
+          "end": 1.74,
+          "prob": 0.798
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 3,
+          "text": "olla",
+          "start": 1.74,
+          "end": 2.12,
+          "prob": 0.739
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.66,
+          "end": 2.76,
+          "prob": 0.715
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 5,
+          "text": "Beatrice",
+          "start": 2.76,
+          "end": 3.24,
+          "prob": 0.443
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 6,
+          "text": "carries",
+          "start": 3.24,
+          "end": 3.7,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 7,
+          "text": "a",
+          "start": 3.7,
+          "end": 4.0,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 8,
+          "text": "basket",
+          "start": 4.0,
+          "end": 4.46,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 9,
+          "text": "full",
+          "start": 4.46,
+          "end": 4.88,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 10,
+          "text": "of",
+          "start": 4.88,
+          "end": 5.06,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 11,
+          "text": "food",
+          "start": 5.06,
+          "end": 5.42,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 12,
+          "text": "to",
+          "start": 5.42,
+          "end": 5.68,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 13,
+          "text": "share",
+          "start": 5.68,
+          "end": 5.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 14,
+          "text": "with",
+          "start": 5.92,
+          "end": 6.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 15,
+          "text": "nuestros",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 16,
+          "text": "vecinos",
+          "start": 6.6,
+          "end": 7.28,
+          "prob": 0.494
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 17,
+          "text": "for",
+          "start": 7.28,
+          "end": 7.84,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 18,
+          "text": "the",
+          "start": 7.84,
+          "end": 8.0,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 19,
+          "text": "feast",
+          "start": 8.0,
+          "end": 8.36,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 20,
+          "text": "of",
+          "start": 8.36,
+          "end": 8.66,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 21,
+          "text": "la",
+          "start": 8.66,
+          "end": 8.8,
+          "prob": 0.451
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 22,
+          "text": "Virgen",
+          "start": 8.8,
+          "end": 9.16,
+          "prob": 0.803
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 23,
+          "text": "de",
+          "start": 9.16,
+          "end": 9.38,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c22-st03-s01",
+          "word": 24,
+          "text": "Guadalupe",
+          "start": 9.38,
+          "end": 10.0,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "order": 174,
+      "chapter": 22,
+      "sentence_id": "c22-st04-s01",
+      "paragraph_id": "c22-st04",
+      "scene_ids": [
+        "s099"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Mamá, why do you love Our Lady so much?",
+      "src": "audio/clips/SOLT_C22_V02_0174_S099_ROBERTO_ef829ac3449f.mp3",
+      "original_duration": 3.504,
+      "trim_start": 0.0,
+      "trim_end": 3.15,
+      "duration": 3.15,
+      "offset": 19.632,
+      "words": [
+        {
+          "sentence": "c22-st04-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.03
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 1,
+          "text": "why",
+          "start": 1.02,
+          "end": 1.46,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 2,
+          "text": "do",
+          "start": 1.46,
+          "end": 1.56,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 3,
+          "text": "you",
+          "start": 1.56,
+          "end": 1.68,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 4,
+          "text": "love",
+          "start": 1.68,
+          "end": 1.94,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 5,
+          "text": "Our",
+          "start": 1.94,
+          "end": 2.12,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 6,
+          "text": "Lady",
+          "start": 2.12,
+          "end": 2.32,
+          "prob": 0.784
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 7,
+          "text": "so",
+          "start": 2.32,
+          "end": 2.62,
+          "prob": 0.785
+        },
+        {
+          "sentence": "c22-st04-s01",
+          "word": 8,
+          "text": "much",
+          "start": 2.62,
+          "end": 2.98,
+          "prob": 0.945
+        }
+      ]
+    },
+    {
+      "order": 175,
+      "chapter": 22,
+      "sentence_id": "c22-st04-s02",
+      "paragraph_id": "c22-st04",
+      "scene_ids": [
+        "s099"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C22_V02_0175_S099_ROBERTO_e01afedcf4c3.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.25,
+      "trim_end": 1.01,
+      "duration": 0.76,
+      "offset": 22.782,
+      "words": [
+        {
+          "sentence": "c22-st04-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c22-st04-s02",
+          "word": 1,
+          "text": "ask",
+          "start": 0.5,
+          "end": 0.84,
+          "prob": 0.94
+        }
+      ]
+    },
+    {
+      "order": 176,
+      "chapter": 22,
+      "sentence_id": "c22-st04-s03",
+      "paragraph_id": "c22-st04",
+      "scene_ids": [
+        "s099"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "beatrice",
+      "speaker": "Beatrice Alvarez",
+      "voice": "Autonoe",
+      "kind": "dialogue",
+      "text": "Because Our Lady is the patron saint of México, of course,",
+      "src": "audio/clips/SOLT_C22_V02_0176_S099_BEATRICE_84d4e53bbd7c.mp3",
+      "original_duration": 4.104,
+      "trim_start": 0.2,
+      "trim_end": 4.04,
+      "duration": 3.84,
+      "offset": 23.542,
+      "words": [
+        {
+          "sentence": "c22-st04-s03",
+          "word": 0,
+          "text": "Because",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.23
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 1,
+          "text": "Our",
+          "start": 0.64,
+          "end": 1.0,
+          "prob": 0.007
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 2,
+          "text": "Lady",
+          "start": 1.0,
+          "end": 1.34,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 3,
+          "text": "is",
+          "start": 1.34,
+          "end": 1.56,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 4,
+          "text": "the",
+          "start": 1.56,
+          "end": 1.7,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 5,
+          "text": "patron",
+          "start": 1.7,
+          "end": 2.0,
+          "prob": 0.732
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 6,
+          "text": "saint",
+          "start": 2.0,
+          "end": 2.32,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 7,
+          "text": "of",
+          "start": 2.32,
+          "end": 2.5,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 8,
+          "text": "México",
+          "start": 2.5,
+          "end": 2.88,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 9,
+          "text": "of",
+          "start": 3.18,
+          "end": 3.28,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c22-st04-s03",
+          "word": 10,
+          "text": "course",
+          "start": 3.28,
+          "end": 3.78,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 177,
+      "chapter": 22,
+      "sentence_id": "c22-st04-s04",
+      "paragraph_id": "c22-st04",
+      "scene_ids": [
+        "s099"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Beatrice.",
+      "src": "audio/clips/SOLT_C22_V02_0177_S099_ROBERTO_fc35dd0696f1.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.2,
+      "trim_end": 1.392,
+      "duration": 1.192,
+      "offset": 27.382,
+      "words": [
+        {
+          "sentence": "c22-st04-s04",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.577
+        },
+        {
+          "sentence": "c22-st04-s04",
+          "word": 1,
+          "text": "Beatrice",
+          "start": 0.52,
+          "end": 1.16,
+          "prob": 0.954
+        }
+      ]
+    },
+    {
+      "order": 178,
+      "chapter": 22,
+      "sentence_id": "c22-st05-s01",
+      "paragraph_id": "c22-st05",
+      "scene_ids": [
+        "s100"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá ruffles Antonio’s hair, and he ducks away from her hand to carefully smooth it again.",
+      "src": "audio/clips/SOLT_C22_V02_0178_S100_ROBERTO_eb7b957e0407.mp3",
+      "original_duration": 6.72,
+      "trim_start": 0.0,
+      "trim_end": 6.72,
+      "duration": 6.72,
+      "offset": 28.574,
+      "words": [
+        {
+          "sentence": "c22-st05-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.88,
+          "prob": 0.222
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 1,
+          "text": "ruffles",
+          "start": 0.88,
+          "end": 1.5,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 2,
+          "text": "Antonio’s",
+          "start": 1.5,
+          "end": 2.14,
+          "prob": 0.185
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 3,
+          "text": "hair",
+          "start": 2.14,
+          "end": 2.32,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.78,
+          "end": 3.0,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 5,
+          "text": "he",
+          "start": 3.0,
+          "end": 3.14,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 6,
+          "text": "ducks",
+          "start": 3.14,
+          "end": 3.36,
+          "prob": 0.71
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 7,
+          "text": "away",
+          "start": 3.36,
+          "end": 3.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 8,
+          "text": "from",
+          "start": 3.72,
+          "end": 3.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 9,
+          "text": "her",
+          "start": 3.94,
+          "end": 4.12,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 10,
+          "text": "hand",
+          "start": 4.12,
+          "end": 4.46,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 11,
+          "text": "to",
+          "start": 4.46,
+          "end": 4.68,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 12,
+          "text": "carefully",
+          "start": 4.68,
+          "end": 5.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 13,
+          "text": "smooth",
+          "start": 5.12,
+          "end": 5.6,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 14,
+          "text": "it",
+          "start": 5.6,
+          "end": 5.82,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c22-st05-s01",
+          "word": 15,
+          "text": "again",
+          "start": 5.82,
+          "end": 6.16,
+          "prob": 0.957
+        }
+      ]
+    },
+    {
+      "order": 179,
+      "chapter": 22,
+      "sentence_id": "c22-st06-s01",
+      "paragraph_id": "c22-st06",
+      "scene_ids": [
+        "s101"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá smiles before she answers.",
+      "src": "audio/clips/SOLT_C22_V02_0179_S101_ROBERTO_bf6be6412c1a.mp3",
+      "original_duration": 3.072,
+      "trim_start": 0.0,
+      "trim_end": 2.86,
+      "duration": 2.86,
+      "offset": 35.294,
+      "words": [
+        {
+          "sentence": "c22-st06-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.044
+        },
+        {
+          "sentence": "c22-st06-s01",
+          "word": 1,
+          "text": "smiles",
+          "start": 0.82,
+          "end": 1.44,
+          "prob": 0.785
+        },
+        {
+          "sentence": "c22-st06-s01",
+          "word": 2,
+          "text": "before",
+          "start": 1.44,
+          "end": 1.86,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c22-st06-s01",
+          "word": 3,
+          "text": "she",
+          "start": 1.86,
+          "end": 2.14,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c22-st06-s01",
+          "word": 4,
+          "text": "answers",
+          "start": 2.14,
+          "end": 2.46,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 180,
+      "chapter": 22,
+      "sentence_id": "c22-st06-s02",
+      "paragraph_id": "c22-st06",
+      "scene_ids": [
+        "s101"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Our Lady protects the poor and the needy,",
+      "src": "audio/clips/SOLT_C22_V02_0180_S101_MAMA_d05f74754a5d.mp3",
+      "original_duration": 3.192,
+      "trim_start": 0.19,
+      "trim_end": 3.08,
+      "duration": 2.89,
+      "offset": 38.154,
+      "words": [
+        {
+          "sentence": "c22-st06-s02",
+          "word": 0,
+          "text": "Our",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.858
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 1,
+          "text": "Lady",
+          "start": 0.4,
+          "end": 0.8,
+          "prob": 0.235
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 2,
+          "text": "protects",
+          "start": 0.8,
+          "end": 1.26,
+          "prob": 0.824
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 3,
+          "text": "the",
+          "start": 1.26,
+          "end": 1.58,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 4,
+          "text": "poor",
+          "start": 1.58,
+          "end": 2.0,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 5,
+          "text": "and",
+          "start": 2.0,
+          "end": 2.36,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 6,
+          "text": "the",
+          "start": 2.36,
+          "end": 2.5,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c22-st06-s02",
+          "word": 7,
+          "text": "needy",
+          "start": 2.5,
+          "end": 2.98,
+          "prob": 0.525
+        }
+      ]
+    },
+    {
+      "order": 181,
+      "chapter": 22,
+      "sentence_id": "c22-st06-s03",
+      "paragraph_id": "c22-st06",
+      "scene_ids": [
+        "s101"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she says.",
+      "src": "audio/clips/SOLT_C22_V02_0181_S101_ROBERTO_19777adb8b49.mp3",
+      "original_duration": 1.224,
+      "trim_start": 0.15,
+      "trim_end": 1.02,
+      "duration": 0.87,
+      "offset": 41.044,
+      "words": [
+        {
+          "sentence": "c22-st06-s03",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.722
+        },
+        {
+          "sentence": "c22-st06-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.4,
+          "end": 0.7,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 182,
+      "chapter": 22,
+      "sentence_id": "c22-st06-s04",
+      "paragraph_id": "c22-st06",
+      "scene_ids": [
+        "s101"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "What else is there to say?",
+      "src": "audio/clips/SOLT_C22_V02_0182_S101_MAMA_6d1ccb850c4d.mp3",
+      "original_duration": 2.112,
+      "trim_start": 0.21,
+      "trim_end": 2.112,
+      "duration": 1.902,
+      "offset": 41.914,
+      "words": [
+        {
+          "sentence": "c22-st06-s04",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c22-st06-s04",
+          "word": 1,
+          "text": "else",
+          "start": 0.52,
+          "end": 0.86,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c22-st06-s04",
+          "word": 2,
+          "text": "is",
+          "start": 0.86,
+          "end": 1.02,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c22-st06-s04",
+          "word": 3,
+          "text": "there",
+          "start": 1.02,
+          "end": 1.16,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c22-st06-s04",
+          "word": 4,
+          "text": "to",
+          "start": 1.16,
+          "end": 1.38,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c22-st06-s04",
+          "word": 5,
+          "text": "say",
+          "start": 1.38,
+          "end": 1.62,
+          "prob": 0.965
+        }
+      ]
+    },
+    {
+      "order": 183,
+      "chapter": 22,
+      "sentence_id": "c22-st07-s01",
+      "paragraph_id": "c22-st07",
+      "scene_ids": [
+        "s102"
+      ],
+      "pages": [
+        27
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá’s faith has always been a sure thing.",
+      "src": "audio/clips/SOLT_C22_V02_0183_S102_ROBERTO_9eecd5a54d0f.mp3",
+      "original_duration": 4.344,
+      "trim_start": 0.0,
+      "trim_end": 4.344,
+      "duration": 4.344,
+      "offset": 43.816,
+      "words": [
+        {
+          "sentence": "c22-st07-s01",
+          "word": 0,
+          "text": "Mamá’s",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.068
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 1,
+          "text": "faith",
+          "start": 0.9,
+          "end": 1.2,
+          "prob": 0.772
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 2,
+          "text": "has",
+          "start": 1.2,
+          "end": 1.88,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 3,
+          "text": "always",
+          "start": 1.88,
+          "end": 2.4,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 4,
+          "text": "been",
+          "start": 2.4,
+          "end": 2.72,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 5,
+          "text": "a",
+          "start": 2.72,
+          "end": 2.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 6,
+          "text": "sure",
+          "start": 2.92,
+          "end": 3.28,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c22-st07-s01",
+          "word": 7,
+          "text": "thing",
+          "start": 3.28,
+          "end": 3.94,
+          "prob": 0.0
+        }
+      ]
+    }
+  ]
+}

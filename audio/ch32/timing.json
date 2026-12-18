@@ -1,0 +1,980 @@
+{
+  "chapter": 32,
+  "title": "LAST YEAR",
+  "duration": 32.318,
+  "timing_coverage": 0.9885,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 284,
+      "chapter": 32,
+      "sentence_id": "c32-st01-s01",
+      "paragraph_id": "c32-st01",
+      "scene_ids": [
+        "s159"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "LAST YEAR all the kids lined up, and I was at the very end after David, and we did not get a turn.",
+      "src": "audio/clips/SOLT_C32_V02_0284_S159_ROBERTO_af5f9bb1cad8.mp3",
+      "original_duration": 7.272,
+      "trim_start": 0.0,
+      "trim_end": 7.272,
+      "duration": 7.272,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c32-st01-s01",
+          "word": 0,
+          "text": "LAST",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.425
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 1,
+          "text": "YEAR",
+          "start": 0.66,
+          "end": 1.06,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 2,
+          "text": "all",
+          "start": 1.06,
+          "end": 1.44,
+          "prob": 0.019
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.44,
+          "end": 1.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 4,
+          "text": "kids",
+          "start": 1.64,
+          "end": 1.82,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 5,
+          "text": "lined",
+          "start": 1.82,
+          "end": 2.1,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 6,
+          "text": "up",
+          "start": 2.1,
+          "end": 2.46,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 2.72,
+          "end": 2.96,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 8,
+          "text": "I",
+          "start": 2.96,
+          "end": 3.14,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 9,
+          "text": "was",
+          "start": 3.14,
+          "end": 3.32,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 10,
+          "text": "at",
+          "start": 3.32,
+          "end": 3.44,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.44,
+          "end": 3.56,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 12,
+          "text": "very",
+          "start": 3.56,
+          "end": 3.86,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 13,
+          "text": "end",
+          "start": 3.86,
+          "end": 4.38,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 14,
+          "text": "after",
+          "start": 4.38,
+          "end": 4.72,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 15,
+          "text": "David",
+          "start": 4.72,
+          "end": 5.1,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 16,
+          "text": "and",
+          "start": 5.58,
+          "end": 5.74,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 17,
+          "text": "we",
+          "start": 5.74,
+          "end": 5.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 18,
+          "text": "did",
+          "start": 5.88,
+          "end": 6.02,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 19,
+          "text": "not",
+          "start": 6.02,
+          "end": 6.24,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 20,
+          "text": "get",
+          "start": 6.24,
+          "end": 6.46,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 21,
+          "text": "a",
+          "start": 6.46,
+          "end": 6.54,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c32-st01-s01",
+          "word": 22,
+          "text": "turn",
+          "start": 6.54,
+          "end": 6.82,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "order": 285,
+      "chapter": 32,
+      "sentence_id": "c32-st02-s01",
+      "paragraph_id": "c32-st02",
+      "scene_ids": [
+        "s160"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This year with Manuela and Dominga, there is even less chance of getting a turn.",
+      "src": "audio/clips/SOLT_C32_V02_0285_S160_ROBERTO_934a7e5b6321.mp3",
+      "original_duration": 5.952,
+      "trim_start": 0.0,
+      "trim_end": 5.952,
+      "duration": 5.952,
+      "offset": 7.272,
+      "words": [
+        {
+          "sentence": "c32-st02-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 1,
+          "text": "year",
+          "start": 0.58,
+          "end": 0.88,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 2,
+          "text": "with",
+          "start": 0.88,
+          "end": 1.28,
+          "prob": 0.238
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 3,
+          "text": "Manuela",
+          "start": 1.28,
+          "end": 1.8,
+          "prob": 0.726
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.8,
+          "end": 2.04,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 5,
+          "text": "Dominga",
+          "start": 2.04,
+          "end": 2.58,
+          "prob": 0.866
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 6,
+          "text": "there",
+          "start": 2.86,
+          "end": 3.26,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 7,
+          "text": "is",
+          "start": 3.26,
+          "end": 3.46,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 8,
+          "text": "even",
+          "start": 3.46,
+          "end": 3.8,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 9,
+          "text": "less",
+          "start": 3.8,
+          "end": 4.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 10,
+          "text": "chance",
+          "start": 4.12,
+          "end": 4.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.52,
+          "end": 4.82,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 12,
+          "text": "getting",
+          "start": 4.82,
+          "end": 5.04,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 13,
+          "text": "a",
+          "start": 5.04,
+          "end": 5.2,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c32-st02-s01",
+          "word": 14,
+          "text": "turn",
+          "start": 5.2,
+          "end": 5.48,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "order": 286,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s01",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Who cares?",
+      "src": "audio/clips/SOLT_C32_V02_0286_S161_DAVID_033cda65588f.mp3",
+      "original_duration": 1.68,
+      "trim_start": 0.0,
+      "trim_end": 1.21,
+      "duration": 1.21,
+      "offset": 13.224,
+      "words": [
+        {
+          "sentence": "c32-st03-s01",
+          "word": 0,
+          "text": "Who",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c32-st03-s01",
+          "word": 1,
+          "text": "cares",
+          "start": 0.44,
+          "end": 0.8,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 287,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s02",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Piñatas are for little kids,",
+      "src": "audio/clips/SOLT_C32_V02_0287_S161_DAVID_3141e640738e.mp3",
+      "original_duration": 2.52,
+      "trim_start": 0.28,
+      "trim_end": 2.27,
+      "duration": 1.99,
+      "offset": 14.434,
+      "words": [
+        {
+          "sentence": "c32-st03-s02",
+          "word": 0,
+          "text": "Piñatas",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.383
+        },
+        {
+          "sentence": "c32-st03-s02",
+          "word": 1,
+          "text": "are",
+          "start": 0.82,
+          "end": 1.04,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c32-st03-s02",
+          "word": 2,
+          "text": "for",
+          "start": 1.04,
+          "end": 1.22,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c32-st03-s02",
+          "word": 3,
+          "text": "little",
+          "start": 1.22,
+          "end": 1.48,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c32-st03-s02",
+          "word": 4,
+          "text": "kids",
+          "start": 1.48,
+          "end": 1.98,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 288,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s03",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says David.",
+      "src": "audio/clips/SOLT_C32_V02_0288_S161_ROBERTO_a2fbb763ff2a.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.25,
+      "trim_end": 1.24,
+      "duration": 0.99,
+      "offset": 16.424,
+      "words": [
+        {
+          "sentence": "c32-st03-s03",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.444
+        },
+        {
+          "sentence": "c32-st03-s03",
+          "word": 1,
+          "text": "David",
+          "start": 0.62,
+          "end": 1.04,
+          "prob": 0.894
+        }
+      ]
+    },
+    {
+      "order": 289,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s04",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Yeah, who cares?",
+      "src": "audio/clips/SOLT_C32_V02_0289_S161_PANCHO_30e30a371c83.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.14,
+      "trim_end": 1.51,
+      "duration": 1.37,
+      "offset": 17.414,
+      "words": [
+        {
+          "sentence": "c32-st03-s04",
+          "word": 0,
+          "text": "Yeah",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.87
+        },
+        {
+          "sentence": "c32-st03-s04",
+          "word": 1,
+          "text": "who",
+          "start": 0.66,
+          "end": 0.76,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c32-st03-s04",
+          "word": 2,
+          "text": "cares",
+          "start": 0.76,
+          "end": 1.08,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 290,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s05",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Pancho.",
+      "src": "audio/clips/SOLT_C32_V02_0290_S161_ROBERTO_b0d70e687c0f.mp3",
+      "original_duration": 1.272,
+      "trim_start": 0.22,
+      "trim_end": 1.06,
+      "duration": 0.84,
+      "offset": 18.784,
+      "words": [
+        {
+          "sentence": "c32-st03-s05",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c32-st03-s05",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.54,
+          "end": 0.92,
+          "prob": 0.564
+        }
+      ]
+    },
+    {
+      "order": 291,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s06",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "Hey, do you think Dominga likes anyone?",
+      "src": "audio/clips/SOLT_C32_V02_0291_S161_CARTER_973aabc5b303.mp3",
+      "original_duration": 3.12,
+      "trim_start": 0.18,
+      "trim_end": 2.65,
+      "duration": 2.47,
+      "offset": 19.624,
+      "words": [
+        {
+          "sentence": "c32-st03-s06",
+          "word": 0,
+          "text": "Hey",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c32-st03-s06",
+          "word": 1,
+          "text": "do",
+          "start": 0.84,
+          "end": 1.06,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c32-st03-s06",
+          "word": 2,
+          "text": "you",
+          "start": 1.06,
+          "end": 1.2,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c32-st03-s06",
+          "word": 3,
+          "text": "think",
+          "start": 1.2,
+          "end": 1.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c32-st03-s06",
+          "word": 4,
+          "text": "Dominga",
+          "start": 1.38,
+          "end": 1.8,
+          "prob": 0.382
+        },
+        {
+          "sentence": "c32-st03-s06",
+          "word": 5,
+          "text": "likes",
+          "start": 1.8,
+          "end": 2.04,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c32-st03-s06",
+          "word": 6,
+          "text": "anyone",
+          "start": 2.04,
+          "end": 2.42,
+          "prob": 0.981
+        }
+      ]
+    },
+    {
+      "order": 292,
+      "chapter": 32,
+      "sentence_id": "c32-st03-s07",
+      "paragraph_id": "c32-st03",
+      "scene_ids": [
+        "s161"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Carter asks.",
+      "src": "audio/clips/SOLT_C32_V02_0292_S161_ROBERTO_c796aef020eb.mp3",
+      "original_duration": 1.152,
+      "trim_start": 0.0,
+      "trim_end": 1.152,
+      "duration": 1.152,
+      "offset": 22.094,
+      "words": [
+        {
+          "sentence": "c32-st03-s07",
+          "word": 0,
+          "text": "Carter",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c32-st03-s07",
+          "word": 1,
+          "text": "asks",
+          "start": 0.42,
+          "end": 0.88,
+          "prob": 0.972
+        }
+      ]
+    },
+    {
+      "order": 293,
+      "chapter": 32,
+      "sentence_id": "c32-st04-s01",
+      "paragraph_id": "c32-st04",
+      "scene_ids": [
+        "s162"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "They all laugh like it’s the funniest thing in the world.",
+      "src": "audio/clips/SOLT_C32_V02_0293_S162_ROBERTO_29a458e8cf88.mp3",
+      "original_duration": 3.84,
+      "trim_start": 0.0,
+      "trim_end": 3.84,
+      "duration": 3.84,
+      "offset": 23.246,
+      "words": [
+        {
+          "sentence": "c32-st04-s01",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 1,
+          "text": "all",
+          "start": 0.46,
+          "end": 0.66,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 2,
+          "text": "laugh",
+          "start": 0.66,
+          "end": 1.1,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 3,
+          "text": "like",
+          "start": 1.1,
+          "end": 1.42,
+          "prob": 0.801
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 4,
+          "text": "it’s",
+          "start": 1.42,
+          "end": 1.7,
+          "prob": 0.459
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 5,
+          "text": "the",
+          "start": 1.7,
+          "end": 1.82,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 6,
+          "text": "funniest",
+          "start": 1.82,
+          "end": 2.24,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 7,
+          "text": "thing",
+          "start": 2.24,
+          "end": 2.74,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 8,
+          "text": "in",
+          "start": 2.74,
+          "end": 2.84,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 9,
+          "text": "the",
+          "start": 2.84,
+          "end": 2.96,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c32-st04-s01",
+          "word": 10,
+          "text": "world",
+          "start": 2.96,
+          "end": 3.28,
+          "prob": 0.942
+        }
+      ]
+    },
+    {
+      "order": 294,
+      "chapter": 32,
+      "sentence_id": "c32-st05-s01",
+      "paragraph_id": "c32-st05",
+      "scene_ids": [
+        "s163"
+      ],
+      "pages": [
+        42
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "They really do not care about the piñata, at least not the way I do.",
+      "src": "audio/clips/SOLT_C32_V02_0294_S163_ROBERTO_c5ec5d9f1e52.mp3",
+      "original_duration": 5.232,
+      "trim_start": 0.0,
+      "trim_end": 5.232,
+      "duration": 5.232,
+      "offset": 27.086,
+      "words": [
+        {
+          "sentence": "c32-st05-s01",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 1,
+          "text": "really",
+          "start": 0.5,
+          "end": 0.96,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 2,
+          "text": "do",
+          "start": 0.96,
+          "end": 1.2,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 3,
+          "text": "not",
+          "start": 1.2,
+          "end": 1.36,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 4,
+          "text": "care",
+          "start": 1.36,
+          "end": 1.64,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 5,
+          "text": "about",
+          "start": 1.64,
+          "end": 1.9,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 6,
+          "text": "the",
+          "start": 1.9,
+          "end": 2.1,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 7,
+          "text": "piñata",
+          "start": 2.1,
+          "end": 2.48,
+          "prob": 0.869
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 8,
+          "text": "at",
+          "start": 3.18,
+          "end": 3.36,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 9,
+          "text": "least",
+          "start": 3.36,
+          "end": 3.54,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 10,
+          "text": "not",
+          "start": 3.54,
+          "end": 3.98,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.98,
+          "end": 4.14,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 12,
+          "text": "way",
+          "start": 4.14,
+          "end": 4.26,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 13,
+          "text": "I",
+          "start": 4.26,
+          "end": 4.4,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c32-st05-s01",
+          "word": 14,
+          "text": "do",
+          "start": 4.4,
+          "end": 4.58,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

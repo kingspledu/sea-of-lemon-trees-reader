@@ -1,5 +1,6 @@
 {
   "chapter": 1,
+  "title": "I LIVE IN A",
   "duration": 61.108,
   "timing_coverage": 0.9789,
   "engine": "faster-whisper/base/int8",

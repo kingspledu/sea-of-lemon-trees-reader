@@ -1,0 +1,323 @@
+{
+  "chapter": 8,
+  "title": "WE ALL WALK HOME TOGETHER,",
+  "duration": 16.272,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 88,
+      "chapter": 8,
+      "sentence_id": "c08-st01-s01",
+      "paragraph_id": "c08-st01",
+      "scene_ids": [
+        "s039"
+      ],
+      "pages": [
+        11
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WE ALL WALK HOME TOGETHER, Carter, Pancho, me, David, and his brothers, who play tag around us, step on our shoes, and accidentally bump into us as we cross the tricky train tracks toward la colonia.",
+      "src": "audio/clips/SOLT_C08_V02_0088_S039_ROBERTO_86ebd1771b3b.mp3",
+      "original_duration": 16.272,
+      "trim_start": 0.0,
+      "trim_end": 16.272,
+      "duration": 16.272,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c08-st01-s01",
+          "word": 0,
+          "text": "WE",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 1,
+          "text": "ALL",
+          "start": 0.48,
+          "end": 0.7,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 2,
+          "text": "WALK",
+          "start": 0.7,
+          "end": 1.04,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 3,
+          "text": "HOME",
+          "start": 1.04,
+          "end": 1.36,
+          "prob": 0.722
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 4,
+          "text": "TOGETHER",
+          "start": 1.36,
+          "end": 1.96,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 5,
+          "text": "Carter",
+          "start": 2.26,
+          "end": 2.88,
+          "prob": 0.043
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 6,
+          "text": "Pancho",
+          "start": 3.46,
+          "end": 4.0,
+          "prob": 0.521
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 7,
+          "text": "me",
+          "start": 4.48,
+          "end": 4.62,
+          "prob": 0.547
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 8,
+          "text": "David",
+          "start": 5.4,
+          "end": 5.7,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 9,
+          "text": "and",
+          "start": 6.12,
+          "end": 6.2,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 10,
+          "text": "his",
+          "start": 6.2,
+          "end": 6.34,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 11,
+          "text": "brothers",
+          "start": 6.34,
+          "end": 6.64,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 12,
+          "text": "who",
+          "start": 7.0,
+          "end": 7.34,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 13,
+          "text": "play",
+          "start": 7.34,
+          "end": 7.56,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 14,
+          "text": "tag",
+          "start": 7.56,
+          "end": 7.9,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 15,
+          "text": "around",
+          "start": 7.9,
+          "end": 8.36,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 16,
+          "text": "us",
+          "start": 8.36,
+          "end": 8.78,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 17,
+          "text": "step",
+          "start": 9.1,
+          "end": 9.3,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 18,
+          "text": "on",
+          "start": 9.3,
+          "end": 9.54,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 19,
+          "text": "our",
+          "start": 9.54,
+          "end": 9.68,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 20,
+          "text": "shoes",
+          "start": 9.68,
+          "end": 10.04,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 21,
+          "text": "and",
+          "start": 10.58,
+          "end": 10.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 22,
+          "text": "accidentally",
+          "start": 10.8,
+          "end": 11.44,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 23,
+          "text": "bump",
+          "start": 11.44,
+          "end": 11.74,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 24,
+          "text": "into",
+          "start": 11.74,
+          "end": 12.14,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 25,
+          "text": "us",
+          "start": 12.14,
+          "end": 12.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 26,
+          "text": "as",
+          "start": 12.48,
+          "end": 12.78,
+          "prob": 0.785
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 27,
+          "text": "we",
+          "start": 12.78,
+          "end": 12.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 28,
+          "text": "cross",
+          "start": 12.94,
+          "end": 13.22,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 29,
+          "text": "the",
+          "start": 13.22,
+          "end": 13.5,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 30,
+          "text": "tricky",
+          "start": 13.5,
+          "end": 13.88,
+          "prob": 0.32
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 31,
+          "text": "train",
+          "start": 13.88,
+          "end": 14.18,
+          "prob": 0.341
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 32,
+          "text": "tracks",
+          "start": 14.18,
+          "end": 14.74,
+          "prob": 0.296
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 33,
+          "text": "toward",
+          "start": 14.74,
+          "end": 15.16,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 34,
+          "text": "la",
+          "start": 15.16,
+          "end": 15.38,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c08-st01-s01",
+          "word": 35,
+          "text": "colonia",
+          "start": 15.38,
+          "end": 15.82,
+          "prob": 0.82
+        }
+      ]
+    }
+  ]
+}

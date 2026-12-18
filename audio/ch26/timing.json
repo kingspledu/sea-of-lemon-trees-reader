@@ -1,0 +1,253 @@
+{
+  "chapter": 26,
+  "title": "THE FEAST AFTER MASS",
+  "duration": 9.552,
+  "timing_coverage": 0.9583,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 236,
+      "chapter": 26,
+      "sentence_id": "c26-st01-s01",
+      "paragraph_id": "c26-st01",
+      "scene_ids": [
+        "s131",
+        "s132"
+      ],
+      "pages": [
+        34
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE FEAST AFTER MASS is full of adults talking and babies underfoot.",
+      "src": "audio/clips/SOLT_C26_V02_0236_S131_ROBERTO_7baab6c2eb11.mp3",
+      "original_duration": 5.952,
+      "trim_start": 0.0,
+      "trim_end": 5.77,
+      "duration": 5.77,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c26-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 1,
+          "text": "FEAST",
+          "start": 0.42,
+          "end": 1.0,
+          "prob": 0.14
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 2,
+          "text": "AFTER",
+          "start": 1.0,
+          "end": 1.3,
+          "prob": 0.784
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 3,
+          "text": "MASS",
+          "start": 1.3,
+          "end": 1.7,
+          "prob": 0.665
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 4,
+          "text": "is",
+          "start": 1.7,
+          "end": 2.24,
+          "prob": 0.731
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 5,
+          "text": "full",
+          "start": 2.24,
+          "end": 2.66,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.66,
+          "end": 2.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 7,
+          "text": "adults",
+          "start": 2.92,
+          "end": 3.24,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 8,
+          "text": "talking",
+          "start": 3.24,
+          "end": 4.14,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 9,
+          "text": "and",
+          "start": 4.14,
+          "end": 4.48,
+          "prob": 0.78
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 10,
+          "text": "babies",
+          "start": 4.48,
+          "end": 4.86,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c26-st01-s01",
+          "word": 11,
+          "text": "underfoot",
+          "start": 4.86,
+          "end": 5.46,
+          "prob": 0.846
+        }
+      ]
+    },
+    {
+      "order": 237,
+      "chapter": 26,
+      "sentence_id": "c26-st01-s02",
+      "paragraph_id": "c26-st01",
+      "scene_ids": [
+        "s131",
+        "s132"
+      ],
+      "pages": [
+        34
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The rest of us play hide-and-seek in the sea of lemon trees.",
+      "src": "audio/clips/SOLT_C26_V02_0237_S131_ROBERTO_e33038b5841f.mp3",
+      "original_duration": 4.032,
+      "trim_start": 0.25,
+      "trim_end": 4.032,
+      "duration": 3.782,
+      "offset": 5.77,
+      "words": [
+        {
+          "sentence": "c26-st01-s02",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 1,
+          "text": "rest",
+          "start": 0.4,
+          "end": 0.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 2,
+          "text": "of",
+          "start": 0.66,
+          "end": 0.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 3,
+          "text": "us",
+          "start": 0.76,
+          "end": 1.02,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 4,
+          "text": "play",
+          "start": 1.02,
+          "end": 1.3,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 5,
+          "text": "hide-and-seek",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 6,
+          "text": "in",
+          "start": 2.24,
+          "end": 2.5,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 7,
+          "text": "the",
+          "start": 2.5,
+          "end": 2.6,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 8,
+          "text": "sea",
+          "start": 2.6,
+          "end": 2.84,
+          "prob": 0.505
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 9,
+          "text": "of",
+          "start": 2.84,
+          "end": 3.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 10,
+          "text": "lemon",
+          "start": 3.04,
+          "end": 3.24,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c26-st01-s02",
+          "word": 11,
+          "text": "trees",
+          "start": 3.24,
+          "end": 3.7,
+          "prob": 0.344
+        }
+      ]
+    }
+  ]
+}

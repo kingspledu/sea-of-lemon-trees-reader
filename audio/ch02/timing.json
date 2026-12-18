@@ -1,5 +1,6 @@
 {
   "chapter": 2,
+  "title": "MRS. MARKLAND’S RULER THWAPS",
   "duration": 60.552,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",

@@ -1,0 +1,171 @@
+{
+  "chapter": 10,
+  "title": "THE HOUSES IN LA COLONIA",
+  "duration": 8.16,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 94,
+      "chapter": 10,
+      "sentence_id": "c10-st01-s01",
+      "paragraph_id": "c10-st01",
+      "scene_ids": [
+        "s044"
+      ],
+      "pages": [
+        13
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE HOUSES IN LA COLONIA are like patches, each one different but sewn together into a community.",
+      "src": "audio/clips/SOLT_C10_V02_0094_S044_ROBERTO_95ae8a268907.mp3",
+      "original_duration": 8.16,
+      "trim_start": 0.0,
+      "trim_end": 8.16,
+      "duration": 8.16,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c10-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 1,
+          "text": "HOUSES",
+          "start": 0.6,
+          "end": 1.06,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 2,
+          "text": "IN",
+          "start": 1.06,
+          "end": 1.44,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 3,
+          "text": "LA",
+          "start": 1.44,
+          "end": 1.6,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 4,
+          "text": "COLONIA",
+          "start": 1.6,
+          "end": 2.12,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 5,
+          "text": "are",
+          "start": 2.12,
+          "end": 2.66,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 6,
+          "text": "like",
+          "start": 2.66,
+          "end": 2.84,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 7,
+          "text": "patches",
+          "start": 2.84,
+          "end": 3.28,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 8,
+          "text": "each",
+          "start": 3.84,
+          "end": 4.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 9,
+          "text": "one",
+          "start": 4.24,
+          "end": 4.44,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 10,
+          "text": "different",
+          "start": 4.44,
+          "end": 4.9,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 11,
+          "text": "but",
+          "start": 4.9,
+          "end": 5.42,
+          "prob": 0.371
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 12,
+          "text": "sewn",
+          "start": 5.42,
+          "end": 5.74,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 13,
+          "text": "together",
+          "start": 5.74,
+          "end": 6.24,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 14,
+          "text": "into",
+          "start": 6.24,
+          "end": 6.9,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 15,
+          "text": "a",
+          "start": 6.9,
+          "end": 7.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c10-st01-s01",
+          "word": 16,
+          "text": "community",
+          "start": 7.12,
+          "end": 7.64,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

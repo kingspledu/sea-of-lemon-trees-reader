@@ -1,0 +1,893 @@
+{
+  "chapter": 18,
+  "title": "PAPÁ READS",
+  "duration": 34.194,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 137,
+      "chapter": 18,
+      "sentence_id": "c18-st01-s01",
+      "paragraph_id": "c18-st01",
+      "scene_ids": [
+        "s075"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "PAPÁ READS periódicos at the dinner table.",
+      "src": "audio/clips/SOLT_C18_V02_0137_S075_ROBERTO_9db64c694e5d.mp3",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.552,
+      "duration": 3.552,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c18-st01-s01",
+          "word": 0,
+          "text": "PAPÁ",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.091
+        },
+        {
+          "sentence": "c18-st01-s01",
+          "word": 1,
+          "text": "READS",
+          "start": 0.7,
+          "end": 1.42,
+          "prob": 0.633
+        },
+        {
+          "sentence": "c18-st01-s01",
+          "word": 2,
+          "text": "periódicos",
+          "start": 1.42,
+          "end": 2.02,
+          "prob": 0.551
+        },
+        {
+          "sentence": "c18-st01-s01",
+          "word": 3,
+          "text": "at",
+          "start": 2.02,
+          "end": 2.38,
+          "prob": 0.718
+        },
+        {
+          "sentence": "c18-st01-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.38,
+          "end": 2.52,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c18-st01-s01",
+          "word": 5,
+          "text": "dinner",
+          "start": 2.52,
+          "end": 2.72,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c18-st01-s01",
+          "word": 6,
+          "text": "table",
+          "start": 2.72,
+          "end": 3.1,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 138,
+      "chapter": 18,
+      "sentence_id": "c18-st02-s01",
+      "paragraph_id": "c18-st02",
+      "scene_ids": [
+        "s076"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He reads them in English and Spanish and always with a frown.",
+      "src": "audio/clips/SOLT_C18_V02_0138_S076_ROBERTO_45f435fc8d6e.mp3",
+      "original_duration": 5.52,
+      "trim_start": 0.0,
+      "trim_end": 5.31,
+      "duration": 5.31,
+      "offset": 3.552,
+      "words": [
+        {
+          "sentence": "c18-st02-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.847
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 1,
+          "text": "reads",
+          "start": 0.5,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 2,
+          "text": "them",
+          "start": 0.88,
+          "end": 1.24,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.24,
+          "end": 1.48,
+          "prob": 0.799
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 4,
+          "text": "English",
+          "start": 1.48,
+          "end": 2.02,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.02,
+          "end": 2.36,
+          "prob": 0.767
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 6,
+          "text": "Spanish",
+          "start": 2.36,
+          "end": 3.08,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.08,
+          "end": 3.62,
+          "prob": 0.529
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 8,
+          "text": "always",
+          "start": 3.62,
+          "end": 4.12,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 9,
+          "text": "with",
+          "start": 4.12,
+          "end": 4.5,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 10,
+          "text": "a",
+          "start": 4.5,
+          "end": 4.62,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c18-st02-s01",
+          "word": 11,
+          "text": "frown",
+          "start": 4.62,
+          "end": 5.06,
+          "prob": 0.949
+        }
+      ]
+    },
+    {
+      "order": 139,
+      "chapter": 18,
+      "sentence_id": "c18-st02-s02",
+      "paragraph_id": "c18-st02",
+      "scene_ids": [
+        "s076"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Another one,",
+      "src": "audio/clips/SOLT_C18_V02_0139_S076_PAPA_176eb2c193c9.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.25,
+      "trim_end": 1.16,
+      "duration": 0.91,
+      "offset": 8.862,
+      "words": [
+        {
+          "sentence": "c18-st02-s02",
+          "word": 0,
+          "text": "Another",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.642
+        },
+        {
+          "sentence": "c18-st02-s02",
+          "word": 1,
+          "text": "one",
+          "start": 0.66,
+          "end": 0.96,
+          "prob": 0.979
+        }
+      ]
+    },
+    {
+      "order": 140,
+      "chapter": 18,
+      "sentence_id": "c18-st02-s03",
+      "paragraph_id": "c18-st02",
+      "scene_ids": [
+        "s076"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he says to Mamá.",
+      "src": "audio/clips/SOLT_C18_V02_0140_S076_ROBERTO_4768b73c921b.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.23,
+      "trim_end": 1.32,
+      "duration": 1.09,
+      "offset": 9.772,
+      "words": [
+        {
+          "sentence": "c18-st02-s03",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.686
+        },
+        {
+          "sentence": "c18-st02-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.4,
+          "end": 0.64,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c18-st02-s03",
+          "word": 2,
+          "text": "to",
+          "start": 0.64,
+          "end": 0.86,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c18-st02-s03",
+          "word": 3,
+          "text": "Mamá",
+          "start": 0.86,
+          "end": 1.2,
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "order": 141,
+      "chapter": 18,
+      "sentence_id": "c18-st02-s04",
+      "paragraph_id": "c18-st02",
+      "scene_ids": [
+        "s076"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Es por La Crisis.",
+      "src": "audio/clips/SOLT_C18_V02_0141_S076_PAPA_c3bcbde0e18b.mp3",
+      "original_duration": 1.704,
+      "trim_start": 0.25,
+      "trim_end": 1.704,
+      "duration": 1.454,
+      "offset": 10.862,
+      "words": [
+        {
+          "sentence": "c18-st02-s04",
+          "word": 0,
+          "text": "Es",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.292
+        },
+        {
+          "sentence": "c18-st02-s04",
+          "word": 1,
+          "text": "por",
+          "start": 0.5,
+          "end": 0.7,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c18-st02-s04",
+          "word": 2,
+          "text": "La",
+          "start": 0.7,
+          "end": 0.88,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c18-st02-s04",
+          "word": 3,
+          "text": "Crisis",
+          "start": 0.88,
+          "end": 1.24,
+          "prob": 0.027
+        }
+      ]
+    },
+    {
+      "order": 142,
+      "chapter": 18,
+      "sentence_id": "c18-st03-s01",
+      "paragraph_id": "c18-st03",
+      "scene_ids": [
+        "s077"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The space between Mamá’s eyebrows wrinkles like a sheet, the corners of her mouth downturned.",
+      "src": "audio/clips/SOLT_C18_V02_0142_S077_ROBERTO_309a66e3a4bc.mp3",
+      "original_duration": 7.032,
+      "trim_start": 0.0,
+      "trim_end": 7.032,
+      "duration": 7.032,
+      "offset": 12.316,
+      "words": [
+        {
+          "sentence": "c18-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 1,
+          "text": "space",
+          "start": 0.48,
+          "end": 0.9,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 2,
+          "text": "between",
+          "start": 0.9,
+          "end": 1.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 3,
+          "text": "Mamá’s",
+          "start": 1.42,
+          "end": 2.08,
+          "prob": 0.108
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 4,
+          "text": "eyebrows",
+          "start": 2.08,
+          "end": 2.64,
+          "prob": 0.529
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 5,
+          "text": "wrinkles",
+          "start": 2.64,
+          "end": 3.16,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 6,
+          "text": "like",
+          "start": 3.16,
+          "end": 3.54,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 7,
+          "text": "a",
+          "start": 3.54,
+          "end": 3.72,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 8,
+          "text": "sheet",
+          "start": 3.72,
+          "end": 3.98,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 9,
+          "text": "the",
+          "start": 4.64,
+          "end": 4.74,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 10,
+          "text": "corners",
+          "start": 4.74,
+          "end": 5.14,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 11,
+          "text": "of",
+          "start": 5.14,
+          "end": 5.42,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 12,
+          "text": "her",
+          "start": 5.42,
+          "end": 5.56,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 13,
+          "text": "mouth",
+          "start": 5.56,
+          "end": 5.96,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c18-st03-s01",
+          "word": 14,
+          "text": "downturned",
+          "start": 5.96,
+          "end": 6.76,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 143,
+      "chapter": 18,
+      "sentence_id": "c18-st04-s01",
+      "paragraph_id": "c18-st04",
+      "scene_ids": [
+        "s078"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mercedes, Beatrice, and Antonio look at each other but don’t say a word.",
+      "src": "audio/clips/SOLT_C18_V02_0143_S078_ROBERTO_c8ccd0120d23.mp3",
+      "original_duration": 6.72,
+      "trim_start": 0.0,
+      "trim_end": 6.45,
+      "duration": 6.45,
+      "offset": 19.348,
+      "words": [
+        {
+          "sentence": "c18-st04-s01",
+          "word": 0,
+          "text": "Mercedes",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.379
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 1,
+          "text": "Beatrice",
+          "start": 1.58,
+          "end": 2.0,
+          "prob": 0.489
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 2,
+          "text": "and",
+          "start": 2.62,
+          "end": 2.66,
+          "prob": 0.703
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 3,
+          "text": "Antonio",
+          "start": 2.66,
+          "end": 3.14,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 4,
+          "text": "look",
+          "start": 3.14,
+          "end": 4.08,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 5,
+          "text": "at",
+          "start": 4.08,
+          "end": 4.24,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 6,
+          "text": "each",
+          "start": 4.24,
+          "end": 4.42,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 7,
+          "text": "other",
+          "start": 4.42,
+          "end": 4.7,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 8,
+          "text": "but",
+          "start": 4.7,
+          "end": 5.36,
+          "prob": 0.353
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 9,
+          "text": "don’t",
+          "start": 5.36,
+          "end": 5.68,
+          "prob": 0.486
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 10,
+          "text": "say",
+          "start": 5.68,
+          "end": 5.86,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 11,
+          "text": "a",
+          "start": 5.86,
+          "end": 6.0,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c18-st04-s01",
+          "word": 12,
+          "text": "word",
+          "start": 6.0,
+          "end": 6.26,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 144,
+      "chapter": 18,
+      "sentence_id": "c18-st04-s02",
+      "paragraph_id": "c18-st04",
+      "scene_ids": [
+        "s078"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "What’s going on?",
+      "src": "audio/clips/SOLT_C18_V02_0144_S078_ROBERTO_676461fa1522.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.22,
+      "trim_end": 1.28,
+      "duration": 1.06,
+      "offset": 25.798,
+      "words": [
+        {
+          "sentence": "c18-st04-s02",
+          "word": 0,
+          "text": "What’s",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.301
+        },
+        {
+          "sentence": "c18-st04-s02",
+          "word": 1,
+          "text": "going",
+          "start": 0.54,
+          "end": 0.72,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c18-st04-s02",
+          "word": 2,
+          "text": "on",
+          "start": 0.72,
+          "end": 0.98,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 145,
+      "chapter": 18,
+      "sentence_id": "c18-st04-s03",
+      "paragraph_id": "c18-st04",
+      "scene_ids": [
+        "s078"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C18_V02_0145_S078_ROBERTO_d89942cc9276.mp3",
+      "original_duration": 1.08,
+      "trim_start": 0.2,
+      "trim_end": 1.08,
+      "duration": 0.88,
+      "offset": 26.858,
+      "words": [
+        {
+          "sentence": "c18-st04-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c18-st04-s03",
+          "word": 1,
+          "text": "ask",
+          "start": 0.36,
+          "end": 0.7,
+          "prob": 0.925
+        }
+      ]
+    },
+    {
+      "order": 146,
+      "chapter": 18,
+      "sentence_id": "c18-st05-s01",
+      "paragraph_id": "c18-st05",
+      "scene_ids": [
+        "s079"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "No one answers.",
+      "src": "audio/clips/SOLT_C18_V02_0146_S079_ROBERTO_58535abe05c1.mp3",
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 27.738,
+      "words": [
+        {
+          "sentence": "c18-st05-s01",
+          "word": 0,
+          "text": "No",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.767
+        },
+        {
+          "sentence": "c18-st05-s01",
+          "word": 1,
+          "text": "one",
+          "start": 0.56,
+          "end": 0.82,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c18-st05-s01",
+          "word": 2,
+          "text": "answers",
+          "start": 0.82,
+          "end": 1.36,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 147,
+      "chapter": 18,
+      "sentence_id": "c18-st06-s01",
+      "paragraph_id": "c18-st06",
+      "scene_ids": [
+        "s080"
+      ],
+      "pages": [
+        23
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá goes back to stirring the stew bubbling in the cazuela.",
+      "src": "audio/clips/SOLT_C18_V02_0147_S080_ROBERTO_ed749993c44e.mp3",
+      "original_duration": 4.392,
+      "trim_start": 0.0,
+      "trim_end": 4.392,
+      "duration": 4.392,
+      "offset": 29.802,
+      "words": [
+        {
+          "sentence": "c18-st06-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.128
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 1,
+          "text": "goes",
+          "start": 0.76,
+          "end": 1.04,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 2,
+          "text": "back",
+          "start": 1.04,
+          "end": 1.34,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 3,
+          "text": "to",
+          "start": 1.34,
+          "end": 1.62,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 4,
+          "text": "stirring",
+          "start": 1.62,
+          "end": 2.0,
+          "prob": 0.804
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.0,
+          "end": 2.2,
+          "prob": 0.009
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 6,
+          "text": "stew",
+          "start": 2.2,
+          "end": 2.52,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 7,
+          "text": "bubbling",
+          "start": 2.52,
+          "end": 3.14,
+          "prob": 0.498
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 8,
+          "text": "in",
+          "start": 3.14,
+          "end": 3.44,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.44,
+          "end": 3.58,
+          "prob": 0.021
+        },
+        {
+          "sentence": "c18-st06-s01",
+          "word": 10,
+          "text": "cazuela",
+          "start": 3.58,
+          "end": 4.04,
+          "prob": 0.533
+        }
+      ]
+    }
+  ]
+}

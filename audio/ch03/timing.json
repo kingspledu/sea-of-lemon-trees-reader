@@ -1,5 +1,6 @@
 {
   "chapter": 3,
+  "title": "DURING LUNCH",
   "duration": 51.832,
   "timing_coverage": 0.9848,
   "engine": "faster-whisper/base/int8",

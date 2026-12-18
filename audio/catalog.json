@@ -1,8 +1,11 @@
 {
-  "title": "A Sea of Lemon Trees — Pilot Audio Catalog (pp. 1–6)",
+  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–42)",
+  "max_page": 42,
   "chapters": [
     {
       "chapter": 1,
+      "title": "I LIVE IN A",
+      "start_segment_index": 0,
       "timing": "audio/ch01/timing.json",
       "segments": 6,
       "duration": 61.108,
@@ -14,6 +17,8 @@
     },
     {
       "chapter": 2,
+      "title": "MRS. MARKLAND’S RULER THWAPS",
+      "start_segment_index": 6,
       "timing": "audio/ch02/timing.json",
       "segments": 16,
       "duration": 60.552,
@@ -25,6 +30,8 @@
     },
     {
       "chapter": 3,
+      "title": "DURING LUNCH",
+      "start_segment_index": 22,
       "timing": "audio/ch03/timing.json",
       "segments": 28,
       "duration": 51.832,
@@ -33,8 +40,364 @@
         5,
         6
       ]
+    },
+    {
+      "chapter": 4,
+      "title": "THE BELL RINGS",
+      "start_segment_index": 50,
+      "timing": "audio/ch04/timing.json",
+      "segments": 9,
+      "duration": 41.218,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "CARTER AND PANCHO COME RUNNING",
+      "start_segment_index": 59,
+      "timing": "audio/ch05/timing.json",
+      "segments": 26,
+      "duration": 52.57,
+      "word_timing_coverage": 0.9918,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "DAVID HAS",
+      "start_segment_index": 85,
+      "timing": "audio/ch06/timing.json",
+      "segments": 1,
+      "duration": 2.88,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "I HAVE",
+      "start_segment_index": 86,
+      "timing": "audio/ch07/timing.json",
+      "segments": 2,
+      "duration": 13.488,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        10
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "WE ALL WALK HOME TOGETHER,",
+      "start_segment_index": 88,
+      "timing": "audio/ch08/timing.json",
+      "segments": 1,
+      "duration": 16.272,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        11
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "HAMMERS",
+      "start_segment_index": 89,
+      "timing": "audio/ch09/timing.json",
+      "segments": 5,
+      "duration": 30.336,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        12
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "THE HOUSES IN LA COLONIA",
+      "start_segment_index": 94,
+      "timing": "audio/ch10/timing.json",
+      "segments": 1,
+      "duration": 8.16,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        13
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "WHEN WE GET TO THE GIANT PINE",
+      "start_segment_index": 95,
+      "timing": "audio/ch11/timing.json",
+      "segments": 1,
+      "duration": 9.0,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        14
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "MAMÁ IS OUTSIDE",
+      "start_segment_index": 96,
+      "timing": "audio/ch12/timing.json",
+      "segments": 3,
+      "duration": 12.744,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        15
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "WORDS SPILL FROM MAMÁ’S MOUTH",
+      "start_segment_index": 99,
+      "timing": "audio/ch13/timing.json",
+      "segments": 21,
+      "duration": 56.336,
+      "word_timing_coverage": 0.9792,
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "THE WOVEN FIBERS",
+      "start_segment_index": 120,
+      "timing": "audio/ch14/timing.json",
+      "segments": 3,
+      "duration": 22.088,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        18
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "WHEN I HAND MAMÁ THE LAUNDRY BASKET,",
+      "start_segment_index": 123,
+      "timing": "audio/ch15/timing.json",
+      "segments": 1,
+      "duration": 6.144,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        19
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "MAMÁ TALKS IN A SOFT VOICE",
+      "start_segment_index": 124,
+      "timing": "audio/ch16/timing.json",
+      "segments": 9,
+      "duration": 61.326,
+      "word_timing_coverage": 0.9915,
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "PAPÁ’S KEYS JINGLE,",
+      "start_segment_index": 133,
+      "timing": "audio/ch17/timing.json",
+      "segments": 4,
+      "duration": 24.336,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        22
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "PAPÁ READS",
+      "start_segment_index": 137,
+      "timing": "audio/ch18/timing.json",
+      "segments": 11,
+      "duration": 34.194,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        23
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "EVERYONE THINKS",
+      "start_segment_index": 148,
+      "timing": "audio/ch19/timing.json",
+      "segments": 3,
+      "duration": 20.15,
+      "word_timing_coverage": 0.9608,
+      "pages": [
+        24
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "I WAS THE LAST ONE",
+      "start_segment_index": 151,
+      "timing": "audio/ch20/timing.json",
+      "segments": 9,
+      "duration": 27.954,
+      "word_timing_coverage": 0.9828,
+      "pages": [
+        25
+      ]
+    },
+    {
+      "chapter": 21,
+      "title": "GETTING READY FOR MASS",
+      "start_segment_index": 160,
+      "timing": "audio/ch21/timing.json",
+      "segments": 11,
+      "duration": 33.16,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        26
+      ]
+    },
+    {
+      "chapter": 22,
+      "title": "THE SUN IS TURNING GOLDEN",
+      "start_segment_index": 171,
+      "timing": "audio/ch22/timing.json",
+      "segments": 13,
+      "duration": 48.16,
+      "word_timing_coverage": 0.9914,
+      "pages": [
+        27
+      ]
+    },
+    {
+      "chapter": 23,
+      "title": "DAVID STANDS NEXT TO FATHER MESNY",
+      "start_segment_index": 184,
+      "timing": "audio/ch23/timing.json",
+      "segments": 22,
+      "duration": 54.146,
+      "word_timing_coverage": 0.9774,
+      "pages": [
+        28,
+        29
+      ]
+    },
+    {
+      "chapter": 24,
+      "title": "DOMINGA AND MANUELA",
+      "start_segment_index": 206,
+      "timing": "audio/ch24/timing.json",
+      "segments": 23,
+      "duration": 82.158,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "chapter": 25,
+      "title": "WHEN FATHER MESNY MENTIONS",
+      "start_segment_index": 229,
+      "timing": "audio/ch25/timing.json",
+      "segments": 7,
+      "duration": 62.736,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        32,
+        33
+      ]
+    },
+    {
+      "chapter": 26,
+      "title": "THE FEAST AFTER MASS",
+      "start_segment_index": 236,
+      "timing": "audio/ch26/timing.json",
+      "segments": 2,
+      "duration": 9.552,
+      "word_timing_coverage": 0.9583,
+      "pages": [
+        34
+      ]
+    },
+    {
+      "chapter": 27,
+      "title": "PANCHO IS “IT”",
+      "start_segment_index": 238,
+      "timing": "audio/ch27/timing.json",
+      "segments": 16,
+      "duration": 51.432,
+      "word_timing_coverage": 0.9921,
+      "pages": [
+        35,
+        36
+      ]
+    },
+    {
+      "chapter": 28,
+      "title": "THE STARS TWINKLE",
+      "start_segment_index": 254,
+      "timing": "audio/ch28/timing.json",
+      "segments": 23,
+      "duration": 57.828,
+      "word_timing_coverage": 0.9848,
+      "pages": [
+        37,
+        38
+      ]
+    },
+    {
+      "chapter": 29,
+      "title": "WHEN I GO BACK TO SCHOOL,",
+      "start_segment_index": 277,
+      "timing": "audio/ch29/timing.json",
+      "segments": 1,
+      "duration": 9.744,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        39
+      ]
+    },
+    {
+      "chapter": 30,
+      "title": "LAS POSADAS ARE MAGIC",
+      "start_segment_index": 278,
+      "timing": "audio/ch30/timing.json",
+      "segments": 4,
+      "duration": 31.944,
+      "word_timing_coverage": 0.988,
+      "pages": [
+        40
+      ]
+    },
+    {
+      "chapter": 31,
+      "title": "I DO NOT HAVE TIME TO THINK",
+      "start_segment_index": 282,
+      "timing": "audio/ch31/timing.json",
+      "segments": 2,
+      "duration": 8.734,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        41
+      ]
+    },
+    {
+      "chapter": 32,
+      "title": "LAST YEAR",
+      "start_segment_index": 284,
+      "timing": "audio/ch32/timing.json",
+      "segments": 11,
+      "duration": 32.318,
+      "word_timing_coverage": 0.9885,
+      "pages": [
+        42
+      ]
     }
   ],
-  "total_duration": 173.492,
-  "word_timing_coverage": 0.9877
+  "total_segments": 295,
+  "total_duration": 1094.6,
+  "word_timing_coverage": 0.9912
 }

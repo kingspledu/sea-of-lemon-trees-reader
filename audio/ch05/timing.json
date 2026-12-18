@@ -1,0 +1,1642 @@
+{
+  "chapter": 5,
+  "title": "CARTER AND PANCHO COME RUNNING",
+  "duration": 52.57,
+  "timing_coverage": 0.9918,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 59,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s01",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "CARTER AND PANCHO COME RUNNING to catch up to me and David.",
+      "src": "audio/clips/SOLT_C05_V02_0059_S029_ROBERTO_7212dadbb2dd.mp3",
+      "original_duration": 4.752,
+      "trim_start": 0.0,
+      "trim_end": 4.52,
+      "duration": 4.52,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c05-st01-s01",
+          "word": 0,
+          "text": "CARTER",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.456
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 1,
+          "text": "AND",
+          "start": 0.72,
+          "end": 1.0,
+          "prob": 0.55
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 2,
+          "text": "PANCHO",
+          "start": 1.0,
+          "end": 1.58,
+          "prob": 0.615
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 3,
+          "text": "COME",
+          "start": 1.58,
+          "end": 2.28,
+          "prob": 0.274
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 4,
+          "text": "RUNNING",
+          "start": 2.28,
+          "end": 2.66,
+          "prob": 0.889
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 5,
+          "text": "to",
+          "start": 2.66,
+          "end": 2.9,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 6,
+          "text": "catch",
+          "start": 2.9,
+          "end": 3.16,
+          "prob": 0.736
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 7,
+          "text": "up",
+          "start": 3.16,
+          "end": 3.38,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 8,
+          "text": "to",
+          "start": 3.38,
+          "end": 3.56,
+          "prob": 0.009
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 9,
+          "text": "me",
+          "start": 3.56,
+          "end": 3.74,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 10,
+          "text": "and",
+          "start": 3.74,
+          "end": 3.94,
+          "prob": 0.835
+        },
+        {
+          "sentence": "c05-st01-s01",
+          "word": 11,
+          "text": "David",
+          "start": 3.94,
+          "end": 4.28,
+          "prob": 0.83
+        }
+      ]
+    },
+    {
+      "order": 60,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s02",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "Ball?",
+      "src": "audio/clips/SOLT_C05_V02_0060_S029_CARTER_9054fe236d86.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.24,
+      "trim_end": 0.93,
+      "duration": 0.69,
+      "offset": 4.52,
+      "words": [
+        {
+          "sentence": "c05-st01-s02",
+          "word": 0,
+          "text": "Ball",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.038
+        }
+      ]
+    },
+    {
+      "order": 61,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s03",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Carter.",
+      "src": "audio/clips/SOLT_C05_V02_0061_S029_ROBERTO_ed499b0fb747.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.25,
+      "trim_end": 1.29,
+      "duration": 1.04,
+      "offset": 5.21,
+      "words": [
+        {
+          "sentence": "c05-st01-s03",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.212
+        },
+        {
+          "sentence": "c05-st01-s03",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.64,
+          "end": 1.04,
+          "prob": 0.913
+        }
+      ]
+    },
+    {
+      "order": 62,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s04",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Es el Día de la Virgen de Guadalupe,",
+      "src": "audio/clips/SOLT_C05_V02_0062_S029_DAVID_96aa30cd8140.mp3",
+      "original_duration": 3.12,
+      "trim_start": 0.25,
+      "trim_end": 2.84,
+      "duration": 2.59,
+      "offset": 6.25,
+      "words": [
+        {
+          "sentence": "c05-st01-s04",
+          "word": 0,
+          "text": "Es",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.409
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 1,
+          "text": "el",
+          "start": 0.62,
+          "end": 0.84,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 2,
+          "text": "Día",
+          "start": 0.84,
+          "end": 1.1,
+          "prob": 0.459
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 3,
+          "text": "de",
+          "start": 1.1,
+          "end": 1.22,
+          "prob": 0.8
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 4,
+          "text": "la",
+          "start": 1.22,
+          "end": 1.38,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 5,
+          "text": "Virgen",
+          "start": 1.38,
+          "end": 1.74,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 6,
+          "text": "de",
+          "start": 1.74,
+          "end": 1.9,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c05-st01-s04",
+          "word": 7,
+          "text": "Guadalupe",
+          "start": 1.9,
+          "end": 2.6,
+          "prob": 0.967
+        }
+      ]
+    },
+    {
+      "order": 63,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s05",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says David.",
+      "src": "audio/clips/SOLT_C05_V02_0063_S029_ROBERTO_b1758eba8482.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.25,
+      "trim_end": 1.08,
+      "duration": 0.83,
+      "offset": 8.84,
+      "words": [
+        {
+          "sentence": "c05-st01-s05",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.635
+        },
+        {
+          "sentence": "c05-st01-s05",
+          "word": 1,
+          "text": "David",
+          "start": 0.52,
+          "end": 0.9,
+          "prob": 0.963
+        }
+      ]
+    },
+    {
+      "order": 64,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s06",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "What?",
+      "src": "audio/clips/SOLT_C05_V02_0064_S029_CARTER_654ed73f434a.mp3",
+      "original_duration": 0.864,
+      "trim_start": 0.21,
+      "trim_end": 0.67,
+      "duration": 0.46,
+      "offset": 9.67,
+      "words": [
+        {
+          "sentence": "c05-st01-s06",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.549
+        }
+      ]
+    },
+    {
+      "order": 65,
+      "chapter": 5,
+      "sentence_id": "c05-st01-s07",
+      "paragraph_id": "c05-st01",
+      "scene_ids": [
+        "s029",
+        "s030"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Carter.",
+      "src": "audio/clips/SOLT_C05_V02_0065_S029_ROBERTO_961af7b6479b.mp3",
+      "original_duration": 1.512,
+      "trim_start": 0.27,
+      "trim_end": 1.512,
+      "duration": 1.242,
+      "offset": 10.13,
+      "words": [
+        {
+          "sentence": "c05-st01-s07",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.084
+        },
+        {
+          "sentence": "c05-st01-s07",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.66,
+          "end": 1.08,
+          "prob": 0.964
+        }
+      ]
+    },
+    {
+      "order": 66,
+      "chapter": 5,
+      "sentence_id": "c05-st02-s01",
+      "paragraph_id": "c05-st02",
+      "scene_ids": [
+        "s031"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Even though Carter is Mexican like us, he doesn’t speak Spanish.",
+      "src": "audio/clips/SOLT_C05_V02_0066_S031_ROBERTO_5b458a922ea7.mp3",
+      "original_duration": 4.8,
+      "trim_start": 0.0,
+      "trim_end": 4.61,
+      "duration": 4.61,
+      "offset": 11.372,
+      "words": [
+        {
+          "sentence": "c05-st02-s01",
+          "word": 0,
+          "text": "Even",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 1,
+          "text": "though",
+          "start": 0.54,
+          "end": 0.8,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 2,
+          "text": "Carter",
+          "start": 0.8,
+          "end": 1.22,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 3,
+          "text": "is",
+          "start": 1.22,
+          "end": 1.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 4,
+          "text": "Mexican",
+          "start": 1.54,
+          "end": 2.0,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 5,
+          "text": "like",
+          "start": 2.0,
+          "end": 2.26,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 6,
+          "text": "us",
+          "start": 2.26,
+          "end": 2.56,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 7,
+          "text": "he",
+          "start": 2.94,
+          "end": 3.1,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 8,
+          "text": "doesn’t",
+          "start": 3.1,
+          "end": 3.58,
+          "prob": 0.494
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 9,
+          "text": "speak",
+          "start": 3.58,
+          "end": 3.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c05-st02-s01",
+          "word": 10,
+          "text": "Spanish",
+          "start": 3.8,
+          "end": 4.24,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 67,
+      "chapter": 5,
+      "sentence_id": "c05-st02-s02",
+      "paragraph_id": "c05-st02",
+      "scene_ids": [
+        "s031"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Day of the Virgin of Guadalupe,",
+      "src": "audio/clips/SOLT_C05_V02_0067_S031_ROBERTO_5987bf4bcec4.mp3",
+      "original_duration": 2.28,
+      "trim_start": 0.25,
+      "trim_end": 2.05,
+      "duration": 1.8,
+      "offset": 15.982,
+      "words": [
+        {
+          "sentence": "c05-st02-s02",
+          "word": 0,
+          "text": "Day",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.575
+        },
+        {
+          "sentence": "c05-st02-s02",
+          "word": 1,
+          "text": "of",
+          "start": 0.42,
+          "end": 0.6,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c05-st02-s02",
+          "word": 2,
+          "text": "the",
+          "start": 0.6,
+          "end": 0.72,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c05-st02-s02",
+          "word": 3,
+          "text": "Virgin",
+          "start": 0.72,
+          "end": 1.06,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c05-st02-s02",
+          "word": 4,
+          "text": "of",
+          "start": 1.06,
+          "end": 1.24,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c05-st02-s02",
+          "word": 5,
+          "text": "Guadalupe",
+          "start": 1.24,
+          "end": 1.84,
+          "prob": 0.779
+        }
+      ]
+    },
+    {
+      "order": 68,
+      "chapter": 5,
+      "sentence_id": "c05-st02-s03",
+      "paragraph_id": "c05-st02",
+      "scene_ids": [
+        "s031"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I translate.",
+      "src": "audio/clips/SOLT_C05_V02_0068_S031_ROBERTO_49eb29d98529.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.25,
+      "trim_end": 1.21,
+      "duration": 0.96,
+      "offset": 17.782,
+      "words": [
+        {
+          "sentence": "c05-st02-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.485
+        },
+        {
+          "sentence": "c05-st02-s03",
+          "word": 1,
+          "text": "translate",
+          "start": 0.46,
+          "end": 0.98,
+          "prob": 0.522
+        }
+      ]
+    },
+    {
+      "order": 69,
+      "chapter": 5,
+      "sentence_id": "c05-st02-s04",
+      "paragraph_id": "c05-st02",
+      "scene_ids": [
+        "s031"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Oh yeah,",
+      "src": "audio/clips/SOLT_C05_V02_0069_S031_PANCHO_b61073b55b4f.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.23,
+      "trim_end": 1.34,
+      "duration": 1.11,
+      "offset": 18.742,
+      "words": [
+        {
+          "sentence": "c05-st02-s04",
+          "word": 0,
+          "text": "Oh",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c05-st02-s04",
+          "word": 1,
+          "text": "yeah",
+          "start": 0.48,
+          "end": 0.94,
+          "prob": 0.628
+        }
+      ]
+    },
+    {
+      "order": 70,
+      "chapter": 5,
+      "sentence_id": "c05-st02-s05",
+      "paragraph_id": "c05-st02",
+      "scene_ids": [
+        "s031"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Pancho.",
+      "src": "audio/clips/SOLT_C05_V02_0070_S031_ROBERTO_efe75c59b8a1.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.21,
+      "trim_end": 1.13,
+      "duration": 0.92,
+      "offset": 19.852,
+      "words": [
+        {
+          "sentence": "c05-st02-s05",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.031
+        },
+        {
+          "sentence": "c05-st02-s05",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.5,
+          "end": 1.02,
+          "prob": 0.501
+        }
+      ]
+    },
+    {
+      "order": 71,
+      "chapter": 5,
+      "sentence_id": "c05-st02-s06",
+      "paragraph_id": "c05-st02",
+      "scene_ids": [
+        "s031"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "I forgot.",
+      "src": "audio/clips/SOLT_C05_V02_0071_S031_PANCHO_72f3210d3253.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.26,
+      "trim_end": 1.392,
+      "duration": 1.132,
+      "offset": 20.772,
+      "words": [
+        {
+          "sentence": "c05-st02-s06",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c05-st02-s06",
+          "word": 1,
+          "text": "forgot",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.899
+        }
+      ]
+    },
+    {
+      "order": 72,
+      "chapter": 5,
+      "sentence_id": "c05-st03-s01",
+      "paragraph_id": "c05-st03",
+      "scene_ids": [
+        "s032"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Carter wrinkles his nose, and David shakes his head.",
+      "src": "audio/clips/SOLT_C05_V02_0072_S032_ROBERTO_05064752fd58.mp3",
+      "original_duration": 4.152,
+      "trim_start": 0.0,
+      "trim_end": 3.9,
+      "duration": 3.9,
+      "offset": 21.904,
+      "words": [
+        {
+          "sentence": "c05-st03-s01",
+          "word": 0,
+          "text": "Carter",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 1,
+          "text": "wrinkles",
+          "start": 0.7,
+          "end": 1.18,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 2,
+          "text": "his",
+          "start": 1.18,
+          "end": 1.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 3,
+          "text": "nose",
+          "start": 1.48,
+          "end": 1.82,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.26,
+          "end": 2.46,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 5,
+          "text": "David",
+          "start": 2.46,
+          "end": 2.82,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 6,
+          "text": "shakes",
+          "start": 2.82,
+          "end": 3.2,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 7,
+          "text": "his",
+          "start": 3.2,
+          "end": 3.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c05-st03-s01",
+          "word": 8,
+          "text": "head",
+          "start": 3.48,
+          "end": 3.74,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 73,
+      "chapter": 5,
+      "sentence_id": "c05-st03-s02",
+      "paragraph_id": "c05-st03",
+      "scene_ids": [
+        "s032"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "That means church,",
+      "src": "audio/clips/SOLT_C05_V02_0073_S032_CARTER_163bca901fbd.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.25,
+      "trim_end": 1.46,
+      "duration": 1.21,
+      "offset": 25.804,
+      "words": [
+        {
+          "sentence": "c05-st03-s02",
+          "word": 0,
+          "text": "That",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.159
+        },
+        {
+          "sentence": "c05-st03-s02",
+          "word": 1,
+          "text": "means",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c05-st03-s02",
+          "word": 2,
+          "text": "church",
+          "start": 0.58,
+          "end": 1.12,
+          "prob": 0.583
+        }
+      ]
+    },
+    {
+      "order": 74,
+      "chapter": 5,
+      "sentence_id": "c05-st03-s03",
+      "paragraph_id": "c05-st03",
+      "scene_ids": [
+        "s032"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "complains Carter.",
+      "src": "audio/clips/SOLT_C05_V02_0074_S032_ROBERTO_6cd99e96894e.mp3",
+      "original_duration": 1.344,
+      "trim_start": 0.2,
+      "trim_end": 1.344,
+      "duration": 1.144,
+      "offset": 27.014,
+      "words": [
+        {
+          "sentence": "c05-st03-s03",
+          "word": 0,
+          "text": "complains",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.743
+        },
+        {
+          "sentence": "c05-st03-s03",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.7,
+          "end": 1.02,
+          "prob": 0.843
+        }
+      ]
+    },
+    {
+      "order": 75,
+      "chapter": 5,
+      "sentence_id": "c05-st04-s01",
+      "paragraph_id": "c05-st04",
+      "scene_ids": [
+        "s033"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Everyone groans, but I don’t mind.",
+      "src": "audio/clips/SOLT_C05_V02_0075_S033_ROBERTO_4a85b6064bc6.mp3",
+      "original_duration": 2.904,
+      "trim_start": 0.0,
+      "trim_end": 2.8,
+      "duration": 2.8,
+      "offset": 28.158,
+      "words": [
+        {
+          "sentence": "c05-st04-s01",
+          "word": 0,
+          "text": "Everyone",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.76
+        },
+        {
+          "sentence": "c05-st04-s01",
+          "word": 1,
+          "text": "groans",
+          "start": 0.74,
+          "end": 1.3,
+          "prob": 0.597
+        },
+        {
+          "sentence": "c05-st04-s01",
+          "word": 2,
+          "text": "but",
+          "start": 1.7,
+          "end": 1.94,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c05-st04-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.94,
+          "end": 2.06,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c05-st04-s01",
+          "word": 4,
+          "text": "don’t",
+          "start": 2.06,
+          "end": 2.62,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c05-st04-s01",
+          "word": 5,
+          "text": "mind",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 76,
+      "chapter": 5,
+      "sentence_id": "c05-st04-s02",
+      "paragraph_id": "c05-st04",
+      "scene_ids": [
+        "s033"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I like how Father Mesny’s voice echoes while I’m sitting in the pews.",
+      "src": "audio/clips/SOLT_C05_V02_0076_S033_ROBERTO_984da982ab9d.mp3",
+      "original_duration": 5.424,
+      "trim_start": 0.25,
+      "trim_end": 5.424,
+      "duration": 5.174,
+      "offset": 30.958,
+      "words": [
+        {
+          "sentence": "c05-st04-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.814
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 1,
+          "text": "like",
+          "start": 0.46,
+          "end": 0.78,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 2,
+          "text": "how",
+          "start": 0.78,
+          "end": 1.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 3,
+          "text": "Father",
+          "start": 1.12,
+          "end": 1.52,
+          "prob": 0.699
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 4,
+          "text": "Mesny’s",
+          "start": 1.52,
+          "end": 2.24,
+          "prob": 0.173
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 5,
+          "text": "voice",
+          "start": 2.24,
+          "end": 2.44,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 6,
+          "text": "echoes",
+          "start": 2.44,
+          "end": 3.04,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 7,
+          "text": "while",
+          "start": 3.04,
+          "end": 3.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 8,
+          "text": "I’m",
+          "start": 3.44,
+          "end": 3.7,
+          "prob": 0.723
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 9,
+          "text": "sitting",
+          "start": 3.7,
+          "end": 4.06,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 10,
+          "text": "in",
+          "start": 4.06,
+          "end": 4.28,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 11,
+          "text": "the",
+          "start": 4.28,
+          "end": 4.42,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c05-st04-s02",
+          "word": 12,
+          "text": "pews",
+          "start": 4.42,
+          "end": 5.1,
+          "prob": 0.614
+        }
+      ]
+    },
+    {
+      "order": 77,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s01",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Did you hear Socorro’s family is coming from Oklahoma?",
+      "src": "audio/clips/SOLT_C05_V02_0077_S034_PANCHO_7ab40fca2c79.mp3",
+      "original_duration": 3.552,
+      "trim_start": 0.0,
+      "trim_end": 3.36,
+      "duration": 3.36,
+      "offset": 36.132,
+      "words": [
+        {
+          "sentence": "c05-st05-s01",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 1,
+          "text": "you",
+          "start": 0.42,
+          "end": 0.62,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 2,
+          "text": "hear",
+          "start": 0.62,
+          "end": 0.82,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 3,
+          "text": "Socorro’s",
+          "start": 0.82,
+          "end": 1.52,
+          "prob": 0.235
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 4,
+          "text": "family",
+          "start": 1.52,
+          "end": 1.86,
+          "prob": 0.179
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 5,
+          "text": "is",
+          "start": 1.86,
+          "end": 2.08,
+          "prob": 0.151
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 6,
+          "text": "coming",
+          "start": 2.08,
+          "end": 2.28,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 7,
+          "text": "from",
+          "start": 2.28,
+          "end": 2.5,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c05-st05-s01",
+          "word": 8,
+          "text": "Oklahoma",
+          "start": 2.5,
+          "end": 2.96,
+          "prob": 0.92
+        }
+      ]
+    },
+    {
+      "order": 78,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s02",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Pancho.",
+      "src": "audio/clips/SOLT_C05_V02_0078_S034_ROBERTO_a26d458dd827.mp3",
+      "original_duration": 1.512,
+      "trim_start": 0.19,
+      "trim_end": 1.33,
+      "duration": 1.14,
+      "offset": 39.492,
+      "words": [
+        {
+          "sentence": "c05-st05-s02",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.073
+        },
+        {
+          "sentence": "c05-st05-s02",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.54,
+          "end": 1.1,
+          "prob": 0.575
+        }
+      ]
+    },
+    {
+      "order": 79,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s03",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "They’re Okies!",
+      "src": "audio/clips/SOLT_C05_V02_0079_S034_PANCHO_e77e1a9b48cf.mp3",
+      "original_duration": 1.944,
+      "trim_start": 0.19,
+      "trim_end": 1.78,
+      "duration": 1.59,
+      "offset": 40.632,
+      "words": [
+        {
+          "sentence": "c05-st05-s03",
+          "word": 0,
+          "text": "They’re",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.158
+        },
+        {
+          "sentence": "c05-st05-s03",
+          "word": 1,
+          "text": "Okies",
+          "start": 0.56,
+          "end": 1.6,
+          "prob": 0.104
+        }
+      ]
+    },
+    {
+      "order": 80,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s04",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "What’s an Okie?",
+      "src": "audio/clips/SOLT_C05_V02_0080_S034_ROBERTO_adfe2065f9ce.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.12,
+      "trim_end": 1.46,
+      "duration": 1.34,
+      "offset": 42.222,
+      "words": [
+        {
+          "sentence": "c05-st05-s04",
+          "word": 0,
+          "text": "What’s",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.292
+        },
+        {
+          "sentence": "c05-st05-s04",
+          "word": 1,
+          "text": "an",
+          "start": 0.68,
+          "end": 0.82,
+          "prob": 0.07
+        },
+        {
+          "sentence": "c05-st05-s04",
+          "word": 2,
+          "text": "Okie",
+          "start": 0.82,
+          "end": 1.32,
+          "prob": 0.492
+        }
+      ]
+    },
+    {
+      "order": 81,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s05",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C05_V02_0081_S034_ROBERTO_406071a89c08.mp3",
+      "original_duration": 0.84,
+      "trim_start": 0.14,
+      "trim_end": 0.81,
+      "duration": 0.67,
+      "offset": 43.562,
+      "words": [
+        {
+          "sentence": "c05-st05-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.83
+        },
+        {
+          "sentence": "c05-st05-s05",
+          "word": 1,
+          "text": "ask",
+          "start": 0.32,
+          "end": 0.6,
+          "prob": 0.027
+        }
+      ]
+    },
+    {
+      "order": 82,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s06",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Can Mexicans be Okies?",
+      "src": "audio/clips/SOLT_C05_V02_0082_S034_DAVID_b5c103b92444.mp3",
+      "original_duration": 3.192,
+      "trim_start": 0.8,
+      "trim_end": 2.69,
+      "duration": 1.89,
+      "offset": 44.232,
+      "words": [
+        {
+          "sentence": "c05-st05-s06",
+          "word": 0,
+          "text": "Can",
+          "start": 0.0,
+          "end": 1.04,
+          "prob": 0.604
+        },
+        {
+          "sentence": "c05-st05-s06",
+          "word": 1,
+          "text": "Mexicans",
+          "start": 1.04,
+          "end": 1.72,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c05-st05-s06",
+          "word": 2,
+          "text": "be",
+          "start": 1.72,
+          "end": 1.9,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c05-st05-s06",
+          "word": 3,
+          "text": "Okies",
+          "start": 1.9,
+          "end": 2.54,
+          "prob": 0.249
+        }
+      ]
+    },
+    {
+      "order": 83,
+      "chapter": 5,
+      "sentence_id": "c05-st05-s07",
+      "paragraph_id": "c05-st05",
+      "scene_ids": [
+        "s034"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks David.",
+      "src": "audio/clips/SOLT_C05_V02_0083_S034_ROBERTO_bdc5c9f67491.mp3",
+      "original_duration": 1.104,
+      "trim_start": 0.08,
+      "trim_end": 1.104,
+      "duration": 1.024,
+      "offset": 46.122,
+      "words": [
+        {
+          "sentence": "c05-st05-s07",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.653
+        },
+        {
+          "sentence": "c05-st05-s07",
+          "word": 1,
+          "text": "David",
+          "start": 0.36,
+          "end": 0.78,
+          "prob": 0.544
+        }
+      ]
+    },
+    {
+      "order": 84,
+      "chapter": 5,
+      "sentence_id": "c05-st06-s01",
+      "paragraph_id": "c05-st06",
+      "scene_ids": [
+        "s035"
+      ],
+      "pages": [
+        8
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I have more questions but everyone is already talking about something else.",
+      "src": "audio/clips/SOLT_C05_V02_0084_S035_ROBERTO_33dc5cdb37be.mp3",
+      "original_duration": 5.424,
+      "trim_start": 0.0,
+      "trim_end": 5.424,
+      "duration": 5.424,
+      "offset": 47.146,
+      "words": [
+        {
+          "sentence": "c05-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 1,
+          "text": "have",
+          "start": 0.44,
+          "end": 0.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 2,
+          "text": "more",
+          "start": 0.66,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 3,
+          "text": "questions",
+          "start": 0.88,
+          "end": 1.5,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 4,
+          "text": "but",
+          "start": 1.5,
+          "end": 2.32,
+          "prob": 0.107
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 5,
+          "text": "everyone",
+          "start": 2.32,
+          "end": 2.82,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 6,
+          "text": "is",
+          "start": 2.82,
+          "end": 3.02,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 7,
+          "text": "already",
+          "start": 3.02,
+          "end": 3.38,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 8,
+          "text": "talking",
+          "start": 3.38,
+          "end": 3.86,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 9,
+          "text": "about",
+          "start": 3.86,
+          "end": 4.16,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 10,
+          "text": "something",
+          "start": 4.16,
+          "end": 4.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c05-st06-s01",
+          "word": 11,
+          "text": "else",
+          "start": 4.6,
+          "end": 4.94,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

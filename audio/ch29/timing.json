@@ -1,0 +1,275 @@
+{
+  "chapter": 29,
+  "title": "WHEN I GO BACK TO SCHOOL,",
+  "duration": 9.744,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 277,
+      "chapter": 29,
+      "sentence_id": "c29-st01-s01",
+      "paragraph_id": "c29-st01",
+      "scene_ids": [
+        "s152"
+      ],
+      "pages": [
+        39
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHEN I GO BACK TO SCHOOL, I will look up raid in the dictionary, but I am going to have to wait until winter break and las posadas have passed.",
+      "src": "audio/clips/SOLT_C29_V02_0277_S152_ROBERTO_12de4817a9f0.mp3",
+      "original_duration": 9.744,
+      "trim_start": 0.0,
+      "trim_end": 9.744,
+      "duration": 9.744,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c29-st01-s01",
+          "word": 0,
+          "text": "WHEN",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.485
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.54,
+          "end": 0.66,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 2,
+          "text": "GO",
+          "start": 0.66,
+          "end": 0.84,
+          "prob": 0.505
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 3,
+          "text": "BACK",
+          "start": 0.84,
+          "end": 1.0,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 4,
+          "text": "TO",
+          "start": 1.0,
+          "end": 1.22,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 5,
+          "text": "SCHOOL",
+          "start": 1.22,
+          "end": 1.66,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 6,
+          "text": "I",
+          "start": 1.9,
+          "end": 2.24,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 7,
+          "text": "will",
+          "start": 2.24,
+          "end": 2.4,
+          "prob": 0.047
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 8,
+          "text": "look",
+          "start": 2.4,
+          "end": 2.58,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 9,
+          "text": "up",
+          "start": 2.58,
+          "end": 2.78,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 10,
+          "text": "raid",
+          "start": 2.78,
+          "end": 3.12,
+          "prob": 0.164
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 11,
+          "text": "in",
+          "start": 3.12,
+          "end": 3.32,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 12,
+          "text": "the",
+          "start": 3.32,
+          "end": 3.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 13,
+          "text": "dictionary",
+          "start": 3.42,
+          "end": 3.86,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 14,
+          "text": "but",
+          "start": 4.26,
+          "end": 4.78,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 15,
+          "text": "I",
+          "start": 4.78,
+          "end": 4.92,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 16,
+          "text": "am",
+          "start": 4.92,
+          "end": 5.06,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 17,
+          "text": "going",
+          "start": 5.06,
+          "end": 5.32,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 18,
+          "text": "to",
+          "start": 5.32,
+          "end": 5.52,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 19,
+          "text": "have",
+          "start": 5.52,
+          "end": 5.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 20,
+          "text": "to",
+          "start": 5.64,
+          "end": 5.84,
+          "prob": 0.38
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 21,
+          "text": "wait",
+          "start": 5.84,
+          "end": 6.06,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 22,
+          "text": "until",
+          "start": 6.06,
+          "end": 6.54,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 23,
+          "text": "winter",
+          "start": 6.54,
+          "end": 6.86,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 24,
+          "text": "break",
+          "start": 6.86,
+          "end": 7.3,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 25,
+          "text": "and",
+          "start": 7.3,
+          "end": 7.88,
+          "prob": 0.086
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 26,
+          "text": "las",
+          "start": 7.88,
+          "end": 8.04,
+          "prob": 0.536
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 27,
+          "text": "posadas",
+          "start": 8.04,
+          "end": 8.54,
+          "prob": 0.611
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 28,
+          "text": "have",
+          "start": 8.54,
+          "end": 8.9,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c29-st01-s01",
+          "word": 29,
+          "text": "passed",
+          "start": 8.9,
+          "end": 9.36,
+          "prob": 0.953
+        }
+      ]
+    }
+  ]
+}

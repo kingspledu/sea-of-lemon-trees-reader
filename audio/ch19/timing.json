@@ -1,0 +1,493 @@
+{
+  "chapter": 19,
+  "title": "EVERYONE THINKS",
+  "duration": 20.15,
+  "timing_coverage": 0.9608,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 148,
+      "chapter": 19,
+      "sentence_id": "c19-st01-s01",
+      "paragraph_id": "c19-st01",
+      "scene_ids": [
+        "s081",
+        "s082"
+      ],
+      "pages": [
+        24
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "EVERYONE THINKS I am too young to know things, but that is not true.",
+      "src": "audio/clips/SOLT_C19_V02_0148_S081_ROBERTO_0ecba81f14e9.mp3",
+      "original_duration": 5.112,
+      "trim_start": 0.0,
+      "trim_end": 4.77,
+      "duration": 4.77,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c19-st01-s01",
+          "word": 0,
+          "text": "EVERYONE",
+          "start": 0.0,
+          "end": 0.88,
+          "prob": 0.498
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 1,
+          "text": "THINKS",
+          "start": 0.88,
+          "end": 1.26,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.26,
+          "end": 1.4,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 3,
+          "text": "am",
+          "start": 1.4,
+          "end": 1.54,
+          "prob": 0.447
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 4,
+          "text": "too",
+          "start": 1.54,
+          "end": 1.74,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 5,
+          "text": "young",
+          "start": 1.74,
+          "end": 2.0,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.0,
+          "end": 2.28,
+          "prob": 0.097
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 7,
+          "text": "know",
+          "start": 2.28,
+          "end": 2.48,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 8,
+          "text": "things",
+          "start": 2.48,
+          "end": 2.98,
+          "prob": 0.417
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 9,
+          "text": "but",
+          "start": 3.14,
+          "end": 3.44,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 10,
+          "text": "that",
+          "start": 3.44,
+          "end": 3.78,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 11,
+          "text": "is",
+          "start": 3.78,
+          "end": 4.0,
+          "prob": 0.879
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 12,
+          "text": "not",
+          "start": 4.0,
+          "end": 4.2,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c19-st01-s01",
+          "word": 13,
+          "text": "true",
+          "start": 4.2,
+          "end": 4.66,
+          "prob": 0.406
+        }
+      ]
+    },
+    {
+      "order": 149,
+      "chapter": 19,
+      "sentence_id": "c19-st01-s02",
+      "paragraph_id": "c19-st01",
+      "scene_ids": [
+        "s081",
+        "s082"
+      ],
+      "pages": [
+        24
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am twelve years old, and I have learned lots of things.",
+      "src": "audio/clips/SOLT_C19_V02_0149_S081_ROBERTO_1f4656d439b9.mp3",
+      "original_duration": 4.44,
+      "trim_start": 0.22,
+      "trim_end": 4.44,
+      "duration": 4.22,
+      "offset": 4.77,
+      "words": [
+        {
+          "sentence": "c19-st01-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.822
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 1,
+          "text": "am",
+          "start": 0.48,
+          "end": 0.64,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 2,
+          "text": "twelve",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 3,
+          "text": "years",
+          "start": 1.04,
+          "end": 1.28,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 4,
+          "text": "old",
+          "start": 1.28,
+          "end": 1.72,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 5,
+          "text": "and",
+          "start": 2.1,
+          "end": 2.34,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 6,
+          "text": "I",
+          "start": 2.34,
+          "end": 2.58,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 7,
+          "text": "have",
+          "start": 2.58,
+          "end": 2.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 8,
+          "text": "learned",
+          "start": 2.8,
+          "end": 3.12,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 9,
+          "text": "lots",
+          "start": 3.12,
+          "end": 3.46,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 10,
+          "text": "of",
+          "start": 3.46,
+          "end": 3.64,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c19-st01-s02",
+          "word": 11,
+          "text": "things",
+          "start": 3.64,
+          "end": 4.0,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 150,
+      "chapter": 19,
+      "sentence_id": "c19-st02-s01",
+      "paragraph_id": "c19-st02",
+      "scene_ids": [
+        "s083"
+      ],
+      "pages": [
+        24
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Like: Sometimes people say they are happy when they are not, sometimes grown-ups get things all wrong, and sometimes things just happen for no reason.",
+      "src": "audio/clips/SOLT_C19_V02_0150_S083_ROBERTO_a39e0de5f6d3.mp3",
+      "original_duration": 11.16,
+      "trim_start": 0.0,
+      "trim_end": 11.16,
+      "duration": 11.16,
+      "offset": 8.99,
+      "words": [
+        {
+          "sentence": "c19-st02-s01",
+          "word": 0,
+          "text": "Like",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.763
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 1,
+          "text": "Sometimes",
+          "start": 1.16,
+          "end": 1.74,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 2,
+          "text": "people",
+          "start": 1.74,
+          "end": 2.14,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 3,
+          "text": "say",
+          "start": 2.14,
+          "end": 2.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 4,
+          "text": "they",
+          "start": 2.48,
+          "end": 2.7,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 5,
+          "text": "are",
+          "start": 2.7,
+          "end": 2.82,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 6,
+          "text": "happy",
+          "start": 2.82,
+          "end": 3.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 7,
+          "text": "when",
+          "start": 3.2,
+          "end": 3.5,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 8,
+          "text": "they",
+          "start": 3.5,
+          "end": 3.68,
+          "prob": 0.129
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 9,
+          "text": "are",
+          "start": 3.68,
+          "end": 3.78,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 10,
+          "text": "not",
+          "start": 3.78,
+          "end": 4.04,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 11,
+          "text": "sometimes",
+          "start": 4.7,
+          "end": 5.4,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 12,
+          "text": "grown-ups",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 13,
+          "text": "get",
+          "start": 6.14,
+          "end": 6.36,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 14,
+          "text": "things",
+          "start": 6.36,
+          "end": 6.8,
+          "prob": 0.376
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 15,
+          "text": "all",
+          "start": 6.8,
+          "end": 6.98,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 16,
+          "text": "wrong",
+          "start": 6.98,
+          "end": 7.32,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 17,
+          "text": "and",
+          "start": 7.64,
+          "end": 8.16,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 18,
+          "text": "sometimes",
+          "start": 8.16,
+          "end": 8.6,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 19,
+          "text": "things",
+          "start": 8.6,
+          "end": 9.34,
+          "prob": 0.684
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 20,
+          "text": "just",
+          "start": 9.34,
+          "end": 9.48,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 21,
+          "text": "happen",
+          "start": 9.48,
+          "end": 9.92,
+          "prob": 0.757
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 22,
+          "text": "for",
+          "start": 9.92,
+          "end": 10.24,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 23,
+          "text": "no",
+          "start": 10.24,
+          "end": 10.44,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c19-st02-s01",
+          "word": 24,
+          "text": "reason",
+          "start": 10.44,
+          "end": 10.78,
+          "prob": 0.991
+        }
+      ]
+    }
+  ]
+}

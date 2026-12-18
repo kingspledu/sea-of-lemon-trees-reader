@@ -4,8 +4,10 @@
   const WORD_RE = /[A-Za-z0-9ÁÉÍÓÚÑáéíóúñüÜ]+(?:['’-][A-Za-z0-9ÁÉÍÓÚÑáéíóúñüÜ]+)*/g;
 
   let TIMING = null;
+  let CATALOG = null;
   let SCENE_MAP = null;
   let SEGS = [];
+  let CHAPTER_STARTS = new Map(); // chapter_num -> start_segment_index
   const wordLocation = new Map(); // "sentence_id:word_idx" -> { page, sceneId }
 
   const aState = {
@@ -45,10 +47,8 @@
       <button class="ab-btn play" id="abPlay" type="button">▶ 듣기</button>
       <button class="ab-btn" id="abPrev" type="button" title="이전 문장">⏮</button>
       <button class="ab-btn" id="abNext" type="button" title="다음 문장">⏭</button>
-      <select class="ab-select" id="abChapter" title="오디오 장 선택 (pp.1–6 파일럿)">
-        <option value="0">C01 · I LIVE IN A (p.1–2)</option>
-        <option value="6">C02 · MRS. MARKLAND’S... (p.3–4)</option>
-        <option value="22">C03 · DURING LUNCH (p.5–6)</option>
+      <select class="ab-select" id="abChapter" title="오디오 장 선택">
+        <option value="0">장 불러오는 중...</option>
       </select>
       <input type="range" class="ab-scrubber" id="abScrub" min="0" max="1000" value="0" aria-label="재생 위치" />
       <span class="ab-time" id="abTime">0:00 / 2:53</span>
@@ -415,7 +415,9 @@
     if (tEl) tEl.textContent = `${fmtTime(aState.curGlobalTime)} / ${fmtTime(TIMING.duration)}`;
     if (sEl) sEl.value = Math.round((aState.curGlobalTime / Math.max(0.1, TIMING.duration)) * 1000);
     if (seg && spEl) spEl.textContent = `${seg.speaker} · ${seg.voice}`;
-    if (seg && chEl) chEl.value = seg.chapter === 1 ? '0' : (seg.chapter === 2 ? '6' : '22');
+    if (seg && chEl && CHAPTER_STARTS.has(seg.chapter)) {
+      chEl.value = String(CHAPTER_STARTS.get(seg.chapter));
+    }
     if (seg) updateMediaSession(seg);
   }
 
@@ -478,13 +480,15 @@
 
   async function init() {
     try {
-      const [timingRes, mapRes] = await Promise.all([
+      const [timingRes, mapRes, catRes] = await Promise.all([
         fetch('audio/pilot_timing.json'),
-        fetch('audio/scene_word_map.json')
+        fetch('audio/scene_word_map.json'),
+        fetch('audio/catalog.json')
       ]);
       if (!timingRes.ok || !mapRes.ok) return;
       TIMING = await timingRes.json();
       SCENE_MAP = await mapRes.json();
+      CATALOG = catRes.ok ? await catRes.json() : null;
       SEGS = TIMING.segments || [];
 
       Object.entries(SCENE_MAP).forEach(([sceneId, info]) => {
@@ -496,14 +500,34 @@
       });
 
       createAudioBar();
+
+      // Populate dynamic chapter dropdown from catalog.json
+      const chSel = document.getElementById('abChapter');
+      if (chSel && CATALOG && Array.isArray(CATALOG.chapters) && CATALOG.chapters.length) {
+        chSel.innerHTML = '';
+        CATALOG.chapters.forEach(ch => {
+          CHAPTER_STARTS.set(ch.chapter, ch.start_segment_index);
+          const opt = document.createElement('option');
+          opt.value = String(ch.start_segment_index);
+          const pMin = ch.pages[0], pMax = ch.pages[ch.pages.length - 1];
+          const pLabel = pMin === pMax ? `p.${pMin}` : `p.${pMin}–${pMax}`;
+          const shortTitle = ch.title.length > 26 ? ch.title.slice(0, 26) + '…' : ch.title;
+          opt.textContent = `C${String(ch.chapter).padStart(2, '0')} · ${shortTitle} (${pLabel})`;
+          chSel.appendChild(opt);
+        });
+      }
+
       const topBtn = document.getElementById('btnAudioBar');
       if (topBtn) {
+        if (CATALOG?.max_page) {
+          topBtn.title = `TTS 오디오북 재생바 열기/닫기 (pp. 1–${CATALOG.max_page})`;
+        }
         topBtn.addEventListener('click', () => setAudioBarVisible(!aState.barVisible));
       }
 
-      // Show audio bar by default on pages 1-6; collapsed on pages 7-101 unless user toggles it
+      const maxAudioPage = CATALOG?.max_page || TIMING?.max_page || 6;
       const curPage = window.SOLT_READER?.getState()?.currentPage || 1;
-      setAudioBarVisible(curPage <= 6);
+      setAudioBarVisible(curPage <= maxAudioPage);
       decorateAllVisibleScenes();
       updateAudioBarUI();
     } catch (_) {
