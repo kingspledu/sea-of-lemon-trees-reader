@@ -1,0 +1,4574 @@
+{
+  "title": "A Sea of Lemon Trees (Pilot pp. 1–6)",
+  "duration": 173.492,
+  "timing_coverage": 0.9877,
+  "aligned_words": 403,
+  "total_words": 408,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 0,
+      "chapter": 1,
+      "sentence_id": "c01-st01-s01",
+      "paragraph_id": "c01-st01",
+      "scene_ids": [
+        "s001"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I LIVE IN A sea of lemon trees.",
+      "src": "audio/clips/SOLT_C01_V02_0000_S001_ROBERTO_9f4845413115.mp3",
+      "original_duration": 3.384,
+      "trim_start": 0.0,
+      "trim_end": 3.23,
+      "duration": 3.23,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c01-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 1,
+          "text": "LIVE",
+          "start": 0.4,
+          "end": 0.74,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 2,
+          "text": "IN",
+          "start": 0.74,
+          "end": 1.14,
+          "prob": 0.081
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 3,
+          "text": "A",
+          "start": 1.14,
+          "end": 1.28,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.28,
+          "end": 1.66,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.66,
+          "end": 2.06,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 2.06,
+          "end": 2.34,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.34,
+          "end": 3.06,
+          "prob": 0.328
+        }
+      ],
+      "global_offset": 0.0
+    },
+    {
+      "order": 1,
+      "chapter": 1,
+      "sentence_id": "c01-st01-s02",
+      "paragraph_id": "c01-st01",
+      "scene_ids": [
+        "s001"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Rows and rows of trees, studded with bright yellow globes, tightly tucked within glossy green leaves that rake your hand when you reach in to touch the sour-scented, cream-colored blossoms.",
+      "src": "audio/clips/SOLT_C01_V02_0001_S001_ROBERTO_fe6b53966ffb.mp3",
+      "original_duration": 12.312,
+      "trim_start": 0.25,
+      "trim_end": 12.312,
+      "duration": 12.062,
+      "offset": 3.23,
+      "words": [
+        {
+          "sentence": "c01-st01-s02",
+          "word": 0,
+          "text": "Rows",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.531
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 1,
+          "text": "and",
+          "start": 0.74,
+          "end": 1.04,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 2,
+          "text": "rows",
+          "start": 1.04,
+          "end": 1.3,
+          "prob": 0.749
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 3,
+          "text": "of",
+          "start": 1.3,
+          "end": 1.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 4,
+          "text": "trees",
+          "start": 1.62,
+          "end": 2.2,
+          "prob": 0.334
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 5,
+          "text": "studded",
+          "start": 2.42,
+          "end": 2.96,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 6,
+          "text": "with",
+          "start": 2.96,
+          "end": 3.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 7,
+          "text": "bright",
+          "start": 3.18,
+          "end": 3.54,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 8,
+          "text": "yellow",
+          "start": 3.54,
+          "end": 3.9,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 9,
+          "text": "globes",
+          "start": 3.9,
+          "end": 4.48,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 10,
+          "text": "tightly",
+          "start": 4.98,
+          "end": 5.34,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 11,
+          "text": "tucked",
+          "start": 5.34,
+          "end": 5.8,
+          "prob": 0.449
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 12,
+          "text": "within",
+          "start": 5.8,
+          "end": 5.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 13,
+          "text": "glossy",
+          "start": 5.92,
+          "end": 6.34,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 14,
+          "text": "green",
+          "start": 6.34,
+          "end": 6.72,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 15,
+          "text": "leaves",
+          "start": 6.72,
+          "end": 6.98,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 16,
+          "text": "that",
+          "start": 6.98,
+          "end": 7.34,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 17,
+          "text": "rake",
+          "start": 7.34,
+          "end": 7.56,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 18,
+          "text": "your",
+          "start": 7.56,
+          "end": 7.78,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 19,
+          "text": "hand",
+          "start": 7.78,
+          "end": 8.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 20,
+          "text": "when",
+          "start": 8.06,
+          "end": 8.26,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 21,
+          "text": "you",
+          "start": 8.26,
+          "end": 8.4,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 22,
+          "text": "reach",
+          "start": 8.4,
+          "end": 8.58,
+          "prob": 0.802
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 23,
+          "text": "in",
+          "start": 8.58,
+          "end": 8.84,
+          "prob": 0.579
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 24,
+          "text": "to",
+          "start": 8.84,
+          "end": 8.98,
+          "prob": 0.408
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 25,
+          "text": "touch",
+          "start": 8.98,
+          "end": 9.34,
+          "prob": 0.283
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 26,
+          "text": "the",
+          "start": 9.34,
+          "end": 9.5,
+          "prob": 0.099
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 27,
+          "text": "sour-scented",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 28,
+          "text": "cream-colored",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 29,
+          "text": "blossoms",
+          "start": 11.2,
+          "end": 11.66,
+          "prob": 0.961
+        }
+      ],
+      "global_offset": 3.23
+    },
+    {
+      "order": 2,
+      "chapter": 1,
+      "sentence_id": "c01-st02-s01",
+      "paragraph_id": "c01-st02",
+      "scene_ids": [
+        "s002"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I live in a sea of lemon trees, atop a mesa, las raíces de mí familia stretching from the south, a volcanic quarry to the north, the foothills of Mother Miguel rimming the east, and blinding glimpses of the Pacific Ocean to the west.",
+      "src": "audio/clips/SOLT_C01_V02_0002_S002_ROBERTO_4534392d715b.mp3",
+      "original_duration": 17.352,
+      "trim_start": 0.0,
+      "trim_end": 17.352,
+      "duration": 17.352,
+      "offset": 15.292,
+      "words": [
+        {
+          "sentence": "c01-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 1,
+          "text": "live",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 2,
+          "text": "in",
+          "start": 0.8,
+          "end": 1.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.18,
+          "end": 1.3,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.3,
+          "end": 1.62,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.62,
+          "end": 1.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 1.92,
+          "end": 2.14,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.14,
+          "end": 2.68,
+          "prob": 0.341
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 8,
+          "text": "atop",
+          "start": 2.96,
+          "end": 3.38,
+          "prob": 0.347
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.38,
+          "end": 3.6,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 10,
+          "text": "mesa",
+          "start": 3.6,
+          "end": 3.92,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 11,
+          "text": "las",
+          "start": 4.44,
+          "end": 4.62,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 12,
+          "text": "raíces",
+          "start": 4.62,
+          "end": 5.22,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 13,
+          "text": "de",
+          "start": 5.22,
+          "end": 5.52,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 14,
+          "text": "mí",
+          "start": 5.52,
+          "end": 5.64,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 15,
+          "text": "familia",
+          "start": 5.64,
+          "end": 6.1,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 16,
+          "text": "stretching",
+          "start": 6.1,
+          "end": 6.9,
+          "prob": 0.525
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 17,
+          "text": "from",
+          "start": 6.9,
+          "end": 7.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 18,
+          "text": "the",
+          "start": 7.2,
+          "end": 7.38,
+          "prob": 0.044
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 19,
+          "text": "south",
+          "start": 7.38,
+          "end": 7.84,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 20,
+          "text": "a",
+          "start": 8.26,
+          "end": 8.34,
+          "prob": 0.518
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 21,
+          "text": "volcanic",
+          "start": 8.34,
+          "end": 8.78,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 22,
+          "text": "quarry",
+          "start": 8.78,
+          "end": 9.4,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 23,
+          "text": "to",
+          "start": 9.4,
+          "end": 9.6,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 24,
+          "text": "the",
+          "start": 9.6,
+          "end": 9.72,
+          "prob": 0.192
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 25,
+          "text": "north",
+          "start": 9.72,
+          "end": 10.0,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 26,
+          "text": "the",
+          "start": 10.5,
+          "end": 10.66,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 27,
+          "text": "foothills",
+          "start": 10.66,
+          "end": 11.24,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 28,
+          "text": "of",
+          "start": 11.24,
+          "end": 11.52,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 29,
+          "text": "Mother",
+          "start": 11.52,
+          "end": 11.8,
+          "prob": 0.429
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 30,
+          "text": "Miguel",
+          "start": 11.8,
+          "end": 12.24,
+          "prob": 0.544
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 31,
+          "text": "rimming",
+          "start": 12.24,
+          "end": 12.86,
+          "prob": 0.816
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 32,
+          "text": "the",
+          "start": 12.86,
+          "end": 13.04,
+          "prob": 0.095
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 33,
+          "text": "east",
+          "start": 13.04,
+          "end": 13.5,
+          "prob": 0.567
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 34,
+          "text": "and",
+          "start": 13.94,
+          "end": 14.02,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 35,
+          "text": "blinding",
+          "start": 14.02,
+          "end": 14.68,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 36,
+          "text": "glimpses",
+          "start": 14.68,
+          "end": 15.24,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 37,
+          "text": "of",
+          "start": 15.24,
+          "end": 15.42,
+          "prob": 0.825
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 38,
+          "text": "the",
+          "start": 15.42,
+          "end": 15.52,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 39,
+          "text": "Pacific",
+          "start": 15.52,
+          "end": 15.92,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 40,
+          "text": "Ocean",
+          "start": 15.92,
+          "end": 16.4,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 41,
+          "text": "to",
+          "start": 16.4,
+          "end": 16.66,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 42,
+          "text": "the",
+          "start": 16.66,
+          "end": 16.78,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 43,
+          "text": "west",
+          "start": 16.78,
+          "end": 16.98,
+          "prob": 0.748
+        }
+      ],
+      "global_offset": 15.292
+    },
+    {
+      "order": 3,
+      "chapter": 1,
+      "sentence_id": "c01-st03-s01",
+      "paragraph_id": "c01-st03",
+      "scene_ids": [
+        "s003"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "On the best days, the faintest briny breeze plays with the flour sack curtains on my window.",
+      "src": "audio/clips/SOLT_C01_V02_0003_S003_ROBERTO_c7c0583e7a3b.mp3",
+      "original_duration": 7.992,
+      "trim_start": 0.0,
+      "trim_end": 7.992,
+      "duration": 7.992,
+      "offset": 32.644,
+      "words": [
+        {
+          "sentence": "c01-st03-s01",
+          "word": 0,
+          "text": "On",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.44,
+          "end": 0.58,
+          "prob": 0.019
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 2,
+          "text": "best",
+          "start": 0.58,
+          "end": 0.84,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 3,
+          "text": "days",
+          "start": 0.84,
+          "end": 1.36,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.64,
+          "end": 1.98,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 5,
+          "text": "faintest",
+          "start": 1.98,
+          "end": 2.74,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 6,
+          "text": "briny",
+          "start": 2.74,
+          "end": 3.18,
+          "prob": 0.744
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 7,
+          "text": "breeze",
+          "start": 3.18,
+          "end": 3.62,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 8,
+          "text": "plays",
+          "start": 3.62,
+          "end": 4.18,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 9,
+          "text": "with",
+          "start": 4.18,
+          "end": 4.5,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.5,
+          "end": 4.66,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 11,
+          "text": "flour",
+          "start": 4.66,
+          "end": 5.02,
+          "prob": 0.081
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 12,
+          "text": "sack",
+          "start": 5.02,
+          "end": 5.36,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 13,
+          "text": "curtains",
+          "start": 5.36,
+          "end": 5.82,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 14,
+          "text": "on",
+          "start": 5.82,
+          "end": 6.34,
+          "prob": 0.891
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 15,
+          "text": "my",
+          "start": 6.34,
+          "end": 6.52,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 16,
+          "text": "window",
+          "start": 6.52,
+          "end": 6.86,
+          "prob": 0.99
+        }
+      ],
+      "global_offset": 32.644
+    },
+    {
+      "order": 4,
+      "chapter": 1,
+      "sentence_id": "c01-st04-s01",
+      "paragraph_id": "c01-st04",
+      "scene_ids": [
+        "s004",
+        "s005"
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I live in a sea of lemon trees, with small patches of wild, where narrow-leafed romerillo, velvety salvia blanca, and golden yarrow grow.",
+      "src": "audio/clips/SOLT_C01_V02_0004_S004_ROBERTO_2c7b21141c76.mp3",
+      "original_duration": 11.472,
+      "trim_start": 0.0,
+      "trim_end": 11.472,
+      "duration": 11.472,
+      "offset": 40.636,
+      "words": [
+        {
+          "sentence": "c01-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 1,
+          "text": "live",
+          "start": 0.46,
+          "end": 0.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 2,
+          "text": "in",
+          "start": 0.86,
+          "end": 1.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.18,
+          "end": 1.32,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.32,
+          "end": 1.68,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.68,
+          "end": 2.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 2.0,
+          "end": 2.2,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.2,
+          "end": 2.66,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 8,
+          "text": "with",
+          "start": 3.22,
+          "end": 3.3,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 9,
+          "text": "small",
+          "start": 3.3,
+          "end": 3.66,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 10,
+          "text": "patches",
+          "start": 3.66,
+          "end": 4.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.04,
+          "end": 4.22,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 12,
+          "text": "wild",
+          "start": 4.22,
+          "end": 4.68,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 13,
+          "text": "where",
+          "start": 5.2,
+          "end": 5.28,
+          "prob": 0.851
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 14,
+          "text": "narrow-leafed",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 15,
+          "text": "romerillo",
+          "start": 6.24,
+          "end": 6.82,
+          "prob": 0.643
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 16,
+          "text": "velvety",
+          "start": 7.52,
+          "end": 8.0,
+          "prob": 0.868
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 17,
+          "text": "salvia",
+          "start": 8.0,
+          "end": 8.54,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 18,
+          "text": "blanca",
+          "start": 8.54,
+          "end": 9.0,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 19,
+          "text": "and",
+          "start": 9.62,
+          "end": 9.68,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 20,
+          "text": "golden",
+          "start": 9.68,
+          "end": 10.24,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 21,
+          "text": "yarrow",
+          "start": 10.24,
+          "end": 10.72,
+          "prob": 0.334
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 22,
+          "text": "grow",
+          "start": 10.72,
+          "end": 10.94,
+          "prob": 0.967
+        }
+      ],
+      "global_offset": 40.636
+    },
+    {
+      "order": 5,
+      "chapter": 1,
+      "sentence_id": "c01-st05-s01",
+      "paragraph_id": "c01-st05",
+      "scene_ids": [
+        "s006"
+      ],
+      "pages": [
+        2
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I live in a sea of lemon trees, where the newspapers proclaim The Greatest Climate on Earth, and it is.",
+      "src": "audio/clips/SOLT_C01_V02_0005_S006_ROBERTO_6f876cf7f801.mp3",
+      "original_duration": 9.0,
+      "trim_start": 0.0,
+      "trim_end": 9.0,
+      "duration": 9.0,
+      "offset": 52.108,
+      "words": [
+        {
+          "sentence": "c01-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 1,
+          "text": "live",
+          "start": 0.66,
+          "end": 1.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 2,
+          "text": "in",
+          "start": 1.0,
+          "end": 1.38,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.38,
+          "end": 1.52,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.52,
+          "end": 1.84,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.84,
+          "end": 2.1,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 2.1,
+          "end": 2.32,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.32,
+          "end": 2.86,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 8,
+          "text": "where",
+          "start": 3.16,
+          "end": 3.36,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.36,
+          "end": 3.48,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 10,
+          "text": "newspapers",
+          "start": 3.48,
+          "end": 3.88,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 11,
+          "text": "proclaim",
+          "start": 3.88,
+          "end": 4.52,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 12,
+          "text": "The",
+          "start": 4.52,
+          "end": 5.32,
+          "prob": 0.04
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 13,
+          "text": "Greatest",
+          "start": 5.32,
+          "end": 5.92,
+          "prob": 0.581
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 14,
+          "text": "Climate",
+          "start": 5.92,
+          "end": 6.3,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 15,
+          "text": "on",
+          "start": 6.3,
+          "end": 6.66,
+          "prob": 0.671
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 16,
+          "text": "Earth",
+          "start": 6.66,
+          "end": 7.14,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 17,
+          "text": "and",
+          "start": 7.54,
+          "end": 7.94,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 18,
+          "text": "it",
+          "start": 7.94,
+          "end": 8.14,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 19,
+          "text": "is",
+          "start": 8.14,
+          "end": 8.4,
+          "prob": 0.949
+        }
+      ],
+      "global_offset": 52.108
+    },
+    {
+      "order": 6,
+      "chapter": 2,
+      "sentence_id": "c02-st01-s01",
+      "paragraph_id": "c02-st01",
+      "scene_ids": [
+        "s007"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MRS. MARKLAND’S RULER THWAPS against the chalkboard, and everyone jumps, like marionettes on strings.",
+      "src": "audio/clips/SOLT_C02_V02_0006_S007_ROBERTO_b3460d0bd702.mp3",
+      "original_duration": 6.792,
+      "trim_start": 0.0,
+      "trim_end": 6.62,
+      "duration": 6.62,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c02-st01-s01",
+          "word": 0,
+          "text": "MRS",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.011
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 1,
+          "text": "MARKLAND’S",
+          "start": 0.68,
+          "end": 1.16,
+          "prob": 0.222
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 2,
+          "text": "RULER",
+          "start": 1.16,
+          "end": 1.48,
+          "prob": 0.572
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 3,
+          "text": "THWAPS",
+          "start": 1.48,
+          "end": 2.26,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 4,
+          "text": "against",
+          "start": 2.26,
+          "end": 2.46,
+          "prob": 0.187
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.46,
+          "end": 2.68,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 6,
+          "text": "chalkboard",
+          "start": 2.68,
+          "end": 3.16,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.36,
+          "end": 3.74,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 8,
+          "text": "everyone",
+          "start": 3.74,
+          "end": 4.22,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 9,
+          "text": "jumps",
+          "start": 4.22,
+          "end": 4.62,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 10,
+          "text": "like",
+          "start": 4.96,
+          "end": 5.06,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 11,
+          "text": "marionettes",
+          "start": 5.06,
+          "end": 5.7,
+          "prob": 0.605
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 12,
+          "text": "on",
+          "start": 5.7,
+          "end": 5.88,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c02-st01-s01",
+          "word": 13,
+          "text": "strings",
+          "start": 5.88,
+          "end": 6.2,
+          "prob": 0.925
+        }
+      ],
+      "global_offset": 61.108
+    },
+    {
+      "order": 7,
+      "chapter": 2,
+      "sentence_id": "c02-st01-s02",
+      "paragraph_id": "c02-st01",
+      "scene_ids": [
+        "s007"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "mrs_markland",
+      "speaker": "Mrs. Markland",
+      "voice": "Despina",
+      "kind": "dialogue",
+      "text": "Enrique!",
+      "src": "audio/clips/SOLT_C02_V02_0007_S007_MRS_MARKLAND_22213564934d.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.22,
+      "trim_end": 0.93,
+      "duration": 0.71,
+      "offset": 6.62,
+      "words": [
+        {
+          "sentence": "c02-st01-s02",
+          "word": 0,
+          "text": "Enrique",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.072
+        }
+      ],
+      "global_offset": 67.728
+    },
+    {
+      "order": 8,
+      "chapter": 2,
+      "sentence_id": "c02-st01-s03",
+      "paragraph_id": "c02-st01",
+      "scene_ids": [
+        "s007"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland scolds.",
+      "src": "audio/clips/SOLT_C02_V02_0008_S007_ROBERTO_e2408e0ed8f6.mp3",
+      "original_duration": 2.04,
+      "trim_start": 0.26,
+      "trim_end": 2.0,
+      "duration": 1.74,
+      "offset": 7.33,
+      "words": [
+        {
+          "sentence": "c02-st01-s03",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.88
+        },
+        {
+          "sentence": "c02-st01-s03",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.82,
+          "end": 1.18,
+          "prob": 0.556
+        },
+        {
+          "sentence": "c02-st01-s03",
+          "word": 2,
+          "text": "scolds",
+          "start": 1.18,
+          "end": 2.02,
+          "prob": 0.494
+        }
+      ],
+      "global_offset": 68.438
+    },
+    {
+      "order": 9,
+      "chapter": 2,
+      "sentence_id": "c02-st01-s04",
+      "paragraph_id": "c02-st01",
+      "scene_ids": [
+        "s007"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "mrs_markland",
+      "speaker": "Mrs. Markland",
+      "voice": "Despina",
+      "kind": "dialogue",
+      "text": "Mr. Green’s office, now!",
+      "src": "audio/clips/SOLT_C02_V02_0009_S007_MRS_MARKLAND_3c90964f3f8d.mp3",
+      "original_duration": 3.48,
+      "trim_start": 0.89,
+      "trim_end": 3.48,
+      "duration": 2.59,
+      "offset": 9.07,
+      "words": [
+        {
+          "sentence": "c02-st01-s04",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 1.24,
+          "prob": 0.605
+        },
+        {
+          "sentence": "c02-st01-s04",
+          "word": 1,
+          "text": "Green’s",
+          "start": 1.44,
+          "end": 1.86,
+          "prob": 0.159
+        },
+        {
+          "sentence": "c02-st01-s04",
+          "word": 2,
+          "text": "office",
+          "start": 1.86,
+          "end": 2.22,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c02-st01-s04",
+          "word": 3,
+          "text": "now",
+          "start": 2.6,
+          "end": 2.92,
+          "prob": 0.845
+        }
+      ],
+      "global_offset": 70.178
+    },
+    {
+      "order": 10,
+      "chapter": 2,
+      "sentence_id": "c02-st02-s01",
+      "paragraph_id": "c02-st02",
+      "scene_ids": [
+        "s008"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A sheepish smile spreads across Enrique’s face as he walks slowly to the door while Mrs. Markland scowls and taps her foot.",
+      "src": "audio/clips/SOLT_C02_V02_0010_S008_ROBERTO_806133ea7bbc.mp3",
+      "original_duration": 11.184,
+      "trim_start": 0.0,
+      "trim_end": 11.184,
+      "duration": 11.184,
+      "offset": 11.66,
+      "words": [
+        {
+          "sentence": "c02-st02-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 1,
+          "text": "sheepish",
+          "start": 0.4,
+          "end": 0.96,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 2,
+          "text": "smile",
+          "start": 0.96,
+          "end": 1.4,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 3,
+          "text": "spreads",
+          "start": 1.4,
+          "end": 1.88,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 4,
+          "text": "across",
+          "start": 1.88,
+          "end": 2.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 5,
+          "text": "Enrique’s",
+          "start": 2.18,
+          "end": 2.82,
+          "prob": 0.35
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 6,
+          "text": "face",
+          "start": 2.82,
+          "end": 3.04,
+          "prob": 0.836
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 7,
+          "text": "as",
+          "start": 3.04,
+          "end": 3.88,
+          "prob": 0.805
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 8,
+          "text": "he",
+          "start": 3.88,
+          "end": 4.1,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 9,
+          "text": "walks",
+          "start": 4.1,
+          "end": 4.56,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 10,
+          "text": "slowly",
+          "start": 4.56,
+          "end": 5.86,
+          "prob": 0.869
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 11,
+          "text": "to",
+          "start": 5.86,
+          "end": 6.84,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 12,
+          "text": "the",
+          "start": 6.84,
+          "end": 7.02,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 13,
+          "text": "door",
+          "start": 7.02,
+          "end": 7.34,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 14,
+          "text": "while",
+          "start": 7.34,
+          "end": 8.2,
+          "prob": 0.666
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 15,
+          "text": "Mrs",
+          "start": 8.2,
+          "end": 8.5,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 16,
+          "text": "Markland",
+          "start": 8.64,
+          "end": 8.98,
+          "prob": 0.53
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 17,
+          "text": "scowls",
+          "start": 8.98,
+          "end": 9.72,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 18,
+          "text": "and",
+          "start": 9.72,
+          "end": 9.92,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 19,
+          "text": "taps",
+          "start": 9.92,
+          "end": 10.2,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 20,
+          "text": "her",
+          "start": 10.2,
+          "end": 10.34,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c02-st02-s01",
+          "word": 21,
+          "text": "foot",
+          "start": 10.34,
+          "end": 10.6,
+          "prob": 0.96
+        }
+      ],
+      "global_offset": 72.768
+    },
+    {
+      "order": 11,
+      "chapter": 2,
+      "sentence_id": "c02-st03-s01",
+      "paragraph_id": "c02-st03",
+      "scene_ids": [
+        "s009"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "To my left, Mary and Socorro hide their giggles behind their hands.",
+      "src": "audio/clips/SOLT_C02_V02_0011_S009_ROBERTO_09c3b0baaa8b.mp3",
+      "original_duration": 4.44,
+      "trim_start": 0.0,
+      "trim_end": 4.26,
+      "duration": 4.26,
+      "offset": 22.844,
+      "words": [
+        {
+          "sentence": "c02-st03-s01",
+          "word": 0,
+          "text": "To",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.614
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.4,
+          "end": 0.56,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 2,
+          "text": "left",
+          "start": 0.56,
+          "end": 0.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 3,
+          "text": "Mary",
+          "start": 1.32,
+          "end": 1.52,
+          "prob": 0.679
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.52,
+          "end": 1.76,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 5,
+          "text": "Socorro",
+          "start": 1.76,
+          "end": 2.3,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 6,
+          "text": "hide",
+          "start": 2.3,
+          "end": 2.5,
+          "prob": 0.865
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 7,
+          "text": "their",
+          "start": 2.5,
+          "end": 2.72,
+          "prob": 0.327
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 8,
+          "text": "giggles",
+          "start": 2.72,
+          "end": 2.98,
+          "prob": 0.762
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 9,
+          "text": "behind",
+          "start": 2.98,
+          "end": 3.4,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 10,
+          "text": "their",
+          "start": 3.4,
+          "end": 3.66,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c02-st03-s01",
+          "word": 11,
+          "text": "hands",
+          "start": 3.66,
+          "end": 4.08,
+          "prob": 0.983
+        }
+      ],
+      "global_offset": 83.952
+    },
+    {
+      "order": 12,
+      "chapter": 2,
+      "sentence_id": "c02-st03-s02",
+      "paragraph_id": "c02-st03",
+      "scene_ids": [
+        "s009"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "mrs_markland",
+      "speaker": "Mrs. Markland",
+      "voice": "Despina",
+      "kind": "dialogue",
+      "text": "That’s enough, students,",
+      "src": "audio/clips/SOLT_C02_V02_0012_S009_MRS_MARKLAND_dc4efe5434a1.mp3",
+      "original_duration": 1.584,
+      "trim_start": 0.23,
+      "trim_end": 1.44,
+      "duration": 1.21,
+      "offset": 27.104,
+      "words": [
+        {
+          "sentence": "c02-st03-s02",
+          "word": 0,
+          "text": "That’s",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.366
+        },
+        {
+          "sentence": "c02-st03-s02",
+          "word": 1,
+          "text": "enough",
+          "start": 0.54,
+          "end": 0.7,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c02-st03-s02",
+          "word": 2,
+          "text": "students",
+          "start": 0.82,
+          "end": 1.12,
+          "prob": 0.954
+        }
+      ],
+      "global_offset": 88.212
+    },
+    {
+      "order": 13,
+      "chapter": 2,
+      "sentence_id": "c02-st03-s03",
+      "paragraph_id": "c02-st03",
+      "scene_ids": [
+        "s009"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "scolds Mrs. Markland.",
+      "src": "audio/clips/SOLT_C02_V02_0013_S009_ROBERTO_3411b144560e.mp3",
+      "original_duration": 2.28,
+      "trim_start": 0.3,
+      "trim_end": 2.28,
+      "duration": 1.98,
+      "offset": 28.314,
+      "words": [
+        {
+          "sentence": "c02-st03-s03",
+          "word": 0,
+          "text": "scolds",
+          "start": 0.54,
+          "end": 1.02,
+          "prob": 0.511
+        },
+        {
+          "sentence": "c02-st03-s03",
+          "word": 1,
+          "text": "Mrs",
+          "start": 1.02,
+          "end": 1.24,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c02-st03-s03",
+          "word": 2,
+          "text": "Markland",
+          "start": 1.46,
+          "end": 1.86,
+          "prob": 0.779
+        }
+      ],
+      "global_offset": 89.422
+    },
+    {
+      "order": 14,
+      "chapter": 2,
+      "sentence_id": "c02-st04-s01",
+      "paragraph_id": "c02-st04",
+      "scene_ids": [
+        "s010"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "When I glance at my best friend, David, he shrugs.",
+      "src": "audio/clips/SOLT_C02_V02_0014_S010_ROBERTO_298a0be2ca59.mp3",
+      "original_duration": 4.104,
+      "trim_start": 0.0,
+      "trim_end": 4.104,
+      "duration": 4.104,
+      "offset": 30.294,
+      "words": [
+        {
+          "sentence": "c02-st04-s01",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.814
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.5,
+          "end": 0.62,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 2,
+          "text": "glance",
+          "start": 0.62,
+          "end": 0.98,
+          "prob": 0.714
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 3,
+          "text": "at",
+          "start": 0.98,
+          "end": 1.18,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.18,
+          "end": 1.34,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 5,
+          "text": "best",
+          "start": 1.34,
+          "end": 1.6,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 6,
+          "text": "friend",
+          "start": 1.6,
+          "end": 1.96,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 7,
+          "text": "David",
+          "start": 2.14,
+          "end": 2.34,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 8,
+          "text": "he",
+          "start": 3.02,
+          "end": 3.12,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c02-st04-s01",
+          "word": 9,
+          "text": "shrugs",
+          "start": 3.12,
+          "end": 3.56,
+          "prob": 0.976
+        }
+      ],
+      "global_offset": 91.402
+    },
+    {
+      "order": 15,
+      "chapter": 2,
+      "sentence_id": "c02-st05-s01",
+      "paragraph_id": "c02-st05",
+      "scene_ids": [
+        "s011"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We go back to subtraction.",
+      "src": "audio/clips/SOLT_C02_V02_0015_S011_ROBERTO_dc41d02e8c55.mp3",
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.12,
+      "duration": 2.12,
+      "offset": 34.398,
+      "words": [
+        {
+          "sentence": "c02-st05-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c02-st05-s01",
+          "word": 1,
+          "text": "go",
+          "start": 0.5,
+          "end": 0.7,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c02-st05-s01",
+          "word": 2,
+          "text": "back",
+          "start": 0.7,
+          "end": 0.88,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c02-st05-s01",
+          "word": 3,
+          "text": "to",
+          "start": 0.88,
+          "end": 1.12,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c02-st05-s01",
+          "word": 4,
+          "text": "subtraction",
+          "start": 1.12,
+          "end": 1.84,
+          "prob": 0.937
+        }
+      ],
+      "global_offset": 95.506
+    },
+    {
+      "order": 16,
+      "chapter": 2,
+      "sentence_id": "c02-st05-s02",
+      "paragraph_id": "c02-st05",
+      "scene_ids": [
+        "s011"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Look,",
+      "src": "audio/clips/SOLT_C02_V02_0016_S011_DAVID_a161653a9889.mp3",
+      "original_duration": 1.08,
+      "trim_start": 0.21,
+      "trim_end": 0.9,
+      "duration": 0.69,
+      "offset": 36.518,
+      "words": [
+        {
+          "sentence": "c02-st05-s02",
+          "word": 0,
+          "text": "Look",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.574
+        }
+      ],
+      "global_offset": 97.626
+    },
+    {
+      "order": 17,
+      "chapter": 2,
+      "sentence_id": "c02-st05-s03",
+      "paragraph_id": "c02-st05",
+      "scene_ids": [
+        "s011"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "whispers David.",
+      "src": "audio/clips/SOLT_C02_V02_0017_S011_ROBERTO_b6ef03568e1f.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.31,
+      "trim_end": 1.48,
+      "duration": 1.17,
+      "offset": 37.208,
+      "words": [
+        {
+          "sentence": "c02-st05-s03",
+          "word": 0,
+          "text": "whispers",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.241
+        },
+        {
+          "sentence": "c02-st05-s03",
+          "word": 1,
+          "text": "David",
+          "start": 0.68,
+          "end": 1.12,
+          "prob": 0.927
+        }
+      ],
+      "global_offset": 98.316
+    },
+    {
+      "order": 18,
+      "chapter": 2,
+      "sentence_id": "c02-st05-s04",
+      "paragraph_id": "c02-st05",
+      "scene_ids": [
+        "s011"
+      ],
+      "pages": [
+        3
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "They’re sending him home.",
+      "src": "audio/clips/SOLT_C02_V02_0018_S011_DAVID_c6afab7478ef.mp3",
+      "original_duration": 2.04,
+      "trim_start": 0.26,
+      "trim_end": 2.04,
+      "duration": 1.78,
+      "offset": 38.378,
+      "words": [
+        {
+          "sentence": "c02-st05-s04",
+          "word": 0,
+          "text": "They’re",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.241
+        },
+        {
+          "sentence": "c02-st05-s04",
+          "word": 1,
+          "text": "sending",
+          "start": 0.5,
+          "end": 0.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c02-st05-s04",
+          "word": 2,
+          "text": "him",
+          "start": 0.86,
+          "end": 1.08,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c02-st05-s04",
+          "word": 3,
+          "text": "home",
+          "start": 1.08,
+          "end": 1.48,
+          "prob": 0.998
+        }
+      ],
+      "global_offset": 99.486
+    },
+    {
+      "order": 19,
+      "chapter": 2,
+      "sentence_id": "c02-st06-s01",
+      "paragraph_id": "c02-st06",
+      "scene_ids": [
+        "s012",
+        "s013"
+      ],
+      "pages": [
+        3,
+        4
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My eyes follow his index finger through the window as Enrique walks toward the Mexican side of town, la colonia.",
+      "src": "audio/clips/SOLT_C02_V02_0019_S012_ROBERTO_3d662037ff99.mp3",
+      "original_duration": 7.752,
+      "trim_start": 0.0,
+      "trim_end": 7.752,
+      "duration": 7.752,
+      "offset": 40.158,
+      "words": [
+        {
+          "sentence": "c02-st06-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.54,
+          "end": 0.9,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 2,
+          "text": "follow",
+          "start": 0.9,
+          "end": 1.28,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 3,
+          "text": "his",
+          "start": 1.28,
+          "end": 1.6,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 4,
+          "text": "index",
+          "start": 1.6,
+          "end": 1.96,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 5,
+          "text": "finger",
+          "start": 1.96,
+          "end": 2.36,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 6,
+          "text": "through",
+          "start": 2.36,
+          "end": 2.64,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.64,
+          "end": 2.8,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 8,
+          "text": "window",
+          "start": 2.8,
+          "end": 3.14,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 9,
+          "text": "as",
+          "start": 3.14,
+          "end": 3.72,
+          "prob": 0.355
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 10,
+          "text": "Enrique",
+          "start": 3.72,
+          "end": 4.06,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 11,
+          "text": "walks",
+          "start": 4.06,
+          "end": 4.48,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 12,
+          "text": "toward",
+          "start": 4.48,
+          "end": 4.94,
+          "prob": 0.317
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 13,
+          "text": "the",
+          "start": 4.94,
+          "end": 5.06,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 14,
+          "text": "Mexican",
+          "start": 5.06,
+          "end": 5.4,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 15,
+          "text": "side",
+          "start": 5.4,
+          "end": 5.74,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 16,
+          "text": "of",
+          "start": 5.74,
+          "end": 5.9,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 17,
+          "text": "town",
+          "start": 5.9,
+          "end": 6.26,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 18,
+          "text": "la",
+          "start": 6.88,
+          "end": 7.02,
+          "prob": 0.184
+        },
+        {
+          "sentence": "c02-st06-s01",
+          "word": 19,
+          "text": "colonia",
+          "start": 7.02,
+          "end": 7.56,
+          "prob": 0.573
+        }
+      ],
+      "global_offset": 101.266
+    },
+    {
+      "order": 20,
+      "chapter": 2,
+      "sentence_id": "c02-st07-s01",
+      "paragraph_id": "c02-st07",
+      "scene_ids": [
+        "s014"
+      ],
+      "pages": [
+        4
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Something about it does not sit right, but when Mrs. Markland calls my name, I answer the math problem because that is the only thing I am sure of.",
+      "src": "audio/clips/SOLT_C02_V02_0020_S014_ROBERTO_2f756f44f3ee.mp3",
+      "original_duration": 10.68,
+      "trim_start": 0.0,
+      "trim_end": 10.48,
+      "duration": 10.48,
+      "offset": 47.91,
+      "words": [
+        {
+          "sentence": "c02-st07-s01",
+          "word": 0,
+          "text": "Something",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.829
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 1,
+          "text": "about",
+          "start": 0.84,
+          "end": 1.24,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 2,
+          "text": "it",
+          "start": 1.24,
+          "end": 1.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 3,
+          "text": "does",
+          "start": 1.52,
+          "end": 1.72,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 4,
+          "text": "not",
+          "start": 1.72,
+          "end": 2.0,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 5,
+          "text": "sit",
+          "start": 2.0,
+          "end": 2.34,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 6,
+          "text": "right",
+          "start": 2.34,
+          "end": 2.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 7,
+          "text": "but",
+          "start": 2.88,
+          "end": 3.44,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 8,
+          "text": "when",
+          "start": 3.44,
+          "end": 3.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 9,
+          "text": "Mrs",
+          "start": 3.64,
+          "end": 3.94,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 10,
+          "text": "Markland",
+          "start": 4.14,
+          "end": 4.46,
+          "prob": 0.447
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 11,
+          "text": "calls",
+          "start": 4.46,
+          "end": 4.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 12,
+          "text": "my",
+          "start": 4.76,
+          "end": 5.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 13,
+          "text": "name",
+          "start": 5.0,
+          "end": 5.26,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 14,
+          "text": "I",
+          "start": 5.52,
+          "end": 5.94,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 15,
+          "text": "answer",
+          "start": 5.94,
+          "end": 6.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 16,
+          "text": "the",
+          "start": 6.4,
+          "end": 6.58,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 17,
+          "text": "math",
+          "start": 6.58,
+          "end": 6.82,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 18,
+          "text": "problem",
+          "start": 6.82,
+          "end": 7.28,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 19,
+          "text": "because",
+          "start": 7.28,
+          "end": 7.96,
+          "prob": 0.643
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 20,
+          "text": "that",
+          "start": 7.96,
+          "end": 8.36,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 21,
+          "text": "is",
+          "start": 8.36,
+          "end": 8.62,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 22,
+          "text": "the",
+          "start": 8.62,
+          "end": 8.84,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 23,
+          "text": "only",
+          "start": 8.84,
+          "end": 9.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 24,
+          "text": "thing",
+          "start": 9.2,
+          "end": 9.58,
+          "prob": 0.045
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 25,
+          "text": "I",
+          "start": 9.58,
+          "end": 9.72,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 26,
+          "text": "am",
+          "start": 9.72,
+          "end": 9.86,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 27,
+          "text": "sure",
+          "start": 9.86,
+          "end": 10.12,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c02-st07-s01",
+          "word": 28,
+          "text": "of",
+          "start": 10.12,
+          "end": 10.46,
+          "prob": 0.963
+        }
+      ],
+      "global_offset": 109.018
+    },
+    {
+      "order": 21,
+      "chapter": 2,
+      "sentence_id": "c02-st07-s02",
+      "paragraph_id": "c02-st07",
+      "scene_ids": [
+        "s014"
+      ],
+      "pages": [
+        4
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "436.",
+      "src": "audio/clips/SOLT_C02_V02_0021_S014_ROBERTO_a0d82fc7ca18.mp3",
+      "original_duration": 2.472,
+      "trim_start": 0.31,
+      "trim_end": 2.472,
+      "duration": 2.162,
+      "offset": 58.39,
+      "words": [
+        {
+          "sentence": "c02-st07-s02",
+          "word": 0,
+          "text": "436",
+          "start": 0.0,
+          "end": 1.8,
+          "prob": 0.926
+        }
+      ],
+      "global_offset": 119.498
+    },
+    {
+      "order": 22,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s01",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s015"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "DURING LUNCH David and I trade burritos.",
+      "src": "audio/clips/SOLT_C03_V02_0022_S015_ROBERTO_64caa33ce1d0.mp3",
+      "original_duration": 3.0,
+      "trim_start": 0.0,
+      "trim_end": 2.82,
+      "duration": 2.82,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c03-st01-s01",
+          "word": 0,
+          "text": "DURING",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.562
+        },
+        {
+          "sentence": "c03-st01-s01",
+          "word": 1,
+          "text": "LUNCH",
+          "start": 0.46,
+          "end": 0.98,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c03-st01-s01",
+          "word": 2,
+          "text": "David",
+          "start": 0.98,
+          "end": 1.44,
+          "prob": 0.426
+        },
+        {
+          "sentence": "c03-st01-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.44,
+          "end": 1.62,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st01-s01",
+          "word": 4,
+          "text": "I",
+          "start": 1.62,
+          "end": 1.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c03-st01-s01",
+          "word": 5,
+          "text": "trade",
+          "start": 1.72,
+          "end": 2.04,
+          "prob": 0.332
+        },
+        {
+          "sentence": "c03-st01-s01",
+          "word": 6,
+          "text": "burritos",
+          "start": 2.04,
+          "end": 2.46,
+          "prob": 0.912
+        }
+      ],
+      "global_offset": 121.66
+    },
+    {
+      "order": 23,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s02",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s015"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "I saw him,",
+      "src": "audio/clips/SOLT_C03_V02_0023_S015_CARTER_d13cb429ba5b.mp3",
+      "original_duration": 1.2,
+      "trim_start": 0.18,
+      "trim_end": 1.07,
+      "duration": 0.89,
+      "offset": 2.82,
+      "words": [
+        {
+          "sentence": "c03-st01-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.713
+        },
+        {
+          "sentence": "c03-st01-s02",
+          "word": 1,
+          "text": "saw",
+          "start": 0.42,
+          "end": 0.64,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c03-st01-s02",
+          "word": 2,
+          "text": "him",
+          "start": 0.64,
+          "end": 0.86,
+          "prob": 0.994
+        }
+      ],
+      "global_offset": 124.48
+    },
+    {
+      "order": 24,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s03",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s015"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Carter, his mouth full.",
+      "src": "audio/clips/SOLT_C03_V02_0024_S015_ROBERTO_0337c5f68b7c.mp3",
+      "original_duration": 2.16,
+      "trim_start": 0.21,
+      "trim_end": 2.1,
+      "duration": 1.89,
+      "offset": 3.71,
+      "words": [
+        {
+          "sentence": "c03-st01-s03",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.463
+        },
+        {
+          "sentence": "c03-st01-s03",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.48,
+          "end": 0.88,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c03-st01-s03",
+          "word": 2,
+          "text": "his",
+          "start": 1.18,
+          "end": 1.28,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c03-st01-s03",
+          "word": 3,
+          "text": "mouth",
+          "start": 1.28,
+          "end": 1.5,
+          "prob": 0.022
+        },
+        {
+          "sentence": "c03-st01-s03",
+          "word": 4,
+          "text": "full",
+          "start": 1.5,
+          "end": 1.86,
+          "prob": 0.385
+        }
+      ],
+      "global_offset": 125.37
+    },
+    {
+      "order": 25,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s04",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s015"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "He was playing around.",
+      "src": "audio/clips/SOLT_C03_V02_0025_S015_CARTER_091886a67a28.mp3",
+      "original_duration": 2.112,
+      "trim_start": 0.26,
+      "trim_end": 1.83,
+      "duration": 1.57,
+      "offset": 5.6,
+      "words": [
+        {
+          "sentence": "c03-st01-s04",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c03-st01-s04",
+          "word": 1,
+          "text": "was",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st01-s04",
+          "word": 2,
+          "text": "playing",
+          "start": 0.58,
+          "end": 0.96,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c03-st01-s04",
+          "word": 3,
+          "text": "around",
+          "start": 0.96,
+          "end": 1.46,
+          "prob": 0.995
+        }
+      ],
+      "global_offset": 127.26
+    },
+    {
+      "order": 26,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s05",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s016"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Nuh-uh,",
+      "src": "audio/clips/SOLT_C03_V02_0026_S016_PANCHO_3ab52a0ee701.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.15,
+      "trim_end": 1.22,
+      "duration": 1.07,
+      "offset": 7.17,
+      "words": [
+        {
+          "sentence": "c03-st01-s05",
+          "word": 0,
+          "text": "Nuh-uh",
+          "start": null,
+          "end": null
+        }
+      ],
+      "global_offset": 128.83
+    },
+    {
+      "order": 27,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s06",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s016"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Pancho, shaking his head.",
+      "src": "audio/clips/SOLT_C03_V02_0027_S016_ROBERTO_b5b5623bc8cc.mp3",
+      "original_duration": 2.16,
+      "trim_start": 0.24,
+      "trim_end": 1.99,
+      "duration": 1.75,
+      "offset": 8.24,
+      "words": [
+        {
+          "sentence": "c03-st01-s06",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c03-st01-s06",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.5,
+          "end": 0.98,
+          "prob": 0.687
+        },
+        {
+          "sentence": "c03-st01-s06",
+          "word": 2,
+          "text": "shaking",
+          "start": 1.2,
+          "end": 1.48,
+          "prob": 0.645
+        },
+        {
+          "sentence": "c03-st01-s06",
+          "word": 3,
+          "text": "his",
+          "start": 1.48,
+          "end": 1.64,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c03-st01-s06",
+          "word": 4,
+          "text": "head",
+          "start": 1.64,
+          "end": 1.88,
+          "prob": 0.999
+        }
+      ],
+      "global_offset": 129.9
+    },
+    {
+      "order": 28,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s07",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s016"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "He wasn’t!",
+      "src": "audio/clips/SOLT_C03_V02_0028_S016_PANCHO_3f3ac7a40dd1.mp3",
+      "original_duration": 1.704,
+      "trim_start": 0.2,
+      "trim_end": 1.53,
+      "duration": 1.33,
+      "offset": 9.99,
+      "words": [
+        {
+          "sentence": "c03-st01-s07",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.733
+        },
+        {
+          "sentence": "c03-st01-s07",
+          "word": 1,
+          "text": "wasn’t",
+          "start": 0.44,
+          "end": 1.36,
+          "prob": 0.284
+        }
+      ],
+      "global_offset": 131.65
+    },
+    {
+      "order": 29,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s08",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s016"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "What do you think, Roberto?",
+      "src": "audio/clips/SOLT_C03_V02_0029_S016_CARTER_98af191e5211.mp3",
+      "original_duration": 1.824,
+      "trim_start": 0.21,
+      "trim_end": 1.61,
+      "duration": 1.4,
+      "offset": 11.32,
+      "words": [
+        {
+          "sentence": "c03-st01-s08",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.804
+        },
+        {
+          "sentence": "c03-st01-s08",
+          "word": 1,
+          "text": "do",
+          "start": 0.44,
+          "end": 0.52,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c03-st01-s08",
+          "word": 2,
+          "text": "you",
+          "start": 0.52,
+          "end": 0.6,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st01-s08",
+          "word": 3,
+          "text": "think",
+          "start": 0.6,
+          "end": 0.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st01-s08",
+          "word": 4,
+          "text": "Roberto",
+          "start": 1.0,
+          "end": 1.24,
+          "prob": 0.805
+        }
+      ],
+      "global_offset": 132.98
+    },
+    {
+      "order": 30,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s09",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s016"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Carter.",
+      "src": "audio/clips/SOLT_C03_V02_0030_S016_ROBERTO_68d3bcd2e69b.mp3",
+      "original_duration": 1.392,
+      "trim_start": 0.13,
+      "trim_end": 1.32,
+      "duration": 1.19,
+      "offset": 12.72,
+      "words": [
+        {
+          "sentence": "c03-st01-s09",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c03-st01-s09",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.6,
+          "end": 1.06,
+          "prob": 0.03
+        }
+      ],
+      "global_offset": 134.38
+    },
+    {
+      "order": 31,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s10",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s017"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I shrug.",
+      "src": "audio/clips/SOLT_C03_V02_0031_S017_ROBERTO_8e89af03f8a4.mp3",
+      "original_duration": 1.104,
+      "trim_start": 0.14,
+      "trim_end": 0.82,
+      "duration": 0.68,
+      "offset": 13.91,
+      "words": [
+        {
+          "sentence": "c03-st01-s10",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.28,
+          "prob": 0.702
+        },
+        {
+          "sentence": "c03-st01-s10",
+          "word": 1,
+          "text": "shrug",
+          "start": 0.28,
+          "end": 0.74,
+          "prob": 0.988
+        }
+      ],
+      "global_offset": 135.57
+    },
+    {
+      "order": 32,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s11",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s017"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "C’mon, Roberto,",
+      "src": "audio/clips/SOLT_C03_V02_0032_S017_CARTER_22866e86acf1.mp3",
+      "original_duration": 1.68,
+      "trim_start": 0.25,
+      "trim_end": 1.51,
+      "duration": 1.26,
+      "offset": 14.59,
+      "words": [
+        {
+          "sentence": "c03-st01-s11",
+          "word": 0,
+          "text": "C’mon",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c03-st01-s11",
+          "word": 1,
+          "text": "Roberto",
+          "start": 0.72,
+          "end": 0.94,
+          "prob": 0.019
+        }
+      ],
+      "global_offset": 136.25
+    },
+    {
+      "order": 33,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s12",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s017"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Carter.",
+      "src": "audio/clips/SOLT_C03_V02_0033_S017_ROBERTO_321df1bf0f6a.mp3",
+      "original_duration": 0.984,
+      "trim_start": 0.11,
+      "trim_end": 0.93,
+      "duration": 0.82,
+      "offset": 15.85,
+      "words": [
+        {
+          "sentence": "c03-st01-s12",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.073
+        },
+        {
+          "sentence": "c03-st01-s12",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.34,
+          "end": 0.66,
+          "prob": 0.941
+        }
+      ],
+      "global_offset": 137.51
+    },
+    {
+      "order": 34,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s13",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s017"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "I didn’t see,",
+      "src": "audio/clips/SOLT_C03_V02_0034_S017_ROBERTO_0e1666fca4b7.mp3",
+      "original_duration": 1.464,
+      "trim_start": 0.1,
+      "trim_end": 1.464,
+      "duration": 1.364,
+      "offset": 16.67,
+      "words": [
+        {
+          "sentence": "c03-st01-s13",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c03-st01-s13",
+          "word": 1,
+          "text": "didn’t",
+          "start": 0.34,
+          "end": 0.98,
+          "prob": 0.47
+        },
+        {
+          "sentence": "c03-st01-s13",
+          "word": 2,
+          "text": "see",
+          "start": 0.98,
+          "end": 1.16,
+          "prob": 0.918
+        }
+      ],
+      "global_offset": 138.33
+    },
+    {
+      "order": 35,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s14",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s017"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C03_V02_0035_S017_ROBERTO_2e7e01e9d4b8.mp3",
+      "original_duration": 0.96,
+      "trim_start": 0.11,
+      "trim_end": 0.89,
+      "duration": 0.78,
+      "offset": 18.034,
+      "words": [
+        {
+          "sentence": "c03-st01-s14",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.26,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c03-st01-s14",
+          "word": 1,
+          "text": "say",
+          "start": 0.26,
+          "end": 0.56,
+          "prob": 0.904
+        }
+      ],
+      "global_offset": 139.694
+    },
+    {
+      "order": 36,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s15",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s018"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "pancho",
+      "speaker": "Pancho",
+      "voice": "Fenrir",
+      "kind": "dialogue",
+      "text": "Your nose was buried in a book,",
+      "src": "audio/clips/SOLT_C03_V02_0036_S018_PANCHO_567811ed5050.mp3",
+      "original_duration": 2.784,
+      "trim_start": 0.2,
+      "trim_end": 2.64,
+      "duration": 2.44,
+      "offset": 18.814,
+      "words": [
+        {
+          "sentence": "c03-st01-s15",
+          "word": 0,
+          "text": "Your",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.065
+        },
+        {
+          "sentence": "c03-st01-s15",
+          "word": 1,
+          "text": "nose",
+          "start": 0.42,
+          "end": 0.88,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st01-s15",
+          "word": 2,
+          "text": "was",
+          "start": 0.88,
+          "end": 1.16,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c03-st01-s15",
+          "word": 3,
+          "text": "buried",
+          "start": 1.16,
+          "end": 1.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c03-st01-s15",
+          "word": 4,
+          "text": "in",
+          "start": 1.6,
+          "end": 1.8,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c03-st01-s15",
+          "word": 5,
+          "text": "a",
+          "start": 1.8,
+          "end": 1.9,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c03-st01-s15",
+          "word": 6,
+          "text": "book",
+          "start": 1.9,
+          "end": 2.22,
+          "prob": 0.053
+        }
+      ],
+      "global_offset": 140.474
+    },
+    {
+      "order": 37,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s16",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s018"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "laughs Pancho.",
+      "src": "audio/clips/SOLT_C03_V02_0037_S018_ROBERTO_085cb4d9df82.mp3",
+      "original_duration": 1.704,
+      "trim_start": 0.23,
+      "trim_end": 1.49,
+      "duration": 1.26,
+      "offset": 21.254,
+      "words": [
+        {
+          "sentence": "c03-st01-s16",
+          "word": 0,
+          "text": "laughs",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.15
+        },
+        {
+          "sentence": "c03-st01-s16",
+          "word": 1,
+          "text": "Pancho",
+          "start": 0.8,
+          "end": 1.4,
+          "prob": 0.489
+        }
+      ],
+      "global_offset": 142.914
+    },
+    {
+      "order": 38,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s17",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s018"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "I don’t think they should have sent him home,",
+      "src": "audio/clips/SOLT_C03_V02_0038_S018_DAVID_772b829d2feb.mp3",
+      "original_duration": 2.664,
+      "trim_start": 0.24,
+      "trim_end": 2.44,
+      "duration": 2.2,
+      "offset": 22.514,
+      "words": [
+        {
+          "sentence": "c03-st01-s17",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 1,
+          "text": "don’t",
+          "start": 0.48,
+          "end": 0.76,
+          "prob": 0.494
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 2,
+          "text": "think",
+          "start": 0.76,
+          "end": 0.96,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 3,
+          "text": "they",
+          "start": 0.96,
+          "end": 1.16,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 4,
+          "text": "should",
+          "start": 1.16,
+          "end": 1.38,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 5,
+          "text": "have",
+          "start": 1.38,
+          "end": 1.52,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 6,
+          "text": "sent",
+          "start": 1.52,
+          "end": 1.74,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 7,
+          "text": "him",
+          "start": 1.74,
+          "end": 1.92,
+          "prob": 0.884
+        },
+        {
+          "sentence": "c03-st01-s17",
+          "word": 8,
+          "text": "home",
+          "start": 1.92,
+          "end": 2.2,
+          "prob": 0.996
+        }
+      ],
+      "global_offset": 144.174
+    },
+    {
+      "order": 39,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s18",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s018"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says David.",
+      "src": "audio/clips/SOLT_C03_V02_0039_S018_ROBERTO_3f988dccf693.mp3",
+      "original_duration": 1.44,
+      "trim_start": 0.24,
+      "trim_end": 1.11,
+      "duration": 0.87,
+      "offset": 24.714,
+      "words": [
+        {
+          "sentence": "c03-st01-s18",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.467
+        },
+        {
+          "sentence": "c03-st01-s18",
+          "word": 1,
+          "text": "David",
+          "start": 0.54,
+          "end": 0.9,
+          "prob": 0.973
+        }
+      ],
+      "global_offset": 146.374
+    },
+    {
+      "order": 40,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s19",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s018"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "What do you mean?",
+      "src": "audio/clips/SOLT_C03_V02_0040_S018_ROBERTO_e66182a7ed0e.mp3",
+      "original_duration": 1.32,
+      "trim_start": 0.18,
+      "trim_end": 1.17,
+      "duration": 0.99,
+      "offset": 25.584,
+      "words": [
+        {
+          "sentence": "c03-st01-s19",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.793
+        },
+        {
+          "sentence": "c03-st01-s19",
+          "word": 1,
+          "text": "do",
+          "start": 0.52,
+          "end": 0.6,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c03-st01-s19",
+          "word": 2,
+          "text": "you",
+          "start": 0.6,
+          "end": 0.68,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st01-s19",
+          "word": 3,
+          "text": "mean",
+          "start": 0.68,
+          "end": 0.92,
+          "prob": 0.999
+        }
+      ],
+      "global_offset": 147.244
+    },
+    {
+      "order": 41,
+      "chapter": 3,
+      "sentence_id": "c03-st01-s20",
+      "paragraph_id": "c03-st01",
+      "scene_ids": [
+        "s018"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C03_V02_0041_S018_ROBERTO_ad750634030c.mp3",
+      "original_duration": 1.56,
+      "trim_start": 0.28,
+      "trim_end": 1.56,
+      "duration": 1.28,
+      "offset": 26.574,
+      "words": [
+        {
+          "sentence": "c03-st01-s20",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.872
+        },
+        {
+          "sentence": "c03-st01-s20",
+          "word": 1,
+          "text": "ask",
+          "start": 0.5,
+          "end": 0.94,
+          "prob": 0.91
+        }
+      ],
+      "global_offset": 148.234
+    },
+    {
+      "order": 42,
+      "chapter": 3,
+      "sentence_id": "c03-st02-s01",
+      "paragraph_id": "c03-st02",
+      "scene_ids": [
+        "s019"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David, Pancho, and Carter look at each other.",
+      "src": "audio/clips/SOLT_C03_V02_0042_S019_ROBERTO_b9c99284e4df.mp3",
+      "original_duration": 4.8,
+      "trim_start": 0.0,
+      "trim_end": 4.61,
+      "duration": 4.61,
+      "offset": 27.854,
+      "words": [
+        {
+          "sentence": "c03-st02-s01",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 1,
+          "text": "Pancho",
+          "start": 1.42,
+          "end": 2.0,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 2,
+          "text": "and",
+          "start": 2.16,
+          "end": 2.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 3,
+          "text": "Carter",
+          "start": 2.22,
+          "end": 2.64,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 4,
+          "text": "look",
+          "start": 2.64,
+          "end": 3.7,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 5,
+          "text": "at",
+          "start": 3.7,
+          "end": 3.92,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 6,
+          "text": "each",
+          "start": 3.92,
+          "end": 4.14,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c03-st02-s01",
+          "word": 7,
+          "text": "other",
+          "start": 4.14,
+          "end": 4.4,
+          "prob": 0.991
+        }
+      ],
+      "global_offset": 149.514
+    },
+    {
+      "order": 43,
+      "chapter": 3,
+      "sentence_id": "c03-st02-s02",
+      "paragraph_id": "c03-st02",
+      "scene_ids": [
+        "s019"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "They only send the Mexican kids home,",
+      "src": "audio/clips/SOLT_C03_V02_0043_S019_CARTER_c7a7db7cc604.mp3",
+      "original_duration": 2.232,
+      "trim_start": 0.18,
+      "trim_end": 2.1,
+      "duration": 1.92,
+      "offset": 32.464,
+      "words": [
+        {
+          "sentence": "c03-st02-s02",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.745
+        },
+        {
+          "sentence": "c03-st02-s02",
+          "word": 1,
+          "text": "only",
+          "start": 0.34,
+          "end": 0.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st02-s02",
+          "word": 2,
+          "text": "send",
+          "start": 0.54,
+          "end": 0.78,
+          "prob": 0.754
+        },
+        {
+          "sentence": "c03-st02-s02",
+          "word": 3,
+          "text": "the",
+          "start": 0.78,
+          "end": 0.92,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c03-st02-s02",
+          "word": 4,
+          "text": "Mexican",
+          "start": 0.92,
+          "end": 1.28,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c03-st02-s02",
+          "word": 5,
+          "text": "kids",
+          "start": 1.28,
+          "end": 1.66,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c03-st02-s02",
+          "word": 6,
+          "text": "home",
+          "start": 1.66,
+          "end": 1.92,
+          "prob": 0.986
+        }
+      ],
+      "global_offset": 154.124
+    },
+    {
+      "order": 44,
+      "chapter": 3,
+      "sentence_id": "c03-st02-s03",
+      "paragraph_id": "c03-st02",
+      "scene_ids": [
+        "s019"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Carter.",
+      "src": "audio/clips/SOLT_C03_V02_0044_S019_ROBERTO_4a443c995cf1.mp3",
+      "original_duration": 1.272,
+      "trim_start": 0.21,
+      "trim_end": 1.15,
+      "duration": 0.94,
+      "offset": 34.384,
+      "words": [
+        {
+          "sentence": "c03-st02-s03",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.156
+        },
+        {
+          "sentence": "c03-st02-s03",
+          "word": 1,
+          "text": "Carter",
+          "start": 0.48,
+          "end": 0.9,
+          "prob": 0.975
+        }
+      ],
+      "global_offset": 156.044
+    },
+    {
+      "order": 45,
+      "chapter": 3,
+      "sentence_id": "c03-st02-s04",
+      "paragraph_id": "c03-st02",
+      "scene_ids": [
+        "s019"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "The other kids always come back from the office.",
+      "src": "audio/clips/SOLT_C03_V02_0045_S019_CARTER_186703573f6d.mp3",
+      "original_duration": 2.832,
+      "trim_start": 0.17,
+      "trim_end": 2.69,
+      "duration": 2.52,
+      "offset": 35.324,
+      "words": [
+        {
+          "sentence": "c03-st02-s04",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.733
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 1,
+          "text": "other",
+          "start": 0.38,
+          "end": 0.58,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 2,
+          "text": "kids",
+          "start": 0.58,
+          "end": 0.88,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 3,
+          "text": "always",
+          "start": 0.88,
+          "end": 1.18,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 4,
+          "text": "come",
+          "start": 1.18,
+          "end": 1.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 5,
+          "text": "back",
+          "start": 1.4,
+          "end": 1.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 6,
+          "text": "from",
+          "start": 1.62,
+          "end": 1.86,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 7,
+          "text": "the",
+          "start": 1.86,
+          "end": 2.0,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c03-st02-s04",
+          "word": 8,
+          "text": "office",
+          "start": 2.0,
+          "end": 2.32,
+          "prob": 0.996
+        }
+      ],
+      "global_offset": 156.984
+    },
+    {
+      "order": 46,
+      "chapter": 3,
+      "sentence_id": "c03-st02-s05",
+      "paragraph_id": "c03-st02",
+      "scene_ids": [
+        "s019"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "carter",
+      "speaker": "Carter",
+      "voice": "Zubenelgenubi",
+      "kind": "dialogue",
+      "text": "Haven’t you noticed?",
+      "src": "audio/clips/SOLT_C03_V02_0046_S019_CARTER_d8be9f05fa8e.mp3",
+      "original_duration": 1.632,
+      "trim_start": 0.28,
+      "trim_end": 1.632,
+      "duration": 1.352,
+      "offset": 37.844,
+      "words": [
+        {
+          "sentence": "c03-st02-s05",
+          "word": 0,
+          "text": "Haven’t",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.401
+        },
+        {
+          "sentence": "c03-st02-s05",
+          "word": 1,
+          "text": "you",
+          "start": 0.68,
+          "end": 0.76,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c03-st02-s05",
+          "word": 2,
+          "text": "noticed",
+          "start": 0.76,
+          "end": 1.04,
+          "prob": 0.976
+        }
+      ],
+      "global_offset": 159.504
+    },
+    {
+      "order": 47,
+      "chapter": 3,
+      "sentence_id": "c03-st03-s01",
+      "paragraph_id": "c03-st03",
+      "scene_ids": [
+        "s020"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I pick at the brown paper wrapped around my burrito as I think about this.",
+      "src": "audio/clips/SOLT_C03_V02_0047_S020_ROBERTO_89489a440051.mp3",
+      "original_duration": 4.8,
+      "trim_start": 0.0,
+      "trim_end": 4.8,
+      "duration": 4.8,
+      "offset": 39.196,
+      "words": [
+        {
+          "sentence": "c03-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 1,
+          "text": "pick",
+          "start": 0.42,
+          "end": 0.76,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 2,
+          "text": "at",
+          "start": 0.76,
+          "end": 1.02,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.02,
+          "end": 1.18,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 4,
+          "text": "brown",
+          "start": 1.18,
+          "end": 1.4,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 5,
+          "text": "paper",
+          "start": 1.4,
+          "end": 1.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 6,
+          "text": "wrapped",
+          "start": 1.84,
+          "end": 2.2,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 7,
+          "text": "around",
+          "start": 2.2,
+          "end": 2.44,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 8,
+          "text": "my",
+          "start": 2.44,
+          "end": 2.64,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 9,
+          "text": "burrito",
+          "start": 2.64,
+          "end": 3.14,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 10,
+          "text": "as",
+          "start": 3.14,
+          "end": 3.42,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 11,
+          "text": "I",
+          "start": 3.42,
+          "end": 3.52,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 12,
+          "text": "think",
+          "start": 3.52,
+          "end": 3.78,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 13,
+          "text": "about",
+          "start": 3.78,
+          "end": 3.98,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st03-s01",
+          "word": 14,
+          "text": "this",
+          "start": 4.22,
+          "end": 4.34,
+          "prob": 0.387
+        }
+      ],
+      "global_offset": 160.856
+    },
+    {
+      "order": 48,
+      "chapter": 3,
+      "sentence_id": "c03-st04-s01",
+      "paragraph_id": "c03-st04",
+      "scene_ids": [
+        "s021"
+      ],
+      "pages": [
+        5
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "He’s right.",
+      "src": "audio/clips/SOLT_C03_V02_0048_S021_ROBERTO_cc5ff06e6350.mp3",
+      "original_duration": 2.322,
+      "trim_start": 0.0,
+      "trim_end": 2.322,
+      "duration": 2.322,
+      "offset": 43.996,
+      "words": [
+        {
+          "sentence": "c03-st04-s01",
+          "word": 0,
+          "text": "He’s",
+          "start": 0.0,
+          "end": 1.26,
+          "prob": 0.21
+        },
+        {
+          "sentence": "c03-st04-s01",
+          "word": 1,
+          "text": "right",
+          "start": 1.26,
+          "end": 1.64,
+          "prob": 0.816
+        }
+      ],
+      "global_offset": 165.656
+    },
+    {
+      "order": 49,
+      "chapter": 3,
+      "sentence_id": "c03-st05-s01",
+      "paragraph_id": "c03-st05",
+      "scene_ids": [
+        "s022"
+      ],
+      "pages": [
+        6
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "But even though he is not wrong, it does not feel the way right should.",
+      "src": "audio/clips/SOLT_C03_V02_0049_S022_ROBERTO_fdfcfa1eb7ab.mp3",
+      "original_duration": 5.514,
+      "trim_start": 0.0,
+      "trim_end": 5.514,
+      "duration": 5.514,
+      "offset": 46.318,
+      "words": [
+        {
+          "sentence": "c03-st05-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.737
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 1,
+          "text": "even",
+          "start": 0.48,
+          "end": 1.12,
+          "prob": 0.642
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 2,
+          "text": "though",
+          "start": 1.12,
+          "end": 1.4,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 3,
+          "text": "he",
+          "start": 1.4,
+          "end": 1.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 4,
+          "text": "is",
+          "start": 1.64,
+          "end": 1.8,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 5,
+          "text": "not",
+          "start": 1.8,
+          "end": 1.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 6,
+          "text": "wrong",
+          "start": 1.98,
+          "end": 2.34,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 7,
+          "text": "it",
+          "start": 3.0,
+          "end": 3.28,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 8,
+          "text": "does",
+          "start": 3.28,
+          "end": 3.5,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 9,
+          "text": "not",
+          "start": 3.5,
+          "end": 3.68,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 10,
+          "text": "feel",
+          "start": 3.68,
+          "end": 4.02,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.02,
+          "end": 4.28,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 12,
+          "text": "way",
+          "start": 4.28,
+          "end": 4.44,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 13,
+          "text": "right",
+          "start": 4.44,
+          "end": 4.72,
+          "prob": 0.347
+        },
+        {
+          "sentence": "c03-st05-s01",
+          "word": 14,
+          "text": "should",
+          "start": 4.72,
+          "end": 5.08,
+          "prob": 0.973
+        }
+      ],
+      "global_offset": 167.978
+    }
+  ]
+}

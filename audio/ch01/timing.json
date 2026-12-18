@@ -1,0 +1,1294 @@
+{
+  "chapter": 1,
+  "duration": 61.108,
+  "timing_coverage": 0.9789,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
+  "segments": [
+    {
+      "order": 0,
+      "chapter": 1,
+      "sentence_id": "c01-st01-s01",
+      "paragraph_id": "c01-st01",
+      "scene_ids": [
+        "s001"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I LIVE IN A sea of lemon trees.",
+      "src": "audio/clips/SOLT_C01_V02_0000_S001_ROBERTO_9f4845413115.mp3",
+      "original_duration": 3.384,
+      "trim_start": 0.0,
+      "trim_end": 3.23,
+      "duration": 3.23,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c01-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 1,
+          "text": "LIVE",
+          "start": 0.4,
+          "end": 0.74,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 2,
+          "text": "IN",
+          "start": 0.74,
+          "end": 1.14,
+          "prob": 0.081
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 3,
+          "text": "A",
+          "start": 1.14,
+          "end": 1.28,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.28,
+          "end": 1.66,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.66,
+          "end": 2.06,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 2.06,
+          "end": 2.34,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c01-st01-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.34,
+          "end": 3.06,
+          "prob": 0.328
+        }
+      ]
+    },
+    {
+      "order": 1,
+      "chapter": 1,
+      "sentence_id": "c01-st01-s02",
+      "paragraph_id": "c01-st01",
+      "scene_ids": [
+        "s001"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Rows and rows of trees, studded with bright yellow globes, tightly tucked within glossy green leaves that rake your hand when you reach in to touch the sour-scented, cream-colored blossoms.",
+      "src": "audio/clips/SOLT_C01_V02_0001_S001_ROBERTO_fe6b53966ffb.mp3",
+      "original_duration": 12.312,
+      "trim_start": 0.25,
+      "trim_end": 12.312,
+      "duration": 12.062,
+      "offset": 3.23,
+      "words": [
+        {
+          "sentence": "c01-st01-s02",
+          "word": 0,
+          "text": "Rows",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.531
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 1,
+          "text": "and",
+          "start": 0.74,
+          "end": 1.04,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 2,
+          "text": "rows",
+          "start": 1.04,
+          "end": 1.3,
+          "prob": 0.749
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 3,
+          "text": "of",
+          "start": 1.3,
+          "end": 1.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 4,
+          "text": "trees",
+          "start": 1.62,
+          "end": 2.2,
+          "prob": 0.334
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 5,
+          "text": "studded",
+          "start": 2.42,
+          "end": 2.96,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 6,
+          "text": "with",
+          "start": 2.96,
+          "end": 3.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 7,
+          "text": "bright",
+          "start": 3.18,
+          "end": 3.54,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 8,
+          "text": "yellow",
+          "start": 3.54,
+          "end": 3.9,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 9,
+          "text": "globes",
+          "start": 3.9,
+          "end": 4.48,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 10,
+          "text": "tightly",
+          "start": 4.98,
+          "end": 5.34,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 11,
+          "text": "tucked",
+          "start": 5.34,
+          "end": 5.8,
+          "prob": 0.449
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 12,
+          "text": "within",
+          "start": 5.8,
+          "end": 5.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 13,
+          "text": "glossy",
+          "start": 5.92,
+          "end": 6.34,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 14,
+          "text": "green",
+          "start": 6.34,
+          "end": 6.72,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 15,
+          "text": "leaves",
+          "start": 6.72,
+          "end": 6.98,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 16,
+          "text": "that",
+          "start": 6.98,
+          "end": 7.34,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 17,
+          "text": "rake",
+          "start": 7.34,
+          "end": 7.56,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 18,
+          "text": "your",
+          "start": 7.56,
+          "end": 7.78,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 19,
+          "text": "hand",
+          "start": 7.78,
+          "end": 8.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 20,
+          "text": "when",
+          "start": 8.06,
+          "end": 8.26,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 21,
+          "text": "you",
+          "start": 8.26,
+          "end": 8.4,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 22,
+          "text": "reach",
+          "start": 8.4,
+          "end": 8.58,
+          "prob": 0.802
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 23,
+          "text": "in",
+          "start": 8.58,
+          "end": 8.84,
+          "prob": 0.579
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 24,
+          "text": "to",
+          "start": 8.84,
+          "end": 8.98,
+          "prob": 0.408
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 25,
+          "text": "touch",
+          "start": 8.98,
+          "end": 9.34,
+          "prob": 0.283
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 26,
+          "text": "the",
+          "start": 9.34,
+          "end": 9.5,
+          "prob": 0.099
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 27,
+          "text": "sour-scented",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 28,
+          "text": "cream-colored",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c01-st01-s02",
+          "word": 29,
+          "text": "blossoms",
+          "start": 11.2,
+          "end": 11.66,
+          "prob": 0.961
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "chapter": 1,
+      "sentence_id": "c01-st02-s01",
+      "paragraph_id": "c01-st02",
+      "scene_ids": [
+        "s002"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I live in a sea of lemon trees, atop a mesa, las raíces de mí familia stretching from the south, a volcanic quarry to the north, the foothills of Mother Miguel rimming the east, and blinding glimpses of the Pacific Ocean to the west.",
+      "src": "audio/clips/SOLT_C01_V02_0002_S002_ROBERTO_4534392d715b.mp3",
+      "original_duration": 17.352,
+      "trim_start": 0.0,
+      "trim_end": 17.352,
+      "duration": 17.352,
+      "offset": 15.292,
+      "words": [
+        {
+          "sentence": "c01-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 1,
+          "text": "live",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 2,
+          "text": "in",
+          "start": 0.8,
+          "end": 1.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.18,
+          "end": 1.3,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.3,
+          "end": 1.62,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.62,
+          "end": 1.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 1.92,
+          "end": 2.14,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.14,
+          "end": 2.68,
+          "prob": 0.341
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 8,
+          "text": "atop",
+          "start": 2.96,
+          "end": 3.38,
+          "prob": 0.347
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.38,
+          "end": 3.6,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 10,
+          "text": "mesa",
+          "start": 3.6,
+          "end": 3.92,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 11,
+          "text": "las",
+          "start": 4.44,
+          "end": 4.62,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 12,
+          "text": "raíces",
+          "start": 4.62,
+          "end": 5.22,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 13,
+          "text": "de",
+          "start": 5.22,
+          "end": 5.52,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 14,
+          "text": "mí",
+          "start": 5.52,
+          "end": 5.64,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 15,
+          "text": "familia",
+          "start": 5.64,
+          "end": 6.1,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 16,
+          "text": "stretching",
+          "start": 6.1,
+          "end": 6.9,
+          "prob": 0.525
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 17,
+          "text": "from",
+          "start": 6.9,
+          "end": 7.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 18,
+          "text": "the",
+          "start": 7.2,
+          "end": 7.38,
+          "prob": 0.044
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 19,
+          "text": "south",
+          "start": 7.38,
+          "end": 7.84,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 20,
+          "text": "a",
+          "start": 8.26,
+          "end": 8.34,
+          "prob": 0.518
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 21,
+          "text": "volcanic",
+          "start": 8.34,
+          "end": 8.78,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 22,
+          "text": "quarry",
+          "start": 8.78,
+          "end": 9.4,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 23,
+          "text": "to",
+          "start": 9.4,
+          "end": 9.6,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 24,
+          "text": "the",
+          "start": 9.6,
+          "end": 9.72,
+          "prob": 0.192
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 25,
+          "text": "north",
+          "start": 9.72,
+          "end": 10.0,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 26,
+          "text": "the",
+          "start": 10.5,
+          "end": 10.66,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 27,
+          "text": "foothills",
+          "start": 10.66,
+          "end": 11.24,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 28,
+          "text": "of",
+          "start": 11.24,
+          "end": 11.52,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 29,
+          "text": "Mother",
+          "start": 11.52,
+          "end": 11.8,
+          "prob": 0.429
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 30,
+          "text": "Miguel",
+          "start": 11.8,
+          "end": 12.24,
+          "prob": 0.544
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 31,
+          "text": "rimming",
+          "start": 12.24,
+          "end": 12.86,
+          "prob": 0.816
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 32,
+          "text": "the",
+          "start": 12.86,
+          "end": 13.04,
+          "prob": 0.095
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 33,
+          "text": "east",
+          "start": 13.04,
+          "end": 13.5,
+          "prob": 0.567
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 34,
+          "text": "and",
+          "start": 13.94,
+          "end": 14.02,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 35,
+          "text": "blinding",
+          "start": 14.02,
+          "end": 14.68,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 36,
+          "text": "glimpses",
+          "start": 14.68,
+          "end": 15.24,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 37,
+          "text": "of",
+          "start": 15.24,
+          "end": 15.42,
+          "prob": 0.825
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 38,
+          "text": "the",
+          "start": 15.42,
+          "end": 15.52,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 39,
+          "text": "Pacific",
+          "start": 15.52,
+          "end": 15.92,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 40,
+          "text": "Ocean",
+          "start": 15.92,
+          "end": 16.4,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 41,
+          "text": "to",
+          "start": 16.4,
+          "end": 16.66,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 42,
+          "text": "the",
+          "start": 16.66,
+          "end": 16.78,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st02-s01",
+          "word": 43,
+          "text": "west",
+          "start": 16.78,
+          "end": 16.98,
+          "prob": 0.748
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "chapter": 1,
+      "sentence_id": "c01-st03-s01",
+      "paragraph_id": "c01-st03",
+      "scene_ids": [
+        "s003"
+      ],
+      "pages": [
+        1
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "On the best days, the faintest briny breeze plays with the flour sack curtains on my window.",
+      "src": "audio/clips/SOLT_C01_V02_0003_S003_ROBERTO_c7c0583e7a3b.mp3",
+      "original_duration": 7.992,
+      "trim_start": 0.0,
+      "trim_end": 7.992,
+      "duration": 7.992,
+      "offset": 32.644,
+      "words": [
+        {
+          "sentence": "c01-st03-s01",
+          "word": 0,
+          "text": "On",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.44,
+          "end": 0.58,
+          "prob": 0.019
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 2,
+          "text": "best",
+          "start": 0.58,
+          "end": 0.84,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 3,
+          "text": "days",
+          "start": 0.84,
+          "end": 1.36,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.64,
+          "end": 1.98,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 5,
+          "text": "faintest",
+          "start": 1.98,
+          "end": 2.74,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 6,
+          "text": "briny",
+          "start": 2.74,
+          "end": 3.18,
+          "prob": 0.744
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 7,
+          "text": "breeze",
+          "start": 3.18,
+          "end": 3.62,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 8,
+          "text": "plays",
+          "start": 3.62,
+          "end": 4.18,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 9,
+          "text": "with",
+          "start": 4.18,
+          "end": 4.5,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.5,
+          "end": 4.66,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 11,
+          "text": "flour",
+          "start": 4.66,
+          "end": 5.02,
+          "prob": 0.081
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 12,
+          "text": "sack",
+          "start": 5.02,
+          "end": 5.36,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 13,
+          "text": "curtains",
+          "start": 5.36,
+          "end": 5.82,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 14,
+          "text": "on",
+          "start": 5.82,
+          "end": 6.34,
+          "prob": 0.891
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 15,
+          "text": "my",
+          "start": 6.34,
+          "end": 6.52,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c01-st03-s01",
+          "word": 16,
+          "text": "window",
+          "start": 6.52,
+          "end": 6.86,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "chapter": 1,
+      "sentence_id": "c01-st04-s01",
+      "paragraph_id": "c01-st04",
+      "scene_ids": [
+        "s004",
+        "s005"
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I live in a sea of lemon trees, with small patches of wild, where narrow-leafed romerillo, velvety salvia blanca, and golden yarrow grow.",
+      "src": "audio/clips/SOLT_C01_V02_0004_S004_ROBERTO_2c7b21141c76.mp3",
+      "original_duration": 11.472,
+      "trim_start": 0.0,
+      "trim_end": 11.472,
+      "duration": 11.472,
+      "offset": 40.636,
+      "words": [
+        {
+          "sentence": "c01-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 1,
+          "text": "live",
+          "start": 0.46,
+          "end": 0.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 2,
+          "text": "in",
+          "start": 0.86,
+          "end": 1.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.18,
+          "end": 1.32,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.32,
+          "end": 1.68,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.68,
+          "end": 2.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 2.0,
+          "end": 2.2,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.2,
+          "end": 2.66,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 8,
+          "text": "with",
+          "start": 3.22,
+          "end": 3.3,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 9,
+          "text": "small",
+          "start": 3.3,
+          "end": 3.66,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 10,
+          "text": "patches",
+          "start": 3.66,
+          "end": 4.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.04,
+          "end": 4.22,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 12,
+          "text": "wild",
+          "start": 4.22,
+          "end": 4.68,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 13,
+          "text": "where",
+          "start": 5.2,
+          "end": 5.28,
+          "prob": 0.851
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 14,
+          "text": "narrow-leafed",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 15,
+          "text": "romerillo",
+          "start": 6.24,
+          "end": 6.82,
+          "prob": 0.643
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 16,
+          "text": "velvety",
+          "start": 7.52,
+          "end": 8.0,
+          "prob": 0.868
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 17,
+          "text": "salvia",
+          "start": 8.0,
+          "end": 8.54,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 18,
+          "text": "blanca",
+          "start": 8.54,
+          "end": 9.0,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 19,
+          "text": "and",
+          "start": 9.62,
+          "end": 9.68,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 20,
+          "text": "golden",
+          "start": 9.68,
+          "end": 10.24,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 21,
+          "text": "yarrow",
+          "start": 10.24,
+          "end": 10.72,
+          "prob": 0.334
+        },
+        {
+          "sentence": "c01-st04-s01",
+          "word": 22,
+          "text": "grow",
+          "start": 10.72,
+          "end": 10.94,
+          "prob": 0.967
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "chapter": 1,
+      "sentence_id": "c01-st05-s01",
+      "paragraph_id": "c01-st05",
+      "scene_ids": [
+        "s006"
+      ],
+      "pages": [
+        2
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I live in a sea of lemon trees, where the newspapers proclaim The Greatest Climate on Earth, and it is.",
+      "src": "audio/clips/SOLT_C01_V02_0005_S006_ROBERTO_6f876cf7f801.mp3",
+      "original_duration": 9.0,
+      "trim_start": 0.0,
+      "trim_end": 9.0,
+      "duration": 9.0,
+      "offset": 52.108,
+      "words": [
+        {
+          "sentence": "c01-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 1,
+          "text": "live",
+          "start": 0.66,
+          "end": 1.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 2,
+          "text": "in",
+          "start": 1.0,
+          "end": 1.38,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.38,
+          "end": 1.52,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.52,
+          "end": 1.84,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.84,
+          "end": 2.1,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 2.1,
+          "end": 2.32,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.32,
+          "end": 2.86,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 8,
+          "text": "where",
+          "start": 3.16,
+          "end": 3.36,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.36,
+          "end": 3.48,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 10,
+          "text": "newspapers",
+          "start": 3.48,
+          "end": 3.88,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 11,
+          "text": "proclaim",
+          "start": 3.88,
+          "end": 4.52,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 12,
+          "text": "The",
+          "start": 4.52,
+          "end": 5.32,
+          "prob": 0.04
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 13,
+          "text": "Greatest",
+          "start": 5.32,
+          "end": 5.92,
+          "prob": 0.581
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 14,
+          "text": "Climate",
+          "start": 5.92,
+          "end": 6.3,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 15,
+          "text": "on",
+          "start": 6.3,
+          "end": 6.66,
+          "prob": 0.671
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 16,
+          "text": "Earth",
+          "start": 6.66,
+          "end": 7.14,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 17,
+          "text": "and",
+          "start": 7.54,
+          "end": 7.94,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 18,
+          "text": "it",
+          "start": 7.94,
+          "end": 8.14,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c01-st05-s01",
+          "word": 19,
+          "text": "is",
+          "start": 8.14,
+          "end": 8.4,
+          "prob": 0.949
+        }
+      ]
+    }
+  ]
+}

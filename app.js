@@ -344,7 +344,7 @@
           ? `<figure class="scene-figure"><img src="${sc.image_path}" alt="Scene ${sc.scene_id}" loading="lazy" /></figure>`
           : '';
         const contClass = (!sc.is_stanza_start && !hasImg) ? ' stanza-cont' : '';
-        return `<div class="scene-block${contClass}">${fig}<div class="scene-text">${renderLinesHtml(sc.lines)}</div></div>`;
+        return `<div class="scene-block${contClass}" data-scene-id="${sc.scene_id}">${fig}<div class="scene-text">${renderLinesHtml(sc.lines)}</div></div>`;
       }).join('');
     }
 
@@ -430,6 +430,7 @@
     // Highlight active TOC item
     updateTocActive();
     saveState();
+    window.dispatchEvent(new CustomEvent('solt-view-rendered'));
   }
 
   // Render full scroll view (lazy once)
@@ -468,6 +469,7 @@
     });
     el.scrollStage.appendChild(frag);
     state.scrollRendered = true;
+    window.dispatchEvent(new CustomEvent('solt-view-rendered'));
 
     // Click to switch to page view at that page
     el.scrollStage.addEventListener('click', (e) => {
@@ -521,6 +523,8 @@
     el.spreadCounter.textContent = `Scene ${idx + 1} / ${TOTAL_SCENES}`;
     el.spreadPageBadge.textContent = `Page ${sc.printed_page}`;
     el.spreadFolio.textContent = sc.printed_page;
+    el.spreadVerse.dataset.sceneId = sc.scene_id;
+    el.spreadVerse.dataset.audioDecorated = '';
     el.spreadVerse.innerHTML = renderLinesHtml(sc.lines);
     // Reset right text panel scroll to top on scene change
     const verseWrap = el.spreadVerse.parentElement;
@@ -540,6 +544,7 @@
     hideVocabPopover();
     updateTocActive();
     saveState();
+    window.dispatchEvent(new CustomEvent('solt-view-rendered'));
   }
 
   function goToScene(oneBasedNum, direction = 0) {
@@ -1312,6 +1317,20 @@
     const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
     el.progressFill.style.width = `${Math.min(100, (scrollTop / maxScroll) * 100)}%`;
   }, { passive: true });
+
+  // Bridge for audio-player.js (read-only state + safe navigation)
+  window.SOLT_READER = {
+    getState: () => state,
+    goToPage,
+    setMode,
+    getSceneIndexById: (sid) => ALL_SCENES.findIndex(s => s.scene_id === sid),
+    jumpToSceneIndex: (idx) => {
+      const clamped = Math.max(0, Math.min(TOTAL_SCENES - 1, idx));
+      const dir = clamped > state.currentScene ? 1 : (clamped < state.currentScene ? -1 : 0);
+      state.currentScene = clamped;
+      renderSpreadScene(dir);
+    }
+  };
 
   // Initial boot
   renderToc();
