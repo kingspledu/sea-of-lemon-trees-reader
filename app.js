@@ -732,7 +732,7 @@
     const raw = query.trim();
     el.clearSearch.classList.toggle('hidden', !raw);
     if (!raw) {
-      el.searchMeta.textContent = '검색어를 입력하면 1–101페이지 전체에서 원문을 찾습니다.';
+      el.searchMeta.textContent = `검색어를 입력하면 1–${TOTAL}페이지 전체에서 원문을 찾습니다.`;
       el.searchResults.innerHTML = '';
       return;
     }
