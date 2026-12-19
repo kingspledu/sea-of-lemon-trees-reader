@@ -1,0 +1,890 @@
+{
+  "chapter": 144,
+  "title": "I AM NOT SUPPOSED TO ACT LIKE THIS,",
+  "duration": 91.617,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1193,
+      "chapter": 144,
+      "sentence_id": "c144-st01-s01",
+      "paragraph_id": "c144-st01",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I AM NOT SUPPOSED TO ACT LIKE THIS, Papá says.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST01-S01_ROBERTO_8f0f977615ec.mp3",
+      "original_duration": 4.131,
+      "trim_start": 0.0,
+      "trim_end": 4.131,
+      "duration": 4.131,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c144-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.21,
+          "end": 0.316,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 1,
+          "text": "AM",
+          "start": 0.316,
+          "end": 0.529,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 2,
+          "text": "NOT",
+          "start": 0.529,
+          "end": 0.848,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 3,
+          "text": "SUPPOSED",
+          "start": 0.848,
+          "end": 1.698,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 4,
+          "text": "TO",
+          "start": 1.698,
+          "end": 1.911,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 5,
+          "text": "ACT",
+          "start": 1.911,
+          "end": 2.229,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 6,
+          "text": "LIKE",
+          "start": 2.229,
+          "end": 2.655,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 7,
+          "text": "THIS",
+          "start": 2.655,
+          "end": 3.08,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 8,
+          "text": "Papá",
+          "start": 3.08,
+          "end": 3.505,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st01-s01",
+          "word": 9,
+          "text": "says",
+          "start": 3.505,
+          "end": 3.93,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1194,
+      "chapter": 144,
+      "sentence_id": "c144-st02-s01",
+      "paragraph_id": "c144-st02",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am not supposed to be angry.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST02-S01_ROBERTO_b4ccdfb5f941.mp3",
+      "original_duration": 25.771,
+      "trim_start": 0.0,
+      "trim_end": 25.771,
+      "duration": 25.771,
+      "offset": 4.131,
+      "words": [
+        {
+          "sentence": "c144-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.28,
+          "end": 1.388,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st02-s01",
+          "word": 1,
+          "text": "am",
+          "start": 1.388,
+          "end": 3.605,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st02-s01",
+          "word": 2,
+          "text": "not",
+          "start": 3.605,
+          "end": 6.93,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st02-s01",
+          "word": 3,
+          "text": "supposed",
+          "start": 6.93,
+          "end": 15.796,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st02-s01",
+          "word": 4,
+          "text": "to",
+          "start": 15.796,
+          "end": 18.013,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st02-s01",
+          "word": 5,
+          "text": "be",
+          "start": 18.013,
+          "end": 20.229,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st02-s01",
+          "word": 6,
+          "text": "angry",
+          "start": 20.229,
+          "end": 25.771,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1195,
+      "chapter": 144,
+      "sentence_id": "c144-st03-s01",
+      "paragraph_id": "c144-st03",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am the lead plaintiff.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST03-S01_ROBERTO_7da535478055.mp3",
+      "original_duration": 2.691,
+      "trim_start": 0.0,
+      "trim_end": 2.691,
+      "duration": 2.691,
+      "offset": 29.902,
+      "words": [
+        {
+          "sentence": "c144-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.19,
+          "end": 0.313,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st03-s01",
+          "word": 1,
+          "text": "am",
+          "start": 0.313,
+          "end": 0.558,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.558,
+          "end": 0.926,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st03-s01",
+          "word": 3,
+          "text": "lead",
+          "start": 0.926,
+          "end": 1.416,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st03-s01",
+          "word": 4,
+          "text": "plaintiff",
+          "start": 1.416,
+          "end": 2.52,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1196,
+      "chapter": 144,
+      "sentence_id": "c144-st04-s01",
+      "paragraph_id": "c144-st04",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The polite student with the good grades.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST04-S01_ROBERTO_7de08c286796.mp3",
+      "original_duration": 18.611,
+      "trim_start": 0.0,
+      "trim_end": 18.611,
+      "duration": 18.611,
+      "offset": 32.593,
+      "words": [
+        {
+          "sentence": "c144-st04-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.15,
+          "end": 1.828,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st04-s01",
+          "word": 1,
+          "text": "polite",
+          "start": 1.828,
+          "end": 5.185,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st04-s01",
+          "word": 2,
+          "text": "student",
+          "start": 5.185,
+          "end": 9.101,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st04-s01",
+          "word": 3,
+          "text": "with",
+          "start": 9.101,
+          "end": 11.338,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 11.338,
+          "end": 13.017,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st04-s01",
+          "word": 5,
+          "text": "good",
+          "start": 13.017,
+          "end": 15.254,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st04-s01",
+          "word": 6,
+          "text": "grades",
+          "start": 15.254,
+          "end": 18.611,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1197,
+      "chapter": 144,
+      "sentence_id": "c144-st05-s01",
+      "paragraph_id": "c144-st05",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am the youngest that always does what they are told.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST05-S01_ROBERTO_1f120ed9f246.mp3",
+      "original_duration": 12.891,
+      "trim_start": 0.0,
+      "trim_end": 12.56,
+      "duration": 12.56,
+      "offset": 51.204,
+      "words": [
+        {
+          "sentence": "c144-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.25,
+          "end": 0.536,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 1,
+          "text": "am",
+          "start": 0.536,
+          "end": 1.109,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 2,
+          "text": "the",
+          "start": 1.109,
+          "end": 1.968,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 3,
+          "text": "youngest",
+          "start": 1.968,
+          "end": 4.258,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 4,
+          "text": "that",
+          "start": 4.258,
+          "end": 5.403,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 5,
+          "text": "always",
+          "start": 5.403,
+          "end": 7.121,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 6,
+          "text": "does",
+          "start": 7.121,
+          "end": 8.266,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 7,
+          "text": "what",
+          "start": 8.266,
+          "end": 9.411,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 8,
+          "text": "they",
+          "start": 9.411,
+          "end": 10.556,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 9,
+          "text": "are",
+          "start": 10.556,
+          "end": 11.415,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s01",
+          "word": 10,
+          "text": "told",
+          "start": 11.415,
+          "end": 12.56,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1198,
+      "chapter": 144,
+      "sentence_id": "c144-st05-s02",
+      "paragraph_id": "c144-st05",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "El futuro de mi familia.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST05-S02_ROBERTO_36ab4883de2c.mp3",
+      "original_duration": 5.891,
+      "trim_start": 0.26,
+      "trim_end": 5.891,
+      "duration": 5.631,
+      "offset": 63.764,
+      "words": [
+        {
+          "sentence": "c144-st05-s02",
+          "word": 0,
+          "text": "El",
+          "start": 0.26,
+          "end": 0.812,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s02",
+          "word": 1,
+          "text": "futuro",
+          "start": 0.812,
+          "end": 2.466,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s02",
+          "word": 2,
+          "text": "de",
+          "start": 2.466,
+          "end": 3.018,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s02",
+          "word": 3,
+          "text": "mi",
+          "start": 3.018,
+          "end": 3.569,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st05-s02",
+          "word": 4,
+          "text": "familia",
+          "start": 3.569,
+          "end": 5.5,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1199,
+      "chapter": 144,
+      "sentence_id": "c144-st06-s01",
+      "paragraph_id": "c144-st06",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I decide in that moment I can be many things at once.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST06-S01_ROBERTO_17d1f5cafabc.mp3",
+      "original_duration": 4.931,
+      "trim_start": 0.0,
+      "trim_end": 4.54,
+      "duration": 4.54,
+      "offset": 69.395,
+      "words": [
+        {
+          "sentence": "c144-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.345,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 1,
+          "text": "decide",
+          "start": 0.345,
+          "end": 0.974,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 2,
+          "text": "in",
+          "start": 0.974,
+          "end": 1.184,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 3,
+          "text": "that",
+          "start": 1.184,
+          "end": 1.603,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 4,
+          "text": "moment",
+          "start": 1.603,
+          "end": 2.233,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 5,
+          "text": "I",
+          "start": 2.233,
+          "end": 2.338,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 6,
+          "text": "can",
+          "start": 2.338,
+          "end": 2.652,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 7,
+          "text": "be",
+          "start": 2.652,
+          "end": 2.862,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 8,
+          "text": "many",
+          "start": 2.862,
+          "end": 3.281,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 9,
+          "text": "things",
+          "start": 3.281,
+          "end": 3.911,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 10,
+          "text": "at",
+          "start": 3.911,
+          "end": 4.12,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s01",
+          "word": 11,
+          "text": "once",
+          "start": 4.12,
+          "end": 4.54,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1200,
+      "chapter": 144,
+      "sentence_id": "c144-st06-s02",
+      "paragraph_id": "c144-st06",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can be angry, the lead plaintiff, and the polite student with the good grades.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST06-S02_ROBERTO_c62ab97cad5d.mp3",
+      "original_duration": 7.291,
+      "trim_start": 0.14,
+      "trim_end": 7.291,
+      "duration": 7.151,
+      "offset": 73.935,
+      "words": [
+        {
+          "sentence": "c144-st06-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.14,
+          "end": 0.251,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 1,
+          "text": "can",
+          "start": 0.251,
+          "end": 0.585,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 2,
+          "text": "be",
+          "start": 0.585,
+          "end": 0.808,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 3,
+          "text": "angry",
+          "start": 0.808,
+          "end": 1.364,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 4,
+          "text": "the",
+          "start": 1.364,
+          "end": 1.698,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 5,
+          "text": "lead",
+          "start": 1.698,
+          "end": 2.143,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 6,
+          "text": "plaintiff",
+          "start": 2.143,
+          "end": 3.144,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 7,
+          "text": "and",
+          "start": 3.144,
+          "end": 3.478,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 8,
+          "text": "the",
+          "start": 3.478,
+          "end": 3.812,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 9,
+          "text": "polite",
+          "start": 3.812,
+          "end": 4.48,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 10,
+          "text": "student",
+          "start": 4.48,
+          "end": 5.258,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 11,
+          "text": "with",
+          "start": 5.258,
+          "end": 5.703,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 12,
+          "text": "the",
+          "start": 5.703,
+          "end": 6.037,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 13,
+          "text": "good",
+          "start": 6.037,
+          "end": 6.482,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st06-s02",
+          "word": 14,
+          "text": "grades",
+          "start": 6.482,
+          "end": 7.15,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1201,
+      "chapter": 144,
+      "sentence_id": "c144-st07-s01",
+      "paragraph_id": "c144-st07",
+      "scene_ids": [
+        "p196"
+      ],
+      "pages": [
+        196
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But I will be the one deciding who I am.",
+      "src": "audio/clips/SOLT_C144_V02_C144-ST07-S01_ROBERTO_a5b1250c99af.mp3",
+      "original_duration": 10.531,
+      "trim_start": 0.0,
+      "trim_end": 10.531,
+      "duration": 10.531,
+      "offset": 81.086,
+      "words": [
+        {
+          "sentence": "c144-st07-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.17,
+          "end": 1.206,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 1,
+          "text": "I",
+          "start": 1.206,
+          "end": 1.551,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 2,
+          "text": "will",
+          "start": 1.551,
+          "end": 2.933,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 3,
+          "text": "be",
+          "start": 2.933,
+          "end": 3.624,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 4,
+          "text": "the",
+          "start": 3.624,
+          "end": 4.66,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 5,
+          "text": "one",
+          "start": 4.66,
+          "end": 5.696,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 6,
+          "text": "deciding",
+          "start": 5.696,
+          "end": 8.459,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 7,
+          "text": "who",
+          "start": 8.459,
+          "end": 9.495,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 8,
+          "text": "I",
+          "start": 9.495,
+          "end": 9.84,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c144-st07-s01",
+          "word": 9,
+          "text": "am",
+          "start": 9.84,
+          "end": 10.531,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

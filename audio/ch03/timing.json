@@ -4,7 +4,6 @@
   "duration": 51.832,
   "timing_coverage": 0.9848,
   "engine": "faster-whisper/base/int8",
-  "method": "Whisper word alignment (Spanish-aware token regex); independent MP3; browser-only stanza cuts",
   "segments": [
     {
       "order": 22,

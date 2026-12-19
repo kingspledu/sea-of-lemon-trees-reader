@@ -488,9 +488,9 @@
   async function init() {
     try {
       const [timingRes, mapRes, catRes] = await Promise.all([
-        fetch('audio/pilot_timing.json'),
-        fetch('audio/scene_word_map.json'),
-        fetch('audio/catalog.json')
+        fetch('audio/pilot_timing.json?v=200'),
+        fetch('audio/scene_word_map.json?v=200'),
+        fetch('audio/catalog.json?v=200')
       ]);
       if (!timingRes.ok || !mapRes.ok) return;
       TIMING = await timingRes.json();

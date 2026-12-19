@@ -1,0 +1,826 @@
+{
+  "chapter": 120,
+  "title": "I TURN AWAY FROM ANTONIO",
+  "duration": 93.196,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1074,
+      "chapter": 120,
+      "sentence_id": "c120-st01-s01",
+      "paragraph_id": "c120-st01",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I TURN AWAY FROM ANTONIO and pretend I am already asleep when he comes into our room later.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST01-S01_ROBERTO_ee49fd088d4e.mp3",
+      "original_duration": 7.611,
+      "trim_start": 0.0,
+      "trim_end": 7.611,
+      "duration": 7.611,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c120-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.34,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 1,
+          "text": "TURN",
+          "start": 0.34,
+          "end": 0.739,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 2,
+          "text": "AWAY",
+          "start": 0.739,
+          "end": 1.139,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 3,
+          "text": "FROM",
+          "start": 1.139,
+          "end": 1.538,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 4,
+          "text": "ANTONIO",
+          "start": 1.538,
+          "end": 2.237,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.237,
+          "end": 2.537,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 6,
+          "text": "pretend",
+          "start": 2.537,
+          "end": 3.236,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 7,
+          "text": "I",
+          "start": 3.236,
+          "end": 3.336,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 8,
+          "text": "am",
+          "start": 3.336,
+          "end": 3.535,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 9,
+          "text": "already",
+          "start": 3.535,
+          "end": 4.235,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 10,
+          "text": "asleep",
+          "start": 4.235,
+          "end": 4.834,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 11,
+          "text": "when",
+          "start": 4.834,
+          "end": 5.233,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 12,
+          "text": "he",
+          "start": 5.233,
+          "end": 5.433,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 13,
+          "text": "comes",
+          "start": 5.433,
+          "end": 5.932,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 14,
+          "text": "into",
+          "start": 5.932,
+          "end": 6.332,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 15,
+          "text": "our",
+          "start": 6.332,
+          "end": 6.631,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 16,
+          "text": "room",
+          "start": 6.631,
+          "end": 7.031,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st01-s01",
+          "word": 17,
+          "text": "later",
+          "start": 7.031,
+          "end": 7.53,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1075,
+      "chapter": 120,
+      "sentence_id": "c120-st02-s01",
+      "paragraph_id": "c120-st02",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can feel him watching me to see if I am awake.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST02-S01_ROBERTO_42a94ef5247a.mp3",
+      "original_duration": 4.251,
+      "trim_start": 0.0,
+      "trim_end": 4.251,
+      "duration": 4.251,
+      "offset": 7.611,
+      "words": [
+        {
+          "sentence": "c120-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.27,
+          "end": 0.372,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 1,
+          "text": "can",
+          "start": 0.372,
+          "end": 0.68,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 2,
+          "text": "feel",
+          "start": 0.68,
+          "end": 1.09,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 3,
+          "text": "him",
+          "start": 1.09,
+          "end": 1.397,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 4,
+          "text": "watching",
+          "start": 1.397,
+          "end": 2.217,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 5,
+          "text": "me",
+          "start": 2.217,
+          "end": 2.422,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.422,
+          "end": 2.627,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 7,
+          "text": "see",
+          "start": 2.627,
+          "end": 2.935,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 8,
+          "text": "if",
+          "start": 2.935,
+          "end": 3.14,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 9,
+          "text": "I",
+          "start": 3.14,
+          "end": 3.243,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 10,
+          "text": "am",
+          "start": 3.243,
+          "end": 3.448,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st02-s01",
+          "word": 11,
+          "text": "awake",
+          "start": 3.448,
+          "end": 3.96,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1076,
+      "chapter": 120,
+      "sentence_id": "c120-st03-s01",
+      "paragraph_id": "c120-st03",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "antonio",
+      "speaker": "Antonio Alvarez",
+      "voice": "Alnilam",
+      "kind": "dialogue",
+      "text": "Lo siento, Roberto,",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST03-S01_ANTONIO_4174725e5395.mp3",
+      "original_duration": 1.811,
+      "trim_start": 0.0,
+      "trim_end": 1.68,
+      "duration": 1.68,
+      "offset": 11.862,
+      "words": [
+        {
+          "sentence": "c120-st03-s01",
+          "word": 0,
+          "text": "Lo",
+          "start": 0.15,
+          "end": 0.354,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s01",
+          "word": 1,
+          "text": "siento",
+          "start": 0.354,
+          "end": 0.966,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s01",
+          "word": 2,
+          "text": "Roberto",
+          "start": 0.966,
+          "end": 1.68,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1077,
+      "chapter": 120,
+      "sentence_id": "c120-st03-s02",
+      "paragraph_id": "c120-st03",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he says.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST03-S02_ROBERTO_11faab538738.mp3",
+      "original_duration": 5.211,
+      "trim_start": 0.21,
+      "trim_end": 5.211,
+      "duration": 5.001,
+      "offset": 13.542,
+      "words": [
+        {
+          "sentence": "c120-st03-s02",
+          "word": 0,
+          "text": "he",
+          "start": 0.21,
+          "end": 1.877,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s02",
+          "word": 1,
+          "text": "says",
+          "start": 1.877,
+          "end": 5.211,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1078,
+      "chapter": 120,
+      "sentence_id": "c120-st03-s03",
+      "paragraph_id": "c120-st03",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "antonio",
+      "speaker": "Antonio Alvarez",
+      "voice": "Alnilam",
+      "kind": "dialogue",
+      "text": "No estás listo para conocer la crueldad del mundo.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST03-S03_ANTONIO_40ca9eda6c7f.mp3",
+      "original_duration": 7.651,
+      "trim_start": 0.22,
+      "trim_end": 7.651,
+      "duration": 7.431,
+      "offset": 18.543,
+      "words": [
+        {
+          "sentence": "c120-st03-s03",
+          "word": 0,
+          "text": "No",
+          "start": 0.22,
+          "end": 0.578,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 1,
+          "text": "estás",
+          "start": 0.578,
+          "end": 1.471,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 2,
+          "text": "listo",
+          "start": 1.471,
+          "end": 2.365,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 3,
+          "text": "para",
+          "start": 2.365,
+          "end": 3.08,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 4,
+          "text": "conocer",
+          "start": 3.08,
+          "end": 4.332,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 5,
+          "text": "la",
+          "start": 4.332,
+          "end": 4.69,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 6,
+          "text": "crueldad",
+          "start": 4.69,
+          "end": 6.12,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 7,
+          "text": "del",
+          "start": 6.12,
+          "end": 6.656,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st03-s03",
+          "word": 8,
+          "text": "mundo",
+          "start": 6.656,
+          "end": 7.55,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1079,
+      "chapter": 120,
+      "sentence_id": "c120-st04-s01",
+      "paragraph_id": "c120-st04",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I hold back my sigh.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST04-S01_ROBERTO_944e8e7db525.mp3",
+      "original_duration": 4.251,
+      "trim_start": 0.0,
+      "trim_end": 4.251,
+      "duration": 4.251,
+      "offset": 25.974,
+      "words": [
+        {
+          "sentence": "c120-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.25,
+          "end": 0.517,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st04-s01",
+          "word": 1,
+          "text": "hold",
+          "start": 0.517,
+          "end": 1.584,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st04-s01",
+          "word": 2,
+          "text": "back",
+          "start": 1.584,
+          "end": 2.651,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st04-s01",
+          "word": 3,
+          "text": "my",
+          "start": 2.651,
+          "end": 3.184,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st04-s01",
+          "word": 4,
+          "text": "sigh",
+          "start": 3.184,
+          "end": 4.251,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1080,
+      "chapter": 120,
+      "sentence_id": "c120-st05-s01",
+      "paragraph_id": "c120-st05",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am twelve years old.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST05-S01_ROBERTO_2359a7b3eab9.mp3",
+      "original_duration": 32.731,
+      "trim_start": 0.0,
+      "trim_end": 32.46,
+      "duration": 32.46,
+      "offset": 30.225,
+      "words": [
+        {
+          "sentence": "c120-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.26,
+          "end": 2.154,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s01",
+          "word": 1,
+          "text": "am",
+          "start": 2.154,
+          "end": 5.942,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s01",
+          "word": 2,
+          "text": "twelve",
+          "start": 5.942,
+          "end": 17.307,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s01",
+          "word": 3,
+          "text": "years",
+          "start": 17.307,
+          "end": 26.778,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s01",
+          "word": 4,
+          "text": "old",
+          "start": 26.778,
+          "end": 32.46,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1081,
+      "chapter": 120,
+      "sentence_id": "c120-st05-s02",
+      "paragraph_id": "c120-st05",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "If I am not ready now, when will I be ready?",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST05-S02_ROBERTO_7aaed69eaa68.mp3",
+      "original_duration": 13.811,
+      "trim_start": 0.22,
+      "trim_end": 13.56,
+      "duration": 13.34,
+      "offset": 62.685,
+      "words": [
+        {
+          "sentence": "c120-st05-s02",
+          "word": 0,
+          "text": "If",
+          "start": 0.22,
+          "end": 1.054,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 1,
+          "text": "I",
+          "start": 1.054,
+          "end": 1.471,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 2,
+          "text": "am",
+          "start": 1.471,
+          "end": 2.304,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 3,
+          "text": "not",
+          "start": 2.304,
+          "end": 3.555,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 4,
+          "text": "ready",
+          "start": 3.555,
+          "end": 5.639,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 5,
+          "text": "now",
+          "start": 5.639,
+          "end": 6.89,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 6,
+          "text": "when",
+          "start": 6.89,
+          "end": 8.558,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 7,
+          "text": "will",
+          "start": 8.558,
+          "end": 10.225,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 8,
+          "text": "I",
+          "start": 10.225,
+          "end": 10.642,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 9,
+          "text": "be",
+          "start": 10.642,
+          "end": 11.476,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s02",
+          "word": 10,
+          "text": "ready",
+          "start": 11.476,
+          "end": 13.56,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1082,
+      "chapter": 120,
+      "sentence_id": "c120-st05-s03",
+      "paragraph_id": "c120-st05",
+      "scene_ids": [
+        "p166"
+      ],
+      "pages": [
+        166
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ignore Antonio for the rest of the night.",
+      "src": "audio/clips/SOLT_C120_V02_C120-ST05-S03_ROBERTO_051ca0e862d8.mp3",
+      "original_duration": 17.411,
+      "trim_start": 0.24,
+      "trim_end": 17.411,
+      "duration": 17.171,
+      "offset": 76.025,
+      "words": [
+        {
+          "sentence": "c120-st05-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.744,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 1,
+          "text": "ignore",
+          "start": 0.744,
+          "end": 3.767,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 2,
+          "text": "Antonio",
+          "start": 3.767,
+          "end": 7.294,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 3,
+          "text": "for",
+          "start": 7.294,
+          "end": 8.805,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 4,
+          "text": "the",
+          "start": 8.805,
+          "end": 10.316,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 5,
+          "text": "rest",
+          "start": 10.316,
+          "end": 12.332,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 6,
+          "text": "of",
+          "start": 12.332,
+          "end": 13.339,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 7,
+          "text": "the",
+          "start": 13.339,
+          "end": 14.851,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c120-st05-s03",
+          "word": 8,
+          "text": "night",
+          "start": 14.851,
+          "end": 17.37,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

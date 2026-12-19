@@ -1,0 +1,1073 @@
+{
+  "chapter": 115,
+  "title": "¡SE VENDE, SE VENDE!",
+  "duration": 143.564,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 987,
+      "chapter": 115,
+      "sentence_id": "c115-st01-s01",
+      "paragraph_id": "c115-st01",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "¡SE VENDE, SE VENDE!",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST01-S01_ROBERTO_ac7fd663782a.mp3",
+      "original_duration": 87.931,
+      "trim_start": 0.0,
+      "trim_end": 87.83,
+      "duration": 87.83,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c115-st01-s01",
+          "word": 0,
+          "text": "SE",
+          "start": 0.18,
+          "end": 12.701,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s01",
+          "word": 1,
+          "text": "VENDE",
+          "start": 12.701,
+          "end": 44.005,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s01",
+          "word": 2,
+          "text": "SE",
+          "start": 44.005,
+          "end": 56.526,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s01",
+          "word": 3,
+          "text": "VENDE",
+          "start": 56.526,
+          "end": 87.83,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 988,
+      "chapter": 115,
+      "sentence_id": "c115-st01-s02",
+      "paragraph_id": "c115-st01",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Beatrice’s old muñeca with only one eye missing, a pair of linen napkins with embroidered edges, bright green tomatillos from Mamá’s jardín.",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST01-S02_ROBERTO_fbf14dcf32de.mp3",
+      "original_duration": 12.931,
+      "trim_start": 0.19,
+      "trim_end": 12.931,
+      "duration": 12.741,
+      "offset": 87.83,
+      "words": [
+        {
+          "sentence": "c115-st01-s02",
+          "word": 0,
+          "text": "Beatrice’s",
+          "start": 0.19,
+          "end": 1.284,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 1,
+          "text": "old",
+          "start": 1.284,
+          "end": 1.612,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 2,
+          "text": "muñeca",
+          "start": 1.612,
+          "end": 2.269,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 3,
+          "text": "with",
+          "start": 2.269,
+          "end": 2.706,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 4,
+          "text": "only",
+          "start": 2.706,
+          "end": 3.144,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 5,
+          "text": "one",
+          "start": 3.144,
+          "end": 3.472,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 6,
+          "text": "eye",
+          "start": 3.472,
+          "end": 3.8,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 7,
+          "text": "missing",
+          "start": 3.8,
+          "end": 4.566,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 8,
+          "text": "a",
+          "start": 4.566,
+          "end": 4.675,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 9,
+          "text": "pair",
+          "start": 4.675,
+          "end": 5.113,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 10,
+          "text": "of",
+          "start": 5.113,
+          "end": 5.332,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 11,
+          "text": "linen",
+          "start": 5.332,
+          "end": 5.879,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 12,
+          "text": "napkins",
+          "start": 5.879,
+          "end": 6.644,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 13,
+          "text": "with",
+          "start": 6.644,
+          "end": 7.082,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 14,
+          "text": "embroidered",
+          "start": 7.082,
+          "end": 8.285,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 15,
+          "text": "edges",
+          "start": 8.285,
+          "end": 8.832,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 16,
+          "text": "bright",
+          "start": 8.832,
+          "end": 9.489,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 17,
+          "text": "green",
+          "start": 9.489,
+          "end": 10.036,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 18,
+          "text": "tomatillos",
+          "start": 10.036,
+          "end": 11.13,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 19,
+          "text": "from",
+          "start": 11.13,
+          "end": 11.567,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 20,
+          "text": "Mamá’s",
+          "start": 11.567,
+          "end": 12.224,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st01-s02",
+          "word": 21,
+          "text": "jardín",
+          "start": 12.224,
+          "end": 12.88,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 989,
+      "chapter": 115,
+      "sentence_id": "c115-st02-s01",
+      "paragraph_id": "c115-st02",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "¡Se vende, se vende!",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST02-S01_ROBERTO_2b8578439fbe.mp3",
+      "original_duration": 3.011,
+      "trim_start": 0.0,
+      "trim_end": 2.89,
+      "duration": 2.89,
+      "offset": 100.571,
+      "words": [
+        {
+          "sentence": "c115-st02-s01",
+          "word": 0,
+          "text": "Se",
+          "start": 0.22,
+          "end": 0.601,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s01",
+          "word": 1,
+          "text": "vende",
+          "start": 0.601,
+          "end": 1.555,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s01",
+          "word": 2,
+          "text": "se",
+          "start": 1.555,
+          "end": 1.936,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s01",
+          "word": 3,
+          "text": "vende",
+          "start": 1.936,
+          "end": 2.89,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 990,
+      "chapter": 115,
+      "sentence_id": "c115-st02-s02",
+      "paragraph_id": "c115-st02",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A bow Mercedes sewed from scraps, the brown and white saddle shoes that were once Antonio’s, then mine, but that I grew out of last year.",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST02-S02_ROBERTO_e0012e57860a.mp3",
+      "original_duration": 10.491,
+      "trim_start": 0.23,
+      "trim_end": 10.491,
+      "duration": 10.261,
+      "offset": 103.461,
+      "words": [
+        {
+          "sentence": "c115-st02-s02",
+          "word": 0,
+          "text": "A",
+          "start": 0.23,
+          "end": 0.324,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 1,
+          "text": "bow",
+          "start": 0.324,
+          "end": 0.606,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 2,
+          "text": "Mercedes",
+          "start": 0.606,
+          "end": 1.359,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 3,
+          "text": "sewed",
+          "start": 1.359,
+          "end": 1.829,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 4,
+          "text": "from",
+          "start": 1.829,
+          "end": 2.206,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 5,
+          "text": "scraps",
+          "start": 2.206,
+          "end": 2.77,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 6,
+          "text": "the",
+          "start": 2.77,
+          "end": 3.052,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 7,
+          "text": "brown",
+          "start": 3.052,
+          "end": 3.523,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 8,
+          "text": "and",
+          "start": 3.523,
+          "end": 3.805,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 9,
+          "text": "white",
+          "start": 3.805,
+          "end": 4.275,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 10,
+          "text": "saddle",
+          "start": 4.275,
+          "end": 4.84,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 11,
+          "text": "shoes",
+          "start": 4.84,
+          "end": 5.31,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 12,
+          "text": "that",
+          "start": 5.31,
+          "end": 5.686,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 13,
+          "text": "were",
+          "start": 5.686,
+          "end": 6.063,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 14,
+          "text": "once",
+          "start": 6.063,
+          "end": 6.439,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 15,
+          "text": "Antonio’s",
+          "start": 6.439,
+          "end": 7.286,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 16,
+          "text": "then",
+          "start": 7.286,
+          "end": 7.662,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 17,
+          "text": "mine",
+          "start": 7.662,
+          "end": 8.038,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 18,
+          "text": "but",
+          "start": 8.038,
+          "end": 8.32,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 19,
+          "text": "that",
+          "start": 8.32,
+          "end": 8.697,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 20,
+          "text": "I",
+          "start": 8.697,
+          "end": 8.791,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 21,
+          "text": "grew",
+          "start": 8.791,
+          "end": 9.167,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 22,
+          "text": "out",
+          "start": 9.167,
+          "end": 9.449,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 23,
+          "text": "of",
+          "start": 9.449,
+          "end": 9.637,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 24,
+          "text": "last",
+          "start": 9.637,
+          "end": 10.014,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st02-s02",
+          "word": 25,
+          "text": "year",
+          "start": 10.014,
+          "end": 10.39,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 991,
+      "chapter": 115,
+      "sentence_id": "c115-st03-s01",
+      "paragraph_id": "c115-st03",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "¡Se vende, se vende!",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST03-S01_ROBERTO_53fd1fa19f96.mp3",
+      "original_duration": 2.651,
+      "trim_start": 0.0,
+      "trim_end": 2.44,
+      "duration": 2.44,
+      "offset": 113.722,
+      "words": [
+        {
+          "sentence": "c115-st03-s01",
+          "word": 0,
+          "text": "Se",
+          "start": 0.17,
+          "end": 0.494,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s01",
+          "word": 1,
+          "text": "vende",
+          "start": 0.494,
+          "end": 1.305,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s01",
+          "word": 2,
+          "text": "se",
+          "start": 1.305,
+          "end": 1.629,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s01",
+          "word": 3,
+          "text": "vende",
+          "start": 1.629,
+          "end": 2.44,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 992,
+      "chapter": 115,
+      "sentence_id": "c115-st03-s02",
+      "paragraph_id": "c115-st03",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A small wooden table built by Papá, a pair of candlestick holders, a handful of shiny buttons, a skein of scratchy twine.",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST03-S02_ROBERTO_eaa8e2a83df2.mp3",
+      "original_duration": 10.931,
+      "trim_start": 0.2,
+      "trim_end": 10.931,
+      "duration": 10.731,
+      "offset": 116.162,
+      "words": [
+        {
+          "sentence": "c115-st03-s02",
+          "word": 0,
+          "text": "A",
+          "start": 0.2,
+          "end": 0.312,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 1,
+          "text": "small",
+          "start": 0.312,
+          "end": 0.871,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 2,
+          "text": "wooden",
+          "start": 0.871,
+          "end": 1.541,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 3,
+          "text": "table",
+          "start": 1.541,
+          "end": 2.1,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 4,
+          "text": "built",
+          "start": 2.1,
+          "end": 2.659,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 5,
+          "text": "by",
+          "start": 2.659,
+          "end": 2.883,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 6,
+          "text": "Papá",
+          "start": 2.883,
+          "end": 3.33,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 7,
+          "text": "a",
+          "start": 3.33,
+          "end": 3.441,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 8,
+          "text": "pair",
+          "start": 3.441,
+          "end": 3.888,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 9,
+          "text": "of",
+          "start": 3.888,
+          "end": 4.112,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 10,
+          "text": "candlestick",
+          "start": 4.112,
+          "end": 5.341,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 11,
+          "text": "holders",
+          "start": 5.341,
+          "end": 6.124,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 12,
+          "text": "a",
+          "start": 6.124,
+          "end": 6.236,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 13,
+          "text": "handful",
+          "start": 6.236,
+          "end": 7.018,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 14,
+          "text": "of",
+          "start": 7.018,
+          "end": 7.242,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 15,
+          "text": "shiny",
+          "start": 7.242,
+          "end": 7.8,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 16,
+          "text": "buttons",
+          "start": 7.8,
+          "end": 8.583,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 17,
+          "text": "a",
+          "start": 8.583,
+          "end": 8.695,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 18,
+          "text": "skein",
+          "start": 8.695,
+          "end": 9.253,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 19,
+          "text": "of",
+          "start": 9.253,
+          "end": 9.477,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 20,
+          "text": "scratchy",
+          "start": 9.477,
+          "end": 10.371,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st03-s02",
+          "word": 21,
+          "text": "twine",
+          "start": 10.371,
+          "end": 10.93,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 993,
+      "chapter": 115,
+      "sentence_id": "c115-st04-s01",
+      "paragraph_id": "c115-st04",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "¡Se vende, se vende!",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST04-S01_ROBERTO_467c578dce0f.mp3",
+      "original_duration": 5.411,
+      "trim_start": 0.0,
+      "trim_end": 5.37,
+      "duration": 5.37,
+      "offset": 126.893,
+      "words": [
+        {
+          "sentence": "c115-st04-s01",
+          "word": 0,
+          "text": "Se",
+          "start": 0.13,
+          "end": 0.879,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s01",
+          "word": 1,
+          "text": "vende",
+          "start": 0.879,
+          "end": 2.75,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s01",
+          "word": 2,
+          "text": "se",
+          "start": 2.75,
+          "end": 3.499,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s01",
+          "word": 3,
+          "text": "vende",
+          "start": 3.499,
+          "end": 5.37,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 994,
+      "chapter": 115,
+      "sentence_id": "c115-st04-s02",
+      "paragraph_id": "c115-st04",
+      "scene_ids": [
+        "p156"
+      ],
+      "pages": [
+        156
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Me, David, Pancho, and Carter take turns yelling to the people passing by St. Theresa of the Child Jesus on Lemon Avenue.",
+      "src": "audio/clips/SOLT_C115_V02_C115-ST04-S02_ROBERTO_23e74740a64b.mp3",
+      "original_duration": 11.451,
+      "trim_start": 0.15,
+      "trim_end": 11.451,
+      "duration": 11.301,
+      "offset": 132.263,
+      "words": [
+        {
+          "sentence": "c115-st04-s02",
+          "word": 0,
+          "text": "Me",
+          "start": 0.15,
+          "end": 0.386,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 1,
+          "text": "David",
+          "start": 0.386,
+          "end": 0.977,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 2,
+          "text": "Pancho",
+          "start": 0.977,
+          "end": 1.687,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 3,
+          "text": "and",
+          "start": 1.687,
+          "end": 2.041,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 4,
+          "text": "Carter",
+          "start": 2.041,
+          "end": 2.751,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 5,
+          "text": "take",
+          "start": 2.751,
+          "end": 3.223,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 6,
+          "text": "turns",
+          "start": 3.223,
+          "end": 3.815,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 7,
+          "text": "yelling",
+          "start": 3.815,
+          "end": 4.642,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 8,
+          "text": "to",
+          "start": 4.642,
+          "end": 4.878,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 9,
+          "text": "the",
+          "start": 4.878,
+          "end": 5.233,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 10,
+          "text": "people",
+          "start": 5.233,
+          "end": 5.942,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 11,
+          "text": "passing",
+          "start": 5.942,
+          "end": 6.77,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 12,
+          "text": "by",
+          "start": 6.77,
+          "end": 7.006,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 13,
+          "text": "St",
+          "start": 7.006,
+          "end": 7.243,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 14,
+          "text": "Theresa",
+          "start": 7.243,
+          "end": 8.07,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 15,
+          "text": "of",
+          "start": 8.07,
+          "end": 8.307,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 16,
+          "text": "the",
+          "start": 8.307,
+          "end": 8.661,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 17,
+          "text": "Child",
+          "start": 8.661,
+          "end": 9.252,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 18,
+          "text": "Jesus",
+          "start": 9.252,
+          "end": 9.843,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 19,
+          "text": "on",
+          "start": 9.843,
+          "end": 10.08,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 20,
+          "text": "Lemon",
+          "start": 10.08,
+          "end": 10.671,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c115-st04-s02",
+          "word": 21,
+          "text": "Avenue",
+          "start": 10.671,
+          "end": 11.38,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

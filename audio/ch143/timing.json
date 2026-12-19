@@ -1,0 +1,431 @@
+{
+  "chapter": 143,
+  "title": "WHEN MR. NOON AND MR. BRINKLEY COME",
+  "duration": 69.071,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1187,
+      "chapter": 143,
+      "sentence_id": "c143-st01-s01",
+      "paragraph_id": "c143-st01",
+      "scene_ids": [
+        "p195"
+      ],
+      "pages": [
+        195
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHEN MR.",
+      "src": "audio/clips/SOLT_C143_V02_C143-ST01-S01_ROBERTO_0f915366e1e4.mp3",
+      "original_duration": 22.971,
+      "trim_start": 0.0,
+      "trim_end": 22.95,
+      "duration": 22.95,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c143-st01-s01",
+          "word": 0,
+          "text": "WHEN",
+          "start": 0.25,
+          "end": 15.383,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s01",
+          "word": 1,
+          "text": "MR",
+          "start": 15.383,
+          "end": 22.95,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1188,
+      "chapter": 143,
+      "sentence_id": "c143-st01-s02",
+      "paragraph_id": "c143-st01",
+      "scene_ids": [
+        "p195"
+      ],
+      "pages": [
+        195
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "NOON AND MR.",
+      "src": "audio/clips/SOLT_C143_V02_C143-ST01-S02_ROBERTO_b86441a6c3ad.mp3",
+      "original_duration": 9.171,
+      "trim_start": 0.0,
+      "trim_end": 9.02,
+      "duration": 9.02,
+      "offset": 22.95,
+      "words": [
+        {
+          "sentence": "c143-st01-s02",
+          "word": 0,
+          "text": "NOON",
+          "start": 0.0,
+          "end": 4.009,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s02",
+          "word": 1,
+          "text": "AND",
+          "start": 4.009,
+          "end": 7.016,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s02",
+          "word": 2,
+          "text": "MR",
+          "start": 7.016,
+          "end": 9.02,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1189,
+      "chapter": 143,
+      "sentence_id": "c143-st01-s03",
+      "paragraph_id": "c143-st01",
+      "scene_ids": [
+        "p195"
+      ],
+      "pages": [
+        195
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "BRINKLEY COME back to call, I have nothing to say.",
+      "src": "audio/clips/SOLT_C143_V02_C143-ST01-S03_ROBERTO_247da903680c.mp3",
+      "original_duration": 11.131,
+      "trim_start": 0.15,
+      "trim_end": 10.99,
+      "duration": 10.84,
+      "offset": 31.97,
+      "words": [
+        {
+          "sentence": "c143-st01-s03",
+          "word": 0,
+          "text": "BRINKLEY",
+          "start": 0.15,
+          "end": 2.374,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 1,
+          "text": "COME",
+          "start": 2.374,
+          "end": 3.485,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 2,
+          "text": "back",
+          "start": 3.485,
+          "end": 4.597,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 3,
+          "text": "to",
+          "start": 4.597,
+          "end": 5.153,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 4,
+          "text": "call",
+          "start": 5.153,
+          "end": 6.265,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 5,
+          "text": "I",
+          "start": 6.265,
+          "end": 6.543,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 6,
+          "text": "have",
+          "start": 6.543,
+          "end": 7.655,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 7,
+          "text": "nothing",
+          "start": 7.655,
+          "end": 9.6,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 8,
+          "text": "to",
+          "start": 9.6,
+          "end": 10.156,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s03",
+          "word": 9,
+          "text": "say",
+          "start": 10.156,
+          "end": 10.99,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1190,
+      "chapter": 143,
+      "sentence_id": "c143-st01-s04",
+      "paragraph_id": "c143-st01",
+      "scene_ids": [
+        "p195"
+      ],
+      "pages": [
+        195
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What good have they done?",
+      "src": "audio/clips/SOLT_C143_V02_C143-ST01-S04_ROBERTO_c4d4d1f0e46a.mp3",
+      "original_duration": 11.411,
+      "trim_start": 0.19,
+      "trim_end": 11.32,
+      "duration": 11.13,
+      "offset": 42.81,
+      "words": [
+        {
+          "sentence": "c143-st01-s04",
+          "word": 0,
+          "text": "What",
+          "start": 0.19,
+          "end": 2.416,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s04",
+          "word": 1,
+          "text": "good",
+          "start": 2.416,
+          "end": 4.642,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s04",
+          "word": 2,
+          "text": "have",
+          "start": 4.642,
+          "end": 6.868,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s04",
+          "word": 3,
+          "text": "they",
+          "start": 6.868,
+          "end": 9.094,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s04",
+          "word": 4,
+          "text": "done",
+          "start": 9.094,
+          "end": 11.32,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1191,
+      "chapter": 143,
+      "sentence_id": "c143-st01-s05",
+      "paragraph_id": "c143-st01",
+      "scene_ids": [
+        "p195"
+      ],
+      "pages": [
+        195
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What have they fixed?",
+      "src": "audio/clips/SOLT_C143_V02_C143-ST01-S05_ROBERTO_46e9282378f7.mp3",
+      "original_duration": 11.131,
+      "trim_start": 0.22,
+      "trim_end": 11.12,
+      "duration": 10.9,
+      "offset": 53.94,
+      "words": [
+        {
+          "sentence": "c143-st01-s05",
+          "word": 0,
+          "text": "What",
+          "start": 0.22,
+          "end": 2.785,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s05",
+          "word": 1,
+          "text": "have",
+          "start": 2.785,
+          "end": 5.349,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s05",
+          "word": 2,
+          "text": "they",
+          "start": 5.349,
+          "end": 7.914,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s05",
+          "word": 3,
+          "text": "fixed",
+          "start": 7.914,
+          "end": 11.12,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1192,
+      "chapter": 143,
+      "sentence_id": "c143-st01-s06",
+      "paragraph_id": "c143-st01",
+      "scene_ids": [
+        "p195"
+      ],
+      "pages": [
+        195
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Maybe they can talk to la vuida Ramírez’s gallo instead.",
+      "src": "audio/clips/SOLT_C143_V02_C143-ST01-S06_ROBERTO_40bbfe5aed90.mp3",
+      "original_duration": 4.371,
+      "trim_start": 0.14,
+      "trim_end": 4.371,
+      "duration": 4.231,
+      "offset": 64.84,
+      "words": [
+        {
+          "sentence": "c143-st01-s06",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.14,
+          "end": 0.6,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 1,
+          "text": "they",
+          "start": 0.6,
+          "end": 0.968,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 2,
+          "text": "can",
+          "start": 0.968,
+          "end": 1.244,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 3,
+          "text": "talk",
+          "start": 1.244,
+          "end": 1.612,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 4,
+          "text": "to",
+          "start": 1.612,
+          "end": 1.796,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 5,
+          "text": "la",
+          "start": 1.796,
+          "end": 1.98,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 6,
+          "text": "vuida",
+          "start": 1.98,
+          "end": 2.439,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 7,
+          "text": "Ramírez’s",
+          "start": 2.439,
+          "end": 3.267,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 8,
+          "text": "gallo",
+          "start": 3.267,
+          "end": 3.727,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c143-st01-s06",
+          "word": 9,
+          "text": "instead",
+          "start": 3.727,
+          "end": 4.371,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

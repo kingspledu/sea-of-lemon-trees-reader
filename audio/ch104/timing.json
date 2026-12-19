@@ -1,0 +1,435 @@
+{
+  "chapter": 104,
+  "title": "AS THE COMITÉ FLOURISHES,",
+  "duration": 19.702,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 881,
+      "chapter": 104,
+      "sentence_id": "c104-st01-s01",
+      "paragraph_id": "c104-st01",
+      "scene_ids": [
+        "p140"
+      ],
+      "pages": [
+        140
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "AS THE COMITÉ FLOURISHES, the tension held in the closed shutters and doors of la colonia begins to fade away, like a rope unbraiding.",
+      "src": "audio/clips/SOLT_C104_V02_C104-ST01-S01_ROBERTO_90e6079ff71b.mp3",
+      "original_duration": 11.731,
+      "trim_start": 0.0,
+      "trim_end": 11.731,
+      "duration": 11.731,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c104-st01-s01",
+          "word": 0,
+          "text": "AS",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 1,
+          "text": "THE",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.845
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 2,
+          "text": "COMITÉ",
+          "start": 0.58,
+          "end": 1.18,
+          "prob": 0.377
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 3,
+          "text": "FLOURISHES",
+          "start": 1.18,
+          "end": 2.16,
+          "prob": 0.586
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.32,
+          "end": 2.76,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 5,
+          "text": "tension",
+          "start": 2.76,
+          "end": 3.32,
+          "prob": 0.283
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 6,
+          "text": "held",
+          "start": 3.32,
+          "end": 3.88,
+          "prob": 0.875
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 7,
+          "text": "in",
+          "start": 3.88,
+          "end": 4.12,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 8,
+          "text": "the",
+          "start": 4.12,
+          "end": 4.26,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 9,
+          "text": "closed",
+          "start": 4.26,
+          "end": 4.66,
+          "prob": 0.73
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 10,
+          "text": "shutters",
+          "start": 4.66,
+          "end": 5.22,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 11,
+          "text": "and",
+          "start": 5.22,
+          "end": 5.5,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 12,
+          "text": "doors",
+          "start": 5.5,
+          "end": 5.9,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 13,
+          "text": "of",
+          "start": 5.9,
+          "end": 6.18,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 14,
+          "text": "la",
+          "start": 6.18,
+          "end": 6.32,
+          "prob": 0.227
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 15,
+          "text": "colonia",
+          "start": 6.32,
+          "end": 7.0,
+          "prob": 0.595
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 16,
+          "text": "begins",
+          "start": 7.0,
+          "end": 7.64,
+          "prob": 0.71
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 17,
+          "text": "to",
+          "start": 7.64,
+          "end": 8.02,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 18,
+          "text": "fade",
+          "start": 8.02,
+          "end": 8.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 19,
+          "text": "away",
+          "start": 8.46,
+          "end": 9.02,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 20,
+          "text": "like",
+          "start": 9.58,
+          "end": 9.78,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 21,
+          "text": "a",
+          "start": 9.78,
+          "end": 9.98,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 22,
+          "text": "rope",
+          "start": 9.98,
+          "end": 10.3,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c104-st01-s01",
+          "word": 23,
+          "text": "unbraiding",
+          "start": 10.3,
+          "end": 11.28,
+          "prob": 0.665
+        }
+      ]
+    },
+    {
+      "order": 882,
+      "chapter": 104,
+      "sentence_id": "c104-st02-s01",
+      "paragraph_id": "c104-st02",
+      "scene_ids": [
+        "p140"
+      ],
+      "pages": [
+        140
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Instead of being at the mercy of those who want us gone, we have found a way to take control of our futures.",
+      "src": "audio/clips/SOLT_C104_V02_C104-ST02-S01_ROBERTO_597d266cd114.mp3",
+      "original_duration": 7.971,
+      "trim_start": 0.0,
+      "trim_end": 7.971,
+      "duration": 7.971,
+      "offset": 11.731,
+      "words": [
+        {
+          "sentence": "c104-st02-s01",
+          "word": 0,
+          "text": "Instead",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.777
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 1,
+          "text": "of",
+          "start": 0.7,
+          "end": 0.94,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 2,
+          "text": "being",
+          "start": 0.94,
+          "end": 1.2,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 3,
+          "text": "at",
+          "start": 1.2,
+          "end": 1.44,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.44,
+          "end": 1.58,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 5,
+          "text": "mercy",
+          "start": 1.58,
+          "end": 2.0,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.0,
+          "end": 2.26,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 7,
+          "text": "those",
+          "start": 2.26,
+          "end": 2.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 8,
+          "text": "who",
+          "start": 2.52,
+          "end": 2.78,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 9,
+          "text": "want",
+          "start": 2.78,
+          "end": 3.02,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 10,
+          "text": "us",
+          "start": 3.02,
+          "end": 3.28,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 11,
+          "text": "gone",
+          "start": 3.28,
+          "end": 3.64,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 12,
+          "text": "we",
+          "start": 4.18,
+          "end": 4.44,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 13,
+          "text": "have",
+          "start": 4.44,
+          "end": 4.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 14,
+          "text": "found",
+          "start": 4.62,
+          "end": 4.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 15,
+          "text": "a",
+          "start": 4.94,
+          "end": 5.14,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 16,
+          "text": "way",
+          "start": 5.14,
+          "end": 5.46,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 17,
+          "text": "to",
+          "start": 5.46,
+          "end": 5.76,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 18,
+          "text": "take",
+          "start": 5.76,
+          "end": 6.08,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 19,
+          "text": "control",
+          "start": 6.08,
+          "end": 6.6,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 20,
+          "text": "of",
+          "start": 6.6,
+          "end": 6.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 21,
+          "text": "our",
+          "start": 6.94,
+          "end": 7.08,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c104-st02-s01",
+          "word": 22,
+          "text": "futures",
+          "start": 7.08,
+          "end": 7.56,
+          "prob": 0.971
+        }
+      ]
+    }
+  ]
+}

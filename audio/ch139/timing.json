@@ -1,0 +1,243 @@
+{
+  "chapter": 139,
+  "title": "WHAT IS THE POINT?",
+  "duration": 31.391,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1150,
+      "chapter": 139,
+      "sentence_id": "c139-st01-s01",
+      "paragraph_id": "c139-st01",
+      "scene_ids": [
+        "p188"
+      ],
+      "pages": [
+        188
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHAT IS THE POINT?",
+      "src": "audio/clips/SOLT_C139_V02_C139-ST01-S01_ROBERTO_f90993d01696.mp3",
+      "original_duration": 23.771,
+      "trim_start": 0.0,
+      "trim_end": 23.7,
+      "duration": 23.7,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c139-st01-s01",
+          "word": 0,
+          "text": "WHAT",
+          "start": 0.39,
+          "end": 7.05,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s01",
+          "word": 1,
+          "text": "IS",
+          "start": 7.05,
+          "end": 10.38,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s01",
+          "word": 2,
+          "text": "THE",
+          "start": 10.38,
+          "end": 15.375,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s01",
+          "word": 3,
+          "text": "POINT",
+          "start": 15.375,
+          "end": 23.7,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1151,
+      "chapter": 139,
+      "sentence_id": "c139-st01-s02",
+      "paragraph_id": "c139-st01",
+      "scene_ids": [
+        "p188"
+      ],
+      "pages": [
+        188
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It’s hard not to keep asking myself this question and to accept that there is nothing anyone can do.",
+      "src": "audio/clips/SOLT_C139_V02_C139-ST01-S02_ROBERTO_20d000f6c6cc.mp3",
+      "original_duration": 7.891,
+      "trim_start": 0.2,
+      "trim_end": 7.891,
+      "duration": 7.691,
+      "offset": 23.7,
+      "words": [
+        {
+          "sentence": "c139-st01-s02",
+          "word": 0,
+          "text": "It’s",
+          "start": 0.2,
+          "end": 0.577,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 1,
+          "text": "hard",
+          "start": 0.577,
+          "end": 0.954,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 2,
+          "text": "not",
+          "start": 0.954,
+          "end": 1.236,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 3,
+          "text": "to",
+          "start": 1.236,
+          "end": 1.425,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 4,
+          "text": "keep",
+          "start": 1.425,
+          "end": 1.801,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 5,
+          "text": "asking",
+          "start": 1.801,
+          "end": 2.367,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 6,
+          "text": "myself",
+          "start": 2.367,
+          "end": 2.932,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 7,
+          "text": "this",
+          "start": 2.932,
+          "end": 3.309,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 8,
+          "text": "question",
+          "start": 3.309,
+          "end": 4.062,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 9,
+          "text": "and",
+          "start": 4.062,
+          "end": 4.345,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 10,
+          "text": "to",
+          "start": 4.345,
+          "end": 4.533,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 11,
+          "text": "accept",
+          "start": 4.533,
+          "end": 5.098,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 12,
+          "text": "that",
+          "start": 5.098,
+          "end": 5.475,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 13,
+          "text": "there",
+          "start": 5.475,
+          "end": 5.946,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 14,
+          "text": "is",
+          "start": 5.946,
+          "end": 6.134,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 15,
+          "text": "nothing",
+          "start": 6.134,
+          "end": 6.794,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 16,
+          "text": "anyone",
+          "start": 6.794,
+          "end": 7.359,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 17,
+          "text": "can",
+          "start": 7.359,
+          "end": 7.642,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c139-st01-s02",
+          "word": 18,
+          "text": "do",
+          "start": 7.642,
+          "end": 7.83,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

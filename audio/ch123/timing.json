@@ -1,0 +1,114 @@
+{
+  "chapter": 123,
+  "title": "A RAID",
+  "duration": 6.931,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1092,
+      "chapter": 123,
+      "sentence_id": "c123-st01-s01",
+      "paragraph_id": "c123-st01",
+      "scene_ids": [
+        "p169"
+      ],
+      "pages": [
+        169
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A RAID at La Placita Park in Los Angeles, California.",
+      "src": "audio/clips/SOLT_C123_V02_C123-ST01-S01_ROBERTO_ef46f9fabdf1.mp3",
+      "original_duration": 6.931,
+      "trim_start": 0.0,
+      "trim_end": 6.931,
+      "duration": 6.931,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c123-st01-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.24,
+          "end": 0.397,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 1,
+          "text": "RAID",
+          "start": 0.397,
+          "end": 1.025,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 2,
+          "text": "at",
+          "start": 1.025,
+          "end": 1.338,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 3,
+          "text": "La",
+          "start": 1.338,
+          "end": 1.652,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 4,
+          "text": "Placita",
+          "start": 1.652,
+          "end": 2.75,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 5,
+          "text": "Park",
+          "start": 2.75,
+          "end": 3.378,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 6,
+          "text": "in",
+          "start": 3.378,
+          "end": 3.692,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 7,
+          "text": "Los",
+          "start": 3.692,
+          "end": 4.163,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 8,
+          "text": "Angeles",
+          "start": 4.163,
+          "end": 5.261,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c123-st01-s01",
+          "word": 9,
+          "text": "California",
+          "start": 5.261,
+          "end": 6.83,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

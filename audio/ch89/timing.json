@@ -1,0 +1,1374 @@
+{
+  "chapter": 89,
+  "title": "SEÑOR GONZÁLEZ AND ANTONIO",
+  "duration": 215.629,
+  "timing_coverage": 0.9839,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 717,
+      "chapter": 89,
+      "sentence_id": "c89-st01-s01",
+      "paragraph_id": "c89-st01",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "SEÑOR GONZÁLEZ AND ANTONIO walk north.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST01-S01_ROBERTO_dee1d48708f5.mp3",
+      "original_duration": 4.931,
+      "trim_start": 0.0,
+      "trim_end": 4.61,
+      "duration": 4.61,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c89-st01-s01",
+          "word": 0,
+          "text": "SEÑOR",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c89-st01-s01",
+          "word": 1,
+          "text": "GONZÁLEZ",
+          "start": 1.08,
+          "end": 1.72,
+          "prob": 0.615
+        },
+        {
+          "sentence": "c89-st01-s01",
+          "word": 2,
+          "text": "AND",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c89-st01-s01",
+          "word": 3,
+          "text": "ANTONIO",
+          "start": 2.14,
+          "end": 2.78,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c89-st01-s01",
+          "word": 4,
+          "text": "walk",
+          "start": 2.78,
+          "end": 3.62,
+          "prob": 0.05
+        },
+        {
+          "sentence": "c89-st01-s01",
+          "word": 5,
+          "text": "north",
+          "start": 3.62,
+          "end": 4.28,
+          "prob": 0.841
+        }
+      ]
+    },
+    {
+      "order": 718,
+      "chapter": 89,
+      "sentence_id": "c89-st01-s02",
+      "paragraph_id": "c89-st01",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá and I head to the south side of la colonia.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST01-S02_ROBERTO_ca5ad83f1f62.mp3",
+      "original_duration": 4.371,
+      "trim_start": 0.28,
+      "trim_end": 4.371,
+      "duration": 4.091,
+      "offset": 4.61,
+      "words": [
+        {
+          "sentence": "c89-st01-s02",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.099
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 1,
+          "text": "and",
+          "start": 0.82,
+          "end": 1.02,
+          "prob": 0.838
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 2,
+          "text": "I",
+          "start": 1.02,
+          "end": 1.28,
+          "prob": 0.757
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 3,
+          "text": "head",
+          "start": 1.28,
+          "end": 1.7,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 4,
+          "text": "to",
+          "start": 1.7,
+          "end": 1.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 5,
+          "text": "the",
+          "start": 1.92,
+          "end": 2.06,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 6,
+          "text": "south",
+          "start": 2.06,
+          "end": 2.42,
+          "prob": 0.669
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 7,
+          "text": "side",
+          "start": 2.42,
+          "end": 2.94,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 8,
+          "text": "of",
+          "start": 2.94,
+          "end": 3.16,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 9,
+          "text": "la",
+          "start": 3.16,
+          "end": 3.32,
+          "prob": 0.027
+        },
+        {
+          "sentence": "c89-st01-s02",
+          "word": 10,
+          "text": "colonia",
+          "start": 3.32,
+          "end": 4.06,
+          "prob": 0.542
+        }
+      ]
+    },
+    {
+      "order": 719,
+      "chapter": 89,
+      "sentence_id": "c89-st02-s01",
+      "paragraph_id": "c89-st02",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We open rickety gates and knock at each door, toc toc toc.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST02-S01_ROBERTO_5b2334444ac3.mp3",
+      "original_duration": 6.251,
+      "trim_start": 0.0,
+      "trim_end": 6.251,
+      "duration": 6.251,
+      "offset": 8.701,
+      "words": [
+        {
+          "sentence": "c89-st02-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.789
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 1,
+          "text": "open",
+          "start": 0.4,
+          "end": 0.92,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 2,
+          "text": "rickety",
+          "start": 0.92,
+          "end": 1.56,
+          "prob": 0.715
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 3,
+          "text": "gates",
+          "start": 1.56,
+          "end": 2.06,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.06,
+          "end": 2.64,
+          "prob": 0.795
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 5,
+          "text": "knock",
+          "start": 2.64,
+          "end": 2.94,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 6,
+          "text": "at",
+          "start": 2.94,
+          "end": 3.3,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 7,
+          "text": "each",
+          "start": 3.3,
+          "end": 3.7,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 8,
+          "text": "door",
+          "start": 3.7,
+          "end": 4.1,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 9,
+          "text": "toc",
+          "start": 4.7,
+          "end": 4.98,
+          "prob": 0.028
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 10,
+          "text": "toc",
+          "start": 4.98,
+          "end": 5.42,
+          "prob": 0.56
+        },
+        {
+          "sentence": "c89-st02-s01",
+          "word": 11,
+          "text": "toc",
+          "start": 5.42,
+          "end": 5.9,
+          "prob": 0.967
+        }
+      ]
+    },
+    {
+      "order": 720,
+      "chapter": 89,
+      "sentence_id": "c89-st03-s01",
+      "paragraph_id": "c89-st03",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sometimes, they take a long time to answer.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST03-S01_ROBERTO_c9fdb6a4f151.mp3",
+      "original_duration": 79.331,
+      "trim_start": 0.0,
+      "trim_end": 79.03,
+      "duration": 79.03,
+      "offset": 14.952,
+      "words": [
+        {
+          "sentence": "c89-st03-s01",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.632
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 1,
+          "text": "they",
+          "start": 1.14,
+          "end": 1.58,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 2,
+          "text": "take",
+          "start": 1.58,
+          "end": 1.86,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.86,
+          "end": 2.02,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 4,
+          "text": "long",
+          "start": 2.02,
+          "end": 2.32,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 5,
+          "text": "time",
+          "start": 2.32,
+          "end": 2.82,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.82,
+          "end": 3.1,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c89-st03-s01",
+          "word": 7,
+          "text": "answer",
+          "start": 3.1,
+          "end": 4.18,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 721,
+      "chapter": 89,
+      "sentence_id": "c89-st03-s02",
+      "paragraph_id": "c89-st03",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sometimes, they do not answer at all.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST03-S02_ROBERTO_a650707d13b7.mp3",
+      "original_duration": 17.171,
+      "trim_start": 0.23,
+      "trim_end": 17.171,
+      "duration": 16.941,
+      "offset": 93.982,
+      "words": [
+        {
+          "sentence": "c89-st03-s02",
+          "word": 0,
+          "text": "Sometimes",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.596
+        },
+        {
+          "sentence": "c89-st03-s02",
+          "word": 1,
+          "text": "they",
+          "start": 1.22,
+          "end": 1.5,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c89-st03-s02",
+          "word": 2,
+          "text": "do",
+          "start": 1.5,
+          "end": 1.68,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c89-st03-s02",
+          "word": 3,
+          "text": "not",
+          "start": 1.68,
+          "end": 2.0,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c89-st03-s02",
+          "word": 4,
+          "text": "answer",
+          "start": 2.0,
+          "end": 2.5,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c89-st03-s02",
+          "word": 5,
+          "text": "at",
+          "start": 2.5,
+          "end": 2.76,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c89-st03-s02",
+          "word": 6,
+          "text": "all",
+          "start": 2.76,
+          "end": 3.12,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 722,
+      "chapter": 89,
+      "sentence_id": "c89-st04-s01",
+      "paragraph_id": "c89-st04",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Those that answer ask the same question:",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST04-S01_ROBERTO_1f75acf594c7.mp3",
+      "original_duration": 11.491,
+      "trim_start": 0.0,
+      "trim_end": 11.41,
+      "duration": 11.41,
+      "offset": 110.923,
+      "words": [
+        {
+          "sentence": "c89-st04-s01",
+          "word": 0,
+          "text": "Those",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c89-st04-s01",
+          "word": 1,
+          "text": "that",
+          "start": 0.5,
+          "end": 0.86,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c89-st04-s01",
+          "word": 2,
+          "text": "answer",
+          "start": 0.86,
+          "end": 1.36,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c89-st04-s01",
+          "word": 3,
+          "text": "ask",
+          "start": 1.36,
+          "end": 2.2,
+          "prob": 0.674
+        },
+        {
+          "sentence": "c89-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.2,
+          "end": 2.44,
+          "prob": 0.096
+        },
+        {
+          "sentence": "c89-st04-s01",
+          "word": 5,
+          "text": "same",
+          "start": 2.44,
+          "end": 2.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c89-st04-s01",
+          "word": 6,
+          "text": "question",
+          "start": 2.72,
+          "end": 3.36,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 723,
+      "chapter": 89,
+      "sentence_id": "c89-st04-s02",
+      "paragraph_id": "c89-st04",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "neighbor_colonia",
+      "speaker": "La Colonia Neighbor",
+      "voice": "Kore",
+      "kind": "dialogue",
+      "text": "Do you really think we can do this?",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST04-S02_NEIGHBOR_COLONIA_df8e0120e4ed.mp3",
+      "original_duration": 7.651,
+      "trim_start": 0.18,
+      "trim_end": 7.651,
+      "duration": 7.471,
+      "offset": 122.333,
+      "words": [
+        {
+          "sentence": "c89-st04-s02",
+          "word": 0,
+          "text": "Do",
+          "start": 4.36,
+          "end": 4.98,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 1,
+          "text": "you",
+          "start": 4.98,
+          "end": 5.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 2,
+          "text": "really",
+          "start": 5.2,
+          "end": 5.76,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 3,
+          "text": "think",
+          "start": 5.76,
+          "end": 6.22,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 4,
+          "text": "we",
+          "start": 6.22,
+          "end": 6.5,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 5,
+          "text": "can",
+          "start": 6.5,
+          "end": 6.72,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 6,
+          "text": "do",
+          "start": 6.72,
+          "end": 7.0,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c89-st04-s02",
+          "word": 7,
+          "text": "this",
+          "start": 7.0,
+          "end": 7.28,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 724,
+      "chapter": 89,
+      "sentence_id": "c89-st05-s01",
+      "paragraph_id": "c89-st05",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá and I nod yes.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST05-S01_ROBERTO_dfeef3f0db64.mp3",
+      "original_duration": 26.091,
+      "trim_start": 0.0,
+      "trim_end": 26.091,
+      "duration": 26.091,
+      "offset": 129.804,
+      "words": [
+        {
+          "sentence": "c89-st05-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.593
+        },
+        {
+          "sentence": "c89-st05-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.76,
+          "end": 1.1,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c89-st05-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.1,
+          "end": 1.36,
+          "prob": 0.653
+        },
+        {
+          "sentence": "c89-st05-s01",
+          "word": 3,
+          "text": "nod",
+          "start": 1.36,
+          "end": 1.72,
+          "prob": 0.011
+        },
+        {
+          "sentence": "c89-st05-s01",
+          "word": 4,
+          "text": "yes",
+          "start": 1.72,
+          "end": 2.38,
+          "prob": 0.485
+        }
+      ]
+    },
+    {
+      "order": 725,
+      "chapter": 89,
+      "sentence_id": "c89-st06-s01",
+      "paragraph_id": "c89-st06",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But just in case they need another reason to come to the meeting, I add:",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST06-S01_ROBERTO_5834cf2a0c30.mp3",
+      "original_duration": 15.091,
+      "trim_start": 0.0,
+      "trim_end": 15.07,
+      "duration": 15.07,
+      "offset": 155.895,
+      "words": [
+        {
+          "sentence": "c89-st06-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.809
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 1,
+          "text": "just",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 2,
+          "text": "in",
+          "start": 0.8,
+          "end": 1.08,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 3,
+          "text": "case",
+          "start": 1.08,
+          "end": 1.38,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 4,
+          "text": "they",
+          "start": 1.38,
+          "end": 1.68,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 5,
+          "text": "need",
+          "start": 1.68,
+          "end": 1.92,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 6,
+          "text": "another",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 7,
+          "text": "reason",
+          "start": 2.36,
+          "end": 2.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 8,
+          "text": "to",
+          "start": 2.88,
+          "end": 3.1,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 9,
+          "text": "come",
+          "start": 3.1,
+          "end": 3.3,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 10,
+          "text": "to",
+          "start": 3.3,
+          "end": 3.5,
+          "prob": 0.056
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.5,
+          "end": 3.62,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 12,
+          "text": "meeting",
+          "start": 3.62,
+          "end": 3.98,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 13,
+          "text": "I",
+          "start": 4.6,
+          "end": 4.82,
+          "prob": 0.778
+        },
+        {
+          "sentence": "c89-st06-s01",
+          "word": 14,
+          "text": "add",
+          "start": 4.82,
+          "end": 15.06,
+          "prob": 0.034
+        }
+      ]
+    },
+    {
+      "order": 726,
+      "chapter": 89,
+      "sentence_id": "c89-st06-s02",
+      "paragraph_id": "c89-st06",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Mamá and my sisters are baking an enormous rosca!",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST06-S02_ROBERTO_9ab5e903281a.mp3",
+      "original_duration": 4.531,
+      "trim_start": 0.17,
+      "trim_end": 4.531,
+      "duration": 4.361,
+      "offset": 170.965,
+      "words": [
+        {
+          "sentence": "c89-st06-s02",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.063
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 1,
+          "text": "and",
+          "start": 0.76,
+          "end": 1.02,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 2,
+          "text": "my",
+          "start": 1.02,
+          "end": 1.22,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 3,
+          "text": "sisters",
+          "start": 1.22,
+          "end": 1.74,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 4,
+          "text": "are",
+          "start": 1.74,
+          "end": 2.04,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 5,
+          "text": "baking",
+          "start": 2.04,
+          "end": 2.5,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 6,
+          "text": "an",
+          "start": 2.5,
+          "end": 2.78,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 7,
+          "text": "enormous",
+          "start": 2.78,
+          "end": 3.46,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c89-st06-s02",
+          "word": 8,
+          "text": "rosca",
+          "start": 3.46,
+          "end": 4.26,
+          "prob": 0.613
+        }
+      ]
+    },
+    {
+      "order": 727,
+      "chapter": 89,
+      "sentence_id": "c89-st07-s01",
+      "paragraph_id": "c89-st07",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Thoughts flicker behind their eyes, and hesitation eases.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST07-S01_ROBERTO_ceff2ba70f09.mp3",
+      "original_duration": 5.011,
+      "trim_start": 0.0,
+      "trim_end": 4.97,
+      "duration": 4.97,
+      "offset": 175.326,
+      "words": [
+        {
+          "sentence": "c89-st07-s01",
+          "word": 0,
+          "text": "Thoughts",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.604
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 1,
+          "text": "flicker",
+          "start": 0.9,
+          "end": 1.42,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 2,
+          "text": "behind",
+          "start": 1.42,
+          "end": 1.72,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 3,
+          "text": "their",
+          "start": 1.72,
+          "end": 1.96,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 4,
+          "text": "eyes",
+          "start": 1.96,
+          "end": 2.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.96,
+          "end": 3.06,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 6,
+          "text": "hesitation",
+          "start": 3.06,
+          "end": 3.62,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c89-st07-s01",
+          "word": 7,
+          "text": "eases",
+          "start": 3.62,
+          "end": 4.68,
+          "prob": 0.966
+        }
+      ]
+    },
+    {
+      "order": 728,
+      "chapter": 89,
+      "sentence_id": "c89-st07-s02",
+      "paragraph_id": "c89-st07",
+      "scene_ids": [
+        "p114"
+      ],
+      "pages": [
+        114
+      ],
+      "cast_id": "neighbor_colonia",
+      "speaker": "La Colonia Neighbor",
+      "voice": "Kore",
+      "kind": "dialogue",
+      "text": "We’ll see what you have to say.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST07-S02_NEIGHBOR_COLONIA_bad820a67dbf.mp3",
+      "original_duration": 8.451,
+      "trim_start": 0.19,
+      "trim_end": 8.451,
+      "duration": 8.261,
+      "offset": 180.296,
+      "words": [
+        {
+          "sentence": "c89-st07-s02",
+          "word": 0,
+          "text": "We’ll",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.222
+        },
+        {
+          "sentence": "c89-st07-s02",
+          "word": 1,
+          "text": "see",
+          "start": 0.58,
+          "end": 0.88,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c89-st07-s02",
+          "word": 2,
+          "text": "what",
+          "start": 0.88,
+          "end": 1.14,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c89-st07-s02",
+          "word": 3,
+          "text": "you",
+          "start": 1.14,
+          "end": 1.32,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c89-st07-s02",
+          "word": 4,
+          "text": "have",
+          "start": 1.32,
+          "end": 1.56,
+          "prob": 0.66
+        },
+        {
+          "sentence": "c89-st07-s02",
+          "word": 5,
+          "text": "to",
+          "start": 1.56,
+          "end": 1.78,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c89-st07-s02",
+          "word": 6,
+          "text": "say",
+          "start": 1.78,
+          "end": 2.1,
+          "prob": 0.953
+        }
+      ]
+    },
+    {
+      "order": 729,
+      "chapter": 89,
+      "sentence_id": "c89-st08-s01",
+      "paragraph_id": "c89-st08",
+      "scene_ids": [
+        "p115"
+      ],
+      "pages": [
+        115
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá clasps my shoulder.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST08-S01_ROBERTO_5840c4b90a40.mp3",
+      "original_duration": 16.491,
+      "trim_start": 0.0,
+      "trim_end": 16.49,
+      "duration": 16.49,
+      "offset": 188.557,
+      "words": [
+        {
+          "sentence": "c89-st08-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.532
+        },
+        {
+          "sentence": "c89-st08-s01",
+          "word": 1,
+          "text": "clasps",
+          "start": 0.7,
+          "end": 1.52,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c89-st08-s01",
+          "word": 2,
+          "text": "my",
+          "start": 1.52,
+          "end": 1.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c89-st08-s01",
+          "word": 3,
+          "text": "shoulder",
+          "start": 1.78,
+          "end": 2.24,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 730,
+      "chapter": 89,
+      "sentence_id": "c89-st08-s02",
+      "paragraph_id": "c89-st08",
+      "scene_ids": [
+        "p115"
+      ],
+      "pages": [
+        115
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "You have good instincts, mijo.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST08-S02_PAPA_399375058ecd.mp3",
+      "original_duration": 6.051,
+      "trim_start": 0.2,
+      "trim_end": 6.051,
+      "duration": 5.851,
+      "offset": 205.047,
+      "words": [
+        {
+          "sentence": "c89-st08-s02",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.748
+        },
+        {
+          "sentence": "c89-st08-s02",
+          "word": 1,
+          "text": "have",
+          "start": 0.46,
+          "end": 0.82,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c89-st08-s02",
+          "word": 2,
+          "text": "good",
+          "start": 0.82,
+          "end": 1.1,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c89-st08-s02",
+          "word": 3,
+          "text": "instincts",
+          "start": 1.1,
+          "end": 1.66,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c89-st08-s02",
+          "word": 4,
+          "text": "mijo",
+          "start": 2.0,
+          "end": 2.34,
+          "prob": 0.502
+        }
+      ]
+    },
+    {
+      "order": 731,
+      "chapter": 89,
+      "sentence_id": "c89-st09-s01",
+      "paragraph_id": "c89-st09",
+      "scene_ids": [
+        "p115"
+      ],
+      "pages": [
+        115
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "That is something new to me, something I can hold on to.",
+      "src": "audio/clips/SOLT_C089_V02_C89-ST09-S01_ROBERTO_a2ab729a83c8.mp3",
+      "original_duration": 4.731,
+      "trim_start": 0.0,
+      "trim_end": 4.731,
+      "duration": 4.731,
+      "offset": 210.898,
+      "words": [
+        {
+          "sentence": "c89-st09-s01",
+          "word": 0,
+          "text": "That",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.835
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.56,
+          "end": 0.86,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 2,
+          "text": "something",
+          "start": 0.86,
+          "end": 1.28,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 3,
+          "text": "new",
+          "start": 1.28,
+          "end": 1.6,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.6,
+          "end": 1.84,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 5,
+          "text": "me",
+          "start": 1.84,
+          "end": 2.06,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 6,
+          "text": "something",
+          "start": 2.64,
+          "end": 3.12,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 7,
+          "text": "I",
+          "start": 3.12,
+          "end": 3.46,
+          "prob": 0.847
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 8,
+          "text": "can",
+          "start": 3.46,
+          "end": 3.64,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 9,
+          "text": "hold",
+          "start": 3.64,
+          "end": 3.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 10,
+          "text": "on",
+          "start": 3.84,
+          "end": 4.12,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c89-st09-s01",
+          "word": 11,
+          "text": "to",
+          "start": 4.12,
+          "end": 4.38,
+          "prob": 0.093
+        }
+      ]
+    }
+  ]
+}

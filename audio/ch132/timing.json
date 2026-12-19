@@ -1,0 +1,282 @@
+{
+  "chapter": 132,
+  "title": "I HELP MAMÁ",
+  "duration": 15.971,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1126,
+      "chapter": 132,
+      "sentence_id": "c132-st01-s01",
+      "paragraph_id": "c132-st01",
+      "scene_ids": [
+        "p181"
+      ],
+      "pages": [
+        181
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I HELP MAMÁ prepare café de la olla while Mercedes and Beatrice frantically mix flour to make biscuits and Antonio clears the living room for an unexpected meeting of el comité.",
+      "src": "audio/clips/SOLT_C132_V02_C132-ST01-S01_ROBERTO_8a3c0e8c1661.mp3",
+      "original_duration": 15.971,
+      "trim_start": 0.0,
+      "trim_end": 15.971,
+      "duration": 15.971,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c132-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.19,
+          "end": 0.297,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 1,
+          "text": "HELP",
+          "start": 0.297,
+          "end": 0.727,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 2,
+          "text": "MAMÁ",
+          "start": 0.727,
+          "end": 1.157,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 3,
+          "text": "prepare",
+          "start": 1.157,
+          "end": 1.909,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 4,
+          "text": "café",
+          "start": 1.909,
+          "end": 2.339,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 5,
+          "text": "de",
+          "start": 2.339,
+          "end": 2.554,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 6,
+          "text": "la",
+          "start": 2.554,
+          "end": 2.769,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 7,
+          "text": "olla",
+          "start": 2.769,
+          "end": 3.199,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 8,
+          "text": "while",
+          "start": 3.199,
+          "end": 3.736,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 9,
+          "text": "Mercedes",
+          "start": 3.736,
+          "end": 4.596,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.596,
+          "end": 4.918,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 11,
+          "text": "Beatrice",
+          "start": 4.918,
+          "end": 5.778,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 12,
+          "text": "frantically",
+          "start": 5.778,
+          "end": 6.96,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 13,
+          "text": "mix",
+          "start": 6.96,
+          "end": 7.283,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 14,
+          "text": "flour",
+          "start": 7.283,
+          "end": 7.82,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 15,
+          "text": "to",
+          "start": 7.82,
+          "end": 8.035,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 16,
+          "text": "make",
+          "start": 8.035,
+          "end": 8.465,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 17,
+          "text": "biscuits",
+          "start": 8.465,
+          "end": 9.325,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 18,
+          "text": "and",
+          "start": 9.325,
+          "end": 9.647,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 19,
+          "text": "Antonio",
+          "start": 9.647,
+          "end": 10.399,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 20,
+          "text": "clears",
+          "start": 10.399,
+          "end": 11.044,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 21,
+          "text": "the",
+          "start": 11.044,
+          "end": 11.366,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 22,
+          "text": "living",
+          "start": 11.366,
+          "end": 12.011,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 23,
+          "text": "room",
+          "start": 12.011,
+          "end": 12.441,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 24,
+          "text": "for",
+          "start": 12.441,
+          "end": 12.763,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 25,
+          "text": "an",
+          "start": 12.763,
+          "end": 12.978,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 26,
+          "text": "unexpected",
+          "start": 12.978,
+          "end": 14.053,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 27,
+          "text": "meeting",
+          "start": 14.053,
+          "end": 14.805,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 28,
+          "text": "of",
+          "start": 14.805,
+          "end": 15.02,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 29,
+          "text": "el",
+          "start": 15.02,
+          "end": 15.235,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c132-st01-s01",
+          "word": 30,
+          "text": "comité",
+          "start": 15.235,
+          "end": 15.88,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

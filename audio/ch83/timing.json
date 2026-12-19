@@ -1,0 +1,751 @@
+{
+  "chapter": 83,
+  "title": "EVEN LOS GALLOS",
+  "duration": 38.006,
+  "timing_coverage": 0.9859,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 661,
+      "chapter": 83,
+      "sentence_id": "c83-st01-s01",
+      "paragraph_id": "c83-st01",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "EVEN LOS GALLOS are unusually quiet.",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST01-S01_ROBERTO_6f037e3fe38b.mp3",
+      "original_duration": 4.491,
+      "trim_start": 0.0,
+      "trim_end": 4.491,
+      "duration": 4.491,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c83-st01-s01",
+          "word": 0,
+          "text": "EVEN",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.434
+        },
+        {
+          "sentence": "c83-st01-s01",
+          "word": 1,
+          "text": "LOS",
+          "start": 0.8,
+          "end": 1.28,
+          "prob": 0.495
+        },
+        {
+          "sentence": "c83-st01-s01",
+          "word": 2,
+          "text": "GALLOS",
+          "start": 1.28,
+          "end": 1.92,
+          "prob": 0.361
+        },
+        {
+          "sentence": "c83-st01-s01",
+          "word": 3,
+          "text": "are",
+          "start": 1.92,
+          "end": 2.4,
+          "prob": 0.113
+        },
+        {
+          "sentence": "c83-st01-s01",
+          "word": 4,
+          "text": "unusually",
+          "start": 2.4,
+          "end": 3.36,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c83-st01-s01",
+          "word": 5,
+          "text": "quiet",
+          "start": 3.36,
+          "end": 3.84,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 662,
+      "chapter": 83,
+      "sentence_id": "c83-st02-s01",
+      "paragraph_id": "c83-st02",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The trains are unbothered by everything going on, cheerfully whistling wooo wooo wooo wooo as they pass through.",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST02-S01_ROBERTO_e04d4f58334e.mp3",
+      "original_duration": 9.331,
+      "trim_start": 0.0,
+      "trim_end": 9.331,
+      "duration": 9.331,
+      "offset": 4.491,
+      "words": [
+        {
+          "sentence": "c83-st02-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.643
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 1,
+          "text": "trains",
+          "start": 0.4,
+          "end": 0.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 2,
+          "text": "are",
+          "start": 0.86,
+          "end": 1.28,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 3,
+          "text": "unbothered",
+          "start": 1.28,
+          "end": 2.16,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 4,
+          "text": "by",
+          "start": 2.16,
+          "end": 2.32,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 5,
+          "text": "everything",
+          "start": 2.32,
+          "end": 3.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 6,
+          "text": "going",
+          "start": 3.02,
+          "end": 3.36,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 7,
+          "text": "on",
+          "start": 3.36,
+          "end": 3.78,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 8,
+          "text": "cheerfully",
+          "start": 4.26,
+          "end": 5.0,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 9,
+          "text": "whistling",
+          "start": 5.0,
+          "end": 5.58,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 10,
+          "text": "wooo",
+          "start": 5.58,
+          "end": 6.54,
+          "prob": 0.166
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 11,
+          "text": "wooo",
+          "start": 6.54,
+          "end": 7.36,
+          "prob": 0.45
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 12,
+          "text": "wooo",
+          "start": 7.36,
+          "end": 7.9,
+          "prob": 0.484
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 13,
+          "text": "wooo",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 14,
+          "text": "as",
+          "start": 7.9,
+          "end": 8.3,
+          "prob": 0.613
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 15,
+          "text": "they",
+          "start": 8.3,
+          "end": 8.5,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 16,
+          "text": "pass",
+          "start": 8.5,
+          "end": 8.78,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c83-st02-s01",
+          "word": 17,
+          "text": "through",
+          "start": 8.78,
+          "end": 9.1,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 663,
+      "chapter": 83,
+      "sentence_id": "c83-st03-s01",
+      "paragraph_id": "c83-st03",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "La colonia is still.",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST03-S01_ROBERTO_f856b351d3d3.mp3",
+      "original_duration": 3.691,
+      "trim_start": 0.0,
+      "trim_end": 3.691,
+      "duration": 3.691,
+      "offset": 13.822,
+      "words": [
+        {
+          "sentence": "c83-st03-s01",
+          "word": 0,
+          "text": "La",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c83-st03-s01",
+          "word": 1,
+          "text": "colonia",
+          "start": 0.5,
+          "end": 1.24,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c83-st03-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.24,
+          "end": 1.78,
+          "prob": 0.046
+        },
+        {
+          "sentence": "c83-st03-s01",
+          "word": 3,
+          "text": "still",
+          "start": 1.78,
+          "end": 2.16,
+          "prob": 0.724
+        }
+      ]
+    },
+    {
+      "order": 664,
+      "chapter": 83,
+      "sentence_id": "c83-st04-s01",
+      "paragraph_id": "c83-st04",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "No one is working in their jardín, washing laundry, or walking down the street, calling out,",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST04-S01_ROBERTO_9801d6a62026.mp3",
+      "original_duration": 7.211,
+      "trim_start": 0.0,
+      "trim_end": 7.18,
+      "duration": 7.18,
+      "offset": 17.513,
+      "words": [
+        {
+          "sentence": "c83-st04-s01",
+          "word": 0,
+          "text": "No",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.112
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 1,
+          "text": "one",
+          "start": 0.58,
+          "end": 0.9,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 2,
+          "text": "is",
+          "start": 0.9,
+          "end": 1.2,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 3,
+          "text": "working",
+          "start": 1.2,
+          "end": 1.64,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 4,
+          "text": "in",
+          "start": 1.64,
+          "end": 1.84,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 5,
+          "text": "their",
+          "start": 1.84,
+          "end": 2.0,
+          "prob": 0.029
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 6,
+          "text": "jardín",
+          "start": 2.0,
+          "end": 2.54,
+          "prob": 0.217
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 7,
+          "text": "washing",
+          "start": 3.14,
+          "end": 3.5,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 8,
+          "text": "laundry",
+          "start": 3.5,
+          "end": 4.04,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 9,
+          "text": "or",
+          "start": 4.38,
+          "end": 4.6,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 10,
+          "text": "walking",
+          "start": 4.6,
+          "end": 5.06,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 11,
+          "text": "down",
+          "start": 5.06,
+          "end": 5.28,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 12,
+          "text": "the",
+          "start": 5.28,
+          "end": 5.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 13,
+          "text": "street",
+          "start": 5.46,
+          "end": 5.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 14,
+          "text": "calling",
+          "start": 6.3,
+          "end": 6.54,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c83-st04-s01",
+          "word": 15,
+          "text": "out",
+          "start": 6.54,
+          "end": 6.98,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 665,
+      "chapter": 83,
+      "sentence_id": "c83-st04-s02",
+      "paragraph_id": "c83-st04",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Buenas tardes, ¿cómo estás?",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST04-S02_ROBERTO_b401be7de204.mp3",
+      "original_duration": 2.931,
+      "trim_start": 0.2,
+      "trim_end": 2.931,
+      "duration": 2.731,
+      "offset": 24.693,
+      "words": [
+        {
+          "sentence": "c83-st04-s02",
+          "word": 0,
+          "text": "Buenas",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.669
+        },
+        {
+          "sentence": "c83-st04-s02",
+          "word": 1,
+          "text": "tardes",
+          "start": 0.62,
+          "end": 1.38,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c83-st04-s02",
+          "word": 2,
+          "text": "cómo",
+          "start": 1.72,
+          "end": 2.02,
+          "prob": 0.634
+        },
+        {
+          "sentence": "c83-st04-s02",
+          "word": 3,
+          "text": "estás",
+          "start": 2.02,
+          "end": 2.34,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "order": 666,
+      "chapter": 83,
+      "sentence_id": "c83-st05-s01",
+      "paragraph_id": "c83-st05",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Doors and windows are shuttered tight, letting nothing in or out.",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST05-S01_ROBERTO_1ba7a2ab4a6a.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.731,
+      "duration": 5.731,
+      "offset": 27.424,
+      "words": [
+        {
+          "sentence": "c83-st05-s01",
+          "word": 0,
+          "text": "Doors",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.651
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.8,
+          "end": 1.1,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 2,
+          "text": "windows",
+          "start": 1.1,
+          "end": 1.54,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 3,
+          "text": "are",
+          "start": 1.54,
+          "end": 2.0,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 4,
+          "text": "shuttered",
+          "start": 2.0,
+          "end": 2.64,
+          "prob": 0.886
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 5,
+          "text": "tight",
+          "start": 2.64,
+          "end": 3.04,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 6,
+          "text": "letting",
+          "start": 3.38,
+          "end": 3.7,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 7,
+          "text": "nothing",
+          "start": 3.7,
+          "end": 4.18,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 8,
+          "text": "in",
+          "start": 4.18,
+          "end": 4.62,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 9,
+          "text": "or",
+          "start": 4.62,
+          "end": 4.96,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c83-st05-s01",
+          "word": 10,
+          "text": "out",
+          "start": 4.96,
+          "end": 5.34,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 667,
+      "chapter": 83,
+      "sentence_id": "c83-st06-s01",
+      "paragraph_id": "c83-st06",
+      "scene_ids": [
+        "p107"
+      ],
+      "pages": [
+        107
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Everyone is bracing themselves for the worst that is yet to come.",
+      "src": "audio/clips/SOLT_C083_V02_C83-ST06-S01_ROBERTO_b6a0af6e9ce8.mp3",
+      "original_duration": 4.851,
+      "trim_start": 0.0,
+      "trim_end": 4.851,
+      "duration": 4.851,
+      "offset": 33.155,
+      "words": [
+        {
+          "sentence": "c83-st06-s01",
+          "word": 0,
+          "text": "Everyone",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.758
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.8,
+          "end": 1.2,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 2,
+          "text": "bracing",
+          "start": 1.2,
+          "end": 1.56,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 3,
+          "text": "themselves",
+          "start": 1.56,
+          "end": 2.18,
+          "prob": 0.277
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 4,
+          "text": "for",
+          "start": 2.18,
+          "end": 2.44,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.44,
+          "end": 2.56,
+          "prob": 0.111
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 6,
+          "text": "worst",
+          "start": 2.56,
+          "end": 2.94,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 7,
+          "text": "that",
+          "start": 2.94,
+          "end": 3.38,
+          "prob": 0.278
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 8,
+          "text": "is",
+          "start": 3.38,
+          "end": 3.5,
+          "prob": 0.652
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 9,
+          "text": "yet",
+          "start": 3.5,
+          "end": 3.74,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 10,
+          "text": "to",
+          "start": 3.74,
+          "end": 3.94,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c83-st06-s01",
+          "word": 11,
+          "text": "come",
+          "start": 3.94,
+          "end": 4.2,
+          "prob": 0.861
+        }
+      ]
+    }
+  ]
+}

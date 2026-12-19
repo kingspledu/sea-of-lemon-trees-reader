@@ -1,0 +1,870 @@
+{
+  "chapter": 116,
+  "title": "THIN SLICES OF RED MEAT",
+  "duration": 53.495,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 995,
+      "chapter": 116,
+      "sentence_id": "c116-st01-s01",
+      "paragraph_id": "c116-st01",
+      "scene_ids": [
+        "p157"
+      ],
+      "pages": [
+        157
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THIN SLICES OF RED MEAT for tacos de carne asada sizzle on the grill under watchful eyes.",
+      "src": "audio/clips/SOLT_C116_V02_C116-ST01-S01_ROBERTO_7970426dbd80.mp3",
+      "original_duration": 9.331,
+      "trim_start": 0.0,
+      "trim_end": 9.331,
+      "duration": 9.331,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c116-st01-s01",
+          "word": 0,
+          "text": "THIN",
+          "start": 0.35,
+          "end": 0.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 1,
+          "text": "SLICES",
+          "start": 0.824,
+          "end": 1.536,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 2,
+          "text": "OF",
+          "start": 1.536,
+          "end": 1.773,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 3,
+          "text": "RED",
+          "start": 1.773,
+          "end": 2.129,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 4,
+          "text": "MEAT",
+          "start": 2.129,
+          "end": 2.604,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 5,
+          "text": "for",
+          "start": 2.604,
+          "end": 2.959,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 6,
+          "text": "tacos",
+          "start": 2.959,
+          "end": 3.553,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 7,
+          "text": "de",
+          "start": 3.553,
+          "end": 3.79,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 8,
+          "text": "carne",
+          "start": 3.79,
+          "end": 4.383,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 9,
+          "text": "asada",
+          "start": 4.383,
+          "end": 4.976,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 10,
+          "text": "sizzle",
+          "start": 4.976,
+          "end": 5.688,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 11,
+          "text": "on",
+          "start": 5.688,
+          "end": 5.925,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 12,
+          "text": "the",
+          "start": 5.925,
+          "end": 6.281,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 13,
+          "text": "grill",
+          "start": 6.281,
+          "end": 6.874,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 14,
+          "text": "under",
+          "start": 6.874,
+          "end": 7.467,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 15,
+          "text": "watchful",
+          "start": 7.467,
+          "end": 8.416,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st01-s01",
+          "word": 16,
+          "text": "eyes",
+          "start": 8.416,
+          "end": 8.89,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 996,
+      "chapter": 116,
+      "sentence_id": "c116-st02-s01",
+      "paragraph_id": "c116-st02",
+      "scene_ids": [
+        "p157"
+      ],
+      "pages": [
+        157
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Knives staccato chop chop chop dicing onions, cilantro, tomatoes, jalapeños into a lip-tingling pico de gallo.",
+      "src": "audio/clips/SOLT_C116_V02_C116-ST02-S01_ROBERTO_41d0b495f6b8.mp3",
+      "original_duration": 12.451,
+      "trim_start": 0.0,
+      "trim_end": 12.451,
+      "duration": 12.451,
+      "offset": 9.331,
+      "words": [
+        {
+          "sentence": "c116-st02-s01",
+          "word": 0,
+          "text": "Knives",
+          "start": 0.21,
+          "end": 1.017,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 1,
+          "text": "staccato",
+          "start": 1.017,
+          "end": 2.093,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 2,
+          "text": "chop",
+          "start": 2.093,
+          "end": 2.631,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 3,
+          "text": "chop",
+          "start": 2.631,
+          "end": 3.169,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 4,
+          "text": "chop",
+          "start": 3.169,
+          "end": 3.707,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 5,
+          "text": "dicing",
+          "start": 3.707,
+          "end": 4.515,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 6,
+          "text": "onions",
+          "start": 4.515,
+          "end": 5.322,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 7,
+          "text": "cilantro",
+          "start": 5.322,
+          "end": 6.398,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 8,
+          "text": "tomatoes",
+          "start": 6.398,
+          "end": 7.474,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 9,
+          "text": "jalapeños",
+          "start": 7.474,
+          "end": 8.685,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 10,
+          "text": "into",
+          "start": 8.685,
+          "end": 9.223,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 11,
+          "text": "a",
+          "start": 9.223,
+          "end": 9.357,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 12,
+          "text": "lip-tingling",
+          "start": 9.357,
+          "end": 10.971,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 13,
+          "text": "pico",
+          "start": 10.971,
+          "end": 11.509,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 14,
+          "text": "de",
+          "start": 11.509,
+          "end": 11.778,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st02-s01",
+          "word": 15,
+          "text": "gallo",
+          "start": 11.778,
+          "end": 12.451,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 997,
+      "chapter": 116,
+      "sentence_id": "c116-st03-s01",
+      "paragraph_id": "c116-st03",
+      "scene_ids": [
+        "p157"
+      ],
+      "pages": [
+        157
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "People I have never seen before help us raise money to pay Mr. Noon and Mr. Brinkley, helping us fight our way back to school.",
+      "src": "audio/clips/SOLT_C116_V02_C116-ST03-S01_ROBERTO_6ed522845202.mp3",
+      "original_duration": 10.811,
+      "trim_start": 0.0,
+      "trim_end": 10.811,
+      "duration": 10.811,
+      "offset": 21.782,
+      "words": [
+        {
+          "sentence": "c116-st03-s01",
+          "word": 0,
+          "text": "People",
+          "start": 0.21,
+          "end": 0.847,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.847,
+          "end": 0.953,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 2,
+          "text": "have",
+          "start": 0.953,
+          "end": 1.377,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 3,
+          "text": "never",
+          "start": 1.377,
+          "end": 1.908,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 4,
+          "text": "seen",
+          "start": 1.908,
+          "end": 2.332,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 5,
+          "text": "before",
+          "start": 2.332,
+          "end": 2.969,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 6,
+          "text": "help",
+          "start": 2.969,
+          "end": 3.394,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 7,
+          "text": "us",
+          "start": 3.394,
+          "end": 3.606,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 8,
+          "text": "raise",
+          "start": 3.606,
+          "end": 4.137,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 9,
+          "text": "money",
+          "start": 4.137,
+          "end": 4.667,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 10,
+          "text": "to",
+          "start": 4.667,
+          "end": 4.879,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 11,
+          "text": "pay",
+          "start": 4.879,
+          "end": 5.198,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 12,
+          "text": "Mr",
+          "start": 5.198,
+          "end": 5.41,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 13,
+          "text": "Noon",
+          "start": 5.41,
+          "end": 5.834,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.834,
+          "end": 6.153,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 15,
+          "text": "Mr",
+          "start": 6.153,
+          "end": 6.365,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 16,
+          "text": "Brinkley",
+          "start": 6.365,
+          "end": 7.214,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 17,
+          "text": "helping",
+          "start": 7.214,
+          "end": 7.957,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 18,
+          "text": "us",
+          "start": 7.957,
+          "end": 8.169,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 19,
+          "text": "fight",
+          "start": 8.169,
+          "end": 8.7,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 20,
+          "text": "our",
+          "start": 8.7,
+          "end": 9.018,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 21,
+          "text": "way",
+          "start": 9.018,
+          "end": 9.337,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 22,
+          "text": "back",
+          "start": 9.337,
+          "end": 9.761,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 23,
+          "text": "to",
+          "start": 9.761,
+          "end": 9.973,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st03-s01",
+          "word": 24,
+          "text": "school",
+          "start": 9.973,
+          "end": 10.61,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 998,
+      "chapter": 116,
+      "sentence_id": "c116-st04-s01",
+      "paragraph_id": "c116-st04",
+      "scene_ids": [
+        "p157"
+      ],
+      "pages": [
+        157
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I cannot believe so many people we do not know are willing to help.",
+      "src": "audio/clips/SOLT_C116_V02_C116-ST04-S01_ROBERTO_adb454561fdb.mp3",
+      "original_duration": 11.211,
+      "trim_start": 0.0,
+      "trim_end": 11.211,
+      "duration": 11.211,
+      "offset": 32.593,
+      "words": [
+        {
+          "sentence": "c116-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.23,
+          "end": 0.437,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 1,
+          "text": "cannot",
+          "start": 0.437,
+          "end": 1.68,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 2,
+          "text": "believe",
+          "start": 1.68,
+          "end": 3.13,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 3,
+          "text": "so",
+          "start": 3.13,
+          "end": 3.545,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 4,
+          "text": "many",
+          "start": 3.545,
+          "end": 4.373,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 5,
+          "text": "people",
+          "start": 4.373,
+          "end": 5.616,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 6,
+          "text": "we",
+          "start": 5.616,
+          "end": 6.031,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 7,
+          "text": "do",
+          "start": 6.031,
+          "end": 6.445,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 8,
+          "text": "not",
+          "start": 6.445,
+          "end": 7.067,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 9,
+          "text": "know",
+          "start": 7.067,
+          "end": 7.895,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 10,
+          "text": "are",
+          "start": 7.895,
+          "end": 8.517,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 11,
+          "text": "willing",
+          "start": 8.517,
+          "end": 9.967,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 12,
+          "text": "to",
+          "start": 9.967,
+          "end": 10.381,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st04-s01",
+          "word": 13,
+          "text": "help",
+          "start": 10.381,
+          "end": 11.21,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 999,
+      "chapter": 116,
+      "sentence_id": "c116-st05-s01",
+      "paragraph_id": "c116-st05",
+      "scene_ids": [
+        "p157"
+      ],
+      "pages": [
+        157
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It fills mi corazón with something I have not felt in a little while, something with feathers, something like hope.",
+      "src": "audio/clips/SOLT_C116_V02_C116-ST05-S01_ROBERTO_939ea9247a28.mp3",
+      "original_duration": 9.691,
+      "trim_start": 0.0,
+      "trim_end": 9.691,
+      "duration": 9.691,
+      "offset": 43.804,
+      "words": [
+        {
+          "sentence": "c116-st05-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.23,
+          "end": 0.432,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 1,
+          "text": "fills",
+          "start": 0.432,
+          "end": 0.936,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 2,
+          "text": "mi",
+          "start": 0.936,
+          "end": 1.138,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 3,
+          "text": "corazón",
+          "start": 1.138,
+          "end": 1.844,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 4,
+          "text": "with",
+          "start": 1.844,
+          "end": 2.247,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 5,
+          "text": "something",
+          "start": 2.247,
+          "end": 3.155,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 6,
+          "text": "I",
+          "start": 3.155,
+          "end": 3.256,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 7,
+          "text": "have",
+          "start": 3.256,
+          "end": 3.659,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 8,
+          "text": "not",
+          "start": 3.659,
+          "end": 3.962,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 9,
+          "text": "felt",
+          "start": 3.962,
+          "end": 4.365,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 10,
+          "text": "in",
+          "start": 4.365,
+          "end": 4.567,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 11,
+          "text": "a",
+          "start": 4.567,
+          "end": 4.668,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 12,
+          "text": "little",
+          "start": 4.668,
+          "end": 5.273,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 13,
+          "text": "while",
+          "start": 5.273,
+          "end": 5.777,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 14,
+          "text": "something",
+          "start": 5.777,
+          "end": 6.685,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 15,
+          "text": "with",
+          "start": 6.685,
+          "end": 7.088,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 16,
+          "text": "feathers",
+          "start": 7.088,
+          "end": 7.895,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 17,
+          "text": "something",
+          "start": 7.895,
+          "end": 8.803,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 18,
+          "text": "like",
+          "start": 8.803,
+          "end": 9.207,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c116-st05-s01",
+          "word": 19,
+          "text": "hope",
+          "start": 9.207,
+          "end": 9.61,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–101)",
-  "max_page": 101,
+  "title": "A Sea of Lemon Trees — Audio Catalog (pp. 1–200)",
+  "max_page": 200,
   "chapters": [
     {
       "chapter": 1,
@@ -960,13 +960,844 @@
       "pages": [
         101
       ]
+    },
+    {
+      "chapter": 79,
+      "title": "TINY DROPLETS",
+      "start_segment_index": 649,
+      "timing": "audio/ch79/timing.json",
+      "segments": 1,
+      "duration": 8.091,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        102
+      ]
+    },
+    {
+      "chapter": 80,
+      "title": "NO",
+      "start_segment_index": 650,
+      "timing": "audio/ch80/timing.json",
+      "segments": 5,
+      "duration": 39.815,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        103
+      ]
+    },
+    {
+      "chapter": 81,
+      "title": "DAVID’S LITTLE BROTHERS’",
+      "start_segment_index": 655,
+      "timing": "audio/ch81/timing.json",
+      "segments": 4,
+      "duration": 49.444,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        104
+      ]
+    },
+    {
+      "chapter": 83,
+      "title": "EVEN LOS GALLOS",
+      "start_segment_index": 659,
+      "timing": "audio/ch83/timing.json",
+      "segments": 7,
+      "duration": 38.006,
+      "word_timing_coverage": 0.9859,
+      "pages": [
+        107
+      ]
+    },
+    {
+      "chapter": 84,
+      "title": "MIS ZAPATOS",
+      "start_segment_index": 666,
+      "timing": "audio/ch84/timing.json",
+      "segments": 6,
+      "duration": 41.475,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        108
+      ]
+    },
+    {
+      "chapter": 85,
+      "title": "THE NEXT MORNING",
+      "start_segment_index": 672,
+      "timing": "audio/ch85/timing.json",
+      "segments": 4,
+      "duration": 24.124,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        109
+      ]
+    },
+    {
+      "chapter": 86,
+      "title": "OUR CRAMPED KITCHEN",
+      "start_segment_index": 676,
+      "timing": "audio/ch86/timing.json",
+      "segments": 9,
+      "duration": 57.495,
+      "word_timing_coverage": 0.9902,
+      "pages": [
+        110
+      ]
+    },
+    {
+      "chapter": 87,
+      "title": "THREE GIFTS,",
+      "start_segment_index": 685,
+      "timing": "audio/ch87/timing.json",
+      "segments": 5,
+      "duration": 38.255,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        111
+      ]
+    },
+    {
+      "chapter": 88,
+      "title": "PAPÁ HOLDS A NAIL BETWEEN HIS TEETH",
+      "start_segment_index": 690,
+      "timing": "audio/ch88/timing.json",
+      "segments": 25,
+      "duration": 179.655,
+      "word_timing_coverage": 0.9845,
+      "pages": [
+        112,
+        113
+      ]
+    },
+    {
+      "chapter": 89,
+      "title": "SEÑOR GONZÁLEZ AND ANTONIO",
+      "start_segment_index": 715,
+      "timing": "audio/ch89/timing.json",
+      "segments": 15,
+      "duration": 215.629,
+      "word_timing_coverage": 0.9839,
+      "pages": [
+        114,
+        115
+      ]
+    },
+    {
+      "chapter": 90,
+      "title": "PAPÁ IS POINTING",
+      "start_segment_index": 730,
+      "timing": "audio/ch90/timing.json",
+      "segments": 10,
+      "duration": 93.669,
+      "word_timing_coverage": 0.9932,
+      "pages": [
+        116,
+        117
+      ]
+    },
+    {
+      "chapter": 91,
+      "title": "THE ROSCA DE REYES",
+      "start_segment_index": 740,
+      "timing": "audio/ch91/timing.json",
+      "segments": 7,
+      "duration": 97.106,
+      "word_timing_coverage": 0.9835,
+      "pages": [
+        118,
+        119
+      ]
+    },
+    {
+      "chapter": 92,
+      "title": "MOTHS FLUTTER",
+      "start_segment_index": 747,
+      "timing": "audio/ch92/timing.json",
+      "segments": 21,
+      "duration": 176.894,
+      "word_timing_coverage": 0.938,
+      "pages": [
+        120,
+        121
+      ]
+    },
+    {
+      "chapter": 93,
+      "title": "NO ONE HEARS ME",
+      "start_segment_index": 768,
+      "timing": "audio/ch93/timing.json",
+      "segments": 23,
+      "duration": 268.237,
+      "word_timing_coverage": 0.9732,
+      "pages": [
+        122,
+        123,
+        124
+      ]
+    },
+    {
+      "chapter": 94,
+      "title": "WHEN WE CUT THE ROSCA,",
+      "start_segment_index": 791,
+      "timing": "audio/ch94/timing.json",
+      "segments": 4,
+      "duration": 32.284,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        125
+      ]
+    },
+    {
+      "chapter": 95,
+      "title": "THE NEXT DAY",
+      "start_segment_index": 795,
+      "timing": "audio/ch95/timing.json",
+      "segments": 6,
+      "duration": 48.826,
+      "word_timing_coverage": 0.9905,
+      "pages": [
+        126
+      ]
+    },
+    {
+      "chapter": 96,
+      "title": "SLOWLY, IT BECOMES NORMAL",
+      "start_segment_index": 801,
+      "timing": "audio/ch96/timing.json",
+      "segments": 1,
+      "duration": 17.771,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        127
+      ]
+    },
+    {
+      "chapter": 97,
+      "title": "ONE DAY DAVID ASKS ME,",
+      "start_segment_index": 802,
+      "timing": "audio/ch97/timing.json",
+      "segments": 10,
+      "duration": 142.755,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        128
+      ]
+    },
+    {
+      "chapter": 98,
+      "title": "LA VUIDA RAMÍREZ SAYS",
+      "start_segment_index": 812,
+      "timing": "audio/ch98/timing.json",
+      "segments": 5,
+      "duration": 40.295,
+      "word_timing_coverage": 0.977,
+      "pages": [
+        129
+      ]
+    },
+    {
+      "chapter": 99,
+      "title": "WE TAKE OUR PENNIES",
+      "start_segment_index": 817,
+      "timing": "audio/ch99/timing.json",
+      "segments": 12,
+      "duration": 131.149,
+      "word_timing_coverage": 0.9843,
+      "pages": [
+        130,
+        131
+      ]
+    },
+    {
+      "chapter": 100,
+      "title": "AT FIRST",
+      "start_segment_index": 829,
+      "timing": "audio/ch100/timing.json",
+      "segments": 8,
+      "duration": 101.848,
+      "word_timing_coverage": 0.96,
+      "pages": [
+        132,
+        133
+      ]
+    },
+    {
+      "chapter": 101,
+      "title": "ONLY THE FARRIER",
+      "start_segment_index": 837,
+      "timing": "audio/ch101/timing.json",
+      "segments": 13,
+      "duration": 138.383,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        134,
+        135
+      ]
+    },
+    {
+      "chapter": 102,
+      "title": "EL COMITÉ DECIDES",
+      "start_segment_index": 850,
+      "timing": "audio/ch102/timing.json",
+      "segments": 18,
+      "duration": 132.89,
+      "word_timing_coverage": 0.9314,
+      "pages": [
+        136,
+        137
+      ]
+    },
+    {
+      "chapter": 103,
+      "title": "NADIE EN LA COLONIA",
+      "start_segment_index": 868,
+      "timing": "audio/ch103/timing.json",
+      "segments": 11,
+      "duration": 176.121,
+      "word_timing_coverage": 0.9506,
+      "pages": [
+        138,
+        139
+      ]
+    },
+    {
+      "chapter": 104,
+      "title": "AS THE COMITÉ FLOURISHES,",
+      "start_segment_index": 879,
+      "timing": "audio/ch104/timing.json",
+      "segments": 2,
+      "duration": 19.702,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        140
+      ]
+    },
+    {
+      "chapter": 105,
+      "title": "A FEW DAYS LATER",
+      "start_segment_index": 881,
+      "timing": "audio/ch105/timing.json",
+      "segments": 10,
+      "duration": 68.866,
+      "word_timing_coverage": 0.9714,
+      "pages": [
+        141
+      ]
+    },
+    {
+      "chapter": 106,
+      "title": "CONSUL ENRIQUE FERREIRA",
+      "start_segment_index": 891,
+      "timing": "audio/ch106/timing.json",
+      "segments": 4,
+      "duration": 46.044,
+      "word_timing_coverage": 0.9733,
+      "pages": [
+        142
+      ]
+    },
+    {
+      "chapter": 107,
+      "title": "THE PENCIL",
+      "start_segment_index": 895,
+      "timing": "audio/ch107/timing.json",
+      "segments": 5,
+      "duration": 51.735,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        143,
+        144
+      ]
+    },
+    {
+      "chapter": 108,
+      "title": "SEÑOR GONZÁLEZ",
+      "start_segment_index": 900,
+      "timing": "audio/ch108/timing.json",
+      "segments": 1,
+      "duration": 9.811,
+      "word_timing_coverage": 0.9,
+      "pages": [
+        145
+      ]
+    },
+    {
+      "chapter": 109,
+      "title": "EL CÓNSUL",
+      "start_segment_index": 901,
+      "timing": "audio/ch109/timing.json",
+      "segments": 26,
+      "duration": 308.227,
+      "word_timing_coverage": 0.9531,
+      "pages": [
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "chapter": 110,
+      "title": "THE LAWYERS",
+      "start_segment_index": 927,
+      "timing": "audio/ch110/timing.json",
+      "segments": 15,
+      "duration": 176.802,
+      "word_timing_coverage": 0.9681,
+      "pages": [
+        149,
+        150
+      ]
+    },
+    {
+      "chapter": 111,
+      "title": "THIS IS NOT UNHEARD OF,",
+      "start_segment_index": 942,
+      "timing": "audio/ch111/timing.json",
+      "segments": 20,
+      "duration": 141.657,
+      "word_timing_coverage": 0.9912,
+      "pages": [
+        151
+      ]
+    },
+    {
+      "chapter": 112,
+      "title": "I TRY NOT TO THINK TOO MUCH",
+      "start_segment_index": 962,
+      "timing": "audio/ch112/timing.json",
+      "segments": 2,
+      "duration": 20.542,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        152
+      ]
+    },
+    {
+      "chapter": 113,
+      "title": "MR. NOON AND MR. BRINKLEY",
+      "start_segment_index": 964,
+      "timing": "audio/ch113/timing.json",
+      "segments": 17,
+      "duration": 205.527,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        153,
+        154
+      ]
+    },
+    {
+      "chapter": 114,
+      "title": "EVERYONE HAS A DIFFERENT REASON",
+      "start_segment_index": 981,
+      "timing": "audio/ch114/timing.json",
+      "segments": 4,
+      "duration": 60.604,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        155
+      ]
+    },
+    {
+      "chapter": 115,
+      "title": "¡SE VENDE, SE VENDE!",
+      "start_segment_index": 985,
+      "timing": "audio/ch115/timing.json",
+      "segments": 8,
+      "duration": 143.564,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        156
+      ]
+    },
+    {
+      "chapter": 116,
+      "title": "THIN SLICES OF RED MEAT",
+      "start_segment_index": 993,
+      "timing": "audio/ch116/timing.json",
+      "segments": 5,
+      "duration": 53.495,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        157
+      ]
+    },
+    {
+      "chapter": 117,
+      "title": "A FEW DAYS LATER,",
+      "start_segment_index": 998,
+      "timing": "audio/ch117/timing.json",
+      "segments": 40,
+      "duration": 647.161,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        158,
+        159,
+        160,
+        161
+      ]
+    },
+    {
+      "chapter": 118,
+      "title": "THE MAN IN THE GRAY SUIT",
+      "start_segment_index": 1038,
+      "timing": "audio/ch118/timing.json",
+      "segments": 20,
+      "duration": 422.792,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        162,
+        163
+      ]
+    },
+    {
+      "chapter": 119,
+      "title": "AFTER DINNER, PAPÁ GASPS",
+      "start_segment_index": 1058,
+      "timing": "audio/ch119/timing.json",
+      "segments": 14,
+      "duration": 126.649,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        164,
+        165
+      ]
+    },
+    {
+      "chapter": 120,
+      "title": "I TURN AWAY FROM ANTONIO",
+      "start_segment_index": 1072,
+      "timing": "audio/ch120/timing.json",
+      "segments": 9,
+      "duration": 93.196,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        166
+      ]
+    },
+    {
+      "chapter": 121,
+      "title": "LATER, WHEN GRILLOS STOP SINGING",
+      "start_segment_index": 1081,
+      "timing": "audio/ch121/timing.json",
+      "segments": 3,
+      "duration": 35.872,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        167
+      ]
+    },
+    {
+      "chapter": 122,
+      "title": "I WAIT UNTIL",
+      "start_segment_index": 1084,
+      "timing": "audio/ch122/timing.json",
+      "segments": 6,
+      "duration": 40.666,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        168
+      ]
+    },
+    {
+      "chapter": 123,
+      "title": "A RAID",
+      "start_segment_index": 1090,
+      "timing": "audio/ch123/timing.json",
+      "segments": 1,
+      "duration": 6.931,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        169
+      ]
+    },
+    {
+      "chapter": 124,
+      "title": "ARMED MEN",
+      "start_segment_index": 1091,
+      "timing": "audio/ch124/timing.json",
+      "segments": 1,
+      "duration": 14.131,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        170
+      ]
+    },
+    {
+      "chapter": 125,
+      "title": "THEY SAY REPATRIATED,",
+      "start_segment_index": 1092,
+      "timing": "audio/ch125/timing.json",
+      "segments": 1,
+      "duration": 11.171,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        171
+      ]
+    },
+    {
+      "chapter": 126,
+      "title": "DEPORTED,",
+      "start_segment_index": 1093,
+      "timing": "audio/ch126/timing.json",
+      "segments": 1,
+      "duration": 5.371,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        172
+      ]
+    },
+    {
+      "chapter": 127,
+      "title": "I GO BACK TO BED",
+      "start_segment_index": 1094,
+      "timing": "audio/ch127/timing.json",
+      "segments": 4,
+      "duration": 31.604,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        173
+      ]
+    },
+    {
+      "chapter": 129,
+      "title": "THE MAILMAN",
+      "start_segment_index": 1098,
+      "timing": "audio/ch129/timing.json",
+      "segments": 19,
+      "duration": 290.621,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        177,
+        178
+      ]
+    },
+    {
+      "chapter": 130,
+      "title": "TRUANT.",
+      "start_segment_index": 1117,
+      "timing": "audio/ch130/timing.json",
+      "segments": 6,
+      "duration": 60.645,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        179
+      ]
+    },
+    {
+      "chapter": 131,
+      "title": "I AM NOT THE ONLY ONE",
+      "start_segment_index": 1123,
+      "timing": "audio/ch131/timing.json",
+      "segments": 1,
+      "duration": 10.651,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        180
+      ]
+    },
+    {
+      "chapter": 132,
+      "title": "I HELP MAMÁ",
+      "start_segment_index": 1124,
+      "timing": "audio/ch132/timing.json",
+      "segments": 1,
+      "duration": 15.971,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        181
+      ]
+    },
+    {
+      "chapter": 133,
+      "title": "THE LETTERS",
+      "start_segment_index": 1125,
+      "timing": "audio/ch133/timing.json",
+      "segments": 2,
+      "duration": 32.782,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        182
+      ]
+    },
+    {
+      "chapter": 134,
+      "title": "THE MAN IN THE GRAY SUIT",
+      "start_segment_index": 1127,
+      "timing": "audio/ch134/timing.json",
+      "segments": 2,
+      "duration": 43.191,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        183
+      ]
+    },
+    {
+      "chapter": 135,
+      "title": "I DO NOT REMEMBER",
+      "start_segment_index": 1129,
+      "timing": "audio/ch135/timing.json",
+      "segments": 2,
+      "duration": 17.982,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        184
+      ]
+    },
+    {
+      "chapter": 136,
+      "title": "I CANNOT UNDERSTAND",
+      "start_segment_index": 1131,
+      "timing": "audio/ch136/timing.json",
+      "segments": 6,
+      "duration": 43.415,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        185
+      ]
+    },
+    {
+      "chapter": 137,
+      "title": "THE RAID IN LEMON GROVE",
+      "start_segment_index": 1137,
+      "timing": "audio/ch137/timing.json",
+      "segments": 3,
+      "duration": 25.633,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        186
+      ]
+    },
+    {
+      "chapter": 138,
+      "title": "THERE IS NOTHING ANYONE CAN DO.",
+      "start_segment_index": 1140,
+      "timing": "audio/ch138/timing.json",
+      "segments": 8,
+      "duration": 60.122,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        187
+      ]
+    },
+    {
+      "chapter": 139,
+      "title": "WHAT IS THE POINT?",
+      "start_segment_index": 1148,
+      "timing": "audio/ch139/timing.json",
+      "segments": 2,
+      "duration": 31.391,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        188
+      ]
+    },
+    {
+      "chapter": 140,
+      "title": "THE TRAIN STATION",
+      "start_segment_index": 1150,
+      "timing": "audio/ch140/timing.json",
+      "segments": 18,
+      "duration": 216.965,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        189,
+        190,
+        191
+      ]
+    },
+    {
+      "chapter": 141,
+      "title": "I WATCH THE TRAIN",
+      "start_segment_index": 1168,
+      "timing": "audio/ch141/timing.json",
+      "segments": 10,
+      "duration": 67.457,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        192,
+        193
+      ]
+    },
+    {
+      "chapter": 142,
+      "title": "THE DAY AFTER,",
+      "start_segment_index": 1178,
+      "timing": "audio/ch142/timing.json",
+      "segments": 7,
+      "duration": 57.357,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        194
+      ]
+    },
+    {
+      "chapter": 143,
+      "title": "WHEN MR. NOON AND MR. BRINKLEY COME",
+      "start_segment_index": 1185,
+      "timing": "audio/ch143/timing.json",
+      "segments": 6,
+      "duration": 69.071,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        195
+      ]
+    },
+    {
+      "chapter": 144,
+      "title": "I AM NOT SUPPOSED TO ACT LIKE THIS,",
+      "start_segment_index": 1191,
+      "timing": "audio/ch144/timing.json",
+      "segments": 9,
+      "duration": 91.617,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        196
+      ]
+    },
+    {
+      "chapter": 145,
+      "title": "I WATCH MR. NOON AND MR. BRINKLEY",
+      "start_segment_index": 1200,
+      "timing": "audio/ch145/timing.json",
+      "segments": 3,
+      "duration": 24.041,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        197
+      ]
+    },
+    {
+      "chapter": 146,
+      "title": "WHEN I AM DONE",
+      "start_segment_index": 1203,
+      "timing": "audio/ch146/timing.json",
+      "segments": 7,
+      "duration": 79.105,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        198
+      ]
+    },
+    {
+      "chapter": 147,
+      "title": "AFTER I VISIT DAVID’S HOUSE,",
+      "start_segment_index": 1210,
+      "timing": "audio/ch147/timing.json",
+      "segments": 10,
+      "duration": 70.049,
+      "word_timing_coverage": 1.0,
+      "pages": [
+        199,
+        200
+      ]
     }
   ],
   "skipped_segments": [
     "c52-st01-s20",
     "c76-st05-s02"
   ],
-  "total_segments": 649,
-  "total_duration": 2538.632,
-  "word_timing_coverage": 0.9918
+  "total_segments": 1220,
+  "total_duration": 8879.035,
+  "word_timing_coverage": 0.9891
 }

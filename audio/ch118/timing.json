@@ -1,0 +1,1909 @@
+{
+  "chapter": 118,
+  "title": "THE MAN IN THE GRAY SUIT",
+  "duration": 422.792,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1040,
+      "chapter": 118,
+      "sentence_id": "c118-st01-s01",
+      "paragraph_id": "c118-st01",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE MAN IN THE GRAY SUIT does not leave la colonia.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST01-S01_ROBERTO_603100e76c10.mp3",
+      "original_duration": 25.531,
+      "trim_start": 0.0,
+      "trim_end": 25.51,
+      "duration": 25.51,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c118-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.19,
+          "end": 2.089,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 1,
+          "text": "MAN",
+          "start": 2.089,
+          "end": 3.988,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 2,
+          "text": "IN",
+          "start": 3.988,
+          "end": 5.254,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 3,
+          "text": "THE",
+          "start": 5.254,
+          "end": 7.153,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 4,
+          "text": "GRAY",
+          "start": 7.153,
+          "end": 9.685,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 5,
+          "text": "SUIT",
+          "start": 9.685,
+          "end": 12.217,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 6,
+          "text": "does",
+          "start": 12.217,
+          "end": 14.749,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 7,
+          "text": "not",
+          "start": 14.749,
+          "end": 16.648,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 8,
+          "text": "leave",
+          "start": 16.648,
+          "end": 19.813,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 9,
+          "text": "la",
+          "start": 19.813,
+          "end": 21.079,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s01",
+          "word": 10,
+          "text": "colonia",
+          "start": 21.079,
+          "end": 25.51,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1041,
+      "chapter": 118,
+      "sentence_id": "c118-st01-s02",
+      "paragraph_id": "c118-st01",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He goes to different houses all afternoon.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST01-S02_ROBERTO_3102194e59e7.mp3",
+      "original_duration": 26.211,
+      "trim_start": 0.17,
+      "trim_end": 26.211,
+      "duration": 26.041,
+      "offset": 25.51,
+      "words": [
+        {
+          "sentence": "c118-st01-s02",
+          "word": 0,
+          "text": "He",
+          "start": 0.17,
+          "end": 1.651,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s02",
+          "word": 1,
+          "text": "goes",
+          "start": 1.651,
+          "end": 4.612,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s02",
+          "word": 2,
+          "text": "to",
+          "start": 4.612,
+          "end": 6.092,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s02",
+          "word": 3,
+          "text": "different",
+          "start": 6.092,
+          "end": 12.755,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s02",
+          "word": 4,
+          "text": "houses",
+          "start": 12.755,
+          "end": 17.197,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s02",
+          "word": 5,
+          "text": "all",
+          "start": 17.197,
+          "end": 19.417,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st01-s02",
+          "word": 6,
+          "text": "afternoon",
+          "start": 19.417,
+          "end": 26.08,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1042,
+      "chapter": 118,
+      "sentence_id": "c118-st02-s01",
+      "paragraph_id": "c118-st02",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "That evening people file in and out of our front door, telling Papá what he said.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST02-S01_ROBERTO_8be0b2fb2b72.mp3",
+      "original_duration": 6.451,
+      "trim_start": 0.0,
+      "trim_end": 6.38,
+      "duration": 6.38,
+      "offset": 51.551,
+      "words": [
+        {
+          "sentence": "c118-st02-s01",
+          "word": 0,
+          "text": "That",
+          "start": 0.16,
+          "end": 0.549,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 1,
+          "text": "evening",
+          "start": 0.549,
+          "end": 1.229,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 2,
+          "text": "people",
+          "start": 1.229,
+          "end": 1.812,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 3,
+          "text": "file",
+          "start": 1.812,
+          "end": 2.201,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 4,
+          "text": "in",
+          "start": 2.201,
+          "end": 2.395,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.395,
+          "end": 2.687,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 6,
+          "text": "out",
+          "start": 2.687,
+          "end": 2.978,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 7,
+          "text": "of",
+          "start": 2.978,
+          "end": 3.173,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 8,
+          "text": "our",
+          "start": 3.173,
+          "end": 3.464,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 9,
+          "text": "front",
+          "start": 3.464,
+          "end": 3.95,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 10,
+          "text": "door",
+          "start": 3.95,
+          "end": 4.339,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 11,
+          "text": "telling",
+          "start": 4.339,
+          "end": 5.019,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 12,
+          "text": "Papá",
+          "start": 5.019,
+          "end": 5.408,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 13,
+          "text": "what",
+          "start": 5.408,
+          "end": 5.797,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 14,
+          "text": "he",
+          "start": 5.797,
+          "end": 5.991,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s01",
+          "word": 15,
+          "text": "said",
+          "start": 5.991,
+          "end": 6.38,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1043,
+      "chapter": 118,
+      "sentence_id": "c118-st02-s02",
+      "paragraph_id": "c118-st02",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "neighbor_colonia",
+      "speaker": "La Colonia Neighbor",
+      "voice": "Kore",
+      "kind": "dialogue",
+      "text": "They said they’re calling emigración if we don’t send our kids to la caballeriza.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST02-S02_NEIGHBOR_COLONIA_c750623341df.mp3",
+      "original_duration": 94.451,
+      "trim_start": 0.21,
+      "trim_end": 94.451,
+      "duration": 94.241,
+      "offset": 57.931,
+      "words": [
+        {
+          "sentence": "c118-st02-s02",
+          "word": 0,
+          "text": "They",
+          "start": 0.21,
+          "end": 5.834,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 1,
+          "text": "said",
+          "start": 5.834,
+          "end": 11.458,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 2,
+          "text": "they’re",
+          "start": 11.458,
+          "end": 21.3,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 3,
+          "text": "calling",
+          "start": 21.3,
+          "end": 31.141,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 4,
+          "text": "emigración",
+          "start": 31.141,
+          "end": 45.201,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 5,
+          "text": "if",
+          "start": 45.201,
+          "end": 48.013,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 6,
+          "text": "we",
+          "start": 48.013,
+          "end": 50.825,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 7,
+          "text": "don’t",
+          "start": 50.825,
+          "end": 57.855,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 8,
+          "text": "send",
+          "start": 57.855,
+          "end": 63.479,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 9,
+          "text": "our",
+          "start": 63.479,
+          "end": 67.697,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 10,
+          "text": "kids",
+          "start": 67.697,
+          "end": 73.32,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 11,
+          "text": "to",
+          "start": 73.32,
+          "end": 76.132,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 12,
+          "text": "la",
+          "start": 76.132,
+          "end": 78.944,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st02-s02",
+          "word": 13,
+          "text": "caballeriza",
+          "start": 78.944,
+          "end": 94.41,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1044,
+      "chapter": 118,
+      "sentence_id": "c118-st03-s01",
+      "paragraph_id": "c118-st03",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Veins pulse in necks as they speak.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST03-S01_ROBERTO_4c09da394676.mp3",
+      "original_duration": 3.531,
+      "trim_start": 0.0,
+      "trim_end": 3.01,
+      "duration": 3.01,
+      "offset": 152.172,
+      "words": [
+        {
+          "sentence": "c118-st03-s01",
+          "word": 0,
+          "text": "Veins",
+          "start": 0.16,
+          "end": 0.669,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s01",
+          "word": 1,
+          "text": "pulse",
+          "start": 0.669,
+          "end": 1.178,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s01",
+          "word": 2,
+          "text": "in",
+          "start": 1.178,
+          "end": 1.381,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s01",
+          "word": 3,
+          "text": "necks",
+          "start": 1.381,
+          "end": 1.89,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s01",
+          "word": 4,
+          "text": "as",
+          "start": 1.89,
+          "end": 2.094,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s01",
+          "word": 5,
+          "text": "they",
+          "start": 2.094,
+          "end": 2.501,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s01",
+          "word": 6,
+          "text": "speak",
+          "start": 2.501,
+          "end": 3.01,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1045,
+      "chapter": 118,
+      "sentence_id": "c118-st03-s02",
+      "paragraph_id": "c118-st03",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "neighbor_colonia",
+      "speaker": "La Colonia Neighbor",
+      "voice": "Kore",
+      "kind": "dialogue",
+      "text": "Mi jefe says if he finds out I’m part of this, I’ll lose my job.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST03-S02_NEIGHBOR_COLONIA_a9a572389d08.mp3",
+      "original_duration": 5.611,
+      "trim_start": 0.2,
+      "trim_end": 5.611,
+      "duration": 5.411,
+      "offset": 155.182,
+      "words": [
+        {
+          "sentence": "c118-st03-s02",
+          "word": 0,
+          "text": "Mi",
+          "start": 0.2,
+          "end": 0.423,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 1,
+          "text": "jefe",
+          "start": 0.423,
+          "end": 0.869,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 2,
+          "text": "says",
+          "start": 0.869,
+          "end": 1.315,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 3,
+          "text": "if",
+          "start": 1.315,
+          "end": 1.537,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 4,
+          "text": "he",
+          "start": 1.537,
+          "end": 1.76,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 5,
+          "text": "finds",
+          "start": 1.76,
+          "end": 2.318,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 6,
+          "text": "out",
+          "start": 2.318,
+          "end": 2.652,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 7,
+          "text": "I’m",
+          "start": 2.652,
+          "end": 2.986,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 8,
+          "text": "part",
+          "start": 2.986,
+          "end": 3.432,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 9,
+          "text": "of",
+          "start": 3.432,
+          "end": 3.655,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 10,
+          "text": "this",
+          "start": 3.655,
+          "end": 4.101,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 11,
+          "text": "I’ll",
+          "start": 4.101,
+          "end": 4.547,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 12,
+          "text": "lose",
+          "start": 4.547,
+          "end": 4.993,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 13,
+          "text": "my",
+          "start": 4.993,
+          "end": 5.216,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st03-s02",
+          "word": 14,
+          "text": "job",
+          "start": 5.216,
+          "end": 5.55,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1046,
+      "chapter": 118,
+      "sentence_id": "c118-st04-s01",
+      "paragraph_id": "c118-st04",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá murmurs comforting words, but they are not enough for some.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST04-S01_ROBERTO_4cda8515a24b.mp3",
+      "original_duration": 4.971,
+      "trim_start": 0.0,
+      "trim_end": 4.78,
+      "duration": 4.78,
+      "offset": 160.593,
+      "words": [
+        {
+          "sentence": "c118-st04-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.21,
+          "end": 0.562,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 1,
+          "text": "murmurs",
+          "start": 0.562,
+          "end": 1.177,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 2,
+          "text": "comforting",
+          "start": 1.177,
+          "end": 2.056,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 3,
+          "text": "words",
+          "start": 2.056,
+          "end": 2.495,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 4,
+          "text": "but",
+          "start": 2.495,
+          "end": 2.759,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 5,
+          "text": "they",
+          "start": 2.759,
+          "end": 3.11,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 6,
+          "text": "are",
+          "start": 3.11,
+          "end": 3.374,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 7,
+          "text": "not",
+          "start": 3.374,
+          "end": 3.638,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 8,
+          "text": "enough",
+          "start": 3.638,
+          "end": 4.165,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 9,
+          "text": "for",
+          "start": 4.165,
+          "end": 4.428,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s01",
+          "word": 10,
+          "text": "some",
+          "start": 4.428,
+          "end": 4.78,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1047,
+      "chapter": 118,
+      "sentence_id": "c118-st04-s02",
+      "paragraph_id": "c118-st04",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "neighbor_colonia",
+      "speaker": "La Colonia Neighbor",
+      "voice": "Kore",
+      "kind": "dialogue",
+      "text": "It’s easy for you to say that.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST04-S02_NEIGHBOR_COLONIA_0999d7d077f5.mp3",
+      "original_duration": 8.091,
+      "trim_start": 0.19,
+      "trim_end": 8.091,
+      "duration": 7.901,
+      "offset": 165.373,
+      "words": [
+        {
+          "sentence": "c118-st04-s02",
+          "word": 0,
+          "text": "It’s",
+          "start": 0.19,
+          "end": 1.564,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s02",
+          "word": 1,
+          "text": "easy",
+          "start": 1.564,
+          "end": 2.938,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s02",
+          "word": 2,
+          "text": "for",
+          "start": 2.938,
+          "end": 3.968,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s02",
+          "word": 3,
+          "text": "you",
+          "start": 3.968,
+          "end": 4.999,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s02",
+          "word": 4,
+          "text": "to",
+          "start": 4.999,
+          "end": 5.686,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s02",
+          "word": 5,
+          "text": "say",
+          "start": 5.686,
+          "end": 6.716,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st04-s02",
+          "word": 6,
+          "text": "that",
+          "start": 6.716,
+          "end": 8.09,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1048,
+      "chapter": 118,
+      "sentence_id": "c118-st05-s01",
+      "paragraph_id": "c118-st05",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá sends me to my room when voices start bouncing off the walls.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST05-S01_ROBERTO_797bf98b4bb0.mp3",
+      "original_duration": 12.851,
+      "trim_start": 0.0,
+      "trim_end": 12.79,
+      "duration": 12.79,
+      "offset": 173.274,
+      "words": [
+        {
+          "sentence": "c118-st05-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.21,
+          "end": 1.159,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 1,
+          "text": "sends",
+          "start": 1.159,
+          "end": 2.346,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 2,
+          "text": "me",
+          "start": 2.346,
+          "end": 2.821,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 3,
+          "text": "to",
+          "start": 2.821,
+          "end": 3.296,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 4,
+          "text": "my",
+          "start": 3.296,
+          "end": 3.77,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 5,
+          "text": "room",
+          "start": 3.77,
+          "end": 4.72,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 6,
+          "text": "when",
+          "start": 4.72,
+          "end": 5.669,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 7,
+          "text": "voices",
+          "start": 5.669,
+          "end": 7.093,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 8,
+          "text": "start",
+          "start": 7.093,
+          "end": 8.28,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 9,
+          "text": "bouncing",
+          "start": 8.28,
+          "end": 10.179,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 10,
+          "text": "off",
+          "start": 10.179,
+          "end": 10.891,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 11,
+          "text": "the",
+          "start": 10.891,
+          "end": 11.603,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s01",
+          "word": 12,
+          "text": "walls",
+          "start": 11.603,
+          "end": 12.79,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1049,
+      "chapter": 118,
+      "sentence_id": "c118-st05-s02",
+      "paragraph_id": "c118-st05",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "We have to stick together,",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST05-S02_ROBERTO_729e2d461830.mp3",
+      "original_duration": 30.331,
+      "trim_start": 0.17,
+      "trim_end": 30.331,
+      "duration": 30.161,
+      "offset": 186.064,
+      "words": [
+        {
+          "sentence": "c118-st05-s02",
+          "word": 0,
+          "text": "We",
+          "start": 0.17,
+          "end": 3.042,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s02",
+          "word": 1,
+          "text": "have",
+          "start": 3.042,
+          "end": 8.787,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s02",
+          "word": 2,
+          "text": "to",
+          "start": 8.787,
+          "end": 11.66,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s02",
+          "word": 3,
+          "text": "stick",
+          "start": 11.66,
+          "end": 18.841,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s02",
+          "word": 4,
+          "text": "together",
+          "start": 18.841,
+          "end": 30.331,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1050,
+      "chapter": 118,
+      "sentence_id": "c118-st05-s03",
+      "paragraph_id": "c118-st05",
+      "scene_ids": [
+        "p162"
+      ],
+      "pages": [
+        162
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say before I leave.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST05-S03_ROBERTO_a1be00ccc555.mp3",
+      "original_duration": 2.211,
+      "trim_start": 0.16,
+      "trim_end": 2.211,
+      "duration": 2.051,
+      "offset": 216.225,
+      "words": [
+        {
+          "sentence": "c118-st05-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.16,
+          "end": 0.279,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s03",
+          "word": 1,
+          "text": "say",
+          "start": 0.279,
+          "end": 0.635,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s03",
+          "word": 2,
+          "text": "before",
+          "start": 0.635,
+          "end": 1.348,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s03",
+          "word": 3,
+          "text": "I",
+          "start": 1.348,
+          "end": 1.466,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st05-s03",
+          "word": 4,
+          "text": "leave",
+          "start": 1.466,
+          "end": 2.06,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1051,
+      "chapter": 118,
+      "sentence_id": "c118-st06-s01",
+      "paragraph_id": "c118-st06",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "No one seems to care about what I have to say.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST06-S01_ROBERTO_a248300e445e.mp3",
+      "original_duration": 24.851,
+      "trim_start": 0.0,
+      "trim_end": 24.851,
+      "duration": 24.851,
+      "offset": 218.276,
+      "words": [
+        {
+          "sentence": "c118-st06-s01",
+          "word": 0,
+          "text": "No",
+          "start": 0.2,
+          "end": 1.604,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 1,
+          "text": "one",
+          "start": 1.604,
+          "end": 3.71,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 2,
+          "text": "seems",
+          "start": 3.71,
+          "end": 7.22,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 3,
+          "text": "to",
+          "start": 7.22,
+          "end": 8.624,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 4,
+          "text": "care",
+          "start": 8.624,
+          "end": 11.432,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 5,
+          "text": "about",
+          "start": 11.432,
+          "end": 14.942,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 6,
+          "text": "what",
+          "start": 14.942,
+          "end": 17.75,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 7,
+          "text": "I",
+          "start": 17.75,
+          "end": 18.452,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 8,
+          "text": "have",
+          "start": 18.452,
+          "end": 21.26,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 9,
+          "text": "to",
+          "start": 21.26,
+          "end": 22.664,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st06-s01",
+          "word": 10,
+          "text": "say",
+          "start": 22.664,
+          "end": 24.77,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1052,
+      "chapter": 118,
+      "sentence_id": "c118-st07-s01",
+      "paragraph_id": "c118-st07",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I always thought we were more than neighbors.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST07-S01_ROBERTO_78f6e909b13b.mp3",
+      "original_duration": 17.291,
+      "trim_start": 0.0,
+      "trim_end": 17.291,
+      "duration": 17.291,
+      "offset": 243.127,
+      "words": [
+        {
+          "sentence": "c118-st07-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.2,
+          "end": 0.662,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 1,
+          "text": "always",
+          "start": 0.662,
+          "end": 3.433,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 2,
+          "text": "thought",
+          "start": 3.433,
+          "end": 6.667,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 3,
+          "text": "we",
+          "start": 6.667,
+          "end": 7.591,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 4,
+          "text": "were",
+          "start": 7.591,
+          "end": 9.438,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 5,
+          "text": "more",
+          "start": 9.438,
+          "end": 11.286,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 6,
+          "text": "than",
+          "start": 11.286,
+          "end": 13.134,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s01",
+          "word": 7,
+          "text": "neighbors",
+          "start": 13.134,
+          "end": 17.291,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1053,
+      "chapter": 118,
+      "sentence_id": "c118-st07-s02",
+      "paragraph_id": "c118-st07",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We are tíos and tías, primos and primas, padrinos and madrinas.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST07-S02_ROBERTO_96df49c0c490.mp3",
+      "original_duration": 6.731,
+      "trim_start": 0.17,
+      "trim_end": 6.731,
+      "duration": 6.561,
+      "offset": 260.418,
+      "words": [
+        {
+          "sentence": "c118-st07-s02",
+          "word": 0,
+          "text": "We",
+          "start": 0.17,
+          "end": 0.43,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 1,
+          "text": "are",
+          "start": 0.43,
+          "end": 0.82,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 2,
+          "text": "tíos",
+          "start": 0.82,
+          "end": 1.34,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 3,
+          "text": "and",
+          "start": 1.34,
+          "end": 1.73,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 4,
+          "text": "tías",
+          "start": 1.73,
+          "end": 2.25,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 5,
+          "text": "primos",
+          "start": 2.25,
+          "end": 3.03,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 6,
+          "text": "and",
+          "start": 3.03,
+          "end": 3.42,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 7,
+          "text": "primas",
+          "start": 3.42,
+          "end": 4.2,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 8,
+          "text": "padrinos",
+          "start": 4.2,
+          "end": 5.24,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 9,
+          "text": "and",
+          "start": 5.24,
+          "end": 5.63,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st07-s02",
+          "word": 10,
+          "text": "madrinas",
+          "start": 5.63,
+          "end": 6.67,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1054,
+      "chapter": 118,
+      "sentence_id": "c118-st08-s01",
+      "paragraph_id": "c118-st08",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Who are we if we are not united?",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST08-S01_ROBERTO_d43848129578.mp3",
+      "original_duration": 17.171,
+      "trim_start": 0.0,
+      "trim_end": 17.171,
+      "duration": 17.171,
+      "offset": 266.979,
+      "words": [
+        {
+          "sentence": "c118-st08-s01",
+          "word": 0,
+          "text": "Who",
+          "start": 0.0,
+          "end": 2.139,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 1,
+          "text": "are",
+          "start": 2.139,
+          "end": 4.277,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 2,
+          "text": "we",
+          "start": 4.277,
+          "end": 5.703,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 3,
+          "text": "if",
+          "start": 5.703,
+          "end": 7.129,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 4,
+          "text": "we",
+          "start": 7.129,
+          "end": 8.555,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 5,
+          "text": "are",
+          "start": 8.555,
+          "end": 10.694,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 6,
+          "text": "not",
+          "start": 10.694,
+          "end": 12.832,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st08-s01",
+          "word": 7,
+          "text": "united",
+          "start": 12.832,
+          "end": 17.11,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1055,
+      "chapter": 118,
+      "sentence_id": "c118-st09-s01",
+      "paragraph_id": "c118-st09",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We will be the newest students at la caballeriza.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST09-S01_ROBERTO_99c30438097a.mp3",
+      "original_duration": 4.051,
+      "trim_start": 0.0,
+      "trim_end": 3.83,
+      "duration": 3.83,
+      "offset": 284.15,
+      "words": [
+        {
+          "sentence": "c118-st09-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.17,
+          "end": 0.353,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 1,
+          "text": "will",
+          "start": 0.353,
+          "end": 0.719,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 2,
+          "text": "be",
+          "start": 0.719,
+          "end": 0.902,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.902,
+          "end": 1.177,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 4,
+          "text": "newest",
+          "start": 1.177,
+          "end": 1.726,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 5,
+          "text": "students",
+          "start": 1.726,
+          "end": 2.458,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 6,
+          "text": "at",
+          "start": 2.458,
+          "end": 2.641,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 7,
+          "text": "la",
+          "start": 2.641,
+          "end": 2.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s01",
+          "word": 8,
+          "text": "caballeriza",
+          "start": 2.824,
+          "end": 3.83,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1056,
+      "chapter": 118,
+      "sentence_id": "c118-st09-s02",
+      "paragraph_id": "c118-st09",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "We have to stick together,",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST09-S02_ROBERTO_97a4b79b63e8.mp3",
+      "original_duration": 8.011,
+      "trim_start": 0.2,
+      "trim_end": 7.97,
+      "duration": 7.77,
+      "offset": 287.98,
+      "words": [
+        {
+          "sentence": "c118-st09-s02",
+          "word": 0,
+          "text": "We",
+          "start": 0.2,
+          "end": 0.94,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s02",
+          "word": 1,
+          "text": "have",
+          "start": 0.94,
+          "end": 2.42,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s02",
+          "word": 2,
+          "text": "to",
+          "start": 2.42,
+          "end": 3.16,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s02",
+          "word": 3,
+          "text": "stick",
+          "start": 3.16,
+          "end": 5.01,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s02",
+          "word": 4,
+          "text": "together",
+          "start": 5.01,
+          "end": 7.97,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1057,
+      "chapter": 118,
+      "sentence_id": "c118-st09-s03",
+      "paragraph_id": "c118-st09",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I whisper again, mostly to myself.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST09-S03_ROBERTO_98b9d2c18bb7.mp3",
+      "original_duration": 16.731,
+      "trim_start": 0.24,
+      "trim_end": 16.731,
+      "duration": 16.491,
+      "offset": 295.75,
+      "words": [
+        {
+          "sentence": "c118-st09-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.849,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s03",
+          "word": 1,
+          "text": "whisper",
+          "start": 0.849,
+          "end": 5.111,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s03",
+          "word": 2,
+          "text": "again",
+          "start": 5.111,
+          "end": 8.156,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s03",
+          "word": 3,
+          "text": "mostly",
+          "start": 8.156,
+          "end": 11.809,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s03",
+          "word": 4,
+          "text": "to",
+          "start": 11.809,
+          "end": 13.027,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st09-s03",
+          "word": 5,
+          "text": "myself",
+          "start": 13.027,
+          "end": 16.68,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1058,
+      "chapter": 118,
+      "sentence_id": "c118-st10-s01",
+      "paragraph_id": "c118-st10",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Together.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST10-S01_ROBERTO_3747801ee2b5.mp3",
+      "original_duration": 8.411,
+      "trim_start": 0.0,
+      "trim_end": 7.63,
+      "duration": 7.63,
+      "offset": 312.241,
+      "words": [
+        {
+          "sentence": "c118-st10-s01",
+          "word": 0,
+          "text": "Together",
+          "start": 0.19,
+          "end": 7.63,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1059,
+      "chapter": 118,
+      "sentence_id": "c118-st10-s02",
+      "paragraph_id": "c118-st10",
+      "scene_ids": [
+        "p163"
+      ],
+      "pages": [
+        163
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I like how it sounds.",
+      "src": "audio/clips/SOLT_C118_V02_C118-ST10-S02_ROBERTO_65c37244c53e.mp3",
+      "original_duration": 103.171,
+      "trim_start": 0.25,
+      "trim_end": 103.171,
+      "duration": 102.921,
+      "offset": 319.871,
+      "words": [
+        {
+          "sentence": "c118-st10-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.25,
+          "end": 6.683,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st10-s02",
+          "word": 1,
+          "text": "like",
+          "start": 6.683,
+          "end": 32.413,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st10-s02",
+          "word": 2,
+          "text": "how",
+          "start": 32.413,
+          "end": 51.711,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st10-s02",
+          "word": 3,
+          "text": "it",
+          "start": 51.711,
+          "end": 64.576,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c118-st10-s02",
+          "word": 4,
+          "text": "sounds",
+          "start": 64.576,
+          "end": 103.171,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

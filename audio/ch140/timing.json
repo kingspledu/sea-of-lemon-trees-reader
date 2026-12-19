@@ -1,0 +1,2663 @@
+{
+  "chapter": 140,
+  "title": "THE TRAIN STATION",
+  "duration": 216.965,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1152,
+      "chapter": 140,
+      "sentence_id": "c140-st01-s01",
+      "paragraph_id": "c140-st01",
+      "scene_ids": [
+        "p189"
+      ],
+      "pages": [
+        189
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE TRAIN STATION is full of people waving white handkerchiefs, saying goodbye in English and Spanish.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST01-S01_ROBERTO_53ba7454e677.mp3",
+      "original_duration": 9.331,
+      "trim_start": 0.0,
+      "trim_end": 9.331,
+      "duration": 9.331,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c140-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.16,
+          "end": 0.48,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 1,
+          "text": "TRAIN",
+          "start": 0.48,
+          "end": 1.014,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 2,
+          "text": "STATION",
+          "start": 1.014,
+          "end": 1.761,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 3,
+          "text": "is",
+          "start": 1.761,
+          "end": 1.974,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 4,
+          "text": "full",
+          "start": 1.974,
+          "end": 2.401,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 5,
+          "text": "of",
+          "start": 2.401,
+          "end": 2.614,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 6,
+          "text": "people",
+          "start": 2.614,
+          "end": 3.254,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 7,
+          "text": "waving",
+          "start": 3.254,
+          "end": 3.895,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 8,
+          "text": "white",
+          "start": 3.895,
+          "end": 4.428,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 9,
+          "text": "handkerchiefs",
+          "start": 4.428,
+          "end": 5.815,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 10,
+          "text": "saying",
+          "start": 5.815,
+          "end": 6.456,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 11,
+          "text": "goodbye",
+          "start": 6.456,
+          "end": 7.203,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 12,
+          "text": "in",
+          "start": 7.203,
+          "end": 7.416,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 13,
+          "text": "English",
+          "start": 7.416,
+          "end": 8.163,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 14,
+          "text": "and",
+          "start": 8.163,
+          "end": 8.483,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st01-s01",
+          "word": 15,
+          "text": "Spanish",
+          "start": 8.483,
+          "end": 9.23,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1153,
+      "chapter": 140,
+      "sentence_id": "c140-st02-s01",
+      "paragraph_id": "c140-st02",
+      "scene_ids": [
+        "p189"
+      ],
+      "pages": [
+        189
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I help David and his mamá load up their whole lives, packed in tattered bags and suitcases, onto the train car.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST02-S01_ROBERTO_428e5c23c1fa.mp3",
+      "original_duration": 10.211,
+      "trim_start": 0.0,
+      "trim_end": 10.211,
+      "duration": 10.211,
+      "offset": 9.331,
+      "words": [
+        {
+          "sentence": "c140-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.56,
+          "end": 0.67,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 1,
+          "text": "help",
+          "start": 0.67,
+          "end": 1.108,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 2,
+          "text": "David",
+          "start": 1.108,
+          "end": 1.657,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.657,
+          "end": 1.986,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 4,
+          "text": "his",
+          "start": 1.986,
+          "end": 2.315,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 5,
+          "text": "mamá",
+          "start": 2.315,
+          "end": 2.753,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 6,
+          "text": "load",
+          "start": 2.753,
+          "end": 3.192,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 7,
+          "text": "up",
+          "start": 3.192,
+          "end": 3.411,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 8,
+          "text": "their",
+          "start": 3.411,
+          "end": 3.96,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 9,
+          "text": "whole",
+          "start": 3.96,
+          "end": 4.508,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 10,
+          "text": "lives",
+          "start": 4.508,
+          "end": 5.056,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 11,
+          "text": "packed",
+          "start": 5.056,
+          "end": 5.715,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 12,
+          "text": "in",
+          "start": 5.715,
+          "end": 5.934,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 13,
+          "text": "tattered",
+          "start": 5.934,
+          "end": 6.811,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 14,
+          "text": "bags",
+          "start": 6.811,
+          "end": 7.25,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 15,
+          "text": "and",
+          "start": 7.25,
+          "end": 7.579,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 16,
+          "text": "suitcases",
+          "start": 7.579,
+          "end": 8.566,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 17,
+          "text": "onto",
+          "start": 8.566,
+          "end": 9.005,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 18,
+          "text": "the",
+          "start": 9.005,
+          "end": 9.334,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 19,
+          "text": "train",
+          "start": 9.334,
+          "end": 9.882,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st02-s01",
+          "word": 20,
+          "text": "car",
+          "start": 9.882,
+          "end": 10.211,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1154,
+      "chapter": 140,
+      "sentence_id": "c140-st03-s01",
+      "paragraph_id": "c140-st03",
+      "scene_ids": [
+        "p189"
+      ],
+      "pages": [
+        189
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I tell myself that they are only leaving for a short while, that they will be back soon.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST03-S01_ROBERTO_02089d5fb1e4.mp3",
+      "original_duration": 6.131,
+      "trim_start": 0.0,
+      "trim_end": 6.131,
+      "duration": 6.131,
+      "offset": 19.542,
+      "words": [
+        {
+          "sentence": "c140-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.21,
+          "end": 0.295,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 1,
+          "text": "tell",
+          "start": 0.295,
+          "end": 0.633,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 2,
+          "text": "myself",
+          "start": 0.633,
+          "end": 1.141,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 3,
+          "text": "that",
+          "start": 1.141,
+          "end": 1.48,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 4,
+          "text": "they",
+          "start": 1.48,
+          "end": 1.818,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 5,
+          "text": "are",
+          "start": 1.818,
+          "end": 2.072,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 6,
+          "text": "only",
+          "start": 2.072,
+          "end": 2.411,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 7,
+          "text": "leaving",
+          "start": 2.411,
+          "end": 3.003,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 8,
+          "text": "for",
+          "start": 3.003,
+          "end": 3.257,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.257,
+          "end": 3.342,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 10,
+          "text": "short",
+          "start": 3.342,
+          "end": 3.765,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 11,
+          "text": "while",
+          "start": 3.765,
+          "end": 4.188,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 12,
+          "text": "that",
+          "start": 4.188,
+          "end": 4.527,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 13,
+          "text": "they",
+          "start": 4.527,
+          "end": 4.865,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 14,
+          "text": "will",
+          "start": 4.865,
+          "end": 5.204,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 15,
+          "text": "be",
+          "start": 5.204,
+          "end": 5.373,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 16,
+          "text": "back",
+          "start": 5.373,
+          "end": 5.711,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st03-s01",
+          "word": 17,
+          "text": "soon",
+          "start": 5.711,
+          "end": 6.05,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1155,
+      "chapter": 140,
+      "sentence_id": "c140-st04-s01",
+      "paragraph_id": "c140-st04",
+      "scene_ids": [
+        "p189"
+      ],
+      "pages": [
+        189
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My mind doesn’t believe this lie but it’s enough to keep me going.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST04-S01_ROBERTO_27fdcdd64494.mp3",
+      "original_duration": 6.371,
+      "trim_start": 0.0,
+      "trim_end": 6.371,
+      "duration": 6.371,
+      "offset": 25.673,
+      "words": [
+        {
+          "sentence": "c140-st04-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.19,
+          "end": 0.39,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 1,
+          "text": "mind",
+          "start": 0.39,
+          "end": 0.791,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 2,
+          "text": "doesn’t",
+          "start": 0.791,
+          "end": 1.492,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 3,
+          "text": "believe",
+          "start": 1.492,
+          "end": 2.194,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 4,
+          "text": "this",
+          "start": 2.194,
+          "end": 2.595,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 5,
+          "text": "lie",
+          "start": 2.595,
+          "end": 2.895,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 6,
+          "text": "but",
+          "start": 2.895,
+          "end": 3.196,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 7,
+          "text": "it’s",
+          "start": 3.196,
+          "end": 3.596,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 8,
+          "text": "enough",
+          "start": 3.596,
+          "end": 4.198,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 9,
+          "text": "to",
+          "start": 4.198,
+          "end": 4.398,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 10,
+          "text": "keep",
+          "start": 4.398,
+          "end": 4.799,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 11,
+          "text": "me",
+          "start": 4.799,
+          "end": 4.999,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st04-s01",
+          "word": 12,
+          "text": "going",
+          "start": 4.999,
+          "end": 5.5,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1156,
+      "chapter": 140,
+      "sentence_id": "c140-st05-s01",
+      "paragraph_id": "c140-st05",
+      "scene_ids": [
+        "p189",
+        "p190"
+      ],
+      "pages": [
+        189,
+        190
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It isn’t until Señora Ruiz kisses my forehead and David hugs me one last time and whispers adiós that I truly understand from the tips of my toes to the ends of my hair that I might not ever see them again, and it’s like a hundred horses stacked on my chest.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST05-S01_ROBERTO_f4866b689336.mp3",
+      "original_duration": 21.611,
+      "trim_start": 0.0,
+      "trim_end": 21.611,
+      "duration": 21.611,
+      "offset": 32.044,
+      "words": [
+        {
+          "sentence": "c140-st05-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.21,
+          "end": 0.418,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 1,
+          "text": "isn’t",
+          "start": 0.418,
+          "end": 0.939,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 2,
+          "text": "until",
+          "start": 0.939,
+          "end": 1.46,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 3,
+          "text": "Señora",
+          "start": 1.46,
+          "end": 2.086,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 4,
+          "text": "Ruiz",
+          "start": 2.086,
+          "end": 2.502,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 5,
+          "text": "kisses",
+          "start": 2.502,
+          "end": 3.127,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 6,
+          "text": "my",
+          "start": 3.127,
+          "end": 3.336,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 7,
+          "text": "forehead",
+          "start": 3.336,
+          "end": 4.169,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 8,
+          "text": "and",
+          "start": 4.169,
+          "end": 4.482,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 9,
+          "text": "David",
+          "start": 4.482,
+          "end": 5.003,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 10,
+          "text": "hugs",
+          "start": 5.003,
+          "end": 5.42,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 11,
+          "text": "me",
+          "start": 5.42,
+          "end": 5.628,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 12,
+          "text": "one",
+          "start": 5.628,
+          "end": 5.941,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 13,
+          "text": "last",
+          "start": 5.941,
+          "end": 6.358,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 14,
+          "text": "time",
+          "start": 6.358,
+          "end": 6.774,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 15,
+          "text": "and",
+          "start": 6.774,
+          "end": 7.087,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 16,
+          "text": "whispers",
+          "start": 7.087,
+          "end": 7.92,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 17,
+          "text": "adiós",
+          "start": 7.92,
+          "end": 8.441,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 18,
+          "text": "that",
+          "start": 8.441,
+          "end": 8.858,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 19,
+          "text": "I",
+          "start": 8.858,
+          "end": 8.962,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 20,
+          "text": "truly",
+          "start": 8.962,
+          "end": 9.483,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 21,
+          "text": "understand",
+          "start": 9.483,
+          "end": 10.525,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 22,
+          "text": "from",
+          "start": 10.525,
+          "end": 10.942,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 23,
+          "text": "the",
+          "start": 10.942,
+          "end": 11.255,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 24,
+          "text": "tips",
+          "start": 11.255,
+          "end": 11.671,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 25,
+          "text": "of",
+          "start": 11.671,
+          "end": 11.88,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 26,
+          "text": "my",
+          "start": 11.88,
+          "end": 12.088,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 27,
+          "text": "toes",
+          "start": 12.088,
+          "end": 12.505,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 28,
+          "text": "to",
+          "start": 12.505,
+          "end": 12.713,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 29,
+          "text": "the",
+          "start": 12.713,
+          "end": 13.026,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 30,
+          "text": "ends",
+          "start": 13.026,
+          "end": 13.443,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 31,
+          "text": "of",
+          "start": 13.443,
+          "end": 13.651,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 32,
+          "text": "my",
+          "start": 13.651,
+          "end": 13.86,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 33,
+          "text": "hair",
+          "start": 13.86,
+          "end": 14.276,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 34,
+          "text": "that",
+          "start": 14.276,
+          "end": 14.693,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 35,
+          "text": "I",
+          "start": 14.693,
+          "end": 14.797,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 36,
+          "text": "might",
+          "start": 14.797,
+          "end": 15.318,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 37,
+          "text": "not",
+          "start": 15.318,
+          "end": 15.631,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 38,
+          "text": "ever",
+          "start": 15.631,
+          "end": 16.048,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 39,
+          "text": "see",
+          "start": 16.048,
+          "end": 16.36,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 40,
+          "text": "them",
+          "start": 16.36,
+          "end": 16.777,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 41,
+          "text": "again",
+          "start": 16.777,
+          "end": 17.298,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 42,
+          "text": "and",
+          "start": 17.298,
+          "end": 17.611,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 43,
+          "text": "it’s",
+          "start": 17.611,
+          "end": 18.027,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 44,
+          "text": "like",
+          "start": 18.027,
+          "end": 18.444,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 45,
+          "text": "a",
+          "start": 18.444,
+          "end": 18.548,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 46,
+          "text": "hundred",
+          "start": 18.548,
+          "end": 19.278,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 47,
+          "text": "horses",
+          "start": 19.278,
+          "end": 19.903,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 48,
+          "text": "stacked",
+          "start": 19.903,
+          "end": 20.632,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 49,
+          "text": "on",
+          "start": 20.632,
+          "end": 20.841,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 50,
+          "text": "my",
+          "start": 20.841,
+          "end": 21.049,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st05-s01",
+          "word": 51,
+          "text": "chest",
+          "start": 21.049,
+          "end": 21.57,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1157,
+      "chapter": 140,
+      "sentence_id": "c140-st06-s01",
+      "paragraph_id": "c140-st06",
+      "scene_ids": [
+        "p190"
+      ],
+      "pages": [
+        190
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David and his family board the train, find their seats, and lean out the window, hands searching outward, trying to extend this goodbye just a little longer.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST06-S01_ROBERTO_7e3e3dc25a08.mp3",
+      "original_duration": 14.411,
+      "trim_start": 0.0,
+      "trim_end": 14.411,
+      "duration": 14.411,
+      "offset": 53.655,
+      "words": [
+        {
+          "sentence": "c140-st06-s01",
+          "word": 0,
+          "text": "David",
+          "start": 0.2,
+          "end": 0.763,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.763,
+          "end": 1.102,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 2,
+          "text": "his",
+          "start": 1.102,
+          "end": 1.44,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 3,
+          "text": "family",
+          "start": 1.44,
+          "end": 2.116,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 4,
+          "text": "board",
+          "start": 2.116,
+          "end": 2.679,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.679,
+          "end": 3.017,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 6,
+          "text": "train",
+          "start": 3.017,
+          "end": 3.581,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 7,
+          "text": "find",
+          "start": 3.581,
+          "end": 4.032,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 8,
+          "text": "their",
+          "start": 4.032,
+          "end": 4.595,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 9,
+          "text": "seats",
+          "start": 4.595,
+          "end": 5.159,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 10,
+          "text": "and",
+          "start": 5.159,
+          "end": 5.497,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 11,
+          "text": "lean",
+          "start": 5.497,
+          "end": 5.948,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 12,
+          "text": "out",
+          "start": 5.948,
+          "end": 6.286,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 13,
+          "text": "the",
+          "start": 6.286,
+          "end": 6.624,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 14,
+          "text": "window",
+          "start": 6.624,
+          "end": 7.3,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 15,
+          "text": "hands",
+          "start": 7.3,
+          "end": 7.863,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 16,
+          "text": "searching",
+          "start": 7.863,
+          "end": 8.878,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 17,
+          "text": "outward",
+          "start": 8.878,
+          "end": 9.667,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 18,
+          "text": "trying",
+          "start": 9.667,
+          "end": 10.343,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 19,
+          "text": "to",
+          "start": 10.343,
+          "end": 10.568,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 20,
+          "text": "extend",
+          "start": 10.568,
+          "end": 11.244,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 21,
+          "text": "this",
+          "start": 11.244,
+          "end": 11.695,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 22,
+          "text": "goodbye",
+          "start": 11.695,
+          "end": 12.484,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 23,
+          "text": "just",
+          "start": 12.484,
+          "end": 12.935,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 24,
+          "text": "a",
+          "start": 12.935,
+          "end": 13.048,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 25,
+          "text": "little",
+          "start": 13.048,
+          "end": 13.724,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st06-s01",
+          "word": 26,
+          "text": "longer",
+          "start": 13.724,
+          "end": 14.4,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1158,
+      "chapter": 140,
+      "sentence_id": "c140-st07-s01",
+      "paragraph_id": "c140-st07",
+      "scene_ids": [
+        "p190"
+      ],
+      "pages": [
+        190
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The train whistles, and the engineer yells,",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST07-S01_ROBERTO_0905b4b3bacd.mp3",
+      "original_duration": 11.331,
+      "trim_start": 0.0,
+      "trim_end": 11.24,
+      "duration": 11.24,
+      "offset": 68.066,
+      "words": [
+        {
+          "sentence": "c140-st07-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.12,
+          "end": 1.073,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s01",
+          "word": 1,
+          "text": "train",
+          "start": 1.073,
+          "end": 2.662,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s01",
+          "word": 2,
+          "text": "whistles",
+          "start": 2.662,
+          "end": 5.203,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s01",
+          "word": 3,
+          "text": "and",
+          "start": 5.203,
+          "end": 6.157,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s01",
+          "word": 4,
+          "text": "the",
+          "start": 6.157,
+          "end": 7.11,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s01",
+          "word": 5,
+          "text": "engineer",
+          "start": 7.11,
+          "end": 9.651,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s01",
+          "word": 6,
+          "text": "yells",
+          "start": 9.651,
+          "end": 11.24,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1159,
+      "chapter": 140,
+      "sentence_id": "c140-st07-s02",
+      "paragraph_id": "c140-st07",
+      "scene_ids": [
+        "p190"
+      ],
+      "pages": [
+        190
+      ],
+      "cast_id": "train_engineer",
+      "speaker": "Train Engineer",
+      "voice": "Gacrux",
+      "kind": "dialogue",
+      "text": "All aboard!",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST07-S02_TRAIN_ENGINEER_a0b516c74160.mp3",
+      "original_duration": 7.331,
+      "trim_start": 0.18,
+      "trim_end": 7.331,
+      "duration": 7.151,
+      "offset": 79.306,
+      "words": [
+        {
+          "sentence": "c140-st07-s02",
+          "word": 0,
+          "text": "All",
+          "start": 0.18,
+          "end": 2.533,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st07-s02",
+          "word": 1,
+          "text": "aboard",
+          "start": 2.533,
+          "end": 7.24,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1160,
+      "chapter": 140,
+      "sentence_id": "c140-st08-s01",
+      "paragraph_id": "c140-st08",
+      "scene_ids": [
+        "p190"
+      ],
+      "pages": [
+        190
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The engines roar to life, and this moment begins unraveling at the speed of light.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST08-S01_ROBERTO_eb968b6960f3.mp3",
+      "original_duration": 8.051,
+      "trim_start": 0.0,
+      "trim_end": 8.051,
+      "duration": 8.051,
+      "offset": 86.457,
+      "words": [
+        {
+          "sentence": "c140-st08-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.16,
+          "end": 0.517,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 1,
+          "text": "engines",
+          "start": 0.517,
+          "end": 1.349,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 2,
+          "text": "roar",
+          "start": 1.349,
+          "end": 1.825,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 3,
+          "text": "to",
+          "start": 1.825,
+          "end": 2.063,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 4,
+          "text": "life",
+          "start": 2.063,
+          "end": 2.539,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.539,
+          "end": 2.896,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 6,
+          "text": "this",
+          "start": 2.896,
+          "end": 3.371,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 7,
+          "text": "moment",
+          "start": 3.371,
+          "end": 4.085,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 8,
+          "text": "begins",
+          "start": 4.085,
+          "end": 4.799,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 9,
+          "text": "unraveling",
+          "start": 4.799,
+          "end": 5.988,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 10,
+          "text": "at",
+          "start": 5.988,
+          "end": 6.226,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 11,
+          "text": "the",
+          "start": 6.226,
+          "end": 6.583,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 12,
+          "text": "speed",
+          "start": 6.583,
+          "end": 7.177,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 13,
+          "text": "of",
+          "start": 7.177,
+          "end": 7.415,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st08-s01",
+          "word": 14,
+          "text": "light",
+          "start": 7.415,
+          "end": 8.01,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1161,
+      "chapter": 140,
+      "sentence_id": "c140-st09-s01",
+      "paragraph_id": "c140-st09",
+      "scene_ids": [
+        "p190"
+      ],
+      "pages": [
+        190
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I walk, then jog, along the platform, my hand reaching out for David’s until the train moves past the platform.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST09-S01_ROBERTO_3f17c9367dfd.mp3",
+      "original_duration": 9.811,
+      "trim_start": 0.0,
+      "trim_end": 9.811,
+      "duration": 9.811,
+      "offset": 94.508,
+      "words": [
+        {
+          "sentence": "c140-st09-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.19,
+          "end": 0.299,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 1,
+          "text": "walk",
+          "start": 0.299,
+          "end": 0.737,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 2,
+          "text": "then",
+          "start": 0.737,
+          "end": 1.174,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 3,
+          "text": "jog",
+          "start": 1.174,
+          "end": 1.502,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 4,
+          "text": "along",
+          "start": 1.502,
+          "end": 2.049,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.049,
+          "end": 2.377,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 6,
+          "text": "platform",
+          "start": 2.377,
+          "end": 3.251,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 7,
+          "text": "my",
+          "start": 3.251,
+          "end": 3.47,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 8,
+          "text": "hand",
+          "start": 3.47,
+          "end": 3.907,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 9,
+          "text": "reaching",
+          "start": 3.907,
+          "end": 4.782,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 10,
+          "text": "out",
+          "start": 4.782,
+          "end": 5.11,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 11,
+          "text": "for",
+          "start": 5.11,
+          "end": 5.438,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 12,
+          "text": "David’s",
+          "start": 5.438,
+          "end": 6.203,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 13,
+          "text": "until",
+          "start": 6.203,
+          "end": 6.75,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 14,
+          "text": "the",
+          "start": 6.75,
+          "end": 7.078,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 15,
+          "text": "train",
+          "start": 7.078,
+          "end": 7.624,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 16,
+          "text": "moves",
+          "start": 7.624,
+          "end": 8.171,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 17,
+          "text": "past",
+          "start": 8.171,
+          "end": 8.608,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 18,
+          "text": "the",
+          "start": 8.608,
+          "end": 8.936,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st09-s01",
+          "word": 19,
+          "text": "platform",
+          "start": 8.936,
+          "end": 9.811,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1162,
+      "chapter": 140,
+      "sentence_id": "c140-st10-s01",
+      "paragraph_id": "c140-st10",
+      "scene_ids": [
+        "p190",
+        "p191"
+      ],
+      "pages": [
+        190,
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I watch the train become smaller and smaller, sorrow crushing me down with every mile growing between us.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST10-S01_ROBERTO_cf5fc94361e8.mp3",
+      "original_duration": 9.811,
+      "trim_start": 0.0,
+      "trim_end": 9.811,
+      "duration": 9.811,
+      "offset": 104.319,
+      "words": [
+        {
+          "sentence": "c140-st10-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.21,
+          "end": 0.321,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 1,
+          "text": "watch",
+          "start": 0.321,
+          "end": 0.878,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.878,
+          "end": 1.212,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 3,
+          "text": "train",
+          "start": 1.212,
+          "end": 1.768,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 4,
+          "text": "become",
+          "start": 1.768,
+          "end": 2.436,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 5,
+          "text": "smaller",
+          "start": 2.436,
+          "end": 3.215,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 6,
+          "text": "and",
+          "start": 3.215,
+          "end": 3.548,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 7,
+          "text": "smaller",
+          "start": 3.548,
+          "end": 4.327,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 8,
+          "text": "sorrow",
+          "start": 4.327,
+          "end": 4.995,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 9,
+          "text": "crushing",
+          "start": 4.995,
+          "end": 5.885,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 10,
+          "text": "me",
+          "start": 5.885,
+          "end": 6.108,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 11,
+          "text": "down",
+          "start": 6.108,
+          "end": 6.553,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 12,
+          "text": "with",
+          "start": 6.553,
+          "end": 6.998,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 13,
+          "text": "every",
+          "start": 6.998,
+          "end": 7.554,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 14,
+          "text": "mile",
+          "start": 7.554,
+          "end": 8.0,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 15,
+          "text": "growing",
+          "start": 8.0,
+          "end": 8.778,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 16,
+          "text": "between",
+          "start": 8.778,
+          "end": 9.557,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st10-s01",
+          "word": 17,
+          "text": "us",
+          "start": 9.557,
+          "end": 9.78,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1163,
+      "chapter": 140,
+      "sentence_id": "c140-st11-s01",
+      "paragraph_id": "c140-st11",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My vision blurs, and I taste salt water on my lips.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST11-S01_ROBERTO_cb2d52786cae.mp3",
+      "original_duration": 4.771,
+      "trim_start": 0.0,
+      "trim_end": 4.771,
+      "duration": 4.771,
+      "offset": 114.13,
+      "words": [
+        {
+          "sentence": "c140-st11-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.24,
+          "end": 0.468,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 1,
+          "text": "vision",
+          "start": 0.468,
+          "end": 1.151,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 2,
+          "text": "blurs",
+          "start": 1.151,
+          "end": 1.72,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.72,
+          "end": 2.062,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 4,
+          "text": "I",
+          "start": 2.062,
+          "end": 2.175,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 5,
+          "text": "taste",
+          "start": 2.175,
+          "end": 2.745,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 6,
+          "text": "salt",
+          "start": 2.745,
+          "end": 3.2,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 7,
+          "text": "water",
+          "start": 3.2,
+          "end": 3.769,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 8,
+          "text": "on",
+          "start": 3.769,
+          "end": 3.997,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 9,
+          "text": "my",
+          "start": 3.997,
+          "end": 4.225,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st11-s01",
+          "word": 10,
+          "text": "lips",
+          "start": 4.225,
+          "end": 4.68,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1164,
+      "chapter": 140,
+      "sentence_id": "c140-st12-s01",
+      "paragraph_id": "c140-st12",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It isn’t until Mamá’s gentle hand flutters and rests on my shoulder that the choked-up, too-tight, burning feeling overflows, spilling out everything, all at once.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST12-S01_ROBERTO_4f365a27db8b.mp3",
+      "original_duration": 15.811,
+      "trim_start": 0.0,
+      "trim_end": 15.811,
+      "duration": 15.811,
+      "offset": 118.901,
+      "words": [
+        {
+          "sentence": "c140-st12-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.22,
+          "end": 0.453,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 1,
+          "text": "isn’t",
+          "start": 0.453,
+          "end": 1.034,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 2,
+          "text": "until",
+          "start": 1.034,
+          "end": 1.616,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 3,
+          "text": "Mamá’s",
+          "start": 1.616,
+          "end": 2.314,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 4,
+          "text": "gentle",
+          "start": 2.314,
+          "end": 3.012,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 5,
+          "text": "hand",
+          "start": 3.012,
+          "end": 3.478,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 6,
+          "text": "flutters",
+          "start": 3.478,
+          "end": 4.408,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 7,
+          "text": "and",
+          "start": 4.408,
+          "end": 4.757,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 8,
+          "text": "rests",
+          "start": 4.757,
+          "end": 5.339,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 9,
+          "text": "on",
+          "start": 5.339,
+          "end": 5.572,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 10,
+          "text": "my",
+          "start": 5.572,
+          "end": 5.804,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 11,
+          "text": "shoulder",
+          "start": 5.804,
+          "end": 6.735,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 12,
+          "text": "that",
+          "start": 6.735,
+          "end": 7.201,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 13,
+          "text": "the",
+          "start": 7.201,
+          "end": 7.55,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 14,
+          "text": "choked-up",
+          "start": 7.55,
+          "end": 8.597,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 15,
+          "text": "too-tight",
+          "start": 8.597,
+          "end": 9.644,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 16,
+          "text": "burning",
+          "start": 9.644,
+          "end": 10.458,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 17,
+          "text": "feeling",
+          "start": 10.458,
+          "end": 11.273,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 18,
+          "text": "overflows",
+          "start": 11.273,
+          "end": 12.32,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 19,
+          "text": "spilling",
+          "start": 12.32,
+          "end": 13.25,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 20,
+          "text": "out",
+          "start": 13.25,
+          "end": 13.599,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 21,
+          "text": "everything",
+          "start": 13.599,
+          "end": 14.763,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 22,
+          "text": "all",
+          "start": 14.763,
+          "end": 15.112,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 23,
+          "text": "at",
+          "start": 15.112,
+          "end": 15.345,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st12-s01",
+          "word": 24,
+          "text": "once",
+          "start": 15.345,
+          "end": 15.81,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1165,
+      "chapter": 140,
+      "sentence_id": "c140-st13-s01",
+      "paragraph_id": "c140-st13",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Things will never be the same.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST13-S01_ROBERTO_3c29f1b888c4.mp3",
+      "original_duration": 48.851,
+      "trim_start": 0.0,
+      "trim_end": 48.851,
+      "duration": 48.851,
+      "offset": 134.712,
+      "words": [
+        {
+          "sentence": "c140-st13-s01",
+          "word": 0,
+          "text": "Things",
+          "start": 0.37,
+          "end": 12.395,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st13-s01",
+          "word": 1,
+          "text": "will",
+          "start": 12.395,
+          "end": 20.412,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st13-s01",
+          "word": 2,
+          "text": "never",
+          "start": 20.412,
+          "end": 30.432,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st13-s01",
+          "word": 3,
+          "text": "be",
+          "start": 30.432,
+          "end": 34.441,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st13-s01",
+          "word": 4,
+          "text": "the",
+          "start": 34.441,
+          "end": 40.453,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st13-s01",
+          "word": 5,
+          "text": "same",
+          "start": 40.453,
+          "end": 48.47,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1166,
+      "chapter": 140,
+      "sentence_id": "c140-st14-s01",
+      "paragraph_id": "c140-st14",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This is where the line has been drawn between then and now.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST14-S01_ROBERTO_cdaf34de6244.mp3",
+      "original_duration": 5.291,
+      "trim_start": 0.0,
+      "trim_end": 5.02,
+      "duration": 5.02,
+      "offset": 183.563,
+      "words": [
+        {
+          "sentence": "c140-st14-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.21,
+          "end": 0.619,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.619,
+          "end": 0.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 2,
+          "text": "where",
+          "start": 0.824,
+          "end": 1.336,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.336,
+          "end": 1.643,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 4,
+          "text": "line",
+          "start": 1.643,
+          "end": 2.052,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 5,
+          "text": "has",
+          "start": 2.052,
+          "end": 2.359,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 6,
+          "text": "been",
+          "start": 2.359,
+          "end": 2.769,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 7,
+          "text": "drawn",
+          "start": 2.769,
+          "end": 3.28,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 8,
+          "text": "between",
+          "start": 3.28,
+          "end": 3.997,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 9,
+          "text": "then",
+          "start": 3.997,
+          "end": 4.406,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.406,
+          "end": 4.713,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s01",
+          "word": 11,
+          "text": "now",
+          "start": 4.713,
+          "end": 5.02,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1167,
+      "chapter": 140,
+      "sentence_id": "c140-st14-s02",
+      "paragraph_id": "c140-st14",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Hasta luego,",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST14-S02_ROBERTO_ab96a4161892.mp3",
+      "original_duration": 6.291,
+      "trim_start": 0.22,
+      "trim_end": 6.12,
+      "duration": 5.9,
+      "offset": 188.583,
+      "words": [
+        {
+          "sentence": "c140-st14-s02",
+          "word": 0,
+          "text": "Hasta",
+          "start": 0.22,
+          "end": 3.17,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s02",
+          "word": 1,
+          "text": "luego",
+          "start": 3.17,
+          "end": 6.12,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1168,
+      "chapter": 140,
+      "sentence_id": "c140-st14-s03",
+      "paragraph_id": "c140-st14",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST14-S03_ROBERTO_ab37a6d2c5ed.mp3",
+      "original_duration": 9.651,
+      "trim_start": 0.26,
+      "trim_end": 9.651,
+      "duration": 9.391,
+      "offset": 194.483,
+      "words": [
+        {
+          "sentence": "c140-st14-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.26,
+          "end": 2.608,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st14-s03",
+          "word": 1,
+          "text": "say",
+          "start": 2.608,
+          "end": 9.651,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1169,
+      "chapter": 140,
+      "sentence_id": "c140-st15-s01",
+      "paragraph_id": "c140-st15",
+      "scene_ids": [
+        "p191"
+      ],
+      "pages": [
+        191
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But it doesn’t sound like that at all.",
+      "src": "audio/clips/SOLT_C140_V02_C140-ST15-S01_ROBERTO_3a43951538e9.mp3",
+      "original_duration": 13.091,
+      "trim_start": 0.0,
+      "trim_end": 13.091,
+      "duration": 13.091,
+      "offset": 203.874,
+      "words": [
+        {
+          "sentence": "c140-st15-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.13,
+          "end": 1.417,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 1,
+          "text": "it",
+          "start": 1.417,
+          "end": 2.275,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 2,
+          "text": "doesn’t",
+          "start": 2.275,
+          "end": 5.278,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 3,
+          "text": "sound",
+          "start": 5.278,
+          "end": 7.423,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 4,
+          "text": "like",
+          "start": 7.423,
+          "end": 9.139,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 5,
+          "text": "that",
+          "start": 9.139,
+          "end": 10.855,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 6,
+          "text": "at",
+          "start": 10.855,
+          "end": 11.713,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c140-st15-s01",
+          "word": 7,
+          "text": "all",
+          "start": 11.713,
+          "end": 13.0,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

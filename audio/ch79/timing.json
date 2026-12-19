@@ -1,0 +1,170 @@
+{
+  "chapter": 79,
+  "title": "TINY DROPLETS",
+  "duration": 8.091,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 651,
+      "chapter": 79,
+      "sentence_id": "c79-st01-s01",
+      "paragraph_id": "c79-st01",
+      "scene_ids": [
+        "p102"
+      ],
+      "pages": [
+        102
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "TINY DROPLETS sprinkle and swirl in the wind around us while Mr. Green waits for an answer.",
+      "src": "audio/clips/SOLT_C079_V02_C79-ST01-S01_ROBERTO_049f5b49cd42.mp3",
+      "original_duration": 8.091,
+      "trim_start": 0.0,
+      "trim_end": 8.091,
+      "duration": 8.091,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c79-st01-s01",
+          "word": 0,
+          "text": "TINY",
+          "start": 0.0,
+          "end": 0.86,
+          "prob": 0.435
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 1,
+          "text": "DROPLETS",
+          "start": 0.86,
+          "end": 1.74,
+          "prob": 0.393
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 2,
+          "text": "sprinkle",
+          "start": 1.74,
+          "end": 2.58,
+          "prob": 0.013
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 3,
+          "text": "and",
+          "start": 2.58,
+          "end": 3.14,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 4,
+          "text": "swirl",
+          "start": 3.14,
+          "end": 3.6,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 5,
+          "text": "in",
+          "start": 3.6,
+          "end": 3.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 6,
+          "text": "the",
+          "start": 3.96,
+          "end": 4.14,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 7,
+          "text": "wind",
+          "start": 4.14,
+          "end": 4.5,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 8,
+          "text": "around",
+          "start": 4.5,
+          "end": 4.88,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 9,
+          "text": "us",
+          "start": 4.88,
+          "end": 5.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 10,
+          "text": "while",
+          "start": 5.34,
+          "end": 5.7,
+          "prob": 0.678
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 11,
+          "text": "Mr",
+          "start": 5.7,
+          "end": 6.04,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 12,
+          "text": "Green",
+          "start": 6.3,
+          "end": 6.4,
+          "prob": 0.717
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 13,
+          "text": "waits",
+          "start": 6.4,
+          "end": 6.82,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 14,
+          "text": "for",
+          "start": 6.82,
+          "end": 7.06,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 15,
+          "text": "an",
+          "start": 7.06,
+          "end": 7.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c79-st01-s01",
+          "word": 16,
+          "text": "answer",
+          "start": 7.24,
+          "end": 7.62,
+          "prob": 0.977
+        }
+      ]
+    }
+  ]
+}

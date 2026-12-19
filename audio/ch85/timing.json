@@ -1,0 +1,453 @@
+{
+  "chapter": 85,
+  "title": "THE NEXT MORNING",
+  "duration": 24.124,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 674,
+      "chapter": 85,
+      "sentence_id": "c85-st01-s01",
+      "paragraph_id": "c85-st01",
+      "scene_ids": [
+        "p109"
+      ],
+      "pages": [
+        109
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE NEXT MORNING when I open my eyes, I have one moment of bliss before I remember what happened.",
+      "src": "audio/clips/SOLT_C085_V02_C85-ST01-S01_ROBERTO_ffeaad3ac381.mp3",
+      "original_duration": 8.171,
+      "trim_start": 0.0,
+      "trim_end": 8.171,
+      "duration": 8.171,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c85-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.753
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 1,
+          "text": "NEXT",
+          "start": 0.46,
+          "end": 0.84,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 2,
+          "text": "MORNING",
+          "start": 0.84,
+          "end": 1.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 3,
+          "text": "when",
+          "start": 1.6,
+          "end": 1.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 4,
+          "text": "I",
+          "start": 1.8,
+          "end": 1.92,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 5,
+          "text": "open",
+          "start": 1.92,
+          "end": 2.26,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 6,
+          "text": "my",
+          "start": 2.26,
+          "end": 2.54,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 7,
+          "text": "eyes",
+          "start": 2.54,
+          "end": 2.94,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 8,
+          "text": "I",
+          "start": 3.28,
+          "end": 3.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 9,
+          "text": "have",
+          "start": 3.58,
+          "end": 3.78,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 10,
+          "text": "one",
+          "start": 3.78,
+          "end": 4.26,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 11,
+          "text": "moment",
+          "start": 4.26,
+          "end": 4.76,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 12,
+          "text": "of",
+          "start": 4.76,
+          "end": 5.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 13,
+          "text": "bliss",
+          "start": 5.04,
+          "end": 5.38,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 14,
+          "text": "before",
+          "start": 5.38,
+          "end": 6.28,
+          "prob": 0.83
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 15,
+          "text": "I",
+          "start": 6.28,
+          "end": 6.58,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 16,
+          "text": "remember",
+          "start": 6.58,
+          "end": 7.12,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 17,
+          "text": "what",
+          "start": 7.12,
+          "end": 7.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c85-st01-s01",
+          "word": 18,
+          "text": "happened",
+          "start": 7.38,
+          "end": 7.86,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 675,
+      "chapter": 85,
+      "sentence_id": "c85-st02-s01",
+      "paragraph_id": "c85-st02",
+      "scene_ids": [
+        "p109"
+      ],
+      "pages": [
+        109
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I try to pretend it did not.",
+      "src": "audio/clips/SOLT_C085_V02_C85-ST02-S01_ROBERTO_b396ba164c29.mp3",
+      "original_duration": 2.931,
+      "trim_start": 0.0,
+      "trim_end": 2.931,
+      "duration": 2.931,
+      "offset": 8.171,
+      "words": [
+        {
+          "sentence": "c85-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.875
+        },
+        {
+          "sentence": "c85-st02-s01",
+          "word": 1,
+          "text": "try",
+          "start": 0.38,
+          "end": 0.76,
+          "prob": 0.172
+        },
+        {
+          "sentence": "c85-st02-s01",
+          "word": 2,
+          "text": "to",
+          "start": 0.76,
+          "end": 1.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c85-st02-s01",
+          "word": 3,
+          "text": "pretend",
+          "start": 1.04,
+          "end": 1.54,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c85-st02-s01",
+          "word": 4,
+          "text": "it",
+          "start": 1.54,
+          "end": 2.06,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c85-st02-s01",
+          "word": 5,
+          "text": "did",
+          "start": 2.06,
+          "end": 2.2,
+          "prob": 0.918
+        },
+        {
+          "sentence": "c85-st02-s01",
+          "word": 6,
+          "text": "not",
+          "start": 2.2,
+          "end": 2.52,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 676,
+      "chapter": 85,
+      "sentence_id": "c85-st03-s01",
+      "paragraph_id": "c85-st03",
+      "scene_ids": [
+        "p109"
+      ],
+      "pages": [
+        109
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "That it was only a dream.",
+      "src": "audio/clips/SOLT_C085_V02_C85-ST03-S01_ROBERTO_456698278754.mp3",
+      "original_duration": 8.291,
+      "trim_start": 0.0,
+      "trim_end": 8.291,
+      "duration": 8.291,
+      "offset": 11.102,
+      "words": [
+        {
+          "sentence": "c85-st03-s01",
+          "word": 0,
+          "text": "That",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.587
+        },
+        {
+          "sentence": "c85-st03-s01",
+          "word": 1,
+          "text": "it",
+          "start": 0.48,
+          "end": 0.74,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c85-st03-s01",
+          "word": 2,
+          "text": "was",
+          "start": 0.74,
+          "end": 1.14,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c85-st03-s01",
+          "word": 3,
+          "text": "only",
+          "start": 1.14,
+          "end": 1.72,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c85-st03-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.72,
+          "end": 2.0,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c85-st03-s01",
+          "word": 5,
+          "text": "dream",
+          "start": 2.0,
+          "end": 2.54,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "order": 677,
+      "chapter": 85,
+      "sentence_id": "c85-st04-s01",
+      "paragraph_id": "c85-st04",
+      "scene_ids": [
+        "p109"
+      ],
+      "pages": [
+        109
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But the hard pit in my stomach will not let me.",
+      "src": "audio/clips/SOLT_C085_V02_C85-ST04-S01_ROBERTO_918864a29281.mp3",
+      "original_duration": 4.731,
+      "trim_start": 0.0,
+      "trim_end": 4.731,
+      "duration": 4.731,
+      "offset": 19.393,
+      "words": [
+        {
+          "sentence": "c85-st04-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.754
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.52,
+          "end": 0.8,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 2,
+          "text": "hard",
+          "start": 0.8,
+          "end": 1.2,
+          "prob": 0.448
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 3,
+          "text": "pit",
+          "start": 1.2,
+          "end": 1.7,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 4,
+          "text": "in",
+          "start": 1.7,
+          "end": 2.04,
+          "prob": 0.536
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 5,
+          "text": "my",
+          "start": 2.04,
+          "end": 2.22,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 6,
+          "text": "stomach",
+          "start": 2.22,
+          "end": 2.72,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 7,
+          "text": "will",
+          "start": 2.72,
+          "end": 3.26,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 8,
+          "text": "not",
+          "start": 3.26,
+          "end": 3.7,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 9,
+          "text": "let",
+          "start": 3.7,
+          "end": 4.14,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c85-st04-s01",
+          "word": 10,
+          "text": "me",
+          "start": 4.14,
+          "end": 4.46,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

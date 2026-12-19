@@ -1,0 +1,192 @@
+{
+  "chapter": 108,
+  "title": "SEÑOR GONZÁLEZ",
+  "duration": 9.811,
+  "timing_coverage": 0.9,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 902,
+      "chapter": 108,
+      "sentence_id": "c108-st01-s01",
+      "paragraph_id": "c108-st01",
+      "scene_ids": [
+        "p145"
+      ],
+      "pages": [
+        145
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "SEÑOR GONZÁLEZ tells Mr. Ferreira he knows a good lawyer he met in Arizona that we could ask for advice.",
+      "src": "audio/clips/SOLT_C108_V02_C108-ST01-S01_ROBERTO_eebf4111fb06.mp3",
+      "original_duration": 9.811,
+      "trim_start": 0.0,
+      "trim_end": 9.811,
+      "duration": 9.811,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c108-st01-s01",
+          "word": 0,
+          "text": "SEÑOR",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 1,
+          "text": "GONZÁLEZ",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 2,
+          "text": "tells",
+          "start": 2.08,
+          "end": 2.74,
+          "prob": 0.35
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 3,
+          "text": "Mr",
+          "start": 2.74,
+          "end": 3.04,
+          "prob": 0.765
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 4,
+          "text": "Ferreira",
+          "start": 3.3,
+          "end": 3.74,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 5,
+          "text": "he",
+          "start": 3.74,
+          "end": 4.36,
+          "prob": 0.372
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 6,
+          "text": "knows",
+          "start": 4.36,
+          "end": 4.7,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 7,
+          "text": "a",
+          "start": 4.7,
+          "end": 5.0,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 8,
+          "text": "good",
+          "start": 5.0,
+          "end": 5.32,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 9,
+          "text": "lawyer",
+          "start": 5.32,
+          "end": 5.84,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 10,
+          "text": "he",
+          "start": 5.84,
+          "end": 6.18,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 11,
+          "text": "met",
+          "start": 6.18,
+          "end": 6.4,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 12,
+          "text": "in",
+          "start": 6.4,
+          "end": 6.62,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 13,
+          "text": "Arizona",
+          "start": 6.62,
+          "end": 7.22,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 14,
+          "text": "that",
+          "start": 7.22,
+          "end": 7.8,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 15,
+          "text": "we",
+          "start": 7.8,
+          "end": 8.06,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 16,
+          "text": "could",
+          "start": 8.06,
+          "end": 8.28,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 17,
+          "text": "ask",
+          "start": 8.28,
+          "end": 8.7,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 18,
+          "text": "for",
+          "start": 8.7,
+          "end": 8.92,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c108-st01-s01",
+          "word": 19,
+          "text": "advice",
+          "start": 8.92,
+          "end": 9.5,
+          "prob": 0.966
+        }
+      ]
+    }
+  ]
+}

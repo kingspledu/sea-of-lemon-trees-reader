@@ -1,0 +1,2175 @@
+{
+  "chapter": 88,
+  "title": "PAPÁ HOLDS A NAIL BETWEEN HIS TEETH",
+  "duration": 179.655,
+  "timing_coverage": 0.9845,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 692,
+      "chapter": 88,
+      "sentence_id": "c88-st01-s01",
+      "paragraph_id": "c88-st01",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "PAPÁ HOLDS A NAIL BETWEEN HIS TEETH while Antonio holds a plank against our stick fence.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST01-S01_ROBERTO_ac74fd38f3ad.mp3",
+      "original_duration": 7.171,
+      "trim_start": 0.0,
+      "trim_end": 7.171,
+      "duration": 7.171,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c88-st01-s01",
+          "word": 0,
+          "text": "PAPÁ",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 1,
+          "text": "HOLDS",
+          "start": 0.7,
+          "end": 1.2,
+          "prob": 0.105
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 2,
+          "text": "A",
+          "start": 1.2,
+          "end": 1.3,
+          "prob": 0.688
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 3,
+          "text": "NAIL",
+          "start": 1.3,
+          "end": 1.72,
+          "prob": 0.539
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 4,
+          "text": "BETWEEN",
+          "start": 1.72,
+          "end": 2.18,
+          "prob": 0.736
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 5,
+          "text": "HIS",
+          "start": 2.18,
+          "end": 2.36,
+          "prob": 0.777
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 6,
+          "text": "TEETH",
+          "start": 2.36,
+          "end": 2.88,
+          "prob": 0.553
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 7,
+          "text": "while",
+          "start": 2.88,
+          "end": 3.52,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 8,
+          "text": "Antonio",
+          "start": 3.52,
+          "end": 4.02,
+          "prob": 0.247
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 9,
+          "text": "holds",
+          "start": 4.02,
+          "end": 4.76,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 10,
+          "text": "a",
+          "start": 4.76,
+          "end": 4.94,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 11,
+          "text": "plank",
+          "start": 4.94,
+          "end": 5.24,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 12,
+          "text": "against",
+          "start": 5.24,
+          "end": 5.74,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 13,
+          "text": "our",
+          "start": 5.74,
+          "end": 5.96,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 14,
+          "text": "stick",
+          "start": 5.96,
+          "end": 6.26,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c88-st01-s01",
+          "word": 15,
+          "text": "fence",
+          "start": 6.26,
+          "end": 6.6,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 693,
+      "chapter": 88,
+      "sentence_id": "c88-st02-s01",
+      "paragraph_id": "c88-st02",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Gallinas cluck softly as I approach, heads bobbing when they strut toward me, hoping for a handful of feed.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST02-S01_ROBERTO_6ffc253202ee.mp3",
+      "original_duration": 8.971,
+      "trim_start": 0.0,
+      "trim_end": 8.971,
+      "duration": 8.971,
+      "offset": 7.171,
+      "words": [
+        {
+          "sentence": "c88-st02-s01",
+          "word": 0,
+          "text": "Gallinas",
+          "start": 0.0,
+          "end": 0.92,
+          "prob": 0.377
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 1,
+          "text": "cluck",
+          "start": 0.92,
+          "end": 1.6,
+          "prob": 0.669
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 2,
+          "text": "softly",
+          "start": 1.6,
+          "end": 2.22,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 3,
+          "text": "as",
+          "start": 2.22,
+          "end": 2.62,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 4,
+          "text": "I",
+          "start": 2.62,
+          "end": 2.76,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 5,
+          "text": "approach",
+          "start": 2.76,
+          "end": 3.18,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 6,
+          "text": "heads",
+          "start": 3.88,
+          "end": 4.44,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 7,
+          "text": "bobbing",
+          "start": 4.44,
+          "end": 5.08,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 8,
+          "text": "when",
+          "start": 5.08,
+          "end": 5.26,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 9,
+          "text": "they",
+          "start": 5.26,
+          "end": 5.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 10,
+          "text": "strut",
+          "start": 5.42,
+          "end": 5.9,
+          "prob": 0.684
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 11,
+          "text": "toward",
+          "start": 5.9,
+          "end": 6.28,
+          "prob": 0.265
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 12,
+          "text": "me",
+          "start": 6.28,
+          "end": 6.48,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 13,
+          "text": "hoping",
+          "start": 6.94,
+          "end": 7.22,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 14,
+          "text": "for",
+          "start": 7.22,
+          "end": 7.56,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 15,
+          "text": "a",
+          "start": 7.56,
+          "end": 7.74,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 16,
+          "text": "handful",
+          "start": 7.74,
+          "end": 8.14,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 17,
+          "text": "of",
+          "start": 8.14,
+          "end": 8.36,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c88-st02-s01",
+          "word": 18,
+          "text": "feed",
+          "start": 8.36,
+          "end": 8.7,
+          "prob": 0.489
+        }
+      ]
+    },
+    {
+      "order": 694,
+      "chapter": 88,
+      "sentence_id": "c88-st03-s01",
+      "paragraph_id": "c88-st03",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá raises his martillo",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST03-S01_ROBERTO_9cab6f06f3f0.mp3",
+      "original_duration": 2.731,
+      "trim_start": 0.0,
+      "trim_end": 2.5,
+      "duration": 2.5,
+      "offset": 16.142,
+      "words": [
+        {
+          "sentence": "c88-st03-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.624
+        },
+        {
+          "sentence": "c88-st03-s01",
+          "word": 1,
+          "text": "raises",
+          "start": 0.7,
+          "end": 1.24,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c88-st03-s01",
+          "word": 2,
+          "text": "his",
+          "start": 1.24,
+          "end": 1.56,
+          "prob": 0.082
+        },
+        {
+          "sentence": "c88-st03-s01",
+          "word": 3,
+          "text": "martillo",
+          "start": 1.56,
+          "end": 2.28,
+          "prob": 0.883
+        }
+      ]
+    },
+    {
+      "order": 695,
+      "chapter": 88,
+      "sentence_id": "c88-st03-s02",
+      "paragraph_id": "c88-st03",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "tap tap.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST03-S02_ROBERTO_c3dc2862468c.mp3",
+      "original_duration": 2.331,
+      "trim_start": 0.28,
+      "trim_end": 2.04,
+      "duration": 1.76,
+      "offset": 18.642,
+      "words": [
+        {
+          "sentence": "c88-st03-s02",
+          "word": 0,
+          "text": "tap",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.538
+        },
+        {
+          "sentence": "c88-st03-s02",
+          "word": 1,
+          "text": "tap",
+          "start": 1.0,
+          "end": 1.62,
+          "prob": 0.951
+        }
+      ]
+    },
+    {
+      "order": 696,
+      "chapter": 88,
+      "sentence_id": "c88-st03-s03",
+      "paragraph_id": "c88-st03",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "senor_gonzalez",
+      "speaker": "Señor González",
+      "voice": "Iapetus",
+      "kind": "dialogue",
+      "text": "Bien hecho,",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST03-S03_SENOR_GONZALEZ_ec7f1c931521.mp3",
+      "original_duration": 15.851,
+      "trim_start": 0.16,
+      "trim_end": 15.851,
+      "duration": 15.691,
+      "offset": 20.402,
+      "words": [
+        {
+          "sentence": "c88-st03-s03",
+          "word": 0,
+          "text": "Bien",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.089
+        },
+        {
+          "sentence": "c88-st03-s03",
+          "word": 1,
+          "text": "hecho",
+          "start": 0.54,
+          "end": 1.14,
+          "prob": 0.36
+        }
+      ]
+    },
+    {
+      "order": 697,
+      "chapter": 88,
+      "sentence_id": "c88-st03-s04",
+      "paragraph_id": "c88-st03",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says a voice behind us.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST03-S04_ROBERTO_4f5bc8401b95.mp3",
+      "original_duration": 14.891,
+      "trim_start": 0.15,
+      "trim_end": 14.891,
+      "duration": 14.741,
+      "offset": 36.093,
+      "words": [
+        {
+          "sentence": "c88-st03-s04",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c88-st03-s04",
+          "word": 1,
+          "text": "a",
+          "start": 0.44,
+          "end": 0.58,
+          "prob": 0.607
+        },
+        {
+          "sentence": "c88-st03-s04",
+          "word": 2,
+          "text": "voice",
+          "start": 0.58,
+          "end": 0.88,
+          "prob": 0.451
+        },
+        {
+          "sentence": "c88-st03-s04",
+          "word": 3,
+          "text": "behind",
+          "start": 0.88,
+          "end": 1.34,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c88-st03-s04",
+          "word": 4,
+          "text": "us",
+          "start": 1.34,
+          "end": 1.88,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 698,
+      "chapter": 88,
+      "sentence_id": "c88-st04-s01",
+      "paragraph_id": "c88-st04",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Me and las gallinas jump ten feet in the air.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST04-S01_ROBERTO_37f796007581.mp3",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.571,
+      "duration": 4.571,
+      "offset": 50.834,
+      "words": [
+        {
+          "sentence": "c88-st04-s01",
+          "word": 0,
+          "text": "Me",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.568
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.54,
+          "end": 1.12,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 2,
+          "text": "las",
+          "start": 1.12,
+          "end": 1.4,
+          "prob": 0.166
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 3,
+          "text": "gallinas",
+          "start": 1.4,
+          "end": 2.14,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 4,
+          "text": "jump",
+          "start": 2.14,
+          "end": 2.64,
+          "prob": 0.566
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 5,
+          "text": "ten",
+          "start": 2.64,
+          "end": 3.1,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 6,
+          "text": "feet",
+          "start": 3.1,
+          "end": 3.52,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 7,
+          "text": "in",
+          "start": 3.52,
+          "end": 3.8,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.8,
+          "end": 4.0,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c88-st04-s01",
+          "word": 9,
+          "text": "air",
+          "start": 4.0,
+          "end": 4.36,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 699,
+      "chapter": 88,
+      "sentence_id": "c88-st05-s01",
+      "paragraph_id": "c88-st05",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Señor González grins, his dusky face shaded under a straw hat.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST05-S01_ROBERTO_859332219a06.mp3",
+      "original_duration": 6.331,
+      "trim_start": 0.0,
+      "trim_end": 5.99,
+      "duration": 5.99,
+      "offset": 55.405,
+      "words": [
+        {
+          "sentence": "c88-st05-s01",
+          "word": 0,
+          "text": "Señor",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.097
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 1,
+          "text": "González",
+          "start": 0.72,
+          "end": 1.46,
+          "prob": 0.727
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 2,
+          "text": "grins",
+          "start": 1.46,
+          "end": 1.98,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 3,
+          "text": "his",
+          "start": 2.54,
+          "end": 2.88,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 4,
+          "text": "dusky",
+          "start": 2.88,
+          "end": 3.36,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 5,
+          "text": "face",
+          "start": 3.36,
+          "end": 3.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 6,
+          "text": "shaded",
+          "start": 3.8,
+          "end": 4.44,
+          "prob": 0.854
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 7,
+          "text": "under",
+          "start": 4.44,
+          "end": 4.86,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 8,
+          "text": "a",
+          "start": 4.86,
+          "end": 5.02,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 9,
+          "text": "straw",
+          "start": 5.02,
+          "end": 5.32,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st05-s01",
+          "word": 10,
+          "text": "hat",
+          "start": 5.32,
+          "end": 5.68,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 700,
+      "chapter": 88,
+      "sentence_id": "c88-st05-s02",
+      "paragraph_id": "c88-st05",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He shakes Papá’s hand, Antonio’s, then mine.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST05-S02_ROBERTO_d083b932db18.mp3",
+      "original_duration": 4.051,
+      "trim_start": 0.22,
+      "trim_end": 4.04,
+      "duration": 3.82,
+      "offset": 61.395,
+      "words": [
+        {
+          "sentence": "c88-st05-s02",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.561
+        },
+        {
+          "sentence": "c88-st05-s02",
+          "word": 1,
+          "text": "shakes",
+          "start": 0.38,
+          "end": 0.82,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c88-st05-s02",
+          "word": 2,
+          "text": "Papá’s",
+          "start": 0.82,
+          "end": 1.46,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c88-st05-s02",
+          "word": 3,
+          "text": "hand",
+          "start": 1.46,
+          "end": 1.82,
+          "prob": 0.849
+        },
+        {
+          "sentence": "c88-st05-s02",
+          "word": 4,
+          "text": "Antonio’s",
+          "start": 2.22,
+          "end": 3.06,
+          "prob": 0.804
+        },
+        {
+          "sentence": "c88-st05-s02",
+          "word": 5,
+          "text": "then",
+          "start": 3.34,
+          "end": 3.44,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c88-st05-s02",
+          "word": 6,
+          "text": "mine",
+          "start": 3.44,
+          "end": 3.76,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 701,
+      "chapter": 88,
+      "sentence_id": "c88-st05-s03",
+      "paragraph_id": "c88-st05",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "senor_gonzalez",
+      "speaker": "Señor González",
+      "voice": "Iapetus",
+      "kind": "dialogue",
+      "text": "Ursino, we need to spread word about the meeting,",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST05-S03_SENOR_GONZALEZ_6973515fe0dd.mp3",
+      "original_duration": 4.971,
+      "trim_start": 0.2,
+      "trim_end": 4.53,
+      "duration": 4.33,
+      "offset": 65.215,
+      "words": [
+        {
+          "sentence": "c88-st05-s03",
+          "word": 0,
+          "text": "Ursino",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.528
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 1,
+          "text": "we",
+          "start": 1.4,
+          "end": 1.88,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 2,
+          "text": "need",
+          "start": 1.88,
+          "end": 2.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 3,
+          "text": "to",
+          "start": 2.18,
+          "end": 2.42,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 4,
+          "text": "spread",
+          "start": 2.42,
+          "end": 2.82,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 5,
+          "text": "word",
+          "start": 2.82,
+          "end": 3.24,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 6,
+          "text": "about",
+          "start": 3.24,
+          "end": 3.64,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 7,
+          "text": "the",
+          "start": 3.64,
+          "end": 3.84,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c88-st05-s03",
+          "word": 8,
+          "text": "meeting",
+          "start": 3.84,
+          "end": 4.22,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 702,
+      "chapter": 88,
+      "sentence_id": "c88-st05-s04",
+      "paragraph_id": "c88-st05",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he says.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST05-S04_ROBERTO_45a3a5105db1.mp3",
+      "original_duration": 7.171,
+      "trim_start": 0.23,
+      "trim_end": 7.171,
+      "duration": 6.941,
+      "offset": 69.545,
+      "words": [
+        {
+          "sentence": "c88-st05-s04",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.784
+        },
+        {
+          "sentence": "c88-st05-s04",
+          "word": 1,
+          "text": "says",
+          "start": 0.38,
+          "end": 0.8,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 703,
+      "chapter": 88,
+      "sentence_id": "c88-st06-s01",
+      "paragraph_id": "c88-st06",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá and Antonio nod.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST06-S01_ROBERTO_47f862147a08.mp3",
+      "original_duration": 2.771,
+      "trim_start": 0.0,
+      "trim_end": 2.62,
+      "duration": 2.62,
+      "offset": 76.486,
+      "words": [
+        {
+          "sentence": "c88-st06-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.085
+        },
+        {
+          "sentence": "c88-st06-s01",
+          "word": 1,
+          "text": "and",
+          "start": 0.76,
+          "end": 1.24,
+          "prob": 0.109
+        },
+        {
+          "sentence": "c88-st06-s01",
+          "word": 2,
+          "text": "Antonio",
+          "start": 1.24,
+          "end": 1.8,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c88-st06-s01",
+          "word": 3,
+          "text": "nod",
+          "start": 1.8,
+          "end": 2.22,
+          "prob": 0.002
+        }
+      ]
+    },
+    {
+      "order": 704,
+      "chapter": 88,
+      "sentence_id": "c88-st06-s02",
+      "paragraph_id": "c88-st06",
+      "scene_ids": [
+        "p112"
+      ],
+      "pages": [
+        112
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "They already understand, but I do not.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST06-S02_ROBERTO_b87db6f6fce1.mp3",
+      "original_duration": 4.851,
+      "trim_start": 0.22,
+      "trim_end": 4.851,
+      "duration": 4.631,
+      "offset": 79.106,
+      "words": [
+        {
+          "sentence": "c88-st06-s02",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.83
+        },
+        {
+          "sentence": "c88-st06-s02",
+          "word": 1,
+          "text": "already",
+          "start": 0.52,
+          "end": 1.1,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c88-st06-s02",
+          "word": 2,
+          "text": "understand",
+          "start": 1.1,
+          "end": 1.84,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c88-st06-s02",
+          "word": 3,
+          "text": "but",
+          "start": 2.4,
+          "end": 2.92,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c88-st06-s02",
+          "word": 4,
+          "text": "I",
+          "start": 2.92,
+          "end": 3.24,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c88-st06-s02",
+          "word": 5,
+          "text": "do",
+          "start": 3.24,
+          "end": 3.54,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c88-st06-s02",
+          "word": 6,
+          "text": "not",
+          "start": 3.54,
+          "end": 3.86,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 705,
+      "chapter": 88,
+      "sentence_id": "c88-st07-s01",
+      "paragraph_id": "c88-st07",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "What meeting?",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST07-S01_ROBERTO_cf3372118a33.mp3",
+      "original_duration": 4.851,
+      "trim_start": 0.0,
+      "trim_end": 4.84,
+      "duration": 4.84,
+      "offset": 83.737,
+      "words": [
+        {
+          "sentence": "c88-st07-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.798
+        },
+        {
+          "sentence": "c88-st07-s01",
+          "word": 1,
+          "text": "meeting",
+          "start": 0.6,
+          "end": 1.06,
+          "prob": 0.715
+        }
+      ]
+    },
+    {
+      "order": 706,
+      "chapter": 88,
+      "sentence_id": "c88-st07-s02",
+      "paragraph_id": "c88-st07",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST07-S02_ROBERTO_6841d776a4ce.mp3",
+      "original_duration": 6.371,
+      "trim_start": 0.2,
+      "trim_end": 6.371,
+      "duration": 6.171,
+      "offset": 88.577,
+      "words": [
+        {
+          "sentence": "c88-st07-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c88-st07-s02",
+          "word": 1,
+          "text": "ask",
+          "start": 0.38,
+          "end": 1.02,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "order": 707,
+      "chapter": 88,
+      "sentence_id": "c88-st07-s03",
+      "paragraph_id": "c88-st07",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "senor_gonzalez",
+      "speaker": "Señor González",
+      "voice": "Iapetus",
+      "kind": "dialogue",
+      "text": "On how we’re going to get you kids back to school,",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST07-S03_SENOR_GONZALEZ_418341ac4f8f.mp3",
+      "original_duration": 4.531,
+      "trim_start": 0.24,
+      "trim_end": 4.5,
+      "duration": 4.26,
+      "offset": 94.748,
+      "words": [
+        {
+          "sentence": "c88-st07-s03",
+          "word": 0,
+          "text": "On",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.671
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 1,
+          "text": "how",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 2,
+          "text": "we’re",
+          "start": 0.8,
+          "end": 1.28,
+          "prob": 0.414
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 3,
+          "text": "going",
+          "start": 1.28,
+          "end": 1.6,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 4,
+          "text": "to",
+          "start": 1.6,
+          "end": 1.88,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 5,
+          "text": "get",
+          "start": 1.88,
+          "end": 2.14,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 6,
+          "text": "you",
+          "start": 2.14,
+          "end": 2.46,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 7,
+          "text": "kids",
+          "start": 2.46,
+          "end": 2.96,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 8,
+          "text": "back",
+          "start": 2.96,
+          "end": 3.4,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 9,
+          "text": "to",
+          "start": 3.4,
+          "end": 3.68,
+          "prob": 0.146
+        },
+        {
+          "sentence": "c88-st07-s03",
+          "word": 10,
+          "text": "school",
+          "start": 3.68,
+          "end": 4.12,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 708,
+      "chapter": 88,
+      "sentence_id": "c88-st07-s04",
+      "paragraph_id": "c88-st07",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Señor González.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST07-S04_ROBERTO_f93c44402f57.mp3",
+      "original_duration": 16.171,
+      "trim_start": 0.13,
+      "trim_end": 16.171,
+      "duration": 16.041,
+      "offset": 99.008,
+      "words": [
+        {
+          "sentence": "c88-st07-s04",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.412
+        },
+        {
+          "sentence": "c88-st07-s04",
+          "word": 1,
+          "text": "Señor",
+          "start": 0.48,
+          "end": 1.18,
+          "prob": 0.12
+        },
+        {
+          "sentence": "c88-st07-s04",
+          "word": 2,
+          "text": "González",
+          "start": 1.18,
+          "end": 1.7,
+          "prob": 0.782
+        }
+      ]
+    },
+    {
+      "order": 709,
+      "chapter": 88,
+      "sentence_id": "c88-st08-s01",
+      "paragraph_id": "c88-st08",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A kaleidoscope of butterflies flutter their wings inside me, and my mouth opens, then closes, as I try to make sense of what Señor González is saying.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST08-S01_ROBERTO_292261cc6af5.mp3",
+      "original_duration": 12.091,
+      "trim_start": 0.0,
+      "trim_end": 12.091,
+      "duration": 12.091,
+      "offset": 115.049,
+      "words": [
+        {
+          "sentence": "c88-st08-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 1,
+          "text": "kaleidoscope",
+          "start": 0.34,
+          "end": 1.2,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 2,
+          "text": "of",
+          "start": 1.2,
+          "end": 1.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 3,
+          "text": "butterflies",
+          "start": 1.58,
+          "end": 2.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 4,
+          "text": "flutter",
+          "start": 2.16,
+          "end": 2.8,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 5,
+          "text": "their",
+          "start": 2.8,
+          "end": 3.08,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 6,
+          "text": "wings",
+          "start": 3.08,
+          "end": 3.36,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 7,
+          "text": "inside",
+          "start": 3.36,
+          "end": 3.86,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 8,
+          "text": "me",
+          "start": 3.86,
+          "end": 4.14,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 9,
+          "text": "and",
+          "start": 4.6,
+          "end": 4.7,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 10,
+          "text": "my",
+          "start": 4.7,
+          "end": 4.86,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 11,
+          "text": "mouth",
+          "start": 4.86,
+          "end": 5.24,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 12,
+          "text": "opens",
+          "start": 5.24,
+          "end": 5.82,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 13,
+          "text": "then",
+          "start": 6.36,
+          "end": 6.58,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 14,
+          "text": "closes",
+          "start": 6.58,
+          "end": 7.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 15,
+          "text": "as",
+          "start": 7.64,
+          "end": 7.9,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 16,
+          "text": "I",
+          "start": 7.9,
+          "end": 8.02,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 17,
+          "text": "try",
+          "start": 8.02,
+          "end": 8.34,
+          "prob": 0.275
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 18,
+          "text": "to",
+          "start": 8.34,
+          "end": 8.5,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 19,
+          "text": "make",
+          "start": 8.5,
+          "end": 8.68,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 20,
+          "text": "sense",
+          "start": 8.68,
+          "end": 9.06,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 21,
+          "text": "of",
+          "start": 9.06,
+          "end": 9.48,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 22,
+          "text": "what",
+          "start": 9.48,
+          "end": 9.7,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 23,
+          "text": "Señor",
+          "start": 9.7,
+          "end": 10.2,
+          "prob": 0.032
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 24,
+          "text": "González",
+          "start": 10.2,
+          "end": 11.0,
+          "prob": 0.799
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 25,
+          "text": "is",
+          "start": 11.0,
+          "end": 11.24,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c88-st08-s01",
+          "word": 26,
+          "text": "saying",
+          "start": 11.24,
+          "end": 11.6,
+          "prob": 0.975
+        }
+      ]
+    },
+    {
+      "order": 710,
+      "chapter": 88,
+      "sentence_id": "c88-st09-s01",
+      "paragraph_id": "c88-st09",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I did not know going back to our old school was even an option.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST09-S01_ROBERTO_9adc001f7e06.mp3",
+      "original_duration": 6.051,
+      "trim_start": 0.0,
+      "trim_end": 6.051,
+      "duration": 6.051,
+      "offset": 127.14,
+      "words": [
+        {
+          "sentence": "c88-st09-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 1,
+          "text": "did",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.72,
+          "end": 0.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 3,
+          "text": "know",
+          "start": 0.94,
+          "end": 1.48,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 4,
+          "text": "going",
+          "start": 1.48,
+          "end": 2.0,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 5,
+          "text": "back",
+          "start": 2.0,
+          "end": 2.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.42,
+          "end": 2.7,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 7,
+          "text": "our",
+          "start": 2.7,
+          "end": 2.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 8,
+          "text": "old",
+          "start": 2.84,
+          "end": 3.1,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 9,
+          "text": "school",
+          "start": 3.1,
+          "end": 3.58,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 10,
+          "text": "was",
+          "start": 3.58,
+          "end": 4.28,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 11,
+          "text": "even",
+          "start": 4.28,
+          "end": 4.76,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 12,
+          "text": "an",
+          "start": 4.76,
+          "end": 4.96,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c88-st09-s01",
+          "word": 13,
+          "text": "option",
+          "start": 4.96,
+          "end": 5.48,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 711,
+      "chapter": 88,
+      "sentence_id": "c88-st10-s01",
+      "paragraph_id": "c88-st10",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "More than anything, I want to go back.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST10-S01_ROBERTO_0bf4aec44397.mp3",
+      "original_duration": 13.651,
+      "trim_start": 0.0,
+      "trim_end": 13.61,
+      "duration": 13.61,
+      "offset": 133.191,
+      "words": [
+        {
+          "sentence": "c88-st10-s01",
+          "word": 0,
+          "text": "More",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 1,
+          "text": "than",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 2,
+          "text": "anything",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 3,
+          "text": "I",
+          "start": 3.4,
+          "end": 4.12,
+          "prob": 0.145
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 4,
+          "text": "want",
+          "start": 4.12,
+          "end": 4.84,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 5,
+          "text": "to",
+          "start": 4.84,
+          "end": 5.08,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 6,
+          "text": "go",
+          "start": 5.08,
+          "end": 5.26,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c88-st10-s01",
+          "word": 7,
+          "text": "back",
+          "start": 5.26,
+          "end": 5.56,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 712,
+      "chapter": 88,
+      "sentence_id": "c88-st10-s02",
+      "paragraph_id": "c88-st10",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "To my desk, my class, my teacher, to the life I was living before Christmas vacation.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST10-S02_ROBERTO_f1198b0b43dd.mp3",
+      "original_duration": 7.851,
+      "trim_start": 0.1,
+      "trim_end": 7.851,
+      "duration": 7.751,
+      "offset": 146.801,
+      "words": [
+        {
+          "sentence": "c88-st10-s02",
+          "word": 0,
+          "text": "To",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.495
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 1,
+          "text": "my",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 2,
+          "text": "desk",
+          "start": 0.58,
+          "end": 1.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 3,
+          "text": "my",
+          "start": 1.48,
+          "end": 1.7,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 4,
+          "text": "class",
+          "start": 1.7,
+          "end": 2.14,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 5,
+          "text": "my",
+          "start": 2.72,
+          "end": 2.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 6,
+          "text": "teacher",
+          "start": 2.88,
+          "end": 3.44,
+          "prob": 0.315
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 7,
+          "text": "to",
+          "start": 3.74,
+          "end": 4.16,
+          "prob": 0.147
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 8,
+          "text": "the",
+          "start": 4.16,
+          "end": 4.32,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 9,
+          "text": "life",
+          "start": 4.32,
+          "end": 4.66,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 10,
+          "text": "I",
+          "start": 4.66,
+          "end": 4.98,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 11,
+          "text": "was",
+          "start": 4.98,
+          "end": 5.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 12,
+          "text": "living",
+          "start": 5.18,
+          "end": 5.52,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 13,
+          "text": "before",
+          "start": 5.52,
+          "end": 6.08,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 14,
+          "text": "Christmas",
+          "start": 6.08,
+          "end": 6.68,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c88-st10-s02",
+          "word": 15,
+          "text": "vacation",
+          "start": 6.68,
+          "end": 7.3,
+          "prob": 0.939
+        }
+      ]
+    },
+    {
+      "order": 713,
+      "chapter": 88,
+      "sentence_id": "c88-st11-s01",
+      "paragraph_id": "c88-st11",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "What do you think, Roberto?",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST11-S01_PAPA_86418fb2ea7b.mp3",
+      "original_duration": 6.051,
+      "trim_start": 0.0,
+      "trim_end": 6.01,
+      "duration": 6.01,
+      "offset": 154.552,
+      "words": [
+        {
+          "sentence": "c88-st11-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.824
+        },
+        {
+          "sentence": "c88-st11-s01",
+          "word": 1,
+          "text": "do",
+          "start": 0.6,
+          "end": 0.78,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c88-st11-s01",
+          "word": 2,
+          "text": "you",
+          "start": 0.78,
+          "end": 0.98,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c88-st11-s01",
+          "word": 3,
+          "text": "think",
+          "start": 0.98,
+          "end": 1.36,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c88-st11-s01",
+          "word": 4,
+          "text": "Roberto",
+          "start": 1.4,
+          "end": 1.68,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 714,
+      "chapter": 88,
+      "sentence_id": "c88-st11-s02",
+      "paragraph_id": "c88-st11",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Papá.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST11-S02_ROBERTO_bd65506a26e5.mp3",
+      "original_duration": 4.411,
+      "trim_start": 0.18,
+      "trim_end": 4.411,
+      "duration": 4.231,
+      "offset": 160.562,
+      "words": [
+        {
+          "sentence": "c88-st11-s02",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.422
+        },
+        {
+          "sentence": "c88-st11-s02",
+          "word": 1,
+          "text": "Papá",
+          "start": 0.7,
+          "end": 1.32,
+          "prob": 0.495
+        }
+      ]
+    },
+    {
+      "order": 715,
+      "chapter": 88,
+      "sentence_id": "c88-st12-s01",
+      "paragraph_id": "c88-st12",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I answer without thinking.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST12-S01_ROBERTO_6284cc4c0c37.mp3",
+      "original_duration": 9.651,
+      "trim_start": 0.0,
+      "trim_end": 9.651,
+      "duration": 9.651,
+      "offset": 164.793,
+      "words": [
+        {
+          "sentence": "c88-st12-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c88-st12-s01",
+          "word": 1,
+          "text": "answer",
+          "start": 0.36,
+          "end": 0.86,
+          "prob": 0.891
+        },
+        {
+          "sentence": "c88-st12-s01",
+          "word": 2,
+          "text": "without",
+          "start": 0.86,
+          "end": 1.68,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c88-st12-s01",
+          "word": 3,
+          "text": "thinking",
+          "start": 1.68,
+          "end": 2.24,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 716,
+      "chapter": 88,
+      "sentence_id": "c88-st13-s01",
+      "paragraph_id": "c88-st13",
+      "scene_ids": [
+        "p113"
+      ],
+      "pages": [
+        113
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Yes.",
+      "src": "audio/clips/SOLT_C088_V02_C88-ST13-S01_ROBERTO_4eb6d430ef54.mp3",
+      "original_duration": 5.211,
+      "trim_start": 0.0,
+      "trim_end": 5.211,
+      "duration": 5.211,
+      "offset": 174.444,
+      "words": [
+        {
+          "sentence": "c88-st13-s01",
+          "word": 0,
+          "text": "Yes",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.621
+        }
+      ]
+    }
+  ]
+}

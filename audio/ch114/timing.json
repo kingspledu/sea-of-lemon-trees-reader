@@ -1,0 +1,1021 @@
+{
+  "chapter": 114,
+  "title": "EVERYONE HAS A DIFFERENT REASON",
+  "duration": 60.604,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 983,
+      "chapter": 114,
+      "sentence_id": "c114-st01-s01",
+      "paragraph_id": "c114-st01",
+      "scene_ids": [
+        "p155"
+      ],
+      "pages": [
+        155
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "EVERYONE HAS A DIFFERENT REASON for why I am chosen to be the lead plaintiff: Mamá says because I am the kindest, Papá says because I am the smartest, Beatrice and Mercedes say because I speak good English and Spanish, Antonio says because they had no one better, David says because I am the only one with a nice pair of shoes.",
+      "src": "audio/clips/SOLT_C114_V02_C114-ST01-S01_ROBERTO_09ea69ce27d0.mp3",
+      "original_duration": 26.291,
+      "trim_start": 0.0,
+      "trim_end": 26.291,
+      "duration": 26.291,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c114-st01-s01",
+          "word": 0,
+          "text": "EVERYONE",
+          "start": 0.24,
+          "end": 1.042,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 1,
+          "text": "HAS",
+          "start": 1.042,
+          "end": 1.342,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 2,
+          "text": "A",
+          "start": 1.342,
+          "end": 1.442,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 3,
+          "text": "DIFFERENT",
+          "start": 1.442,
+          "end": 2.344,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 4,
+          "text": "REASON",
+          "start": 2.344,
+          "end": 2.945,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 5,
+          "text": "for",
+          "start": 2.945,
+          "end": 3.246,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 6,
+          "text": "why",
+          "start": 3.246,
+          "end": 3.546,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 7,
+          "text": "I",
+          "start": 3.546,
+          "end": 3.647,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 8,
+          "text": "am",
+          "start": 3.647,
+          "end": 3.847,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 9,
+          "text": "chosen",
+          "start": 3.847,
+          "end": 4.448,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 10,
+          "text": "to",
+          "start": 4.448,
+          "end": 4.649,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 11,
+          "text": "be",
+          "start": 4.649,
+          "end": 4.849,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.849,
+          "end": 5.15,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 13,
+          "text": "lead",
+          "start": 5.15,
+          "end": 5.55,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 14,
+          "text": "plaintiff",
+          "start": 5.55,
+          "end": 6.452,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 15,
+          "text": "Mamá",
+          "start": 6.452,
+          "end": 6.853,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 16,
+          "text": "says",
+          "start": 6.853,
+          "end": 7.254,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 17,
+          "text": "because",
+          "start": 7.254,
+          "end": 7.955,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 18,
+          "text": "I",
+          "start": 7.955,
+          "end": 8.055,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 19,
+          "text": "am",
+          "start": 8.055,
+          "end": 8.256,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 20,
+          "text": "the",
+          "start": 8.256,
+          "end": 8.556,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 21,
+          "text": "kindest",
+          "start": 8.556,
+          "end": 9.258,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 22,
+          "text": "Papá",
+          "start": 9.258,
+          "end": 9.658,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 23,
+          "text": "says",
+          "start": 9.658,
+          "end": 10.059,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 24,
+          "text": "because",
+          "start": 10.059,
+          "end": 10.761,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 25,
+          "text": "I",
+          "start": 10.761,
+          "end": 10.861,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 26,
+          "text": "am",
+          "start": 10.861,
+          "end": 11.061,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 27,
+          "text": "the",
+          "start": 11.061,
+          "end": 11.362,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 28,
+          "text": "smartest",
+          "start": 11.362,
+          "end": 12.163,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 29,
+          "text": "Beatrice",
+          "start": 12.163,
+          "end": 12.965,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 30,
+          "text": "and",
+          "start": 12.965,
+          "end": 13.266,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 31,
+          "text": "Mercedes",
+          "start": 13.266,
+          "end": 14.067,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 32,
+          "text": "say",
+          "start": 14.067,
+          "end": 14.368,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 33,
+          "text": "because",
+          "start": 14.368,
+          "end": 15.069,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 34,
+          "text": "I",
+          "start": 15.069,
+          "end": 15.169,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 35,
+          "text": "speak",
+          "start": 15.169,
+          "end": 15.67,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 36,
+          "text": "good",
+          "start": 15.67,
+          "end": 16.071,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 37,
+          "text": "English",
+          "start": 16.071,
+          "end": 16.772,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 38,
+          "text": "and",
+          "start": 16.772,
+          "end": 17.073,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 39,
+          "text": "Spanish",
+          "start": 17.073,
+          "end": 17.774,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 40,
+          "text": "Antonio",
+          "start": 17.774,
+          "end": 18.476,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 41,
+          "text": "says",
+          "start": 18.476,
+          "end": 18.876,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 42,
+          "text": "because",
+          "start": 18.876,
+          "end": 19.578,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 43,
+          "text": "they",
+          "start": 19.578,
+          "end": 19.979,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 44,
+          "text": "had",
+          "start": 19.979,
+          "end": 20.279,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 45,
+          "text": "no",
+          "start": 20.279,
+          "end": 20.48,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 46,
+          "text": "one",
+          "start": 20.48,
+          "end": 20.78,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 47,
+          "text": "better",
+          "start": 20.78,
+          "end": 21.381,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 48,
+          "text": "David",
+          "start": 21.381,
+          "end": 21.882,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 49,
+          "text": "says",
+          "start": 21.882,
+          "end": 22.283,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 50,
+          "text": "because",
+          "start": 22.283,
+          "end": 22.985,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 51,
+          "text": "I",
+          "start": 22.985,
+          "end": 23.085,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 52,
+          "text": "am",
+          "start": 23.085,
+          "end": 23.285,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 53,
+          "text": "the",
+          "start": 23.285,
+          "end": 23.586,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 54,
+          "text": "only",
+          "start": 23.586,
+          "end": 23.986,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 55,
+          "text": "one",
+          "start": 23.986,
+          "end": 24.287,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 56,
+          "text": "with",
+          "start": 24.287,
+          "end": 24.688,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 57,
+          "text": "a",
+          "start": 24.688,
+          "end": 24.788,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 58,
+          "text": "nice",
+          "start": 24.788,
+          "end": 25.189,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 59,
+          "text": "pair",
+          "start": 25.189,
+          "end": 25.59,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 60,
+          "text": "of",
+          "start": 25.59,
+          "end": 25.79,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st01-s01",
+          "word": 61,
+          "text": "shoes",
+          "start": 25.79,
+          "end": 26.291,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 984,
+      "chapter": 114,
+      "sentence_id": "c114-st02-s01",
+      "paragraph_id": "c114-st02",
+      "scene_ids": [
+        "p155"
+      ],
+      "pages": [
+        155
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It does not make the pressure beginning to bubble up inside of me any less.",
+      "src": "audio/clips/SOLT_C114_V02_C114-ST02-S01_ROBERTO_f23f72ee7e20.mp3",
+      "original_duration": 6.331,
+      "trim_start": 0.0,
+      "trim_end": 6.331,
+      "duration": 6.331,
+      "offset": 26.291,
+      "words": [
+        {
+          "sentence": "c114-st02-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.24,
+          "end": 0.433,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 1,
+          "text": "does",
+          "start": 0.433,
+          "end": 0.818,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.818,
+          "end": 1.107,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 3,
+          "text": "make",
+          "start": 1.107,
+          "end": 1.492,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.492,
+          "end": 1.781,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 5,
+          "text": "pressure",
+          "start": 1.781,
+          "end": 2.552,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 6,
+          "text": "beginning",
+          "start": 2.552,
+          "end": 3.419,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 3.419,
+          "end": 3.612,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 8,
+          "text": "bubble",
+          "start": 3.612,
+          "end": 4.19,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 9,
+          "text": "up",
+          "start": 4.19,
+          "end": 4.382,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 10,
+          "text": "inside",
+          "start": 4.382,
+          "end": 4.96,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.96,
+          "end": 5.153,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 12,
+          "text": "me",
+          "start": 5.153,
+          "end": 5.346,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 13,
+          "text": "any",
+          "start": 5.346,
+          "end": 5.635,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st02-s01",
+          "word": 14,
+          "text": "less",
+          "start": 5.635,
+          "end": 6.02,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 985,
+      "chapter": 114,
+      "sentence_id": "c114-st03-s01",
+      "paragraph_id": "c114-st03",
+      "scene_ids": [
+        "p155"
+      ],
+      "pages": [
+        155
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What if I am not enough?",
+      "src": "audio/clips/SOLT_C114_V02_C114-ST03-S01_ROBERTO_dc6c485780e1.mp3",
+      "original_duration": 15.131,
+      "trim_start": 0.0,
+      "trim_end": 15.131,
+      "duration": 15.131,
+      "offset": 32.622,
+      "words": [
+        {
+          "sentence": "c114-st03-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.16,
+          "end": 3.464,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st03-s01",
+          "word": 1,
+          "text": "if",
+          "start": 3.464,
+          "end": 5.117,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st03-s01",
+          "word": 2,
+          "text": "I",
+          "start": 5.117,
+          "end": 5.943,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st03-s01",
+          "word": 3,
+          "text": "am",
+          "start": 5.943,
+          "end": 7.595,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st03-s01",
+          "word": 4,
+          "text": "not",
+          "start": 7.595,
+          "end": 10.073,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st03-s01",
+          "word": 5,
+          "text": "enough",
+          "start": 10.073,
+          "end": 15.03,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 986,
+      "chapter": 114,
+      "sentence_id": "c114-st04-s01",
+      "paragraph_id": "c114-st04",
+      "scene_ids": [
+        "p155"
+      ],
+      "pages": [
+        155
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What if all the words inside me get mixed up and gush out like a shaken-up bottle of Coca-Cola and we all get sent to la caballeriza because I messed up?",
+      "src": "audio/clips/SOLT_C114_V02_C114-ST04-S01_ROBERTO_db42979263ab.mp3",
+      "original_duration": 12.851,
+      "trim_start": 0.0,
+      "trim_end": 12.851,
+      "duration": 12.851,
+      "offset": 47.753,
+      "words": [
+        {
+          "sentence": "c114-st04-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.19,
+          "end": 0.586,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 1,
+          "text": "if",
+          "start": 0.586,
+          "end": 0.784,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 2,
+          "text": "all",
+          "start": 0.784,
+          "end": 1.081,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.081,
+          "end": 1.378,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 4,
+          "text": "words",
+          "start": 1.378,
+          "end": 1.873,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 5,
+          "text": "inside",
+          "start": 1.873,
+          "end": 2.467,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 6,
+          "text": "me",
+          "start": 2.467,
+          "end": 2.665,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 7,
+          "text": "get",
+          "start": 2.665,
+          "end": 2.962,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 8,
+          "text": "mixed",
+          "start": 2.962,
+          "end": 3.458,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 9,
+          "text": "up",
+          "start": 3.458,
+          "end": 3.656,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 10,
+          "text": "and",
+          "start": 3.656,
+          "end": 3.953,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 11,
+          "text": "gush",
+          "start": 3.953,
+          "end": 4.349,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 12,
+          "text": "out",
+          "start": 4.349,
+          "end": 4.646,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 13,
+          "text": "like",
+          "start": 4.646,
+          "end": 5.042,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 14,
+          "text": "a",
+          "start": 5.042,
+          "end": 5.141,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 15,
+          "text": "shaken-up",
+          "start": 5.141,
+          "end": 6.032,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 16,
+          "text": "bottle",
+          "start": 6.032,
+          "end": 6.626,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 17,
+          "text": "of",
+          "start": 6.626,
+          "end": 6.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 18,
+          "text": "Coca-Cola",
+          "start": 6.824,
+          "end": 7.715,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 19,
+          "text": "and",
+          "start": 7.715,
+          "end": 8.012,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 20,
+          "text": "we",
+          "start": 8.012,
+          "end": 8.21,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 21,
+          "text": "all",
+          "start": 8.21,
+          "end": 8.507,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 22,
+          "text": "get",
+          "start": 8.507,
+          "end": 8.804,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 23,
+          "text": "sent",
+          "start": 8.804,
+          "end": 9.2,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 24,
+          "text": "to",
+          "start": 9.2,
+          "end": 9.399,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 25,
+          "text": "la",
+          "start": 9.399,
+          "end": 9.597,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 26,
+          "text": "caballeriza",
+          "start": 9.597,
+          "end": 10.686,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 27,
+          "text": "because",
+          "start": 10.686,
+          "end": 11.379,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 28,
+          "text": "I",
+          "start": 11.379,
+          "end": 11.478,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 29,
+          "text": "messed",
+          "start": 11.478,
+          "end": 12.072,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c114-st04-s01",
+          "word": 30,
+          "text": "up",
+          "start": 12.072,
+          "end": 12.27,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

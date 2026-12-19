@@ -1,0 +1,895 @@
+{
+  "chapter": 122,
+  "title": "I WAIT UNTIL",
+  "duration": 40.666,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1086,
+      "chapter": 122,
+      "sentence_id": "c122-st01-s01",
+      "paragraph_id": "c122-st01",
+      "scene_ids": [
+        "p168"
+      ],
+      "pages": [
+        168
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I WAIT UNTIL the moon is close to setting and the only sounds I hear are Antonio’s soft snores, and the groans of our casita settling down.",
+      "src": "audio/clips/SOLT_C122_V02_C122-ST01-S01_ROBERTO_931946ada9f6.mp3",
+      "original_duration": 11.411,
+      "trim_start": 0.0,
+      "trim_end": 11.411,
+      "duration": 11.411,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c122-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.21,
+          "end": 0.31,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 1,
+          "text": "WAIT",
+          "start": 0.31,
+          "end": 0.712,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 2,
+          "text": "UNTIL",
+          "start": 0.712,
+          "end": 1.214,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.214,
+          "end": 1.515,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 4,
+          "text": "moon",
+          "start": 1.515,
+          "end": 1.916,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 5,
+          "text": "is",
+          "start": 1.916,
+          "end": 2.117,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 6,
+          "text": "close",
+          "start": 2.117,
+          "end": 2.619,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.619,
+          "end": 2.819,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 8,
+          "text": "setting",
+          "start": 2.819,
+          "end": 3.522,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 9,
+          "text": "and",
+          "start": 3.522,
+          "end": 3.823,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.823,
+          "end": 4.124,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 11,
+          "text": "only",
+          "start": 4.124,
+          "end": 4.525,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 12,
+          "text": "sounds",
+          "start": 4.525,
+          "end": 5.128,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 13,
+          "text": "I",
+          "start": 5.128,
+          "end": 5.228,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 14,
+          "text": "hear",
+          "start": 5.228,
+          "end": 5.629,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 15,
+          "text": "are",
+          "start": 5.629,
+          "end": 5.931,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 16,
+          "text": "Antonio’s",
+          "start": 5.931,
+          "end": 6.834,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 17,
+          "text": "soft",
+          "start": 6.834,
+          "end": 7.235,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 18,
+          "text": "snores",
+          "start": 7.235,
+          "end": 7.837,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 19,
+          "text": "and",
+          "start": 7.837,
+          "end": 8.138,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 20,
+          "text": "the",
+          "start": 8.138,
+          "end": 8.44,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 21,
+          "text": "groans",
+          "start": 8.44,
+          "end": 9.042,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 22,
+          "text": "of",
+          "start": 9.042,
+          "end": 9.242,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 23,
+          "text": "our",
+          "start": 9.242,
+          "end": 9.544,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 24,
+          "text": "casita",
+          "start": 9.544,
+          "end": 10.146,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 25,
+          "text": "settling",
+          "start": 10.146,
+          "end": 10.949,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st01-s01",
+          "word": 26,
+          "text": "down",
+          "start": 10.949,
+          "end": 11.35,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1087,
+      "chapter": 122,
+      "sentence_id": "c122-st02-s01",
+      "paragraph_id": "c122-st02",
+      "scene_ids": [
+        "p168"
+      ],
+      "pages": [
+        168
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I inch on tippy-toes to the kitchen table, searching for the folded-up newspaper in the pile.",
+      "src": "audio/clips/SOLT_C122_V02_C122-ST02-S01_ROBERTO_08d4e785bd2e.mp3",
+      "original_duration": 7.771,
+      "trim_start": 0.0,
+      "trim_end": 7.771,
+      "duration": 7.771,
+      "offset": 11.411,
+      "words": [
+        {
+          "sentence": "c122-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.3,
+          "end": 0.395,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 1,
+          "text": "inch",
+          "start": 0.395,
+          "end": 0.776,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 2,
+          "text": "on",
+          "start": 0.776,
+          "end": 0.966,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 3,
+          "text": "tippy-toes",
+          "start": 0.966,
+          "end": 1.917,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.917,
+          "end": 2.107,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.107,
+          "end": 2.393,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 6,
+          "text": "kitchen",
+          "start": 2.393,
+          "end": 3.059,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 7,
+          "text": "table",
+          "start": 3.059,
+          "end": 3.534,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 8,
+          "text": "searching",
+          "start": 3.534,
+          "end": 4.391,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 9,
+          "text": "for",
+          "start": 4.391,
+          "end": 4.676,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.676,
+          "end": 4.961,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 11,
+          "text": "folded-up",
+          "start": 4.961,
+          "end": 5.818,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 12,
+          "text": "newspaper",
+          "start": 5.818,
+          "end": 6.674,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 13,
+          "text": "in",
+          "start": 6.674,
+          "end": 6.864,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 14,
+          "text": "the",
+          "start": 6.864,
+          "end": 7.149,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st02-s01",
+          "word": 15,
+          "text": "pile",
+          "start": 7.149,
+          "end": 7.53,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1088,
+      "chapter": 122,
+      "sentence_id": "c122-st03-s01",
+      "paragraph_id": "c122-st03",
+      "scene_ids": [
+        "p168"
+      ],
+      "pages": [
+        168
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I slide it down the kitchen table with my index finger.",
+      "src": "audio/clips/SOLT_C122_V02_C122-ST03-S01_ROBERTO_b6dcc858750f.mp3",
+      "original_duration": 4.651,
+      "trim_start": 0.0,
+      "trim_end": 4.651,
+      "duration": 4.651,
+      "offset": 19.182,
+      "words": [
+        {
+          "sentence": "c122-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.34,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 1,
+          "text": "slide",
+          "start": 0.34,
+          "end": 0.839,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 2,
+          "text": "it",
+          "start": 0.839,
+          "end": 1.038,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 3,
+          "text": "down",
+          "start": 1.038,
+          "end": 1.437,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.437,
+          "end": 1.737,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 5,
+          "text": "kitchen",
+          "start": 1.737,
+          "end": 2.435,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 6,
+          "text": "table",
+          "start": 2.435,
+          "end": 2.934,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 7,
+          "text": "with",
+          "start": 2.934,
+          "end": 3.333,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 8,
+          "text": "my",
+          "start": 3.333,
+          "end": 3.532,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 9,
+          "text": "index",
+          "start": 3.532,
+          "end": 4.031,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st03-s01",
+          "word": 10,
+          "text": "finger",
+          "start": 4.031,
+          "end": 4.63,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1089,
+      "chapter": 122,
+      "sentence_id": "c122-st04-s01",
+      "paragraph_id": "c122-st04",
+      "scene_ids": [
+        "p168"
+      ],
+      "pages": [
+        168
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Unfolding the newspaper feels as loud as a train whistle.",
+      "src": "audio/clips/SOLT_C122_V02_C122-ST04-S01_ROBERTO_e8840b316475.mp3",
+      "original_duration": 4.691,
+      "trim_start": 0.0,
+      "trim_end": 4.691,
+      "duration": 4.691,
+      "offset": 23.833,
+      "words": [
+        {
+          "sentence": "c122-st04-s01",
+          "word": 0,
+          "text": "Unfolding",
+          "start": 0.2,
+          "end": 1.06,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 1,
+          "text": "the",
+          "start": 1.06,
+          "end": 1.347,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 2,
+          "text": "newspaper",
+          "start": 1.347,
+          "end": 2.207,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 3,
+          "text": "feels",
+          "start": 2.207,
+          "end": 2.684,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 4,
+          "text": "as",
+          "start": 2.684,
+          "end": 2.875,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 5,
+          "text": "loud",
+          "start": 2.875,
+          "end": 3.258,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 6,
+          "text": "as",
+          "start": 3.258,
+          "end": 3.449,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 7,
+          "text": "a",
+          "start": 3.449,
+          "end": 3.544,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 8,
+          "text": "train",
+          "start": 3.544,
+          "end": 4.022,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st04-s01",
+          "word": 9,
+          "text": "whistle",
+          "start": 4.022,
+          "end": 4.691,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1090,
+      "chapter": 122,
+      "sentence_id": "c122-st05-s01",
+      "paragraph_id": "c122-st05",
+      "scene_ids": [
+        "p168"
+      ],
+      "pages": [
+        168
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I tremble, ready for someone to wake up and find me, but there is not a stir.",
+      "src": "audio/clips/SOLT_C122_V02_C122-ST05-S01_ROBERTO_9f901702c0fa.mp3",
+      "original_duration": 7.011,
+      "trim_start": 0.0,
+      "trim_end": 7.011,
+      "duration": 7.011,
+      "offset": 28.524,
+      "words": [
+        {
+          "sentence": "c122-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.2,
+          "end": 0.316,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 1,
+          "text": "tremble",
+          "start": 0.316,
+          "end": 1.127,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 2,
+          "text": "ready",
+          "start": 1.127,
+          "end": 1.706,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 3,
+          "text": "for",
+          "start": 1.706,
+          "end": 2.054,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 4,
+          "text": "someone",
+          "start": 2.054,
+          "end": 2.865,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 5,
+          "text": "to",
+          "start": 2.865,
+          "end": 3.097,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 6,
+          "text": "wake",
+          "start": 3.097,
+          "end": 3.56,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 7,
+          "text": "up",
+          "start": 3.56,
+          "end": 3.792,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 8,
+          "text": "and",
+          "start": 3.792,
+          "end": 4.139,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 9,
+          "text": "find",
+          "start": 4.139,
+          "end": 4.603,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 10,
+          "text": "me",
+          "start": 4.603,
+          "end": 4.834,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 11,
+          "text": "but",
+          "start": 4.834,
+          "end": 5.182,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 12,
+          "text": "there",
+          "start": 5.182,
+          "end": 5.761,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 13,
+          "text": "is",
+          "start": 5.761,
+          "end": 5.993,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 14,
+          "text": "not",
+          "start": 5.993,
+          "end": 6.341,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 15,
+          "text": "a",
+          "start": 6.341,
+          "end": 6.457,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st05-s01",
+          "word": 16,
+          "text": "stir",
+          "start": 6.457,
+          "end": 6.92,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1091,
+      "chapter": 122,
+      "sentence_id": "c122-st06-s01",
+      "paragraph_id": "c122-st06",
+      "scene_ids": [
+        "p168"
+      ],
+      "pages": [
+        168
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I read the story that made Papá’s face turn to stone.",
+      "src": "audio/clips/SOLT_C122_V02_C122-ST06-S01_ROBERTO_4522b0fbaabe.mp3",
+      "original_duration": 5.131,
+      "trim_start": 0.0,
+      "trim_end": 5.131,
+      "duration": 5.131,
+      "offset": 35.535,
+      "words": [
+        {
+          "sentence": "c122-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.26,
+          "end": 0.375,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 1,
+          "text": "read",
+          "start": 0.375,
+          "end": 0.836,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.836,
+          "end": 1.182,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 3,
+          "text": "story",
+          "start": 1.182,
+          "end": 1.758,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 4,
+          "text": "that",
+          "start": 1.758,
+          "end": 2.219,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 5,
+          "text": "made",
+          "start": 2.219,
+          "end": 2.68,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 6,
+          "text": "Papá’s",
+          "start": 2.68,
+          "end": 3.371,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 7,
+          "text": "face",
+          "start": 3.371,
+          "end": 3.832,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 8,
+          "text": "turn",
+          "start": 3.832,
+          "end": 4.293,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 9,
+          "text": "to",
+          "start": 4.293,
+          "end": 4.524,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c122-st06-s01",
+          "word": 10,
+          "text": "stone",
+          "start": 4.524,
+          "end": 5.1,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

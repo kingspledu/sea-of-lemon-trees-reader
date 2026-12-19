@@ -1,0 +1,220 @@
+{
+  "chapter": 145,
+  "title": "I WATCH MR. NOON AND MR. BRINKLEY",
+  "duration": 24.041,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1202,
+      "chapter": 145,
+      "sentence_id": "c145-st01-s01",
+      "paragraph_id": "c145-st01",
+      "scene_ids": [
+        "p197"
+      ],
+      "pages": [
+        197
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I WATCH MR.",
+      "src": "audio/clips/SOLT_C145_V02_C145-ST01-S01_ROBERTO_9f5a2b1dc917.mp3",
+      "original_duration": 4.331,
+      "trim_start": 0.0,
+      "trim_end": 3.84,
+      "duration": 3.84,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c145-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.69,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s01",
+          "word": 1,
+          "text": "WATCH",
+          "start": 0.69,
+          "end": 2.94,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s01",
+          "word": 2,
+          "text": "MR",
+          "start": 2.94,
+          "end": 3.84,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1203,
+      "chapter": 145,
+      "sentence_id": "c145-st01-s02",
+      "paragraph_id": "c145-st01",
+      "scene_ids": [
+        "p197"
+      ],
+      "pages": [
+        197
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "NOON AND MR.",
+      "src": "audio/clips/SOLT_C145_V02_C145-ST01-S02_ROBERTO_65ec487e0595.mp3",
+      "original_duration": 11.051,
+      "trim_start": 0.17,
+      "trim_end": 11.03,
+      "duration": 10.86,
+      "offset": 3.84,
+      "words": [
+        {
+          "sentence": "c145-st01-s02",
+          "word": 0,
+          "text": "NOON",
+          "start": 0.17,
+          "end": 4.997,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s02",
+          "word": 1,
+          "text": "AND",
+          "start": 4.997,
+          "end": 8.617,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s02",
+          "word": 2,
+          "text": "MR",
+          "start": 8.617,
+          "end": 11.03,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1204,
+      "chapter": 145,
+      "sentence_id": "c145-st01-s03",
+      "paragraph_id": "c145-st01",
+      "scene_ids": [
+        "p197"
+      ],
+      "pages": [
+        197
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "BRINKLEY walk to their car from the corner of my window.",
+      "src": "audio/clips/SOLT_C145_V02_C145-ST01-S03_ROBERTO_21f128718f58.mp3",
+      "original_duration": 9.491,
+      "trim_start": 0.15,
+      "trim_end": 9.491,
+      "duration": 9.341,
+      "offset": 14.7,
+      "words": [
+        {
+          "sentence": "c145-st01-s03",
+          "word": 0,
+          "text": "BRINKLEY",
+          "start": 0.15,
+          "end": 1.803,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 1,
+          "text": "walk",
+          "start": 1.803,
+          "end": 2.63,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 2,
+          "text": "to",
+          "start": 2.63,
+          "end": 3.043,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 3,
+          "text": "their",
+          "start": 3.043,
+          "end": 4.077,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 4,
+          "text": "car",
+          "start": 4.077,
+          "end": 4.697,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 5,
+          "text": "from",
+          "start": 4.697,
+          "end": 5.523,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 6,
+          "text": "the",
+          "start": 5.523,
+          "end": 6.143,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 7,
+          "text": "corner",
+          "start": 6.143,
+          "end": 7.383,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 8,
+          "text": "of",
+          "start": 7.383,
+          "end": 7.797,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 9,
+          "text": "my",
+          "start": 7.797,
+          "end": 8.21,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c145-st01-s03",
+          "word": 10,
+          "text": "window",
+          "start": 8.21,
+          "end": 9.45,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

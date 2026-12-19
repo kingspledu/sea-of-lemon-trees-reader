@@ -1,0 +1,1096 @@
+{
+  "chapter": 105,
+  "title": "A FEW DAYS LATER",
+  "duration": 68.866,
+  "timing_coverage": 0.9714,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 883,
+      "chapter": 105,
+      "sentence_id": "c105-st01-s01",
+      "paragraph_id": "c105-st01",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A FEW DAYS LATER when walking past Sonka Brothers’ General Store, Mr. Sonka waves me over and tells me he has a message for Mamá.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST01-S01_ROBERTO_fb949ebfd964.mp3",
+      "original_duration": 11.251,
+      "trim_start": 0.0,
+      "trim_end": 11.251,
+      "duration": 11.251,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c105-st01-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 1,
+          "text": "FEW",
+          "start": 0.36,
+          "end": 0.82,
+          "prob": 0.476
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 2,
+          "text": "DAYS",
+          "start": 0.82,
+          "end": 1.34,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 3,
+          "text": "LATER",
+          "start": 1.34,
+          "end": 1.72,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 4,
+          "text": "when",
+          "start": 1.72,
+          "end": 2.48,
+          "prob": 0.093
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 5,
+          "text": "walking",
+          "start": 2.48,
+          "end": 2.96,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 6,
+          "text": "past",
+          "start": 2.96,
+          "end": 3.44,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 7,
+          "text": "Sonka",
+          "start": 3.44,
+          "end": 4.18,
+          "prob": 0.523
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 8,
+          "text": "Brothers",
+          "start": 4.18,
+          "end": 4.84,
+          "prob": 0.067
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 9,
+          "text": "General",
+          "start": 4.84,
+          "end": 5.14,
+          "prob": 0.611
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 10,
+          "text": "Store",
+          "start": 5.14,
+          "end": 5.58,
+          "prob": 0.404
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 11,
+          "text": "Mr",
+          "start": 6.06,
+          "end": 6.38,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 12,
+          "text": "Sonka",
+          "start": 6.58,
+          "end": 7.0,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 13,
+          "text": "waves",
+          "start": 7.0,
+          "end": 7.32,
+          "prob": 0.577
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 14,
+          "text": "me",
+          "start": 7.32,
+          "end": 7.58,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 15,
+          "text": "over",
+          "start": 7.58,
+          "end": 7.9,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 16,
+          "text": "and",
+          "start": 7.9,
+          "end": 8.5,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 17,
+          "text": "tells",
+          "start": 8.5,
+          "end": 8.94,
+          "prob": 0.269
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 18,
+          "text": "me",
+          "start": 8.94,
+          "end": 9.14,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 19,
+          "text": "he",
+          "start": 9.14,
+          "end": 9.34,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 20,
+          "text": "has",
+          "start": 9.34,
+          "end": 9.56,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 21,
+          "text": "a",
+          "start": 9.56,
+          "end": 9.72,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 22,
+          "text": "message",
+          "start": 9.72,
+          "end": 10.08,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 23,
+          "text": "for",
+          "start": 10.08,
+          "end": 10.46,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c105-st01-s01",
+          "word": 24,
+          "text": "Mamá",
+          "start": 10.46,
+          "end": 11.0,
+          "prob": 0.046
+        }
+      ]
+    },
+    {
+      "order": 884,
+      "chapter": 105,
+      "sentence_id": "c105-st02-s01",
+      "paragraph_id": "c105-st02",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He makes me repeat it three times, to be sure I got it right.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST02-S01_ROBERTO_6e64d5c5c0f7.mp3",
+      "original_duration": 5.771,
+      "trim_start": 0.0,
+      "trim_end": 5.771,
+      "duration": 5.771,
+      "offset": 11.251,
+      "words": [
+        {
+          "sentence": "c105-st02-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.681
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 1,
+          "text": "makes",
+          "start": 0.44,
+          "end": 0.78,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 2,
+          "text": "me",
+          "start": 0.78,
+          "end": 1.04,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 3,
+          "text": "repeat",
+          "start": 1.04,
+          "end": 1.54,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 4,
+          "text": "it",
+          "start": 1.54,
+          "end": 1.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 5,
+          "text": "three",
+          "start": 1.92,
+          "end": 2.48,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 6,
+          "text": "times",
+          "start": 2.48,
+          "end": 3.12,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 3.48,
+          "end": 3.62,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 8,
+          "text": "be",
+          "start": 3.62,
+          "end": 3.84,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 9,
+          "text": "sure",
+          "start": 3.84,
+          "end": 4.24,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 10,
+          "text": "I",
+          "start": 4.24,
+          "end": 4.62,
+          "prob": 0.875
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 11,
+          "text": "got",
+          "start": 4.62,
+          "end": 4.88,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 12,
+          "text": "it",
+          "start": 4.88,
+          "end": 5.04,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c105-st02-s01",
+          "word": 13,
+          "text": "right",
+          "start": 5.04,
+          "end": 5.36,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 885,
+      "chapter": 105,
+      "sentence_id": "c105-st03-s01",
+      "paragraph_id": "c105-st03",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I run the whole way home, waving my handkerchief in the air.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST03-S01_ROBERTO_b3321364b2c9.mp3",
+      "original_duration": 5.291,
+      "trim_start": 0.0,
+      "trim_end": 4.84,
+      "duration": 4.84,
+      "offset": 17.022,
+      "words": [
+        {
+          "sentence": "c105-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.856
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 1,
+          "text": "run",
+          "start": 0.4,
+          "end": 0.76,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.76,
+          "end": 1.06,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 3,
+          "text": "whole",
+          "start": 1.06,
+          "end": 1.42,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 4,
+          "text": "way",
+          "start": 1.42,
+          "end": 1.76,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 5,
+          "text": "home",
+          "start": 1.76,
+          "end": 2.28,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 6,
+          "text": "waving",
+          "start": 2.78,
+          "end": 3.1,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 7,
+          "text": "my",
+          "start": 3.1,
+          "end": 3.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 8,
+          "text": "handkerchief",
+          "start": 3.38,
+          "end": 4.04,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 9,
+          "text": "in",
+          "start": 4.04,
+          "end": 4.22,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.22,
+          "end": 4.36,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c105-st03-s01",
+          "word": 11,
+          "text": "air",
+          "start": 4.36,
+          "end": 4.58,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 886,
+      "chapter": 105,
+      "sentence_id": "c105-st03-s02",
+      "paragraph_id": "c105-st03",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Mamá!",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST03-S02_ROBERTO_9fdf0a49851d.mp3",
+      "original_duration": 5.251,
+      "trim_start": 0.19,
+      "trim_end": 5.2,
+      "duration": 5.01,
+      "offset": 21.862,
+      "words": [
+        {
+          "sentence": "c105-st03-s02",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 1.0,
+          "prob": 0.047
+        }
+      ]
+    },
+    {
+      "order": 887,
+      "chapter": 105,
+      "sentence_id": "c105-st03-s03",
+      "paragraph_id": "c105-st03",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Mamá!",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST03-S03_ROBERTO_fbdedb261815.mp3",
+      "original_duration": 1.651,
+      "trim_start": 0.19,
+      "trim_end": 1.31,
+      "duration": 1.12,
+      "offset": 26.872,
+      "words": [
+        {
+          "sentence": "c105-st03-s03",
+          "word": 0,
+          "text": "Mamá",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 888,
+      "chapter": 105,
+      "sentence_id": "c105-st03-s04",
+      "paragraph_id": "c105-st03",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "The Mexican Consulate has agreed to meet with us!",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST03-S04_ROBERTO_fd0afce6dced.mp3",
+      "original_duration": 4.291,
+      "trim_start": 0.19,
+      "trim_end": 4.291,
+      "duration": 4.101,
+      "offset": 27.992,
+      "words": [
+        {
+          "sentence": "c105-st03-s04",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.749
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 1,
+          "text": "Mexican",
+          "start": 0.42,
+          "end": 1.12,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 2,
+          "text": "Consulate",
+          "start": 1.12,
+          "end": 2.02,
+          "prob": 0.809
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 3,
+          "text": "has",
+          "start": 2.02,
+          "end": 2.3,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 4,
+          "text": "agreed",
+          "start": 2.3,
+          "end": 2.76,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 5,
+          "text": "to",
+          "start": 2.76,
+          "end": 3.08,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 6,
+          "text": "meet",
+          "start": 3.08,
+          "end": 3.38,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 7,
+          "text": "with",
+          "start": 3.38,
+          "end": 3.7,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c105-st03-s04",
+          "word": 8,
+          "text": "us",
+          "start": 3.7,
+          "end": 4.08,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "order": 889,
+      "chapter": 105,
+      "sentence_id": "c105-st04-s01",
+      "paragraph_id": "c105-st04",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá smiles, and today I know that it’s real.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST04-S01_ROBERTO_56f17c1d74d6.mp3",
+      "original_duration": 5.291,
+      "trim_start": 0.0,
+      "trim_end": 4.74,
+      "duration": 4.74,
+      "offset": 32.093,
+      "words": [
+        {
+          "sentence": "c105-st04-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.034
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 1,
+          "text": "smiles",
+          "start": 0.7,
+          "end": 1.36,
+          "prob": 0.572
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 2,
+          "text": "and",
+          "start": 1.66,
+          "end": 2.18,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 3,
+          "text": "today",
+          "start": 2.18,
+          "end": 2.66,
+          "prob": 0.497
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 4,
+          "text": "I",
+          "start": 2.66,
+          "end": 3.18,
+          "prob": 0.587
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 5,
+          "text": "know",
+          "start": 3.18,
+          "end": 3.54,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 6,
+          "text": "that",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 7,
+          "text": "it’s",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c105-st04-s01",
+          "word": 8,
+          "text": "real",
+          "start": 4.0,
+          "end": 4.36,
+          "prob": 0.891
+        }
+      ]
+    },
+    {
+      "order": 890,
+      "chapter": 105,
+      "sentence_id": "c105-st04-s02",
+      "paragraph_id": "c105-st04",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Roberto, you must come with us to tell the whole story.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST04-S02_MAMA_6935a0f7bb63.mp3",
+      "original_duration": 6.051,
+      "trim_start": 0.2,
+      "trim_end": 6.051,
+      "duration": 5.851,
+      "offset": 36.833,
+      "words": [
+        {
+          "sentence": "c105-st04-s02",
+          "word": 0,
+          "text": "Roberto",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 1,
+          "text": "you",
+          "start": 1.4,
+          "end": 1.66,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 2,
+          "text": "must",
+          "start": 1.66,
+          "end": 2.26,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 3,
+          "text": "come",
+          "start": 2.26,
+          "end": 2.54,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 4,
+          "text": "with",
+          "start": 2.54,
+          "end": 2.84,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 5,
+          "text": "us",
+          "start": 2.84,
+          "end": 3.28,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 6,
+          "text": "to",
+          "start": 3.28,
+          "end": 3.74,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 7,
+          "text": "tell",
+          "start": 3.74,
+          "end": 4.26,
+          "prob": 0.314
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 8,
+          "text": "the",
+          "start": 4.26,
+          "end": 4.48,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 9,
+          "text": "whole",
+          "start": 4.48,
+          "end": 4.92,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c105-st04-s02",
+          "word": 10,
+          "text": "story",
+          "start": 4.92,
+          "end": 5.72,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "order": 891,
+      "chapter": 105,
+      "sentence_id": "c105-st05-s01",
+      "paragraph_id": "c105-st05",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can’t spin words into stories like David.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST05-S01_ROBERTO_9fa02f62f9c8.mp3",
+      "original_duration": 7.531,
+      "trim_start": 0.0,
+      "trim_end": 7.531,
+      "duration": 7.531,
+      "offset": 42.684,
+      "words": [
+        {
+          "sentence": "c105-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 1,
+          "text": "can’t",
+          "start": 0.38,
+          "end": 0.82,
+          "prob": 0.309
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 2,
+          "text": "spin",
+          "start": 0.82,
+          "end": 1.08,
+          "prob": 0.075
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 3,
+          "text": "words",
+          "start": 1.08,
+          "end": 1.52,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 4,
+          "text": "into",
+          "start": 1.52,
+          "end": 1.86,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 5,
+          "text": "stories",
+          "start": 1.86,
+          "end": 2.42,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 6,
+          "text": "like",
+          "start": 2.42,
+          "end": 2.72,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c105-st05-s01",
+          "word": 7,
+          "text": "David",
+          "start": 2.72,
+          "end": 3.08,
+          "prob": 0.359
+        }
+      ]
+    },
+    {
+      "order": 892,
+      "chapter": 105,
+      "sentence_id": "c105-st06-s01",
+      "paragraph_id": "c105-st06",
+      "scene_ids": [
+        "p141"
+      ],
+      "pages": [
+        141
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But maybe I can tell the people at the Mexican Consulate the things I know.",
+      "src": "audio/clips/SOLT_C105_V02_C105-ST06-S01_ROBERTO_722c8c35e1f3.mp3",
+      "original_duration": 18.651,
+      "trim_start": 0.0,
+      "trim_end": 18.651,
+      "duration": 18.651,
+      "offset": 50.215,
+      "words": [
+        {
+          "sentence": "c105-st06-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 1,
+          "text": "maybe",
+          "start": 0.44,
+          "end": 1.14,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.14,
+          "end": 1.68,
+          "prob": 0.798
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 3,
+          "text": "can",
+          "start": 1.68,
+          "end": 1.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 4,
+          "text": "tell",
+          "start": 1.86,
+          "end": 2.2,
+          "prob": 0.212
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.2,
+          "end": 2.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 6,
+          "text": "people",
+          "start": 2.36,
+          "end": 2.74,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 7,
+          "text": "at",
+          "start": 2.74,
+          "end": 3.08,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.08,
+          "end": 3.24,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 9,
+          "text": "Mexican",
+          "start": 3.24,
+          "end": 3.78,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 10,
+          "text": "Consulate",
+          "start": 3.78,
+          "end": 4.56,
+          "prob": 0.692
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.56,
+          "end": 5.04,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 12,
+          "text": "things",
+          "start": 5.04,
+          "end": 5.48,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 13,
+          "text": "I",
+          "start": 5.48,
+          "end": 5.86,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c105-st06-s01",
+          "word": 14,
+          "text": "know",
+          "start": 5.86,
+          "end": 6.26,
+          "prob": 0.993
+        }
+      ]
+    }
+  ]
+}

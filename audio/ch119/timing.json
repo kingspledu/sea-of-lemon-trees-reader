@@ -1,0 +1,1467 @@
+{
+  "chapter": 119,
+  "title": "AFTER DINNER, PAPÁ GASPS",
+  "duration": 126.649,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1060,
+      "chapter": 119,
+      "sentence_id": "c119-st01-s01",
+      "paragraph_id": "c119-st01",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "AFTER DINNER, PAPÁ GASPS behind his periódicos.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST01-S01_ROBERTO_266de26d2002.mp3",
+      "original_duration": 10.771,
+      "trim_start": 0.0,
+      "trim_end": 10.771,
+      "duration": 10.771,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c119-st01-s01",
+          "word": 0,
+          "text": "AFTER",
+          "start": 0.2,
+          "end": 1.473,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st01-s01",
+          "word": 1,
+          "text": "DINNER",
+          "start": 1.473,
+          "end": 3.001,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st01-s01",
+          "word": 2,
+          "text": "PAPÁ",
+          "start": 3.001,
+          "end": 4.019,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st01-s01",
+          "word": 3,
+          "text": "GASPS",
+          "start": 4.019,
+          "end": 5.292,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st01-s01",
+          "word": 4,
+          "text": "behind",
+          "start": 5.292,
+          "end": 6.82,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st01-s01",
+          "word": 5,
+          "text": "his",
+          "start": 6.82,
+          "end": 7.584,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st01-s01",
+          "word": 6,
+          "text": "periódicos",
+          "start": 7.584,
+          "end": 10.13,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1061,
+      "chapter": 119,
+      "sentence_id": "c119-st02-s01",
+      "paragraph_id": "c119-st02",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The color drains from his face, the corners of his lips pinch down, his eyebrows draw together, and he starts muttering to himself.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST02-S01_ROBERTO_5ee34ded4a0f.mp3",
+      "original_duration": 14.211,
+      "trim_start": 0.0,
+      "trim_end": 14.211,
+      "duration": 14.211,
+      "offset": 10.771,
+      "words": [
+        {
+          "sentence": "c119-st02-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.2,
+          "end": 0.598,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 1,
+          "text": "color",
+          "start": 0.598,
+          "end": 1.261,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 2,
+          "text": "drains",
+          "start": 1.261,
+          "end": 2.056,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 3,
+          "text": "from",
+          "start": 2.056,
+          "end": 2.586,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 4,
+          "text": "his",
+          "start": 2.586,
+          "end": 2.984,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 5,
+          "text": "face",
+          "start": 2.984,
+          "end": 3.514,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 6,
+          "text": "the",
+          "start": 3.514,
+          "end": 3.912,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 7,
+          "text": "corners",
+          "start": 3.912,
+          "end": 4.84,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 8,
+          "text": "of",
+          "start": 4.84,
+          "end": 5.105,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 9,
+          "text": "his",
+          "start": 5.105,
+          "end": 5.503,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 10,
+          "text": "lips",
+          "start": 5.503,
+          "end": 6.033,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 11,
+          "text": "pinch",
+          "start": 6.033,
+          "end": 6.696,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 12,
+          "text": "down",
+          "start": 6.696,
+          "end": 7.226,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 13,
+          "text": "his",
+          "start": 7.226,
+          "end": 7.624,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 14,
+          "text": "eyebrows",
+          "start": 7.624,
+          "end": 8.685,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 15,
+          "text": "draw",
+          "start": 8.685,
+          "end": 9.215,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 16,
+          "text": "together",
+          "start": 9.215,
+          "end": 10.275,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 17,
+          "text": "and",
+          "start": 10.275,
+          "end": 10.673,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 18,
+          "text": "he",
+          "start": 10.673,
+          "end": 10.938,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 19,
+          "text": "starts",
+          "start": 10.938,
+          "end": 11.734,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 20,
+          "text": "muttering",
+          "start": 11.734,
+          "end": 12.927,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 21,
+          "text": "to",
+          "start": 12.927,
+          "end": 13.192,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st02-s01",
+          "word": 22,
+          "text": "himself",
+          "start": 13.192,
+          "end": 14.12,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1062,
+      "chapter": 119,
+      "sentence_id": "c119-st03-s01",
+      "paragraph_id": "c119-st03",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá, Mercedes, Beatrice, and Antonio rush behind him and read over his shoulder, their faces echoing his.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST03-S01_ROBERTO_9a32780b9b37.mp3",
+      "original_duration": 11.251,
+      "trim_start": 0.0,
+      "trim_end": 11.251,
+      "duration": 11.251,
+      "offset": 24.982,
+      "words": [
+        {
+          "sentence": "c119-st03-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.2,
+          "end": 0.718,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 1,
+          "text": "Mercedes",
+          "start": 0.718,
+          "end": 1.753,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 2,
+          "text": "Beatrice",
+          "start": 1.753,
+          "end": 2.788,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 3,
+          "text": "and",
+          "start": 2.788,
+          "end": 3.176,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 4,
+          "text": "Antonio",
+          "start": 3.176,
+          "end": 4.082,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 5,
+          "text": "rush",
+          "start": 4.082,
+          "end": 4.6,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 6,
+          "text": "behind",
+          "start": 4.6,
+          "end": 5.376,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 7,
+          "text": "him",
+          "start": 5.376,
+          "end": 5.765,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 8,
+          "text": "and",
+          "start": 5.765,
+          "end": 6.153,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 9,
+          "text": "read",
+          "start": 6.153,
+          "end": 6.671,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 10,
+          "text": "over",
+          "start": 6.671,
+          "end": 7.188,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 11,
+          "text": "his",
+          "start": 7.188,
+          "end": 7.576,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 12,
+          "text": "shoulder",
+          "start": 7.576,
+          "end": 8.612,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 13,
+          "text": "their",
+          "start": 8.612,
+          "end": 9.259,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 14,
+          "text": "faces",
+          "start": 9.259,
+          "end": 9.906,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 15,
+          "text": "echoing",
+          "start": 9.906,
+          "end": 10.812,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st03-s01",
+          "word": 16,
+          "text": "his",
+          "start": 10.812,
+          "end": 11.2,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1063,
+      "chapter": 119,
+      "sentence_id": "c119-st04-s01",
+      "paragraph_id": "c119-st04",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "When I get up to see, he flips the newspaper, the sheets crinkling as he folds it together.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST04-S01_ROBERTO_603ecee6b6fe.mp3",
+      "original_duration": 7.411,
+      "trim_start": 0.0,
+      "trim_end": 7.31,
+      "duration": 7.31,
+      "offset": 36.233,
+      "words": [
+        {
+          "sentence": "c119-st04-s01",
+          "word": 0,
+          "text": "When",
+          "start": 0.21,
+          "end": 0.61,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.61,
+          "end": 0.71,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 2,
+          "text": "get",
+          "start": 0.71,
+          "end": 1.01,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 3,
+          "text": "up",
+          "start": 1.01,
+          "end": 1.21,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.21,
+          "end": 1.41,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 5,
+          "text": "see",
+          "start": 1.41,
+          "end": 1.71,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 6,
+          "text": "he",
+          "start": 1.71,
+          "end": 1.91,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 7,
+          "text": "flips",
+          "start": 1.91,
+          "end": 2.41,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.41,
+          "end": 2.71,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 9,
+          "text": "newspaper",
+          "start": 2.71,
+          "end": 3.61,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.61,
+          "end": 3.91,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 11,
+          "text": "sheets",
+          "start": 3.91,
+          "end": 4.51,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 12,
+          "text": "crinkling",
+          "start": 4.51,
+          "end": 5.41,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 13,
+          "text": "as",
+          "start": 5.41,
+          "end": 5.61,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 14,
+          "text": "he",
+          "start": 5.61,
+          "end": 5.81,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 15,
+          "text": "folds",
+          "start": 5.81,
+          "end": 6.31,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 16,
+          "text": "it",
+          "start": 6.31,
+          "end": 6.51,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s01",
+          "word": 17,
+          "text": "together",
+          "start": 6.51,
+          "end": 7.31,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1064,
+      "chapter": 119,
+      "sentence_id": "c119-st04-s02",
+      "paragraph_id": "c119-st04",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Roberto, hora de dormir,",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST04-S02_MAMA_b0b679705526.mp3",
+      "original_duration": 5.491,
+      "trim_start": 0.19,
+      "trim_end": 5.45,
+      "duration": 5.26,
+      "offset": 43.543,
+      "words": [
+        {
+          "sentence": "c119-st04-s02",
+          "word": 0,
+          "text": "Roberto",
+          "start": 0.19,
+          "end": 2.128,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s02",
+          "word": 1,
+          "text": "hora",
+          "start": 2.128,
+          "end": 3.235,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s02",
+          "word": 2,
+          "text": "de",
+          "start": 3.235,
+          "end": 3.789,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s02",
+          "word": 3,
+          "text": "dormir",
+          "start": 3.789,
+          "end": 5.45,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1065,
+      "chapter": 119,
+      "sentence_id": "c119-st04-s03",
+      "paragraph_id": "c119-st04",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá says.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST04-S03_ROBERTO_ab471ad3fcef.mp3",
+      "original_duration": 11.491,
+      "trim_start": 0.19,
+      "trim_end": 11.491,
+      "duration": 11.301,
+      "offset": 48.803,
+      "words": [
+        {
+          "sentence": "c119-st04-s03",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.19,
+          "end": 5.841,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s03",
+          "word": 1,
+          "text": "says",
+          "start": 5.841,
+          "end": 11.491,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1066,
+      "chapter": 119,
+      "sentence_id": "c119-st04-s04",
+      "paragraph_id": "c119-st04",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "But I want to see,",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST04-S04_ROBERTO_2e39e3dc029a.mp3",
+      "original_duration": 5.371,
+      "trim_start": 0.15,
+      "trim_end": 5.18,
+      "duration": 5.03,
+      "offset": 60.104,
+      "words": [
+        {
+          "sentence": "c119-st04-s04",
+          "word": 0,
+          "text": "But",
+          "start": 0.15,
+          "end": 1.311,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s04",
+          "word": 1,
+          "text": "I",
+          "start": 1.311,
+          "end": 1.698,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s04",
+          "word": 2,
+          "text": "want",
+          "start": 1.698,
+          "end": 3.245,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s04",
+          "word": 3,
+          "text": "to",
+          "start": 3.245,
+          "end": 4.019,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s04",
+          "word": 4,
+          "text": "see",
+          "start": 4.019,
+          "end": 5.18,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1067,
+      "chapter": 119,
+      "sentence_id": "c119-st04-s05",
+      "paragraph_id": "c119-st04",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST04-S05_ROBERTO_7c656f9f3fe3.mp3",
+      "original_duration": 6.131,
+      "trim_start": 0.25,
+      "trim_end": 6.131,
+      "duration": 5.881,
+      "offset": 65.134,
+      "words": [
+        {
+          "sentence": "c119-st04-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.25,
+          "end": 1.72,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st04-s05",
+          "word": 1,
+          "text": "say",
+          "start": 1.72,
+          "end": 6.131,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1068,
+      "chapter": 119,
+      "sentence_id": "c119-st05-s01",
+      "paragraph_id": "c119-st05",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá shakes her head no, and the rest of the family does too.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST05-S01_ROBERTO_48d0b42f31dd.mp3",
+      "original_duration": 10.171,
+      "trim_start": 0.0,
+      "trim_end": 9.54,
+      "duration": 9.54,
+      "offset": 71.015,
+      "words": [
+        {
+          "sentence": "c119-st05-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.16,
+          "end": 0.958,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 1,
+          "text": "shakes",
+          "start": 0.958,
+          "end": 2.156,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 2,
+          "text": "her",
+          "start": 2.156,
+          "end": 2.754,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 3,
+          "text": "head",
+          "start": 2.754,
+          "end": 3.553,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 4,
+          "text": "no",
+          "start": 3.553,
+          "end": 3.952,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.952,
+          "end": 4.551,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 6,
+          "text": "the",
+          "start": 4.551,
+          "end": 5.149,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 7,
+          "text": "rest",
+          "start": 5.149,
+          "end": 5.948,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 8,
+          "text": "of",
+          "start": 5.948,
+          "end": 6.347,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 9,
+          "text": "the",
+          "start": 6.347,
+          "end": 6.946,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 10,
+          "text": "family",
+          "start": 6.946,
+          "end": 8.143,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 11,
+          "text": "does",
+          "start": 8.143,
+          "end": 8.941,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s01",
+          "word": 12,
+          "text": "too",
+          "start": 8.941,
+          "end": 9.54,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1069,
+      "chapter": 119,
+      "sentence_id": "c119-st05-s02",
+      "paragraph_id": "c119-st05",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "A la cama,",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST05-S02_MAMA_d97a47da90ee.mp3",
+      "original_duration": 4.131,
+      "trim_start": 0.18,
+      "trim_end": 4.131,
+      "duration": 3.951,
+      "offset": 80.555,
+      "words": [
+        {
+          "sentence": "c119-st05-s02",
+          "word": 0,
+          "text": "A",
+          "start": 0.18,
+          "end": 0.744,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s02",
+          "word": 1,
+          "text": "la",
+          "start": 0.744,
+          "end": 1.873,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s02",
+          "word": 2,
+          "text": "cama",
+          "start": 1.873,
+          "end": 4.131,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1070,
+      "chapter": 119,
+      "sentence_id": "c119-st05-s03",
+      "paragraph_id": "c119-st05",
+      "scene_ids": [
+        "p164"
+      ],
+      "pages": [
+        164
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she says.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST05-S03_ROBERTO_b6f497605340.mp3",
+      "original_duration": 6.331,
+      "trim_start": 0.14,
+      "trim_end": 6.331,
+      "duration": 6.191,
+      "offset": 84.506,
+      "words": [
+        {
+          "sentence": "c119-st05-s03",
+          "word": 0,
+          "text": "she",
+          "start": 0.14,
+          "end": 2.75,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st05-s03",
+          "word": 1,
+          "text": "says",
+          "start": 2.75,
+          "end": 6.23,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1071,
+      "chapter": 119,
+      "sentence_id": "c119-st06-s01",
+      "paragraph_id": "c119-st06",
+      "scene_ids": [
+        "p164",
+        "p165"
+      ],
+      "pages": [
+        164,
+        165
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Being the youngest means being kept in the dark, and I am getting tired of that.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST06-S01_ROBERTO_3a4255426b93.mp3",
+      "original_duration": 14.611,
+      "trim_start": 0.0,
+      "trim_end": 14.24,
+      "duration": 14.24,
+      "offset": 90.697,
+      "words": [
+        {
+          "sentence": "c119-st06-s01",
+          "word": 0,
+          "text": "Being",
+          "start": 0.14,
+          "end": 1.259,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 1,
+          "text": "the",
+          "start": 1.259,
+          "end": 1.93,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 2,
+          "text": "youngest",
+          "start": 1.93,
+          "end": 3.721,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 3,
+          "text": "means",
+          "start": 3.721,
+          "end": 4.84,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 4,
+          "text": "being",
+          "start": 4.84,
+          "end": 5.959,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 5,
+          "text": "kept",
+          "start": 5.959,
+          "end": 6.854,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 6,
+          "text": "in",
+          "start": 6.854,
+          "end": 7.302,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 7,
+          "text": "the",
+          "start": 7.302,
+          "end": 7.973,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 8,
+          "text": "dark",
+          "start": 7.973,
+          "end": 8.869,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 9,
+          "text": "and",
+          "start": 8.869,
+          "end": 9.54,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 10,
+          "text": "I",
+          "start": 9.54,
+          "end": 9.764,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 11,
+          "text": "am",
+          "start": 9.764,
+          "end": 10.211,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 12,
+          "text": "getting",
+          "start": 10.211,
+          "end": 11.778,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 13,
+          "text": "tired",
+          "start": 11.778,
+          "end": 12.897,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 14,
+          "text": "of",
+          "start": 12.897,
+          "end": 13.345,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s01",
+          "word": 15,
+          "text": "that",
+          "start": 13.345,
+          "end": 14.24,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1072,
+      "chapter": 119,
+      "sentence_id": "c119-st06-s02",
+      "paragraph_id": "c119-st06",
+      "scene_ids": [
+        "p164",
+        "p165"
+      ],
+      "pages": [
+        164,
+        165
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I leave the kitchen s l o w l y, my only form of protest.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST06-S02_ROBERTO_9ff423ff06bc.mp3",
+      "original_duration": 6.091,
+      "trim_start": 0.11,
+      "trim_end": 6.091,
+      "duration": 5.981,
+      "offset": 104.937,
+      "words": [
+        {
+          "sentence": "c119-st06-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.11,
+          "end": 0.254,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 1,
+          "text": "leave",
+          "start": 0.254,
+          "end": 0.976,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 2,
+          "text": "the",
+          "start": 0.976,
+          "end": 1.41,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 3,
+          "text": "kitchen",
+          "start": 1.41,
+          "end": 2.42,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 4,
+          "text": "s",
+          "start": 2.42,
+          "end": 2.565,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 5,
+          "text": "l",
+          "start": 2.565,
+          "end": 2.709,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 6,
+          "text": "o",
+          "start": 2.709,
+          "end": 2.853,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 7,
+          "text": "w",
+          "start": 2.853,
+          "end": 2.998,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 8,
+          "text": "l",
+          "start": 2.998,
+          "end": 3.142,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 9,
+          "text": "y",
+          "start": 3.142,
+          "end": 3.287,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 10,
+          "text": "my",
+          "start": 3.287,
+          "end": 3.575,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 11,
+          "text": "only",
+          "start": 3.575,
+          "end": 4.153,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 12,
+          "text": "form",
+          "start": 4.153,
+          "end": 4.73,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 13,
+          "text": "of",
+          "start": 4.73,
+          "end": 5.019,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st06-s02",
+          "word": 14,
+          "text": "protest",
+          "start": 5.019,
+          "end": 6.03,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1073,
+      "chapter": 119,
+      "sentence_id": "c119-st07-s01",
+      "paragraph_id": "c119-st07",
+      "scene_ids": [
+        "p165"
+      ],
+      "pages": [
+        165
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá buries the newspaper when he thinks I am not looking.",
+      "src": "audio/clips/SOLT_C119_V02_C119-ST07-S01_ROBERTO_07edfdaa113e.mp3",
+      "original_duration": 15.731,
+      "trim_start": 0.0,
+      "trim_end": 15.731,
+      "duration": 15.731,
+      "offset": 110.918,
+      "words": [
+        {
+          "sentence": "c119-st07-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.1,
+          "end": 1.429,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 1,
+          "text": "buries",
+          "start": 1.429,
+          "end": 3.423,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 2,
+          "text": "the",
+          "start": 3.423,
+          "end": 4.42,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 3,
+          "text": "newspaper",
+          "start": 4.42,
+          "end": 7.411,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 4,
+          "text": "when",
+          "start": 7.411,
+          "end": 8.741,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 5,
+          "text": "he",
+          "start": 8.741,
+          "end": 9.406,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 6,
+          "text": "thinks",
+          "start": 9.406,
+          "end": 11.4,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 7,
+          "text": "I",
+          "start": 11.4,
+          "end": 11.732,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 8,
+          "text": "am",
+          "start": 11.732,
+          "end": 12.397,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 9,
+          "text": "not",
+          "start": 12.397,
+          "end": 13.394,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c119-st07-s01",
+          "word": 10,
+          "text": "looking",
+          "start": 13.394,
+          "end": 15.72,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

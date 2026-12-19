@@ -1,0 +1,1323 @@
+{
+  "chapter": 99,
+  "title": "WE TAKE OUR PENNIES",
+  "duration": 131.149,
+  "timing_coverage": 0.9843,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 819,
+      "chapter": 99,
+      "sentence_id": "c99-st01-s01",
+      "paragraph_id": "c99-st01",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WE TAKE OUR PENNIES to Sonka Brothers’ General Store.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST01-S01_ROBERTO_080942fcc63a.mp3",
+      "original_duration": 4.891,
+      "trim_start": 0.0,
+      "trim_end": 4.891,
+      "duration": 4.891,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c99-st01-s01",
+          "word": 0,
+          "text": "WE",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 1,
+          "text": "TAKE",
+          "start": 0.42,
+          "end": 0.9,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 2,
+          "text": "OUR",
+          "start": 0.9,
+          "end": 1.12,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 3,
+          "text": "PENNIES",
+          "start": 1.12,
+          "end": 1.76,
+          "prob": 0.25
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.76,
+          "end": 2.0,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 5,
+          "text": "Sonka",
+          "start": 2.0,
+          "end": 2.52,
+          "prob": 0.666
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 6,
+          "text": "Brothers",
+          "start": 2.52,
+          "end": 2.94,
+          "prob": 0.144
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 7,
+          "text": "General",
+          "start": 2.94,
+          "end": 3.52,
+          "prob": 0.354
+        },
+        {
+          "sentence": "c99-st01-s01",
+          "word": 8,
+          "text": "Store",
+          "start": 3.52,
+          "end": 4.0,
+          "prob": 0.83
+        }
+      ]
+    },
+    {
+      "order": 820,
+      "chapter": 99,
+      "sentence_id": "c99-st02-s01",
+      "paragraph_id": "c99-st02",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The wood floors creak and groan as we hurry to the candy section.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST02-S01_ROBERTO_5cb93864f6f0.mp3",
+      "original_duration": 5.571,
+      "trim_start": 0.0,
+      "trim_end": 5.55,
+      "duration": 5.55,
+      "offset": 4.891,
+      "words": [
+        {
+          "sentence": "c99-st02-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.7
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 1,
+          "text": "wood",
+          "start": 0.44,
+          "end": 0.82,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 2,
+          "text": "floors",
+          "start": 0.82,
+          "end": 1.28,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 3,
+          "text": "creak",
+          "start": 1.28,
+          "end": 2.14,
+          "prob": 0.732
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.14,
+          "end": 2.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 5,
+          "text": "groan",
+          "start": 2.36,
+          "end": 3.0,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 6,
+          "text": "as",
+          "start": 3.0,
+          "end": 3.36,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 7,
+          "text": "we",
+          "start": 3.36,
+          "end": 3.58,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 8,
+          "text": "hurry",
+          "start": 3.58,
+          "end": 3.94,
+          "prob": 0.217
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.94,
+          "end": 4.22,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.22,
+          "end": 4.4,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 11,
+          "text": "candy",
+          "start": 4.4,
+          "end": 4.74,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c99-st02-s01",
+          "word": 12,
+          "text": "section",
+          "start": 4.74,
+          "end": 5.24,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 821,
+      "chapter": 99,
+      "sentence_id": "c99-st02-s02",
+      "paragraph_id": "c99-st02",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Good day, sir,",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST02-S02_ROBERTO_c01ae646d1b2.mp3",
+      "original_duration": 9.131,
+      "trim_start": 0.18,
+      "trim_end": 9.03,
+      "duration": 8.85,
+      "offset": 10.441,
+      "words": [
+        {
+          "sentence": "c99-st02-s02",
+          "word": 0,
+          "text": "Good",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.642
+        },
+        {
+          "sentence": "c99-st02-s02",
+          "word": 1,
+          "text": "day",
+          "start": 0.52,
+          "end": 0.9,
+          "prob": 0.573
+        },
+        {
+          "sentence": "c99-st02-s02",
+          "word": 2,
+          "text": "sir",
+          "start": 1.1,
+          "end": 1.26,
+          "prob": 0.951
+        }
+      ]
+    },
+    {
+      "order": 822,
+      "chapter": 99,
+      "sentence_id": "c99-st02-s03",
+      "paragraph_id": "c99-st02",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "we say to Mr. Sonka.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST02-S03_ROBERTO_9abf13053b37.mp3",
+      "original_duration": 7.371,
+      "trim_start": 0.19,
+      "trim_end": 7.371,
+      "duration": 7.181,
+      "offset": 19.291,
+      "words": [
+        {
+          "sentence": "c99-st02-s03",
+          "word": 0,
+          "text": "we",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c99-st02-s03",
+          "word": 1,
+          "text": "say",
+          "start": 0.42,
+          "end": 0.76,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c99-st02-s03",
+          "word": 2,
+          "text": "to",
+          "start": 0.76,
+          "end": 1.22,
+          "prob": 0.88
+        },
+        {
+          "sentence": "c99-st02-s03",
+          "word": 3,
+          "text": "Mr",
+          "start": 1.22,
+          "end": 1.56,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c99-st02-s03",
+          "word": 4,
+          "text": "Sonka",
+          "start": 1.74,
+          "end": 2.08,
+          "prob": 0.673
+        }
+      ]
+    },
+    {
+      "order": 823,
+      "chapter": 99,
+      "sentence_id": "c99-st03-s01",
+      "paragraph_id": "c99-st03",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mr. Sonka nods and keeps stacking fifty-pound bags of flour, white puffs poofing up with each one he puts down.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST03-S01_ROBERTO_5980031d0cdb.mp3",
+      "original_duration": 9.571,
+      "trim_start": 0.0,
+      "trim_end": 9.571,
+      "duration": 9.571,
+      "offset": 26.472,
+      "words": [
+        {
+          "sentence": "c99-st03-s01",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 1,
+          "text": "Sonka",
+          "start": 0.84,
+          "end": 1.1,
+          "prob": 0.457
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 2,
+          "text": "nods",
+          "start": 1.1,
+          "end": 1.78,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.78,
+          "end": 2.16,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 4,
+          "text": "keeps",
+          "start": 2.16,
+          "end": 2.54,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 5,
+          "text": "stacking",
+          "start": 2.54,
+          "end": 3.14,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 6,
+          "text": "fifty-pound",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 7,
+          "text": "bags",
+          "start": 4.06,
+          "end": 4.44,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 8,
+          "text": "of",
+          "start": 4.44,
+          "end": 4.68,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 9,
+          "text": "flour",
+          "start": 4.68,
+          "end": 5.14,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 10,
+          "text": "white",
+          "start": 5.64,
+          "end": 6.02,
+          "prob": 0.669
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 11,
+          "text": "puffs",
+          "start": 6.02,
+          "end": 6.64,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 12,
+          "text": "poofing",
+          "start": 6.64,
+          "end": 7.14,
+          "prob": 0.653
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 13,
+          "text": "up",
+          "start": 7.14,
+          "end": 7.34,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 14,
+          "text": "with",
+          "start": 7.34,
+          "end": 7.64,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 15,
+          "text": "each",
+          "start": 7.64,
+          "end": 7.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 16,
+          "text": "one",
+          "start": 7.98,
+          "end": 8.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 17,
+          "text": "he",
+          "start": 8.24,
+          "end": 8.44,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 18,
+          "text": "puts",
+          "start": 8.44,
+          "end": 8.64,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c99-st03-s01",
+          "word": 19,
+          "text": "down",
+          "start": 8.64,
+          "end": 9.04,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 824,
+      "chapter": 99,
+      "sentence_id": "c99-st04-s01",
+      "paragraph_id": "c99-st04",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My eyes dance across the display of candy— Oh Henry! bars, Abba-Zaba, Charleston Chews, Necco Wafers, Hershey’s Chocolate bars, Maynard’s Wine Gums, Chuckles, Tootsie Rolls, Dubble Bubble bubble gum.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST04-S01_ROBERTO_1ada30b9aff4.mp3",
+      "original_duration": 18.451,
+      "trim_start": 0.0,
+      "trim_end": 18.41,
+      "duration": 18.41,
+      "offset": 36.043,
+      "words": [
+        {
+          "sentence": "c99-st04-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.667
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.42,
+          "end": 0.94,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 2,
+          "text": "dance",
+          "start": 0.94,
+          "end": 1.4,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 3,
+          "text": "across",
+          "start": 1.4,
+          "end": 1.9,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.9,
+          "end": 2.2,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 5,
+          "text": "display",
+          "start": 2.2,
+          "end": 2.7,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.7,
+          "end": 2.96,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 7,
+          "text": "candy",
+          "start": 2.96,
+          "end": 4.04,
+          "prob": 0.448
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 8,
+          "text": "Oh",
+          "start": 4.04,
+          "end": 4.34,
+          "prob": 0.122
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 9,
+          "text": "Henry",
+          "start": 4.34,
+          "end": 4.88,
+          "prob": 0.713
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 10,
+          "text": "bars",
+          "start": 5.48,
+          "end": 5.84,
+          "prob": 0.142
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 11,
+          "text": "Abba-Zaba",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 12,
+          "text": "Charleston",
+          "start": 7.72,
+          "end": 8.32,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 13,
+          "text": "Chews",
+          "start": 8.32,
+          "end": 8.86,
+          "prob": 0.443
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 14,
+          "text": "Necco",
+          "start": 9.38,
+          "end": 9.66,
+          "prob": 0.388
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 15,
+          "text": "Wafers",
+          "start": 9.66,
+          "end": 10.36,
+          "prob": 0.435
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 16,
+          "text": "Hershey’s",
+          "start": 10.84,
+          "end": 11.26,
+          "prob": 0.531
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 17,
+          "text": "Chocolate",
+          "start": 11.26,
+          "end": 11.72,
+          "prob": 0.766
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 18,
+          "text": "bars",
+          "start": 11.72,
+          "end": 12.14,
+          "prob": 0.537
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 19,
+          "text": "Maynard’s",
+          "start": 12.74,
+          "end": 13.28,
+          "prob": 0.778
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 20,
+          "text": "Wine",
+          "start": 13.28,
+          "end": 13.64,
+          "prob": 0.142
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 21,
+          "text": "Gums",
+          "start": 13.64,
+          "end": 14.04,
+          "prob": 0.704
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 22,
+          "text": "Chuckles",
+          "start": 14.52,
+          "end": 14.92,
+          "prob": 0.806
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 23,
+          "text": "Tootsie",
+          "start": 15.52,
+          "end": 15.94,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 24,
+          "text": "Rolls",
+          "start": 15.94,
+          "end": 16.48,
+          "prob": 0.791
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 25,
+          "text": "Dubble",
+          "start": 16.8,
+          "end": 17.04,
+          "prob": 0.463
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 26,
+          "text": "Bubble",
+          "start": 17.04,
+          "end": 17.42,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 27,
+          "text": "bubble",
+          "start": 17.42,
+          "end": 17.8,
+          "prob": 0.431
+        },
+        {
+          "sentence": "c99-st04-s01",
+          "word": 28,
+          "text": "gum",
+          "start": 17.8,
+          "end": 18.12,
+          "prob": 0.133
+        }
+      ]
+    },
+    {
+      "order": 825,
+      "chapter": 99,
+      "sentence_id": "c99-st04-s02",
+      "paragraph_id": "c99-st04",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "They can never linger on one brightly colored package for too long.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST04-S02_ROBERTO_7f59fd5a0890.mp3",
+      "original_duration": 15.771,
+      "trim_start": 0.17,
+      "trim_end": 15.771,
+      "duration": 15.601,
+      "offset": 54.453,
+      "words": [
+        {
+          "sentence": "c99-st04-s02",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 1,
+          "text": "can",
+          "start": 0.44,
+          "end": 0.68,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 2,
+          "text": "never",
+          "start": 0.68,
+          "end": 1.14,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 3,
+          "text": "linger",
+          "start": 1.14,
+          "end": 1.72,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 4,
+          "text": "on",
+          "start": 1.72,
+          "end": 2.08,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 5,
+          "text": "one",
+          "start": 2.08,
+          "end": 2.46,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 6,
+          "text": "brightly",
+          "start": 2.46,
+          "end": 2.94,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 7,
+          "text": "colored",
+          "start": 2.94,
+          "end": 3.5,
+          "prob": 0.789
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 8,
+          "text": "package",
+          "start": 3.5,
+          "end": 4.06,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 9,
+          "text": "for",
+          "start": 4.06,
+          "end": 4.46,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 10,
+          "text": "too",
+          "start": 4.46,
+          "end": 4.7,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c99-st04-s02",
+          "word": 11,
+          "text": "long",
+          "start": 4.7,
+          "end": 5.2,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 826,
+      "chapter": 99,
+      "sentence_id": "c99-st05-s01",
+      "paragraph_id": "c99-st05",
+      "scene_ids": [
+        "p130"
+      ],
+      "pages": [
+        130
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David gets Dubble Bubble bubble gum like always.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST05-S01_ROBERTO_e71e09bafda2.mp3",
+      "original_duration": 5.691,
+      "trim_start": 0.0,
+      "trim_end": 5.691,
+      "duration": 5.691,
+      "offset": 70.054,
+      "words": [
+        {
+          "sentence": "c99-st05-s01",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.875
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 1,
+          "text": "gets",
+          "start": 0.7,
+          "end": 1.2,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 2,
+          "text": "Dubble",
+          "start": 1.2,
+          "end": 1.76,
+          "prob": 0.279
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 3,
+          "text": "Bubble",
+          "start": 1.76,
+          "end": 2.1,
+          "prob": 0.067
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 4,
+          "text": "bubble",
+          "start": 2.1,
+          "end": 2.56,
+          "prob": 0.206
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 5,
+          "text": "gum",
+          "start": 2.56,
+          "end": 2.78,
+          "prob": 0.309
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 6,
+          "text": "like",
+          "start": 2.78,
+          "end": 3.2,
+          "prob": 0.711
+        },
+        {
+          "sentence": "c99-st05-s01",
+          "word": 7,
+          "text": "always",
+          "start": 3.2,
+          "end": 3.92,
+          "prob": 0.979
+        }
+      ]
+    },
+    {
+      "order": 827,
+      "chapter": 99,
+      "sentence_id": "c99-st06-s01",
+      "paragraph_id": "c99-st06",
+      "scene_ids": [
+        "p131"
+      ],
+      "pages": [
+        131
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I close my eyes turn my face and reach out.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST06-S01_ROBERTO_aff484ebe420.mp3",
+      "original_duration": 15.691,
+      "trim_start": 0.0,
+      "trim_end": 15.691,
+      "duration": 15.691,
+      "offset": 75.745,
+      "words": [
+        {
+          "sentence": "c99-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.795
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 1,
+          "text": "close",
+          "start": 0.36,
+          "end": 0.74,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.74,
+          "end": 1.08,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 3,
+          "text": "eyes",
+          "start": 1.08,
+          "end": 1.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 4,
+          "text": "turn",
+          "start": 1.62,
+          "end": 2.34,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 5,
+          "text": "my",
+          "start": 2.34,
+          "end": 2.62,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 6,
+          "text": "face",
+          "start": 2.62,
+          "end": 2.92,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 7,
+          "text": "and",
+          "start": 2.92,
+          "end": 3.54,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 8,
+          "text": "reach",
+          "start": 3.54,
+          "end": 3.8,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c99-st06-s01",
+          "word": 9,
+          "text": "out",
+          "start": 3.8,
+          "end": 4.48,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 828,
+      "chapter": 99,
+      "sentence_id": "c99-st07-s01",
+      "paragraph_id": "c99-st07",
+      "scene_ids": [
+        "p131"
+      ],
+      "pages": [
+        131
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The first thing I touch is what I’ll get . . .",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST07-S01_ROBERTO_be1e516a0d77.mp3",
+      "original_duration": 4.291,
+      "trim_start": 0.0,
+      "trim_end": 4.291,
+      "duration": 4.291,
+      "offset": 91.436,
+      "words": [
+        {
+          "sentence": "c99-st07-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.738
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 1,
+          "text": "first",
+          "start": 0.44,
+          "end": 0.9,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 2,
+          "text": "thing",
+          "start": 0.9,
+          "end": 1.26,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.26,
+          "end": 1.46,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 4,
+          "text": "touch",
+          "start": 1.46,
+          "end": 1.98,
+          "prob": 0.307
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 5,
+          "text": "is",
+          "start": 1.98,
+          "end": 2.44,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 6,
+          "text": "what",
+          "start": 2.44,
+          "end": 2.76,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 7,
+          "text": "I’ll",
+          "start": 2.76,
+          "end": 3.06,
+          "prob": 0.423
+        },
+        {
+          "sentence": "c99-st07-s01",
+          "word": 8,
+          "text": "get",
+          "start": 3.06,
+          "end": 3.34,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 829,
+      "chapter": 99,
+      "sentence_id": "c99-st08-s01",
+      "paragraph_id": "c99-st08",
+      "scene_ids": [
+        "p131"
+      ],
+      "pages": [
+        131
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Necco Wafers!",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST08-S01_ROBERTO_80250a4d6aa8.mp3",
+      "original_duration": 15.051,
+      "trim_start": 0.0,
+      "trim_end": 15.051,
+      "duration": 15.051,
+      "offset": 95.727,
+      "words": [
+        {
+          "sentence": "c99-st08-s01",
+          "word": 0,
+          "text": "Necco",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.048
+        },
+        {
+          "sentence": "c99-st08-s01",
+          "word": 1,
+          "text": "Wafers",
+          "start": 0.9,
+          "end": 2.02,
+          "prob": 0.716
+        }
+      ]
+    },
+    {
+      "order": 830,
+      "chapter": 99,
+      "sentence_id": "c99-st09-s01",
+      "paragraph_id": "c99-st09",
+      "scene_ids": [
+        "p131"
+      ],
+      "pages": [
+        131
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Today staying home was not so bad.",
+      "src": "audio/clips/SOLT_C099_V02_C99-ST09-S01_ROBERTO_2e6b488b11ce.mp3",
+      "original_duration": 20.371,
+      "trim_start": 0.0,
+      "trim_end": 20.371,
+      "duration": 20.371,
+      "offset": 110.778,
+      "words": [
+        {
+          "sentence": "c99-st09-s01",
+          "word": 0,
+          "text": "Today",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c99-st09-s01",
+          "word": 1,
+          "text": "staying",
+          "start": 0.6,
+          "end": 1.42,
+          "prob": 0.394
+        },
+        {
+          "sentence": "c99-st09-s01",
+          "word": 2,
+          "text": "home",
+          "start": 1.42,
+          "end": 1.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c99-st09-s01",
+          "word": 3,
+          "text": "was",
+          "start": 1.84,
+          "end": 2.34,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c99-st09-s01",
+          "word": 4,
+          "text": "not",
+          "start": 2.34,
+          "end": 2.54,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c99-st09-s01",
+          "word": 5,
+          "text": "so",
+          "start": 2.54,
+          "end": 2.78,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c99-st09-s01",
+          "word": 6,
+          "text": "bad",
+          "start": 2.78,
+          "end": 3.26,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

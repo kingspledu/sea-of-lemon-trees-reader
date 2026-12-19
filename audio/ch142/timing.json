@@ -1,0 +1,936 @@
+{
+  "chapter": 142,
+  "title": "THE DAY AFTER,",
+  "duration": 57.357,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1180,
+      "chapter": 142,
+      "sentence_id": "c142-st01-s01",
+      "paragraph_id": "c142-st01",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE DAY AFTER, I want to throw a rock at the birds singing outside my window.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST01-S01_ROBERTO_f596e22650df.mp3",
+      "original_duration": 6.971,
+      "trim_start": 0.0,
+      "trim_end": 6.971,
+      "duration": 6.971,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c142-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.18,
+          "end": 0.518,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 1,
+          "text": "DAY",
+          "start": 0.518,
+          "end": 0.857,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 2,
+          "text": "AFTER",
+          "start": 0.857,
+          "end": 1.421,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.421,
+          "end": 1.534,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 4,
+          "text": "want",
+          "start": 1.534,
+          "end": 1.985,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 5,
+          "text": "to",
+          "start": 1.985,
+          "end": 2.211,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 6,
+          "text": "throw",
+          "start": 2.211,
+          "end": 2.775,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 7,
+          "text": "a",
+          "start": 2.775,
+          "end": 2.888,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 8,
+          "text": "rock",
+          "start": 2.888,
+          "end": 3.339,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 9,
+          "text": "at",
+          "start": 3.339,
+          "end": 3.565,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.565,
+          "end": 3.904,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 11,
+          "text": "birds",
+          "start": 3.904,
+          "end": 4.468,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 12,
+          "text": "singing",
+          "start": 4.468,
+          "end": 5.258,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 13,
+          "text": "outside",
+          "start": 5.258,
+          "end": 6.047,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 14,
+          "text": "my",
+          "start": 6.047,
+          "end": 6.273,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st01-s01",
+          "word": 15,
+          "text": "window",
+          "start": 6.273,
+          "end": 6.95,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1181,
+      "chapter": 142,
+      "sentence_id": "c142-st02-s01",
+      "paragraph_id": "c142-st02",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Antonio’s bed is empty, already made.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST02-S01_ROBERTO_e002df12d226.mp3",
+      "original_duration": 4.611,
+      "trim_start": 0.0,
+      "trim_end": 4.611,
+      "duration": 4.611,
+      "offset": 6.971,
+      "words": [
+        {
+          "sentence": "c142-st02-s01",
+          "word": 0,
+          "text": "Antonio’s",
+          "start": 0.21,
+          "end": 1.44,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st02-s01",
+          "word": 1,
+          "text": "bed",
+          "start": 1.44,
+          "end": 1.85,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st02-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.85,
+          "end": 2.123,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st02-s01",
+          "word": 3,
+          "text": "empty",
+          "start": 2.123,
+          "end": 2.807,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st02-s01",
+          "word": 4,
+          "text": "already",
+          "start": 2.807,
+          "end": 3.763,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st02-s01",
+          "word": 5,
+          "text": "made",
+          "start": 3.763,
+          "end": 4.31,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1182,
+      "chapter": 142,
+      "sentence_id": "c142-st03-s01",
+      "paragraph_id": "c142-st03",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá is stirring in the kitchen, pots and pans banging on the stove while she talks to my sisters.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST03-S01_ROBERTO_e311291aa4f6.mp3",
+      "original_duration": 8.291,
+      "trim_start": 0.0,
+      "trim_end": 8.291,
+      "duration": 8.291,
+      "offset": 11.582,
+      "words": [
+        {
+          "sentence": "c142-st03-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.2,
+          "end": 0.614,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.614,
+          "end": 0.822,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 2,
+          "text": "stirring",
+          "start": 0.822,
+          "end": 1.65,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.65,
+          "end": 1.857,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.857,
+          "end": 2.168,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 5,
+          "text": "kitchen",
+          "start": 2.168,
+          "end": 2.893,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 6,
+          "text": "pots",
+          "start": 2.893,
+          "end": 3.308,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.308,
+          "end": 3.618,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 8,
+          "text": "pans",
+          "start": 3.618,
+          "end": 4.033,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 9,
+          "text": "banging",
+          "start": 4.033,
+          "end": 4.758,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 10,
+          "text": "on",
+          "start": 4.758,
+          "end": 4.965,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.965,
+          "end": 5.276,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 12,
+          "text": "stove",
+          "start": 5.276,
+          "end": 5.794,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 13,
+          "text": "while",
+          "start": 5.794,
+          "end": 6.312,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 14,
+          "text": "she",
+          "start": 6.312,
+          "end": 6.623,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 15,
+          "text": "talks",
+          "start": 6.623,
+          "end": 7.141,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 16,
+          "text": "to",
+          "start": 7.141,
+          "end": 7.348,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 17,
+          "text": "my",
+          "start": 7.348,
+          "end": 7.555,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st03-s01",
+          "word": 18,
+          "text": "sisters",
+          "start": 7.555,
+          "end": 8.28,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1183,
+      "chapter": 142,
+      "sentence_id": "c142-st04-s01",
+      "paragraph_id": "c142-st04",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I hide under my cobijas and pretend to be asleep when Papá comes to kiss my forehead before he leaves for work, like he always does.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST04-S01_ROBERTO_8703bb063640.mp3",
+      "original_duration": 10.371,
+      "trim_start": 0.0,
+      "trim_end": 10.371,
+      "duration": 10.371,
+      "offset": 19.873,
+      "words": [
+        {
+          "sentence": "c142-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.19,
+          "end": 0.287,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 1,
+          "text": "hide",
+          "start": 0.287,
+          "end": 0.673,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 2,
+          "text": "under",
+          "start": 0.673,
+          "end": 1.157,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 3,
+          "text": "my",
+          "start": 1.157,
+          "end": 1.35,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 4,
+          "text": "cobijas",
+          "start": 1.35,
+          "end": 2.027,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.027,
+          "end": 2.317,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 6,
+          "text": "pretend",
+          "start": 2.317,
+          "end": 2.993,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.993,
+          "end": 3.187,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 8,
+          "text": "be",
+          "start": 3.187,
+          "end": 3.38,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 9,
+          "text": "asleep",
+          "start": 3.38,
+          "end": 3.96,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 10,
+          "text": "when",
+          "start": 3.96,
+          "end": 4.347,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 11,
+          "text": "Papá",
+          "start": 4.347,
+          "end": 4.733,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 12,
+          "text": "comes",
+          "start": 4.733,
+          "end": 5.217,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 13,
+          "text": "to",
+          "start": 5.217,
+          "end": 5.41,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 14,
+          "text": "kiss",
+          "start": 5.41,
+          "end": 5.797,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 15,
+          "text": "my",
+          "start": 5.797,
+          "end": 5.99,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 16,
+          "text": "forehead",
+          "start": 5.99,
+          "end": 6.763,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 17,
+          "text": "before",
+          "start": 6.763,
+          "end": 7.343,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 18,
+          "text": "he",
+          "start": 7.343,
+          "end": 7.537,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 19,
+          "text": "leaves",
+          "start": 7.537,
+          "end": 8.117,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 20,
+          "text": "for",
+          "start": 8.117,
+          "end": 8.407,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 21,
+          "text": "work",
+          "start": 8.407,
+          "end": 8.793,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 22,
+          "text": "like",
+          "start": 8.793,
+          "end": 9.18,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 23,
+          "text": "he",
+          "start": 9.18,
+          "end": 9.373,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 24,
+          "text": "always",
+          "start": 9.373,
+          "end": 9.953,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st04-s01",
+          "word": 25,
+          "text": "does",
+          "start": 9.953,
+          "end": 10.34,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1184,
+      "chapter": 142,
+      "sentence_id": "c142-st05-s01",
+      "paragraph_id": "c142-st05",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But I know now that there is no always.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST05-S01_ROBERTO_0d3c0621509d.mp3",
+      "original_duration": 9.851,
+      "trim_start": 0.0,
+      "trim_end": 9.851,
+      "duration": 9.851,
+      "offset": 30.244,
+      "words": [
+        {
+          "sentence": "c142-st05-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.21,
+          "end": 1.159,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 1,
+          "text": "I",
+          "start": 1.159,
+          "end": 1.475,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 2,
+          "text": "know",
+          "start": 1.475,
+          "end": 2.741,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 3,
+          "text": "now",
+          "start": 2.741,
+          "end": 3.69,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 4,
+          "text": "that",
+          "start": 3.69,
+          "end": 4.955,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 5,
+          "text": "there",
+          "start": 4.955,
+          "end": 6.537,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 6,
+          "text": "is",
+          "start": 6.537,
+          "end": 7.169,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 7,
+          "text": "no",
+          "start": 7.169,
+          "end": 7.802,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st05-s01",
+          "word": 8,
+          "text": "always",
+          "start": 7.802,
+          "end": 9.7,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1185,
+      "chapter": 142,
+      "sentence_id": "c142-st06-s01",
+      "paragraph_id": "c142-st06",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Always is forever.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST06-S01_ROBERTO_66bc567419d6.mp3",
+      "original_duration": 8.091,
+      "trim_start": 0.0,
+      "trim_end": 8.091,
+      "duration": 8.091,
+      "offset": 40.095,
+      "words": [
+        {
+          "sentence": "c142-st06-s01",
+          "word": 0,
+          "text": "Always",
+          "start": 0.25,
+          "end": 3.226,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st06-s01",
+          "word": 1,
+          "text": "is",
+          "start": 3.226,
+          "end": 4.218,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st06-s01",
+          "word": 2,
+          "text": "forever",
+          "start": 4.218,
+          "end": 7.69,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1186,
+      "chapter": 142,
+      "sentence_id": "c142-st07-s01",
+      "paragraph_id": "c142-st07",
+      "scene_ids": [
+        "p194"
+      ],
+      "pages": [
+        194
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But now I am alone, and everyone else does not care my always is gone.",
+      "src": "audio/clips/SOLT_C142_V02_C142-ST07-S01_ROBERTO_a7ae80fe9ad3.mp3",
+      "original_duration": 9.171,
+      "trim_start": 0.0,
+      "trim_end": 9.171,
+      "duration": 9.171,
+      "offset": 48.186,
+      "words": [
+        {
+          "sentence": "c142-st07-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.19,
+          "end": 0.667,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 1,
+          "text": "now",
+          "start": 0.667,
+          "end": 1.144,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.144,
+          "end": 1.304,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 3,
+          "text": "am",
+          "start": 1.304,
+          "end": 1.622,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 4,
+          "text": "alone",
+          "start": 1.622,
+          "end": 2.417,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.417,
+          "end": 2.894,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 6,
+          "text": "everyone",
+          "start": 2.894,
+          "end": 4.167,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 7,
+          "text": "else",
+          "start": 4.167,
+          "end": 4.803,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 8,
+          "text": "does",
+          "start": 4.803,
+          "end": 5.439,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 9,
+          "text": "not",
+          "start": 5.439,
+          "end": 5.917,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 10,
+          "text": "care",
+          "start": 5.917,
+          "end": 6.553,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 11,
+          "text": "my",
+          "start": 6.553,
+          "end": 6.871,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 12,
+          "text": "always",
+          "start": 6.871,
+          "end": 7.826,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 13,
+          "text": "is",
+          "start": 7.826,
+          "end": 8.144,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c142-st07-s01",
+          "word": 14,
+          "text": "gone",
+          "start": 8.144,
+          "end": 8.78,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

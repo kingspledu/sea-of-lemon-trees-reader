@@ -1,0 +1,322 @@
+{
+  "chapter": 96,
+  "title": "SLOWLY, IT BECOMES NORMAL",
+  "duration": 17.771,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 803,
+      "chapter": 96,
+      "sentence_id": "c96-st01-s01",
+      "paragraph_id": "c96-st01",
+      "scene_ids": [
+        "p127"
+      ],
+      "pages": [
+        127
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "SLOWLY, IT BECOMES NORMAL to play in the lot with Carter, Pancho, David, Socorro, and Mary in the middle of the day when we should be at school studying times tables, reading books, and eating lunch.",
+      "src": "audio/clips/SOLT_C096_V02_C96-ST01-S01_ROBERTO_583e0776e768.mp3",
+      "original_duration": 17.771,
+      "trim_start": 0.0,
+      "trim_end": 17.771,
+      "duration": 17.771,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c96-st01-s01",
+          "word": 0,
+          "text": "SLOWLY",
+          "start": 0.0,
+          "end": 0.98,
+          "prob": 0.628
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 1,
+          "text": "IT",
+          "start": 1.38,
+          "end": 1.62,
+          "prob": 0.05
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 2,
+          "text": "BECOMES",
+          "start": 1.62,
+          "end": 2.22,
+          "prob": 0.639
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 3,
+          "text": "NORMAL",
+          "start": 2.22,
+          "end": 2.86,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 4,
+          "text": "to",
+          "start": 2.86,
+          "end": 3.54,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 5,
+          "text": "play",
+          "start": 3.54,
+          "end": 3.96,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 6,
+          "text": "in",
+          "start": 3.96,
+          "end": 4.18,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 7,
+          "text": "the",
+          "start": 4.18,
+          "end": 4.32,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 8,
+          "text": "lot",
+          "start": 4.32,
+          "end": 4.62,
+          "prob": 0.669
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 9,
+          "text": "with",
+          "start": 4.62,
+          "end": 4.92,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 10,
+          "text": "Carter",
+          "start": 4.92,
+          "end": 5.46,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 11,
+          "text": "Pancho",
+          "start": 6.02,
+          "end": 6.6,
+          "prob": 0.548
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 12,
+          "text": "David",
+          "start": 7.14,
+          "end": 7.5,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 13,
+          "text": "Socorro",
+          "start": 8.04,
+          "end": 8.72,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 14,
+          "text": "and",
+          "start": 9.16,
+          "end": 9.24,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 15,
+          "text": "Mary",
+          "start": 9.24,
+          "end": 9.66,
+          "prob": 0.845
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 16,
+          "text": "in",
+          "start": 9.66,
+          "end": 10.26,
+          "prob": 0.572
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 17,
+          "text": "the",
+          "start": 10.26,
+          "end": 10.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 18,
+          "text": "middle",
+          "start": 10.4,
+          "end": 10.7,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 19,
+          "text": "of",
+          "start": 10.7,
+          "end": 10.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 20,
+          "text": "the",
+          "start": 10.94,
+          "end": 11.08,
+          "prob": 0.201
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 21,
+          "text": "day",
+          "start": 11.08,
+          "end": 11.44,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 22,
+          "text": "when",
+          "start": 11.44,
+          "end": 11.74,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 23,
+          "text": "we",
+          "start": 11.74,
+          "end": 11.92,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 24,
+          "text": "should",
+          "start": 11.92,
+          "end": 12.12,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 25,
+          "text": "be",
+          "start": 12.12,
+          "end": 12.32,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 26,
+          "text": "at",
+          "start": 12.32,
+          "end": 12.46,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 27,
+          "text": "school",
+          "start": 12.46,
+          "end": 12.96,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 28,
+          "text": "studying",
+          "start": 12.96,
+          "end": 13.62,
+          "prob": 0.73
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 29,
+          "text": "times",
+          "start": 13.62,
+          "end": 14.3,
+          "prob": 0.355
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 30,
+          "text": "tables",
+          "start": 14.3,
+          "end": 14.74,
+          "prob": 0.322
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 31,
+          "text": "reading",
+          "start": 15.26,
+          "end": 15.48,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 32,
+          "text": "books",
+          "start": 15.48,
+          "end": 15.94,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 33,
+          "text": "and",
+          "start": 16.48,
+          "end": 16.54,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 34,
+          "text": "eating",
+          "start": 16.54,
+          "end": 16.9,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c96-st01-s01",
+          "word": 35,
+          "text": "lunch",
+          "start": 16.9,
+          "end": 17.3,
+          "prob": 0.994
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1152 @@
+{
+  "chapter": 91,
+  "title": "THE ROSCA DE REYES",
+  "duration": 97.106,
+  "timing_coverage": 0.9835,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 742,
+      "chapter": 91,
+      "sentence_id": "c91-st01-s01",
+      "paragraph_id": "c91-st01",
+      "scene_ids": [
+        "p118"
+      ],
+      "pages": [
+        118
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE ROSCA DE REYES and café con canela are still untouched when the grown-ups send the kids outside to play so they can talk.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST01-S01_ROBERTO_ab22808e13b7.mp3",
+      "original_duration": 17.491,
+      "trim_start": 0.0,
+      "trim_end": 17.491,
+      "duration": 17.491,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c91-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 1,
+          "text": "ROSCA",
+          "start": 0.38,
+          "end": 1.02,
+          "prob": 0.4
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 2,
+          "text": "DE",
+          "start": 1.02,
+          "end": 1.2,
+          "prob": 0.734
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 3,
+          "text": "REYES",
+          "start": 1.2,
+          "end": 1.98,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.98,
+          "end": 2.52,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 5,
+          "text": "café",
+          "start": 2.52,
+          "end": 9.54,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 6,
+          "text": "con",
+          "start": 9.54,
+          "end": 9.92,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 7,
+          "text": "canela",
+          "start": 9.92,
+          "end": 10.56,
+          "prob": 0.778
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 8,
+          "text": "are",
+          "start": 10.56,
+          "end": 11.04,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 9,
+          "text": "still",
+          "start": 11.04,
+          "end": 11.48,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 10,
+          "text": "untouched",
+          "start": 11.48,
+          "end": 12.26,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 11,
+          "text": "when",
+          "start": 12.26,
+          "end": 12.68,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 12,
+          "text": "the",
+          "start": 12.68,
+          "end": 12.84,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 13,
+          "text": "grown-ups",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 14,
+          "text": "send",
+          "start": 13.52,
+          "end": 13.92,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 15,
+          "text": "the",
+          "start": 13.92,
+          "end": 14.12,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 16,
+          "text": "kids",
+          "start": 14.12,
+          "end": 14.42,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 17,
+          "text": "outside",
+          "start": 14.42,
+          "end": 14.96,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 18,
+          "text": "to",
+          "start": 14.96,
+          "end": 15.26,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 19,
+          "text": "play",
+          "start": 15.26,
+          "end": 15.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 20,
+          "text": "so",
+          "start": 15.62,
+          "end": 16.18,
+          "prob": 0.759
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 21,
+          "text": "they",
+          "start": 16.18,
+          "end": 16.5,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 22,
+          "text": "can",
+          "start": 16.5,
+          "end": 16.76,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c91-st01-s01",
+          "word": 23,
+          "text": "talk",
+          "start": 16.76,
+          "end": 17.16,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 743,
+      "chapter": 91,
+      "sentence_id": "c91-st02-s01",
+      "paragraph_id": "c91-st02",
+      "scene_ids": [
+        "p118"
+      ],
+      "pages": [
+        118
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It is not fair that Mercedes, Beatrice, and Antonio get to stay inside.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST02-S01_ROBERTO_6a563f708a63.mp3",
+      "original_duration": 6.011,
+      "trim_start": 0.0,
+      "trim_end": 6.011,
+      "duration": 6.011,
+      "offset": 17.491,
+      "words": [
+        {
+          "sentence": "c91-st02-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.724
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.836
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.58,
+          "end": 0.9,
+          "prob": 0.687
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 3,
+          "text": "fair",
+          "start": 0.9,
+          "end": 1.38,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 4,
+          "text": "that",
+          "start": 1.38,
+          "end": 1.68,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 5,
+          "text": "Mercedes",
+          "start": 1.68,
+          "end": 2.18,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 6,
+          "text": "Beatrice",
+          "start": 2.82,
+          "end": 3.46,
+          "prob": 0.376
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.46,
+          "end": 3.84,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 8,
+          "text": "Antonio",
+          "start": 3.84,
+          "end": 4.42,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 9,
+          "text": "get",
+          "start": 4.42,
+          "end": 4.68,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 10,
+          "text": "to",
+          "start": 4.68,
+          "end": 4.84,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 11,
+          "text": "stay",
+          "start": 4.84,
+          "end": 5.1,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c91-st02-s01",
+          "word": 12,
+          "text": "inside",
+          "start": 5.1,
+          "end": 5.54,
+          "prob": 0.951
+        }
+      ]
+    },
+    {
+      "order": 744,
+      "chapter": 91,
+      "sentence_id": "c91-st03-s01",
+      "paragraph_id": "c91-st03",
+      "scene_ids": [
+        "p118"
+      ],
+      "pages": [
+        118
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "No one, not Carter, Pancho, and David, or Socorro and Mary, wants to play.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST03-S01_ROBERTO_375610f5af80.mp3",
+      "original_duration": 7.411,
+      "trim_start": 0.0,
+      "trim_end": 7.29,
+      "duration": 7.29,
+      "offset": 23.502,
+      "words": [
+        {
+          "sentence": "c91-st03-s01",
+          "word": 0,
+          "text": "No",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 1,
+          "text": "one",
+          "start": 0.54,
+          "end": 0.9,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 2,
+          "text": "not",
+          "start": 1.42,
+          "end": 1.6,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 3,
+          "text": "Carter",
+          "start": 1.6,
+          "end": 2.16,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 4,
+          "text": "Pancho",
+          "start": 2.68,
+          "end": 3.12,
+          "prob": 0.728
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.36,
+          "end": 3.42,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 6,
+          "text": "David",
+          "start": 3.42,
+          "end": 3.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 7,
+          "text": "or",
+          "start": 4.28,
+          "end": 4.38,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 8,
+          "text": "Socorro",
+          "start": 4.38,
+          "end": 5.18,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 9,
+          "text": "and",
+          "start": 5.18,
+          "end": 5.48,
+          "prob": 0.885
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 10,
+          "text": "Mary",
+          "start": 5.48,
+          "end": 5.86,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 11,
+          "text": "wants",
+          "start": 6.18,
+          "end": 6.4,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 12,
+          "text": "to",
+          "start": 6.4,
+          "end": 6.66,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c91-st03-s01",
+          "word": 13,
+          "text": "play",
+          "start": 6.66,
+          "end": 6.98,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 745,
+      "chapter": 91,
+      "sentence_id": "c91-st03-s02",
+      "paragraph_id": "c91-st03",
+      "scene_ids": [
+        "p118"
+      ],
+      "pages": [
+        118
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Even though the moonlight glistens on glassy puddles, begging us to jump in.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST03-S02_ROBERTO_d3c2b8cd7c1a.mp3",
+      "original_duration": 6.011,
+      "trim_start": 0.21,
+      "trim_end": 6.011,
+      "duration": 5.801,
+      "offset": 30.792,
+      "words": [
+        {
+          "sentence": "c91-st03-s02",
+          "word": 0,
+          "text": "Even",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 1,
+          "text": "though",
+          "start": 0.54,
+          "end": 0.92,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 2,
+          "text": "the",
+          "start": 0.92,
+          "end": 1.14,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 3,
+          "text": "moonlight",
+          "start": 1.14,
+          "end": 1.56,
+          "prob": 0.153
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 4,
+          "text": "glistens",
+          "start": 1.56,
+          "end": 2.36,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 5,
+          "text": "on",
+          "start": 2.36,
+          "end": 2.58,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 6,
+          "text": "glassy",
+          "start": 2.58,
+          "end": 3.16,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 7,
+          "text": "puddles",
+          "start": 3.16,
+          "end": 3.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 8,
+          "text": "begging",
+          "start": 4.18,
+          "end": 4.44,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 9,
+          "text": "us",
+          "start": 4.44,
+          "end": 4.74,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 10,
+          "text": "to",
+          "start": 4.74,
+          "end": 4.96,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 11,
+          "text": "jump",
+          "start": 4.96,
+          "end": 5.28,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c91-st03-s02",
+          "word": 12,
+          "text": "in",
+          "start": 5.28,
+          "end": 5.72,
+          "prob": 0.893
+        }
+      ]
+    },
+    {
+      "order": 746,
+      "chapter": 91,
+      "sentence_id": "c91-st04-s01",
+      "paragraph_id": "c91-st04",
+      "scene_ids": [
+        "p118"
+      ],
+      "pages": [
+        118
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "There is too much going on, and no one is telling us any of it.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST04-S01_ROBERTO_4e9a9719e20a.mp3",
+      "original_duration": 35.411,
+      "trim_start": 0.0,
+      "trim_end": 35.411,
+      "duration": 35.411,
+      "offset": 36.593,
+      "words": [
+        {
+          "sentence": "c91-st04-s01",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.78
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.5,
+          "end": 0.72,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 2,
+          "text": "too",
+          "start": 0.72,
+          "end": 1.12,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 3,
+          "text": "much",
+          "start": 1.12,
+          "end": 1.48,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 4,
+          "text": "going",
+          "start": 1.48,
+          "end": 1.86,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 5,
+          "text": "on",
+          "start": 1.86,
+          "end": 2.28,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.58,
+          "end": 2.96,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 7,
+          "text": "no",
+          "start": 2.96,
+          "end": 3.32,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 8,
+          "text": "one",
+          "start": 3.32,
+          "end": 3.54,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 9,
+          "text": "is",
+          "start": 3.54,
+          "end": 3.74,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 10,
+          "text": "telling",
+          "start": 3.74,
+          "end": 4.12,
+          "prob": 0.354
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 11,
+          "text": "us",
+          "start": 4.12,
+          "end": 4.34,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 12,
+          "text": "any",
+          "start": 4.34,
+          "end": 4.76,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 13,
+          "text": "of",
+          "start": 4.76,
+          "end": 5.02,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c91-st04-s01",
+          "word": 14,
+          "text": "it",
+          "start": 5.02,
+          "end": 5.3,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 747,
+      "chapter": 91,
+      "sentence_id": "c91-st05-s01",
+      "paragraph_id": "c91-st05",
+      "scene_ids": [
+        "p118",
+        "p119"
+      ],
+      "pages": [
+        118,
+        119
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "When there is so much at stake, we kids are stuck in the dark, guessing at what might happen.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST05-S01_ROBERTO_7dcd98b7aeac.mp3",
+      "original_duration": 7.691,
+      "trim_start": 0.0,
+      "trim_end": 7.691,
+      "duration": 7.691,
+      "offset": 72.004,
+      "words": [
+        {
+          "sentence": "c91-st05-s01",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.706
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 1,
+          "text": "there",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 2,
+          "text": "is",
+          "start": 0.72,
+          "end": 0.88,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 3,
+          "text": "so",
+          "start": 0.88,
+          "end": 1.16,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 4,
+          "text": "much",
+          "start": 1.16,
+          "end": 1.52,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 5,
+          "text": "at",
+          "start": 1.52,
+          "end": 1.7,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 6,
+          "text": "stake",
+          "start": 1.7,
+          "end": 2.14,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 7,
+          "text": "we",
+          "start": 2.64,
+          "end": 2.92,
+          "prob": 0.64
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 8,
+          "text": "kids",
+          "start": 2.92,
+          "end": 3.44,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 9,
+          "text": "are",
+          "start": 3.44,
+          "end": 3.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 10,
+          "text": "stuck",
+          "start": 3.7,
+          "end": 4.06,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 11,
+          "text": "in",
+          "start": 4.06,
+          "end": 4.24,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.24,
+          "end": 4.38,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 13,
+          "text": "dark",
+          "start": 4.38,
+          "end": 4.74,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 14,
+          "text": "guessing",
+          "start": 5.3,
+          "end": 5.88,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 15,
+          "text": "at",
+          "start": 5.88,
+          "end": 6.22,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 16,
+          "text": "what",
+          "start": 6.22,
+          "end": 6.5,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 17,
+          "text": "might",
+          "start": 6.5,
+          "end": 6.8,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c91-st05-s01",
+          "word": 18,
+          "text": "happen",
+          "start": 6.8,
+          "end": 7.32,
+          "prob": 0.981
+        }
+      ]
+    },
+    {
+      "order": 748,
+      "chapter": 91,
+      "sentence_id": "c91-st06-s01",
+      "paragraph_id": "c91-st06",
+      "scene_ids": [
+        "p119"
+      ],
+      "pages": [
+        119
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It is not fair that the grown-ups sent us outside when we are the ones who are not allowed to go to school.",
+      "src": "audio/clips/SOLT_C091_V02_C91-ST06-S01_ROBERTO_328611c26721.mp3",
+      "original_duration": 17.411,
+      "trim_start": 0.0,
+      "trim_end": 17.411,
+      "duration": 17.411,
+      "offset": 79.695,
+      "words": [
+        {
+          "sentence": "c91-st06-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.4,
+          "end": 0.56,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.56,
+          "end": 0.8,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 3,
+          "text": "fair",
+          "start": 0.8,
+          "end": 1.22,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 4,
+          "text": "that",
+          "start": 1.22,
+          "end": 1.7,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 5,
+          "text": "the",
+          "start": 1.7,
+          "end": 1.86,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 6,
+          "text": "grown-ups",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 7,
+          "text": "sent",
+          "start": 2.46,
+          "end": 2.86,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 8,
+          "text": "us",
+          "start": 2.86,
+          "end": 3.1,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 9,
+          "text": "outside",
+          "start": 3.1,
+          "end": 3.74,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 10,
+          "text": "when",
+          "start": 3.74,
+          "end": 4.28,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 11,
+          "text": "we",
+          "start": 4.28,
+          "end": 4.68,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 12,
+          "text": "are",
+          "start": 4.68,
+          "end": 4.94,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 13,
+          "text": "the",
+          "start": 4.94,
+          "end": 5.08,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 14,
+          "text": "ones",
+          "start": 5.08,
+          "end": 5.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 15,
+          "text": "who",
+          "start": 5.4,
+          "end": 5.7,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 16,
+          "text": "are",
+          "start": 5.7,
+          "end": 5.82,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 17,
+          "text": "not",
+          "start": 5.82,
+          "end": 6.06,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 18,
+          "text": "allowed",
+          "start": 6.06,
+          "end": 6.44,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 19,
+          "text": "to",
+          "start": 6.44,
+          "end": 6.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 20,
+          "text": "go",
+          "start": 6.74,
+          "end": 6.9,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 21,
+          "text": "to",
+          "start": 6.9,
+          "end": 7.0,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c91-st06-s01",
+          "word": 22,
+          "text": "school",
+          "start": 7.0,
+          "end": 7.38,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

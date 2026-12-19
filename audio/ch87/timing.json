@@ -1,0 +1,790 @@
+{
+  "chapter": 87,
+  "title": "THREE GIFTS,",
+  "duration": 38.255,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 687,
+      "chapter": 87,
+      "sentence_id": "c87-st01-s01",
+      "paragraph_id": "c87-st01",
+      "scene_ids": [
+        "p111"
+      ],
+      "pages": [
+        111
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THREE GIFTS, one from each rey mago.",
+      "src": "audio/clips/SOLT_C087_V02_C87-ST01-S01_ROBERTO_99301017072b.mp3",
+      "original_duration": 4.091,
+      "trim_start": 0.0,
+      "trim_end": 4.091,
+      "duration": 4.091,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c87-st01-s01",
+          "word": 0,
+          "text": "THREE",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c87-st01-s01",
+          "word": 1,
+          "text": "GIFTS",
+          "start": 0.6,
+          "end": 1.22,
+          "prob": 0.615
+        },
+        {
+          "sentence": "c87-st01-s01",
+          "word": 2,
+          "text": "one",
+          "start": 1.62,
+          "end": 1.98,
+          "prob": 0.085
+        },
+        {
+          "sentence": "c87-st01-s01",
+          "word": 3,
+          "text": "from",
+          "start": 1.98,
+          "end": 2.4,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c87-st01-s01",
+          "word": 4,
+          "text": "each",
+          "start": 2.4,
+          "end": 2.94,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c87-st01-s01",
+          "word": 5,
+          "text": "rey",
+          "start": 2.94,
+          "end": 3.5,
+          "prob": 0.19
+        },
+        {
+          "sentence": "c87-st01-s01",
+          "word": 6,
+          "text": "mago",
+          "start": 3.5,
+          "end": 3.88,
+          "prob": 0.674
+        }
+      ]
+    },
+    {
+      "order": 688,
+      "chapter": 87,
+      "sentence_id": "c87-st01-s02",
+      "paragraph_id": "c87-st01",
+      "scene_ids": [
+        "p111"
+      ],
+      "pages": [
+        111
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Oranges, penny candy, and a wooden trompo carved by Antonio.",
+      "src": "audio/clips/SOLT_C087_V02_C87-ST01-S02_ROBERTO_75605d1093c5.mp3",
+      "original_duration": 6.571,
+      "trim_start": 0.24,
+      "trim_end": 6.571,
+      "duration": 6.331,
+      "offset": 4.091,
+      "words": [
+        {
+          "sentence": "c87-st01-s02",
+          "word": 0,
+          "text": "Oranges",
+          "start": 0.0,
+          "end": 0.88,
+          "prob": 0.631
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 1,
+          "text": "penny",
+          "start": 1.56,
+          "end": 1.76,
+          "prob": 0.11
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 2,
+          "text": "candy",
+          "start": 1.76,
+          "end": 2.28,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 3,
+          "text": "and",
+          "start": 2.8,
+          "end": 3.08,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 4,
+          "text": "a",
+          "start": 3.08,
+          "end": 3.2,
+          "prob": 0.422
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 5,
+          "text": "wooden",
+          "start": 3.2,
+          "end": 3.58,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 6,
+          "text": "trompo",
+          "start": 3.58,
+          "end": 4.5,
+          "prob": 0.376
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 7,
+          "text": "carved",
+          "start": 4.5,
+          "end": 5.38,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 8,
+          "text": "by",
+          "start": 5.38,
+          "end": 5.6,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c87-st01-s02",
+          "word": 9,
+          "text": "Antonio",
+          "start": 5.6,
+          "end": 6.16,
+          "prob": 0.942
+        }
+      ]
+    },
+    {
+      "order": 689,
+      "chapter": 87,
+      "sentence_id": "c87-st02-s01",
+      "paragraph_id": "c87-st02",
+      "scene_ids": [
+        "p111"
+      ],
+      "pages": [
+        111
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Any other day, I would have stuffed the gifts into my pocket and run to share with David, who usually just gets oranges.",
+      "src": "audio/clips/SOLT_C087_V02_C87-ST02-S01_ROBERTO_7677d2e31aa4.mp3",
+      "original_duration": 9.051,
+      "trim_start": 0.0,
+      "trim_end": 9.051,
+      "duration": 9.051,
+      "offset": 10.422,
+      "words": [
+        {
+          "sentence": "c87-st02-s01",
+          "word": 0,
+          "text": "Any",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.78
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 1,
+          "text": "other",
+          "start": 0.56,
+          "end": 0.88,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 2,
+          "text": "day",
+          "start": 0.88,
+          "end": 1.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.62,
+          "end": 1.8,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 4,
+          "text": "would",
+          "start": 1.8,
+          "end": 1.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 5,
+          "text": "have",
+          "start": 1.96,
+          "end": 2.1,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 6,
+          "text": "stuffed",
+          "start": 2.1,
+          "end": 2.42,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.42,
+          "end": 2.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 8,
+          "text": "gifts",
+          "start": 2.7,
+          "end": 2.98,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 9,
+          "text": "into",
+          "start": 2.98,
+          "end": 3.38,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 10,
+          "text": "my",
+          "start": 3.38,
+          "end": 3.6,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 11,
+          "text": "pocket",
+          "start": 3.6,
+          "end": 4.08,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.08,
+          "end": 4.66,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 13,
+          "text": "run",
+          "start": 4.66,
+          "end": 5.02,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 14,
+          "text": "to",
+          "start": 5.02,
+          "end": 5.3,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 15,
+          "text": "share",
+          "start": 5.3,
+          "end": 5.56,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 16,
+          "text": "with",
+          "start": 5.56,
+          "end": 5.82,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 17,
+          "text": "David",
+          "start": 5.82,
+          "end": 6.2,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 18,
+          "text": "who",
+          "start": 6.5,
+          "end": 6.78,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 19,
+          "text": "usually",
+          "start": 6.78,
+          "end": 7.3,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 20,
+          "text": "just",
+          "start": 7.3,
+          "end": 7.66,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 21,
+          "text": "gets",
+          "start": 7.66,
+          "end": 8.0,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c87-st02-s01",
+          "word": 22,
+          "text": "oranges",
+          "start": 8.0,
+          "end": 8.54,
+          "prob": 0.963
+        }
+      ]
+    },
+    {
+      "order": 690,
+      "chapter": 87,
+      "sentence_id": "c87-st03-s01",
+      "paragraph_id": "c87-st03",
+      "scene_ids": [
+        "p111"
+      ],
+      "pages": [
+        111
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Today, I run my hands over the bumpy skin of the orange, squinting when I peel back the rind and it mists my face.",
+      "src": "audio/clips/SOLT_C087_V02_C87-ST03-S01_ROBERTO_dcc11bb22047.mp3",
+      "original_duration": 9.651,
+      "trim_start": 0.0,
+      "trim_end": 9.651,
+      "duration": 9.651,
+      "offset": 19.473,
+      "words": [
+        {
+          "sentence": "c87-st03-s01",
+          "word": 0,
+          "text": "Today",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 1,
+          "text": "I",
+          "start": 1.08,
+          "end": 1.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 2,
+          "text": "run",
+          "start": 1.36,
+          "end": 1.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 3,
+          "text": "my",
+          "start": 1.66,
+          "end": 1.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 4,
+          "text": "hands",
+          "start": 1.94,
+          "end": 2.38,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 5,
+          "text": "over",
+          "start": 2.38,
+          "end": 2.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.78,
+          "end": 3.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 7,
+          "text": "bumpy",
+          "start": 3.0,
+          "end": 3.38,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 8,
+          "text": "skin",
+          "start": 3.38,
+          "end": 3.8,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 9,
+          "text": "of",
+          "start": 3.8,
+          "end": 4.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.04,
+          "end": 4.18,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 11,
+          "text": "orange",
+          "start": 4.18,
+          "end": 4.62,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 12,
+          "text": "squinting",
+          "start": 5.26,
+          "end": 6.04,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 13,
+          "text": "when",
+          "start": 6.04,
+          "end": 6.24,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 14,
+          "text": "I",
+          "start": 6.24,
+          "end": 6.4,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 15,
+          "text": "peel",
+          "start": 6.4,
+          "end": 6.7,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 16,
+          "text": "back",
+          "start": 6.7,
+          "end": 6.94,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 17,
+          "text": "the",
+          "start": 6.94,
+          "end": 7.18,
+          "prob": 0.105
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 18,
+          "text": "rind",
+          "start": 7.18,
+          "end": 7.58,
+          "prob": 0.684
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 19,
+          "text": "and",
+          "start": 7.58,
+          "end": 8.0,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 20,
+          "text": "it",
+          "start": 8.0,
+          "end": 8.14,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 21,
+          "text": "mists",
+          "start": 8.14,
+          "end": 8.62,
+          "prob": 0.805
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 22,
+          "text": "my",
+          "start": 8.62,
+          "end": 8.96,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c87-st03-s01",
+          "word": 23,
+          "text": "face",
+          "start": 8.96,
+          "end": 9.34,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 691,
+      "chapter": 87,
+      "sentence_id": "c87-st04-s01",
+      "paragraph_id": "c87-st04",
+      "scene_ids": [
+        "p111"
+      ],
+      "pages": [
+        111
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I bite down, savoring the crush of sour sweet juice and wonder what Papá and Antonio are doing.",
+      "src": "audio/clips/SOLT_C087_V02_C87-ST04-S01_ROBERTO_2d46ab8492db.mp3",
+      "original_duration": 9.131,
+      "trim_start": 0.0,
+      "trim_end": 9.131,
+      "duration": 9.131,
+      "offset": 29.124,
+      "words": [
+        {
+          "sentence": "c87-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 1,
+          "text": "bite",
+          "start": 0.44,
+          "end": 0.74,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 2,
+          "text": "down",
+          "start": 0.74,
+          "end": 1.3,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 3,
+          "text": "savoring",
+          "start": 2.02,
+          "end": 2.48,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.48,
+          "end": 2.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 5,
+          "text": "crush",
+          "start": 2.74,
+          "end": 3.12,
+          "prob": 0.794
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 6,
+          "text": "of",
+          "start": 3.12,
+          "end": 3.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 7,
+          "text": "sour",
+          "start": 3.46,
+          "end": 3.94,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 8,
+          "text": "sweet",
+          "start": 3.94,
+          "end": 4.36,
+          "prob": 0.909
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 9,
+          "text": "juice",
+          "start": 4.36,
+          "end": 4.8,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.8,
+          "end": 5.68,
+          "prob": 0.233
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 11,
+          "text": "wonder",
+          "start": 5.68,
+          "end": 6.18,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 12,
+          "text": "what",
+          "start": 6.18,
+          "end": 6.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 13,
+          "text": "Papá",
+          "start": 6.54,
+          "end": 7.08,
+          "prob": 0.208
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 14,
+          "text": "and",
+          "start": 7.08,
+          "end": 7.5,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 15,
+          "text": "Antonio",
+          "start": 7.5,
+          "end": 8.0,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 16,
+          "text": "are",
+          "start": 8.0,
+          "end": 8.42,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c87-st04-s01",
+          "word": 17,
+          "text": "doing",
+          "start": 8.42,
+          "end": 8.76,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

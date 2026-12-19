@@ -1,0 +1,2355 @@
+{
+  "chapter": 109,
+  "title": "EL CÓNSUL",
+  "duration": 308.227,
+  "timing_coverage": 0.9531,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 903,
+      "chapter": 109,
+      "sentence_id": "c109-st01-s01",
+      "paragraph_id": "c109-st01",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "EL CÓNSUL reads the letter Mamá wrote and sits with his hands folded on his desk.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST01-S01_ROBERTO_eff6bba96f93.mp3",
+      "original_duration": 7.131,
+      "trim_start": 0.0,
+      "trim_end": 6.84,
+      "duration": 6.84,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c109-st01-s01",
+          "word": 0,
+          "text": "EL",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 1,
+          "text": "CÓNSUL",
+          "start": 0.46,
+          "end": 1.06,
+          "prob": 0.079
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 2,
+          "text": "reads",
+          "start": 1.06,
+          "end": 1.6,
+          "prob": 0.453
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.6,
+          "end": 2.02,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 4,
+          "text": "letter",
+          "start": 2.02,
+          "end": 2.34,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 5,
+          "text": "Mamá",
+          "start": 2.34,
+          "end": 2.86,
+          "prob": 0.503
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 6,
+          "text": "wrote",
+          "start": 2.86,
+          "end": 3.2,
+          "prob": 0.62
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.2,
+          "end": 3.9,
+          "prob": 0.574
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 8,
+          "text": "sits",
+          "start": 3.9,
+          "end": 4.24,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 9,
+          "text": "with",
+          "start": 4.24,
+          "end": 4.56,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 10,
+          "text": "his",
+          "start": 4.56,
+          "end": 4.74,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 11,
+          "text": "hands",
+          "start": 4.74,
+          "end": 5.16,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 12,
+          "text": "folded",
+          "start": 5.16,
+          "end": 5.66,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 13,
+          "text": "on",
+          "start": 5.66,
+          "end": 5.92,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 14,
+          "text": "his",
+          "start": 5.92,
+          "end": 6.12,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c109-st01-s01",
+          "word": 15,
+          "text": "desk",
+          "start": 6.12,
+          "end": 6.56,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 904,
+      "chapter": 109,
+      "sentence_id": "c109-st01-s02",
+      "paragraph_id": "c109-st01",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He looks at Mamá, Señor González, me.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST01-S02_ROBERTO_eb0d0936b8de.mp3",
+      "original_duration": 4.491,
+      "trim_start": 0.17,
+      "trim_end": 4.491,
+      "duration": 4.321,
+      "offset": 6.84,
+      "words": [
+        {
+          "sentence": "c109-st01-s02",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.047
+        },
+        {
+          "sentence": "c109-st01-s02",
+          "word": 1,
+          "text": "looks",
+          "start": 0.38,
+          "end": 0.74,
+          "prob": 0.588
+        },
+        {
+          "sentence": "c109-st01-s02",
+          "word": 2,
+          "text": "at",
+          "start": 0.74,
+          "end": 1.08,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c109-st01-s02",
+          "word": 3,
+          "text": "Mamá",
+          "start": 1.08,
+          "end": 1.72,
+          "prob": 0.547
+        },
+        {
+          "sentence": "c109-st01-s02",
+          "word": 4,
+          "text": "Señor",
+          "start": 2.4,
+          "end": 2.72,
+          "prob": 0.223
+        },
+        {
+          "sentence": "c109-st01-s02",
+          "word": 5,
+          "text": "González",
+          "start": 2.72,
+          "end": 3.46,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c109-st01-s02",
+          "word": 6,
+          "text": "me",
+          "start": 3.98,
+          "end": 4.1,
+          "prob": 0.077
+        }
+      ]
+    },
+    {
+      "order": 905,
+      "chapter": 109,
+      "sentence_id": "c109-st02-s01",
+      "paragraph_id": "c109-st02",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "His eyes are intense, dark and deep, full of thoughts I can only imagine.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST02-S01_ROBERTO_18f7a984bbd3.mp3",
+      "original_duration": 7.171,
+      "trim_start": 0.0,
+      "trim_end": 7.171,
+      "duration": 7.171,
+      "offset": 11.161,
+      "words": [
+        {
+          "sentence": "c109-st02-s01",
+          "word": 0,
+          "text": "His",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.42,
+          "end": 0.78,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 2,
+          "text": "are",
+          "start": 0.78,
+          "end": 1.14,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 3,
+          "text": "intense",
+          "start": 1.14,
+          "end": 1.66,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 4,
+          "text": "dark",
+          "start": 2.36,
+          "end": 2.82,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.82,
+          "end": 3.4,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 6,
+          "text": "deep",
+          "start": 3.4,
+          "end": 3.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 7,
+          "text": "full",
+          "start": 4.34,
+          "end": 4.6,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 8,
+          "text": "of",
+          "start": 4.6,
+          "end": 4.82,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 9,
+          "text": "thoughts",
+          "start": 4.82,
+          "end": 5.16,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 10,
+          "text": "I",
+          "start": 5.16,
+          "end": 5.56,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 11,
+          "text": "can",
+          "start": 5.56,
+          "end": 5.72,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 12,
+          "text": "only",
+          "start": 5.72,
+          "end": 6.22,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c109-st02-s01",
+          "word": 13,
+          "text": "imagine",
+          "start": 6.22,
+          "end": 6.82,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 906,
+      "chapter": 109,
+      "sentence_id": "c109-st03-s01",
+      "paragraph_id": "c109-st03",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He studies me.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST03-S01_ROBERTO_6d2099df1516.mp3",
+      "original_duration": 6.371,
+      "trim_start": 0.0,
+      "trim_end": 6.371,
+      "duration": 6.371,
+      "offset": 18.332,
+      "words": [
+        {
+          "sentence": "c109-st03-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.694
+        },
+        {
+          "sentence": "c109-st03-s01",
+          "word": 1,
+          "text": "studies",
+          "start": 0.34,
+          "end": 0.8,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c109-st03-s01",
+          "word": 2,
+          "text": "me",
+          "start": 0.8,
+          "end": 1.14,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 907,
+      "chapter": 109,
+      "sentence_id": "c109-st04-s01",
+      "paragraph_id": "c109-st04",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Questions of what he sees when he looks at me grow like the weeds in our little jardín.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST04-S01_ROBERTO_4d3a95d317f7.mp3",
+      "original_duration": 6.971,
+      "trim_start": 0.0,
+      "trim_end": 6.91,
+      "duration": 6.91,
+      "offset": 24.703,
+      "words": [
+        {
+          "sentence": "c109-st04-s01",
+          "word": 0,
+          "text": "Questions",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 1,
+          "text": "of",
+          "start": 0.82,
+          "end": 1.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 2,
+          "text": "what",
+          "start": 1.42,
+          "end": 1.66,
+          "prob": 0.101
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 3,
+          "text": "he",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 4,
+          "text": "sees",
+          "start": 1.66,
+          "end": 2.06,
+          "prob": 0.011
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 5,
+          "text": "when",
+          "start": 2.06,
+          "end": 2.2,
+          "prob": 0.737
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 6,
+          "text": "he",
+          "start": 2.2,
+          "end": 2.52,
+          "prob": 0.381
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 7,
+          "text": "looks",
+          "start": 2.52,
+          "end": 2.86,
+          "prob": 0.195
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 8,
+          "text": "at",
+          "start": 2.86,
+          "end": 3.2,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 9,
+          "text": "me",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 10,
+          "text": "grow",
+          "start": 3.2,
+          "end": 3.5,
+          "prob": 0.243
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 11,
+          "text": "like",
+          "start": 3.5,
+          "end": 4.14,
+          "prob": 0.336
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.14,
+          "end": 4.34,
+          "prob": 0.477
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 13,
+          "text": "weeds",
+          "start": 4.34,
+          "end": 4.88,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 14,
+          "text": "in",
+          "start": 4.88,
+          "end": 5.26,
+          "prob": 0.865
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 15,
+          "text": "our",
+          "start": 5.26,
+          "end": 5.64,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 16,
+          "text": "little",
+          "start": 5.64,
+          "end": 5.96,
+          "prob": 0.253
+        },
+        {
+          "sentence": "c109-st04-s01",
+          "word": 17,
+          "text": "jardín",
+          "start": 5.96,
+          "end": 6.84,
+          "prob": 0.352
+        }
+      ]
+    },
+    {
+      "order": 908,
+      "chapter": 109,
+      "sentence_id": "c109-st04-s02",
+      "paragraph_id": "c109-st04",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Finally, he says,",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST04-S02_ROBERTO_b435c5eef04b.mp3",
+      "original_duration": 15.691,
+      "trim_start": 0.3,
+      "trim_end": 15.691,
+      "duration": 15.391,
+      "offset": 31.613,
+      "words": [
+        {
+          "sentence": "c109-st04-s02",
+          "word": 0,
+          "text": "Finally",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c109-st04-s02",
+          "word": 1,
+          "text": "he",
+          "start": 1.08,
+          "end": 1.28,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c109-st04-s02",
+          "word": 2,
+          "text": "says",
+          "start": 1.28,
+          "end": 1.64,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 909,
+      "chapter": 109,
+      "sentence_id": "c109-st04-s03",
+      "paragraph_id": "c109-st04",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "consul_ferreira",
+      "speaker": "Cónsul Enrique Ferreira",
+      "voice": "Rasalgethi",
+      "kind": "dialogue",
+      "text": "The Mexican government does not like the idea of Mexicans being discriminated against, however . . .",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST04-S03_CONSUL_FERREIRA_5ead7e74d65b.mp3",
+      "original_duration": 7.411,
+      "trim_start": 0.2,
+      "trim_end": 7.411,
+      "duration": 7.211,
+      "offset": 47.004,
+      "words": [
+        {
+          "sentence": "c109-st04-s03",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 1,
+          "text": "Mexican",
+          "start": 0.4,
+          "end": 0.92,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 2,
+          "text": "government",
+          "start": 0.92,
+          "end": 1.74,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 3,
+          "text": "does",
+          "start": 1.74,
+          "end": 2.2,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 4,
+          "text": "not",
+          "start": 2.2,
+          "end": 2.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 5,
+          "text": "like",
+          "start": 2.48,
+          "end": 2.8,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 6,
+          "text": "the",
+          "start": 2.8,
+          "end": 3.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 7,
+          "text": "idea",
+          "start": 3.02,
+          "end": 3.46,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 8,
+          "text": "of",
+          "start": 3.46,
+          "end": 3.78,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 9,
+          "text": "Mexicans",
+          "start": 3.78,
+          "end": 4.46,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 10,
+          "text": "being",
+          "start": 4.46,
+          "end": 4.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 11,
+          "text": "discriminated",
+          "start": 4.76,
+          "end": 5.78,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 12,
+          "text": "against",
+          "start": 5.78,
+          "end": 6.34,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c109-st04-s03",
+          "word": 13,
+          "text": "however",
+          "start": 6.56,
+          "end": 6.94,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 910,
+      "chapter": 109,
+      "sentence_id": "c109-st05-s01",
+      "paragraph_id": "c109-st05",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "La secretaria comes in with galletas and café.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST05-S01_ROBERTO_ecd07b49e8ad.mp3",
+      "original_duration": 4.131,
+      "trim_start": 0.0,
+      "trim_end": 4.07,
+      "duration": 4.07,
+      "offset": 54.215,
+      "words": [
+        {
+          "sentence": "c109-st05-s01",
+          "word": 0,
+          "text": "La",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.591
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 1,
+          "text": "secretaria",
+          "start": 0.4,
+          "end": 1.22,
+          "prob": 0.597
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 2,
+          "text": "comes",
+          "start": 1.22,
+          "end": 1.6,
+          "prob": 0.062
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.6,
+          "end": 1.9,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 4,
+          "text": "with",
+          "start": 1.9,
+          "end": 2.28,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 5,
+          "text": "galletas",
+          "start": 2.28,
+          "end": 2.98,
+          "prob": 0.559
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.98,
+          "end": 3.38,
+          "prob": 0.067
+        },
+        {
+          "sentence": "c109-st05-s01",
+          "word": 7,
+          "text": "café",
+          "start": 3.38,
+          "end": 3.78,
+          "prob": 0.071
+        }
+      ]
+    },
+    {
+      "order": 911,
+      "chapter": 109,
+      "sentence_id": "c109-st05-s02",
+      "paragraph_id": "c109-st05",
+      "scene_ids": [
+        "p146"
+      ],
+      "pages": [
+        146
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mr. Ferreira waits for her to leave before he finishes,",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST05-S02_ROBERTO_ff514b9d47f3.mp3",
+      "original_duration": 27.451,
+      "trim_start": 0.19,
+      "trim_end": 27.451,
+      "duration": 27.261,
+      "offset": 58.285,
+      "words": [
+        {
+          "sentence": "c109-st05-s02",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 1,
+          "text": "Ferreira",
+          "start": 0.9,
+          "end": 1.44,
+          "prob": 0.87
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 2,
+          "text": "waits",
+          "start": 1.44,
+          "end": 1.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 3,
+          "text": "for",
+          "start": 1.92,
+          "end": 2.22,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 4,
+          "text": "her",
+          "start": 2.22,
+          "end": 2.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 5,
+          "text": "to",
+          "start": 2.38,
+          "end": 2.58,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 6,
+          "text": "leave",
+          "start": 2.58,
+          "end": 2.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 7,
+          "text": "before",
+          "start": 3.34,
+          "end": 3.9,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 8,
+          "text": "he",
+          "start": 3.9,
+          "end": 4.26,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c109-st05-s02",
+          "word": 9,
+          "text": "finishes",
+          "start": 4.26,
+          "end": 4.78,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 912,
+      "chapter": 109,
+      "sentence_id": "c109-st06-s01",
+      "paragraph_id": "c109-st06",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "consul_ferreira",
+      "speaker": "Cónsul Enrique Ferreira",
+      "voice": "Rasalgethi",
+      "kind": "dialogue",
+      "text": ". . . we cannot pay for all of the legal fees.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST06-S01_CONSUL_FERREIRA_2e6a1bc13d37.mp3",
+      "original_duration": 5.371,
+      "trim_start": 0.0,
+      "trim_end": 5.35,
+      "duration": 5.35,
+      "offset": 85.546,
+      "words": [
+        {
+          "sentence": "c109-st06-s01",
+          "word": 0,
+          "text": "we",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.489
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 1,
+          "text": "cannot",
+          "start": 0.38,
+          "end": 0.84,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 2,
+          "text": "pay",
+          "start": 0.84,
+          "end": 1.28,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 3,
+          "text": "for",
+          "start": 1.28,
+          "end": 1.58,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 4,
+          "text": "all",
+          "start": 1.58,
+          "end": 1.9,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.9,
+          "end": 2.1,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.1,
+          "end": 2.22,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 7,
+          "text": "legal",
+          "start": 2.22,
+          "end": 2.54,
+          "prob": 0.845
+        },
+        {
+          "sentence": "c109-st06-s01",
+          "word": 8,
+          "text": "fees",
+          "start": 2.54,
+          "end": 3.24,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 913,
+      "chapter": 109,
+      "sentence_id": "c109-st06-s02",
+      "paragraph_id": "c109-st06",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "consul_ferreira",
+      "speaker": "Cónsul Enrique Ferreira",
+      "voice": "Rasalgethi",
+      "kind": "dialogue",
+      "text": "You will have to raise funds to cover part of the cost of retaining the attorneys.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST06-S02_CONSUL_FERREIRA_97b577e96c16.mp3",
+      "original_duration": 6.731,
+      "trim_start": 0.19,
+      "trim_end": 6.731,
+      "duration": 6.541,
+      "offset": 90.896,
+      "words": [
+        {
+          "sentence": "c109-st06-s02",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 1,
+          "text": "will",
+          "start": 0.44,
+          "end": 0.68,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 2,
+          "text": "have",
+          "start": 0.68,
+          "end": 0.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 3,
+          "text": "to",
+          "start": 0.94,
+          "end": 1.2,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 4,
+          "text": "raise",
+          "start": 1.2,
+          "end": 1.46,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 5,
+          "text": "funds",
+          "start": 1.46,
+          "end": 2.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 6,
+          "text": "to",
+          "start": 2.16,
+          "end": 2.6,
+          "prob": 0.029
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 7,
+          "text": "cover",
+          "start": 2.6,
+          "end": 3.0,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 8,
+          "text": "part",
+          "start": 3.0,
+          "end": 3.52,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 9,
+          "text": "of",
+          "start": 3.52,
+          "end": 3.82,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 10,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 11,
+          "text": "cost",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 12,
+          "text": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 13,
+          "text": "retaining",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 14,
+          "text": "the",
+          "start": 5.12,
+          "end": 5.58,
+          "prob": 0.728
+        },
+        {
+          "sentence": "c109-st06-s02",
+          "word": 15,
+          "text": "attorneys",
+          "start": 5.58,
+          "end": 6.18,
+          "prob": 0.73
+        }
+      ]
+    },
+    {
+      "order": 914,
+      "chapter": 109,
+      "sentence_id": "c109-st07-s01",
+      "paragraph_id": "c109-st07",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Equality costs money.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST07-S01_ROBERTO_b2a93f86f738.mp3",
+      "original_duration": 16.171,
+      "trim_start": 0.0,
+      "trim_end": 16.171,
+      "duration": 16.171,
+      "offset": 97.437,
+      "words": [
+        {
+          "sentence": "c109-st07-s01",
+          "word": 0,
+          "text": "Equality",
+          "start": 0.0,
+          "end": 0.92,
+          "prob": 0.409
+        },
+        {
+          "sentence": "c109-st07-s01",
+          "word": 1,
+          "text": "costs",
+          "start": 0.92,
+          "end": 1.7,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c109-st07-s01",
+          "word": 2,
+          "text": "money",
+          "start": 1.7,
+          "end": 2.24,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 915,
+      "chapter": 109,
+      "sentence_id": "c109-st08-s01",
+      "paragraph_id": "c109-st08",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The one thing that even I know is hard to come by.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST08-S01_ROBERTO_1ac676e6587d.mp3",
+      "original_duration": 4.451,
+      "trim_start": 0.0,
+      "trim_end": 4.451,
+      "duration": 4.451,
+      "offset": 113.608,
+      "words": [
+        {
+          "sentence": "c109-st08-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.571
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 1,
+          "text": "one",
+          "start": 0.44,
+          "end": 0.74,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 2,
+          "text": "thing",
+          "start": 0.74,
+          "end": 1.1,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 3,
+          "text": "that",
+          "start": 1.1,
+          "end": 1.46,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 4,
+          "text": "even",
+          "start": 1.46,
+          "end": 1.82,
+          "prob": 0.454
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 5,
+          "text": "I",
+          "start": 1.82,
+          "end": 2.22,
+          "prob": 0.788
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 6,
+          "text": "know",
+          "start": 2.22,
+          "end": 2.54,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 7,
+          "text": "is",
+          "start": 2.54,
+          "end": 3.02,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 8,
+          "text": "hard",
+          "start": 3.02,
+          "end": 3.36,
+          "prob": 0.889
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.36,
+          "end": 3.58,
+          "prob": 0.023
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 10,
+          "text": "come",
+          "start": 3.58,
+          "end": 3.8,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c109-st08-s01",
+          "word": 11,
+          "text": "by",
+          "start": 3.8,
+          "end": 4.08,
+          "prob": 0.964
+        }
+      ]
+    },
+    {
+      "order": 916,
+      "chapter": 109,
+      "sentence_id": "c109-st09-s01",
+      "paragraph_id": "c109-st09",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá nibbles her lip.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST09-S01_ROBERTO_8d55831b5503.mp3",
+      "original_duration": 8.411,
+      "trim_start": 0.0,
+      "trim_end": 8.411,
+      "duration": 8.411,
+      "offset": 118.059,
+      "words": [
+        {
+          "sentence": "c109-st09-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.94,
+          "prob": 0.039
+        },
+        {
+          "sentence": "c109-st09-s01",
+          "word": 1,
+          "text": "nibbles",
+          "start": 0.94,
+          "end": 1.72,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c109-st09-s01",
+          "word": 2,
+          "text": "her",
+          "start": 1.72,
+          "end": 1.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c109-st09-s01",
+          "word": 3,
+          "text": "lip",
+          "start": 1.94,
+          "end": 2.24,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 917,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s01",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Señor González pulls at the tie knotted on his collared shirt.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S01_ROBERTO_77fef60740f3.mp3",
+      "original_duration": 5.011,
+      "trim_start": 0.0,
+      "trim_end": 4.98,
+      "duration": 4.98,
+      "offset": 126.47,
+      "words": [
+        {
+          "sentence": "c109-st10-s01",
+          "word": 0,
+          "text": "Señor",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.127
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 1,
+          "text": "González",
+          "start": 0.68,
+          "end": 1.48,
+          "prob": 0.775
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 2,
+          "text": "pulls",
+          "start": 1.48,
+          "end": 1.96,
+          "prob": 0.774
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 3,
+          "text": "at",
+          "start": 1.96,
+          "end": 2.22,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.22,
+          "end": 2.36,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 5,
+          "text": "tie",
+          "start": 2.36,
+          "end": 2.74,
+          "prob": 0.368
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 6,
+          "text": "knotted",
+          "start": 2.74,
+          "end": 3.26,
+          "prob": 0.542
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 7,
+          "text": "on",
+          "start": 3.26,
+          "end": 3.5,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 8,
+          "text": "his",
+          "start": 3.5,
+          "end": 3.7,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 9,
+          "text": "collared",
+          "start": 3.7,
+          "end": 4.16,
+          "prob": 0.547
+        },
+        {
+          "sentence": "c109-st10-s01",
+          "word": 10,
+          "text": "shirt",
+          "start": 4.16,
+          "end": 4.6,
+          "prob": 0.963
+        }
+      ]
+    },
+    {
+      "order": 918,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s02",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Maybe we can sell something,",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S02_ROBERTO_cd59e4b0e6cf.mp3",
+      "original_duration": 10.451,
+      "trim_start": 0.24,
+      "trim_end": 10.451,
+      "duration": 10.211,
+      "offset": 131.45,
+      "words": [
+        {
+          "sentence": "c109-st10-s02",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.281
+        },
+        {
+          "sentence": "c109-st10-s02",
+          "word": 1,
+          "text": "we",
+          "start": 0.78,
+          "end": 1.22,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c109-st10-s02",
+          "word": 2,
+          "text": "can",
+          "start": 1.22,
+          "end": 1.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c109-st10-s02",
+          "word": 3,
+          "text": "sell",
+          "start": 1.4,
+          "end": 1.74,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c109-st10-s02",
+          "word": 4,
+          "text": "something",
+          "start": 1.74,
+          "end": 2.26,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 919,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s03",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I think out loud.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S03_ROBERTO_7d25ee2e7aa1.mp3",
+      "original_duration": 29.211,
+      "trim_start": 0.17,
+      "trim_end": 29.17,
+      "duration": 29.0,
+      "offset": 141.661,
+      "words": [
+        {
+          "sentence": "c109-st10-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c109-st10-s03",
+          "word": 1,
+          "text": "think",
+          "start": 0.36,
+          "end": 0.7,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c109-st10-s03",
+          "word": 2,
+          "text": "out",
+          "start": 0.7,
+          "end": 0.94,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c109-st10-s03",
+          "word": 3,
+          "text": "loud",
+          "start": 0.94,
+          "end": 1.32,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 920,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s04",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "senor_gonzalez",
+      "speaker": "Señor González",
+      "voice": "Iapetus",
+      "kind": "dialogue",
+      "text": "Sí,",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S04_SENOR_GONZALEZ_8cc0d5c074ec.mp3",
+      "original_duration": 17.971,
+      "trim_start": 0.19,
+      "trim_end": 17.971,
+      "duration": 17.781,
+      "offset": 170.661,
+      "words": [
+        {
+          "sentence": "c109-st10-s04",
+          "word": 0,
+          "text": "Sí",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.533
+        }
+      ]
+    },
+    {
+      "order": 921,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s05",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Señor González agrees.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S05_ROBERTO_2701aa1e5fbf.mp3",
+      "original_duration": 9.851,
+      "trim_start": 0.15,
+      "trim_end": 9.851,
+      "duration": 9.701,
+      "offset": 188.442,
+      "words": [
+        {
+          "sentence": "c109-st10-s05",
+          "word": 0,
+          "text": "Señor",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c109-st10-s05",
+          "word": 1,
+          "text": "González",
+          "start": 0.66,
+          "end": 1.46,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c109-st10-s05",
+          "word": 2,
+          "text": "agrees",
+          "start": 1.46,
+          "end": 2.04,
+          "prob": 0.91
+        }
+      ]
+    },
+    {
+      "order": 922,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s06",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "senor_gonzalez",
+      "speaker": "Señor González",
+      "voice": "Iapetus",
+      "kind": "dialogue",
+      "text": "Like a rummage sale.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S06_SENOR_GONZALEZ_a8dc7e49e019.mp3",
+      "original_duration": 8.811,
+      "trim_start": 0.21,
+      "trim_end": 8.72,
+      "duration": 8.51,
+      "offset": 198.143,
+      "words": [
+        {
+          "sentence": "c109-st10-s06",
+          "word": 0,
+          "text": "Like",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.472
+        },
+        {
+          "sentence": "c109-st10-s06",
+          "word": 1,
+          "text": "a",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c109-st10-s06",
+          "word": 2,
+          "text": "rummage",
+          "start": 0.66,
+          "end": 1.18,
+          "prob": 0.711
+        },
+        {
+          "sentence": "c109-st10-s06",
+          "word": 3,
+          "text": "sale",
+          "start": 1.18,
+          "end": 1.62,
+          "prob": 0.824
+        }
+      ]
+    },
+    {
+      "order": 923,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s07",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "Food too,",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S07_MAMA_403f969063e7.mp3",
+      "original_duration": 5.611,
+      "trim_start": 0.2,
+      "trim_end": 5.611,
+      "duration": 5.411,
+      "offset": 206.653,
+      "words": [
+        {
+          "sentence": "c109-st10-s07",
+          "word": 0,
+          "text": "Food",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.224
+        },
+        {
+          "sentence": "c109-st10-s07",
+          "word": 1,
+          "text": "too",
+          "start": 0.66,
+          "end": 1.3,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "order": 924,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s08",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "adds Mamá.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S08_ROBERTO_e4ad500f2cac.mp3",
+      "original_duration": 1.691,
+      "trim_start": 0.25,
+      "trim_end": 1.47,
+      "duration": 1.22,
+      "offset": 212.064,
+      "words": [
+        {
+          "sentence": "c109-st10-s08",
+          "word": 0,
+          "text": "adds",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.161
+        },
+        {
+          "sentence": "c109-st10-s08",
+          "word": 1,
+          "text": "Mamá",
+          "start": 0.68,
+          "end": 1.42,
+          "prob": 0.027
+        }
+      ]
+    },
+    {
+      "order": 925,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s09",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "consul_ferreira",
+      "speaker": "Cónsul Enrique Ferreira",
+      "voice": "Rasalgethi",
+      "kind": "dialogue",
+      "text": "Excelente,",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S09_CONSUL_FERREIRA_00477abe405c.mp3",
+      "original_duration": 65.651,
+      "trim_start": 0.24,
+      "trim_end": 65.651,
+      "duration": 65.411,
+      "offset": 213.284,
+      "words": [
+        {
+          "sentence": "c109-st10-s09",
+          "word": 0,
+          "text": "Excelente",
+          "start": 0.0,
+          "end": 1.28,
+          "prob": 0.791
+        }
+      ]
+    },
+    {
+      "order": 926,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s10",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Cónsul Enrique Ferreira.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S10_ROBERTO_a7e0d8ba72be.mp3",
+      "original_duration": 8.051,
+      "trim_start": 0.16,
+      "trim_end": 7.9,
+      "duration": 7.74,
+      "offset": 278.695,
+      "words": [
+        {
+          "sentence": "c109-st10-s10",
+          "word": 0,
+          "text": "says",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st10-s10",
+          "word": 1,
+          "text": "Cónsul",
+          "start": 0.64,
+          "end": 1.2,
+          "prob": 0.485
+        },
+        {
+          "sentence": "c109-st10-s10",
+          "word": 2,
+          "text": "Enrique",
+          "start": 1.2,
+          "end": 1.64,
+          "prob": 0.783
+        },
+        {
+          "sentence": "c109-st10-s10",
+          "word": 3,
+          "text": "Ferreira",
+          "start": 1.64,
+          "end": 2.42,
+          "prob": 0.772
+        }
+      ]
+    },
+    {
+      "order": 927,
+      "chapter": 109,
+      "sentence_id": "c109-st10-s11",
+      "paragraph_id": "c109-st10",
+      "scene_ids": [
+        "p147"
+      ],
+      "pages": [
+        147
+      ],
+      "cast_id": "consul_ferreira",
+      "speaker": "Cónsul Enrique Ferreira",
+      "voice": "Rasalgethi",
+      "kind": "dialogue",
+      "text": "You are a smart boy, Roberto.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST10-S11_CONSUL_FERREIRA_293c3d0beb92.mp3",
+      "original_duration": 8.931,
+      "trim_start": 0.19,
+      "trim_end": 8.931,
+      "duration": 8.741,
+      "offset": 286.435,
+      "words": [
+        {
+          "sentence": "c109-st10-s11",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.398
+        },
+        {
+          "sentence": "c109-st10-s11",
+          "word": 1,
+          "text": "are",
+          "start": 0.56,
+          "end": 0.98,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c109-st10-s11",
+          "word": 2,
+          "text": "a",
+          "start": 0.98,
+          "end": 1.04,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c109-st10-s11",
+          "word": 3,
+          "text": "smart",
+          "start": 1.04,
+          "end": 1.46,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c109-st10-s11",
+          "word": 4,
+          "text": "boy",
+          "start": 1.46,
+          "end": 2.08,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c109-st10-s11",
+          "word": 5,
+          "text": "Roberto",
+          "start": 2.32,
+          "end": 2.62,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 928,
+      "chapter": 109,
+      "sentence_id": "c109-st11-s01",
+      "paragraph_id": "c109-st11",
+      "scene_ids": [
+        "p147",
+        "p148"
+      ],
+      "pages": [
+        147,
+        148
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And even though it is not the first time I have heard this, it thrills me to hear Mr. Ferreira, a Mexican man in a suit, behind a desk, say I am smart.",
+      "src": "audio/clips/SOLT_C109_V02_C109-ST11-S01_ROBERTO_086eb946dbfa.mp3",
+      "original_duration": 13.051,
+      "trim_start": 0.0,
+      "trim_end": 13.051,
+      "duration": 13.051,
+      "offset": 295.176,
+      "words": [
+        {
+          "sentence": "c109-st11-s01",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.678
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 1,
+          "text": "even",
+          "start": 0.4,
+          "end": 0.76,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 2,
+          "text": "though",
+          "start": 0.76,
+          "end": 1.16,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 3,
+          "text": "it",
+          "start": 1.16,
+          "end": 1.4,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 4,
+          "text": "is",
+          "start": 1.4,
+          "end": 1.58,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 5,
+          "text": "not",
+          "start": 1.58,
+          "end": 1.88,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 6,
+          "text": "the",
+          "start": 1.88,
+          "end": 2.1,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 7,
+          "text": "first",
+          "start": 2.1,
+          "end": 2.46,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 8,
+          "text": "time",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 9,
+          "text": "I",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 10,
+          "text": "have",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 11,
+          "text": "heard",
+          "start": 2.84,
+          "end": 3.3,
+          "prob": 0.774
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 12,
+          "text": "this",
+          "start": 3.3,
+          "end": 3.76,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 13,
+          "text": "it",
+          "start": 4.2,
+          "end": 4.32,
+          "prob": 0.723
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 14,
+          "text": "thrills",
+          "start": 4.32,
+          "end": 5.02,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 15,
+          "text": "me",
+          "start": 5.02,
+          "end": 5.22,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 16,
+          "text": "to",
+          "start": 5.22,
+          "end": 5.44,
+          "prob": 0.031
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 17,
+          "text": "hear",
+          "start": 5.44,
+          "end": 5.7,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 18,
+          "text": "Mr",
+          "start": 5.7,
+          "end": 6.14,
+          "prob": 0.811
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 19,
+          "text": "Ferreira",
+          "start": 6.34,
+          "end": 6.82,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 20,
+          "text": "a",
+          "start": 7.28,
+          "end": 7.36,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 21,
+          "text": "Mexican",
+          "start": 7.36,
+          "end": 7.9,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 22,
+          "text": "man",
+          "start": 7.9,
+          "end": 8.3,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 23,
+          "text": "in",
+          "start": 8.3,
+          "end": 8.56,
+          "prob": 0.593
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 24,
+          "text": "a",
+          "start": 8.56,
+          "end": 8.68,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 25,
+          "text": "suit",
+          "start": 8.68,
+          "end": 9.16,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 26,
+          "text": "behind",
+          "start": 9.48,
+          "end": 9.78,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 27,
+          "text": "a",
+          "start": 9.78,
+          "end": 10.06,
+          "prob": 0.094
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 28,
+          "text": "desk",
+          "start": 10.06,
+          "end": 10.58,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 29,
+          "text": "say",
+          "start": 11.1,
+          "end": 11.2,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 30,
+          "text": "I",
+          "start": 11.2,
+          "end": 11.8,
+          "prob": 0.315
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 31,
+          "text": "am",
+          "start": 11.8,
+          "end": 12.14,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c109-st11-s01",
+          "word": 32,
+          "text": "smart",
+          "start": 12.14,
+          "end": 12.6,
+          "prob": 0.918
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+{
+  "chapter": 106,
+  "title": "CONSUL ENRIQUE FERREIRA",
+  "duration": 46.044,
+  "timing_coverage": 0.9733,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 893,
+      "chapter": 106,
+      "sentence_id": "c106-st01-s01",
+      "paragraph_id": "c106-st01",
+      "scene_ids": [
+        "p142"
+      ],
+      "pages": [
+        142
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "CONSUL ENRIQUE FERREIRA has pointy eyebrows, slicked-back hair, and a smile so slight you will miss it if you blink.",
+      "src": "audio/clips/SOLT_C106_V02_C106-ST01-S01_ROBERTO_9212a4ea55d3.mp3",
+      "original_duration": 10.731,
+      "trim_start": 0.0,
+      "trim_end": 10.731,
+      "duration": 10.731,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c106-st01-s01",
+          "word": 0,
+          "text": "CONSUL",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.466
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 1,
+          "text": "ENRIQUE",
+          "start": 0.8,
+          "end": 1.68,
+          "prob": 0.44
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 2,
+          "text": "FERREIRA",
+          "start": 1.68,
+          "end": 2.42,
+          "prob": 0.427
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 3,
+          "text": "has",
+          "start": 2.42,
+          "end": 3.06,
+          "prob": 0.502
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 4,
+          "text": "pointy",
+          "start": 3.06,
+          "end": 3.8,
+          "prob": 0.865
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 5,
+          "text": "eyebrows",
+          "start": 3.8,
+          "end": 4.34,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 6,
+          "text": "slicked-back",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 7,
+          "text": "hair",
+          "start": 5.48,
+          "end": 5.98,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 8,
+          "text": "and",
+          "start": 6.26,
+          "end": 6.56,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 9,
+          "text": "a",
+          "start": 6.56,
+          "end": 6.72,
+          "prob": 0.04
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 10,
+          "text": "smile",
+          "start": 6.72,
+          "end": 7.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 11,
+          "text": "so",
+          "start": 7.2,
+          "end": 7.7,
+          "prob": 0.865
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 12,
+          "text": "slight",
+          "start": 7.7,
+          "end": 8.24,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 13,
+          "text": "you",
+          "start": 8.24,
+          "end": 8.82,
+          "prob": 0.645
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 14,
+          "text": "will",
+          "start": 8.82,
+          "end": 9.0,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 15,
+          "text": "miss",
+          "start": 9.0,
+          "end": 9.32,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 16,
+          "text": "it",
+          "start": 9.32,
+          "end": 9.66,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 17,
+          "text": "if",
+          "start": 9.66,
+          "end": 9.9,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 18,
+          "text": "you",
+          "start": 9.9,
+          "end": 10.02,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c106-st01-s01",
+          "word": 19,
+          "text": "blink",
+          "start": 10.02,
+          "end": 10.34,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 894,
+      "chapter": 106,
+      "sentence_id": "c106-st02-s01",
+      "paragraph_id": "c106-st02",
+      "scene_ids": [
+        "p142"
+      ],
+      "pages": [
+        142
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This is the first time I have seen a man that looks like me, in a suit, sitting behind a desk.",
+      "src": "audio/clips/SOLT_C106_V02_C106-ST02-S01_ROBERTO_7d038ff7c763.mp3",
+      "original_duration": 8.251,
+      "trim_start": 0.0,
+      "trim_end": 8.251,
+      "duration": 8.251,
+      "offset": 10.731,
+      "words": [
+        {
+          "sentence": "c106-st02-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.6,
+          "end": 0.98,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.98,
+          "end": 1.18,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 3,
+          "text": "first",
+          "start": 1.18,
+          "end": 1.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 4,
+          "text": "time",
+          "start": 1.62,
+          "end": 2.12,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 5,
+          "text": "I",
+          "start": 2.12,
+          "end": 2.32,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 6,
+          "text": "have",
+          "start": 2.32,
+          "end": 2.5,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 7,
+          "text": "seen",
+          "start": 2.5,
+          "end": 2.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 8,
+          "text": "a",
+          "start": 2.74,
+          "end": 2.9,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 9,
+          "text": "man",
+          "start": 2.9,
+          "end": 3.3,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 10,
+          "text": "that",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 11,
+          "text": "looks",
+          "start": 3.8,
+          "end": 4.14,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 12,
+          "text": "like",
+          "start": 4.14,
+          "end": 4.44,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 13,
+          "text": "me",
+          "start": 4.44,
+          "end": 4.72,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 14,
+          "text": "in",
+          "start": 5.12,
+          "end": 5.36,
+          "prob": 0.889
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 15,
+          "text": "a",
+          "start": 5.36,
+          "end": 5.48,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 16,
+          "text": "suit",
+          "start": 5.48,
+          "end": 5.94,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 17,
+          "text": "sitting",
+          "start": 6.38,
+          "end": 6.78,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 18,
+          "text": "behind",
+          "start": 6.78,
+          "end": 7.26,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 19,
+          "text": "a",
+          "start": 7.26,
+          "end": 7.48,
+          "prob": 0.368
+        },
+        {
+          "sentence": "c106-st02-s01",
+          "word": 20,
+          "text": "desk",
+          "start": 7.48,
+          "end": 8.0,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 895,
+      "chapter": 106,
+      "sentence_id": "c106-st03-s01",
+      "paragraph_id": "c106-st03",
+      "scene_ids": [
+        "p142"
+      ],
+      "pages": [
+        142
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I have never met a Mexican man who did not work with his hands and back under the face of the sun in the sea of lemon trees.",
+      "src": "audio/clips/SOLT_C106_V02_C106-ST03-S01_ROBERTO_a221b6b980a8.mp3",
+      "original_duration": 10.011,
+      "trim_start": 0.0,
+      "trim_end": 10.011,
+      "duration": 10.011,
+      "offset": 18.982,
+      "words": [
+        {
+          "sentence": "c106-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 1,
+          "text": "have",
+          "start": 0.42,
+          "end": 0.62,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 2,
+          "text": "never",
+          "start": 0.62,
+          "end": 1.04,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 3,
+          "text": "met",
+          "start": 1.04,
+          "end": 1.38,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.38,
+          "end": 1.66,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 5,
+          "text": "Mexican",
+          "start": 1.66,
+          "end": 2.26,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 6,
+          "text": "man",
+          "start": 2.26,
+          "end": 2.8,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 7,
+          "text": "who",
+          "start": 2.8,
+          "end": 3.2,
+          "prob": 0.855
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 8,
+          "text": "did",
+          "start": 3.2,
+          "end": 3.42,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 9,
+          "text": "not",
+          "start": 3.42,
+          "end": 3.66,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 10,
+          "text": "work",
+          "start": 3.66,
+          "end": 4.04,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 11,
+          "text": "with",
+          "start": 4.04,
+          "end": 4.34,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 12,
+          "text": "his",
+          "start": 4.34,
+          "end": 4.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 13,
+          "text": "hands",
+          "start": 4.52,
+          "end": 5.06,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.06,
+          "end": 5.32,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 15,
+          "text": "back",
+          "start": 5.32,
+          "end": 5.7,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 16,
+          "text": "under",
+          "start": 5.7,
+          "end": 6.32,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 17,
+          "text": "the",
+          "start": 6.32,
+          "end": 6.5,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 18,
+          "text": "face",
+          "start": 6.5,
+          "end": 6.78,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 19,
+          "text": "of",
+          "start": 6.78,
+          "end": 7.04,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 20,
+          "text": "the",
+          "start": 7.04,
+          "end": 7.18,
+          "prob": 0.063
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 21,
+          "text": "sun",
+          "start": 7.18,
+          "end": 7.6,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 22,
+          "text": "in",
+          "start": 7.6,
+          "end": 8.08,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 23,
+          "text": "the",
+          "start": 8.08,
+          "end": 8.22,
+          "prob": 0.095
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 24,
+          "text": "sea",
+          "start": 8.22,
+          "end": 8.56,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 25,
+          "text": "of",
+          "start": 8.56,
+          "end": 8.9,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 26,
+          "text": "lemon",
+          "start": 8.9,
+          "end": 9.2,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c106-st03-s01",
+          "word": 27,
+          "text": "trees",
+          "start": 9.2,
+          "end": 9.74,
+          "prob": 0.409
+        }
+      ]
+    },
+    {
+      "order": 896,
+      "chapter": 106,
+      "sentence_id": "c106-st04-s01",
+      "paragraph_id": "c106-st04",
+      "scene_ids": [
+        "p142"
+      ],
+      "pages": [
+        142
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This is something new to me.",
+      "src": "audio/clips/SOLT_C106_V02_C106-ST04-S01_ROBERTO_f94b596f46a7.mp3",
+      "original_duration": 17.051,
+      "trim_start": 0.0,
+      "trim_end": 17.051,
+      "duration": 17.051,
+      "offset": 28.993,
+      "words": [
+        {
+          "sentence": "c106-st04-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.725
+        },
+        {
+          "sentence": "c106-st04-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.54,
+          "end": 0.9,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c106-st04-s01",
+          "word": 2,
+          "text": "something",
+          "start": 0.9,
+          "end": 1.36,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c106-st04-s01",
+          "word": 3,
+          "text": "new",
+          "start": 1.36,
+          "end": 1.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c106-st04-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.74,
+          "end": 1.96,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c106-st04-s01",
+          "word": 5,
+          "text": "me",
+          "start": 1.96,
+          "end": 2.32,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

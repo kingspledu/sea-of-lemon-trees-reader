@@ -1,0 +1,931 @@
+{
+  "chapter": 97,
+  "title": "ONE DAY DAVID ASKS ME,",
+  "duration": 142.755,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 804,
+      "chapter": 97,
+      "sentence_id": "c97-st01-s01",
+      "paragraph_id": "c97-st01",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "ONE DAY DAVID ASKS ME,",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST01-S01_ROBERTO_5c5a20dae524.mp3",
+      "original_duration": 2.651,
+      "trim_start": 0.0,
+      "trim_end": 2.59,
+      "duration": 2.59,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c97-st01-s01",
+          "word": 0,
+          "text": "ONE",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.809
+        },
+        {
+          "sentence": "c97-st01-s01",
+          "word": 1,
+          "text": "DAY",
+          "start": 0.46,
+          "end": 0.86,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c97-st01-s01",
+          "word": 2,
+          "text": "DAVID",
+          "start": 0.86,
+          "end": 1.5,
+          "prob": 0.414
+        },
+        {
+          "sentence": "c97-st01-s01",
+          "word": 3,
+          "text": "ASKS",
+          "start": 1.5,
+          "end": 2.04,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c97-st01-s01",
+          "word": 4,
+          "text": "ME",
+          "start": 2.04,
+          "end": 2.32,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 805,
+      "chapter": 97,
+      "sentence_id": "c97-st01-s02",
+      "paragraph_id": "c97-st01",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Do you think they miss us?",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST01-S02_DAVID_bb76e4670f92.mp3",
+      "original_duration": 12.051,
+      "trim_start": 0.17,
+      "trim_end": 11.73,
+      "duration": 11.56,
+      "offset": 2.59,
+      "words": [
+        {
+          "sentence": "c97-st01-s02",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.018
+        },
+        {
+          "sentence": "c97-st01-s02",
+          "word": 1,
+          "text": "you",
+          "start": 0.38,
+          "end": 0.58,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c97-st01-s02",
+          "word": 2,
+          "text": "think",
+          "start": 0.58,
+          "end": 0.98,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c97-st01-s02",
+          "word": 3,
+          "text": "they",
+          "start": 0.98,
+          "end": 1.18,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c97-st01-s02",
+          "word": 4,
+          "text": "miss",
+          "start": 1.18,
+          "end": 1.56,
+          "prob": 0.344
+        },
+        {
+          "sentence": "c97-st01-s02",
+          "word": 5,
+          "text": "us",
+          "start": 1.56,
+          "end": 2.72,
+          "prob": 0.699
+        }
+      ]
+    },
+    {
+      "order": 806,
+      "chapter": 97,
+      "sentence_id": "c97-st01-s03",
+      "paragraph_id": "c97-st01",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "david",
+      "speaker": "David Ruiz",
+      "voice": "Puck",
+      "kind": "dialogue",
+      "text": "Do you think they notice we are gone?",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST01-S03_DAVID_5ae30a1dd415.mp3",
+      "original_duration": 70.811,
+      "trim_start": 0.18,
+      "trim_end": 70.811,
+      "duration": 70.631,
+      "offset": 14.15,
+      "words": [
+        {
+          "sentence": "c97-st01-s03",
+          "word": 0,
+          "text": "Do",
+          "start": 67.9,
+          "end": 68.34,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 1,
+          "text": "you",
+          "start": 68.34,
+          "end": 68.58,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 2,
+          "text": "think",
+          "start": 68.58,
+          "end": 68.96,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 3,
+          "text": "they",
+          "start": 68.96,
+          "end": 69.18,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 4,
+          "text": "notice",
+          "start": 69.18,
+          "end": 69.56,
+          "prob": 0.81
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 5,
+          "text": "we",
+          "start": 69.56,
+          "end": 69.88,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 6,
+          "text": "are",
+          "start": 69.88,
+          "end": 70.0,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c97-st01-s03",
+          "word": 7,
+          "text": "gone",
+          "start": 70.0,
+          "end": 70.34,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 807,
+      "chapter": 97,
+      "sentence_id": "c97-st02-s01",
+      "paragraph_id": "c97-st02",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I don’t know what to say.",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST02-S01_ROBERTO_c2cd73915f2f.mp3",
+      "original_duration": 7.731,
+      "trim_start": 0.0,
+      "trim_end": 7.731,
+      "duration": 7.731,
+      "offset": 84.781,
+      "words": [
+        {
+          "sentence": "c97-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.789
+        },
+        {
+          "sentence": "c97-st02-s01",
+          "word": 1,
+          "text": "don’t",
+          "start": 0.5,
+          "end": 0.74,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c97-st02-s01",
+          "word": 2,
+          "text": "know",
+          "start": 0.74,
+          "end": 1.02,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c97-st02-s01",
+          "word": 3,
+          "text": "what",
+          "start": 1.02,
+          "end": 1.36,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c97-st02-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.36,
+          "end": 1.52,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c97-st02-s01",
+          "word": 5,
+          "text": "say",
+          "start": 1.52,
+          "end": 1.84,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "order": 808,
+      "chapter": 97,
+      "sentence_id": "c97-st03-s01",
+      "paragraph_id": "c97-st03",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I wonder if Mrs. Markland sits in an empty class writing on a chalkboard for students that never come.",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST03-S01_ROBERTO_f0e5ffabc542.mp3",
+      "original_duration": 9.051,
+      "trim_start": 0.0,
+      "trim_end": 9.051,
+      "duration": 9.051,
+      "offset": 92.512,
+      "words": [
+        {
+          "sentence": "c97-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.792
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 1,
+          "text": "wonder",
+          "start": 0.44,
+          "end": 0.92,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 2,
+          "text": "if",
+          "start": 0.92,
+          "end": 1.32,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 3,
+          "text": "Mrs",
+          "start": 1.32,
+          "end": 1.66,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 4,
+          "text": "Markland",
+          "start": 1.92,
+          "end": 2.34,
+          "prob": 0.847
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 5,
+          "text": "sits",
+          "start": 2.34,
+          "end": 2.82,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 6,
+          "text": "in",
+          "start": 2.82,
+          "end": 3.06,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 7,
+          "text": "an",
+          "start": 3.06,
+          "end": 3.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 8,
+          "text": "empty",
+          "start": 3.24,
+          "end": 3.62,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 9,
+          "text": "class",
+          "start": 3.62,
+          "end": 4.14,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 10,
+          "text": "writing",
+          "start": 4.14,
+          "end": 4.9,
+          "prob": 0.288
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 11,
+          "text": "on",
+          "start": 4.9,
+          "end": 5.2,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 12,
+          "text": "a",
+          "start": 5.2,
+          "end": 5.34,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 13,
+          "text": "chalkboard",
+          "start": 5.34,
+          "end": 6.02,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 14,
+          "text": "for",
+          "start": 6.02,
+          "end": 6.56,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 15,
+          "text": "students",
+          "start": 6.56,
+          "end": 7.06,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 16,
+          "text": "that",
+          "start": 7.06,
+          "end": 7.46,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 17,
+          "text": "never",
+          "start": 7.46,
+          "end": 7.84,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c97-st03-s01",
+          "word": 18,
+          "text": "come",
+          "start": 7.84,
+          "end": 8.2,
+          "prob": 0.981
+        }
+      ]
+    },
+    {
+      "order": 809,
+      "chapter": 97,
+      "sentence_id": "c97-st04-s01",
+      "paragraph_id": "c97-st04",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I wonder if the other students think of us at recess.",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST04-S01_ROBERTO_4ee919ce0c7d.mp3",
+      "original_duration": 5.211,
+      "trim_start": 0.0,
+      "trim_end": 4.1,
+      "duration": 4.1,
+      "offset": 101.563,
+      "words": [
+        {
+          "sentence": "c97-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 1,
+          "text": "wonder",
+          "start": 0.42,
+          "end": 0.92,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 2,
+          "text": "if",
+          "start": 0.92,
+          "end": 1.28,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.28,
+          "end": 1.44,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 4,
+          "text": "other",
+          "start": 1.44,
+          "end": 1.7,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 5,
+          "text": "students",
+          "start": 1.7,
+          "end": 2.1,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 6,
+          "text": "think",
+          "start": 2.1,
+          "end": 2.62,
+          "prob": 0.016
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 7,
+          "text": "of",
+          "start": 2.62,
+          "end": 2.8,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 8,
+          "text": "us",
+          "start": 2.8,
+          "end": 3.04,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 9,
+          "text": "at",
+          "start": 3.04,
+          "end": 3.28,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c97-st04-s01",
+          "word": 10,
+          "text": "recess",
+          "start": 3.28,
+          "end": 3.64,
+          "prob": 0.944
+        }
+      ]
+    },
+    {
+      "order": 810,
+      "chapter": 97,
+      "sentence_id": "c97-st04-s02",
+      "paragraph_id": "c97-st04",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Do they ask for us?",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST04-S02_ROBERTO_d8b9dee1b850.mp3",
+      "original_duration": 3.971,
+      "trim_start": 0.18,
+      "trim_end": 3.83,
+      "duration": 3.65,
+      "offset": 105.663,
+      "words": [
+        {
+          "sentence": "c97-st04-s02",
+          "word": 0,
+          "text": "Do",
+          "start": 1.72,
+          "end": 2.44,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c97-st04-s02",
+          "word": 1,
+          "text": "they",
+          "start": 2.44,
+          "end": 2.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c97-st04-s02",
+          "word": 2,
+          "text": "ask",
+          "start": 2.62,
+          "end": 3.02,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c97-st04-s02",
+          "word": 3,
+          "text": "for",
+          "start": 3.02,
+          "end": 3.32,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c97-st04-s02",
+          "word": 4,
+          "text": "us",
+          "start": 3.32,
+          "end": 3.7,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 811,
+      "chapter": 97,
+      "sentence_id": "c97-st04-s03",
+      "paragraph_id": "c97-st04",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Do they wonder what we’re doing?",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST04-S03_ROBERTO_bcd5ab3b8b0c.mp3",
+      "original_duration": 19.171,
+      "trim_start": 0.18,
+      "trim_end": 19.01,
+      "duration": 18.83,
+      "offset": 109.313,
+      "words": [
+        {
+          "sentence": "c97-st04-s03",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c97-st04-s03",
+          "word": 1,
+          "text": "they",
+          "start": 0.4,
+          "end": 0.56,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c97-st04-s03",
+          "word": 2,
+          "text": "wonder",
+          "start": 0.56,
+          "end": 0.98,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c97-st04-s03",
+          "word": 3,
+          "text": "what",
+          "start": 0.98,
+          "end": 1.38,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c97-st04-s03",
+          "word": 4,
+          "text": "we’re",
+          "start": 1.38,
+          "end": 1.6,
+          "prob": 0.441
+        },
+        {
+          "sentence": "c97-st04-s03",
+          "word": 5,
+          "text": "doing",
+          "start": 1.6,
+          "end": 1.96,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 812,
+      "chapter": 97,
+      "sentence_id": "c97-st04-s04",
+      "paragraph_id": "c97-st04",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What do the teachers say to them?",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST04-S04_ROBERTO_02504a5e7724.mp3",
+      "original_duration": 10.491,
+      "trim_start": 0.29,
+      "trim_end": 10.491,
+      "duration": 10.201,
+      "offset": 128.143,
+      "words": [
+        {
+          "sentence": "c97-st04-s04",
+          "word": 0,
+          "text": "What",
+          "start": 2.9,
+          "end": 3.22,
+          "prob": 0.637
+        },
+        {
+          "sentence": "c97-st04-s04",
+          "word": 1,
+          "text": "do",
+          "start": 3.22,
+          "end": 3.68,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c97-st04-s04",
+          "word": 2,
+          "text": "the",
+          "start": 3.68,
+          "end": 3.84,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c97-st04-s04",
+          "word": 3,
+          "text": "teachers",
+          "start": 3.84,
+          "end": 4.28,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c97-st04-s04",
+          "word": 4,
+          "text": "say",
+          "start": 4.28,
+          "end": 4.66,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c97-st04-s04",
+          "word": 5,
+          "text": "to",
+          "start": 4.66,
+          "end": 4.86,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c97-st04-s04",
+          "word": 6,
+          "text": "them",
+          "start": 4.86,
+          "end": 5.18,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 813,
+      "chapter": 97,
+      "sentence_id": "c97-st05-s01",
+      "paragraph_id": "c97-st05",
+      "scene_ids": [
+        "p128"
+      ],
+      "pages": [
+        128
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Or are they happy to have the whole school to themselves?",
+      "src": "audio/clips/SOLT_C097_V02_C97-ST05-S01_ROBERTO_1ef3e68db3e0.mp3",
+      "original_duration": 4.411,
+      "trim_start": 0.0,
+      "trim_end": 4.411,
+      "duration": 4.411,
+      "offset": 138.344,
+      "words": [
+        {
+          "sentence": "c97-st05-s01",
+          "word": 0,
+          "text": "Or",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.368
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 1,
+          "text": "are",
+          "start": 0.52,
+          "end": 1.04,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 2,
+          "text": "they",
+          "start": 1.04,
+          "end": 1.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 3,
+          "text": "happy",
+          "start": 1.22,
+          "end": 1.64,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.64,
+          "end": 2.2,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 5,
+          "text": "have",
+          "start": 2.2,
+          "end": 2.38,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.38,
+          "end": 2.56,
+          "prob": 0.025
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 7,
+          "text": "whole",
+          "start": 2.56,
+          "end": 2.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 8,
+          "text": "school",
+          "start": 2.74,
+          "end": 3.12,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.12,
+          "end": 3.42,
+          "prob": 0.081
+        },
+        {
+          "sentence": "c97-st05-s01",
+          "word": 10,
+          "text": "themselves",
+          "start": 3.42,
+          "end": 4.02,
+          "prob": 0.408
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "chapter": 136,
+  "title": "I CANNOT UNDERSTAND",
+  "duration": 43.415,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1133,
+      "chapter": 136,
+      "sentence_id": "c136-st01-s01",
+      "paragraph_id": "c136-st01",
+      "scene_ids": [
+        "p185"
+      ],
+      "pages": [
+        185
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I CANNOT UNDERSTAND how David and his family can be sent to México.",
+      "src": "audio/clips/SOLT_C136_V02_C136-ST01-S01_ROBERTO_e324130b2676.mp3",
+      "original_duration": 6.411,
+      "trim_start": 0.0,
+      "trim_end": 6.411,
+      "duration": 6.411,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c136-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.24,
+          "end": 0.346,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 1,
+          "text": "CANNOT",
+          "start": 0.346,
+          "end": 0.983,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 2,
+          "text": "UNDERSTAND",
+          "start": 0.983,
+          "end": 2.044,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 3,
+          "text": "how",
+          "start": 2.044,
+          "end": 2.362,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 4,
+          "text": "David",
+          "start": 2.362,
+          "end": 2.893,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.893,
+          "end": 3.211,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 6,
+          "text": "his",
+          "start": 3.211,
+          "end": 3.529,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 7,
+          "text": "family",
+          "start": 3.529,
+          "end": 4.166,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 8,
+          "text": "can",
+          "start": 4.166,
+          "end": 4.484,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 9,
+          "text": "be",
+          "start": 4.484,
+          "end": 4.697,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 10,
+          "text": "sent",
+          "start": 4.697,
+          "end": 5.121,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 11,
+          "text": "to",
+          "start": 5.121,
+          "end": 5.333,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st01-s01",
+          "word": 12,
+          "text": "México",
+          "start": 5.333,
+          "end": 5.97,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1134,
+      "chapter": 136,
+      "sentence_id": "c136-st02-s01",
+      "paragraph_id": "c136-st02",
+      "scene_ids": [
+        "p185"
+      ],
+      "pages": [
+        185
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Like me, he is his family’s futuro.",
+      "src": "audio/clips/SOLT_C136_V02_C136-ST02-S01_ROBERTO_0a92331f0a92.mp3",
+      "original_duration": 3.811,
+      "trim_start": 0.0,
+      "trim_end": 3.811,
+      "duration": 3.811,
+      "offset": 6.411,
+      "words": [
+        {
+          "sentence": "c136-st02-s01",
+          "word": 0,
+          "text": "Like",
+          "start": 0.18,
+          "end": 0.694,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st02-s01",
+          "word": 1,
+          "text": "me",
+          "start": 0.694,
+          "end": 0.951,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st02-s01",
+          "word": 2,
+          "text": "he",
+          "start": 0.951,
+          "end": 1.208,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st02-s01",
+          "word": 3,
+          "text": "is",
+          "start": 1.208,
+          "end": 1.465,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st02-s01",
+          "word": 4,
+          "text": "his",
+          "start": 1.465,
+          "end": 1.851,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st02-s01",
+          "word": 5,
+          "text": "family’s",
+          "start": 1.851,
+          "end": 2.879,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st02-s01",
+          "word": 6,
+          "text": "futuro",
+          "start": 2.879,
+          "end": 3.65,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1135,
+      "chapter": 136,
+      "sentence_id": "c136-st03-s01",
+      "paragraph_id": "c136-st03",
+      "scene_ids": [
+        "p185"
+      ],
+      "pages": [
+        185
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Like me, he was born on United States soil.",
+      "src": "audio/clips/SOLT_C136_V02_C136-ST03-S01_ROBERTO_dee4eb1f2f64.mp3",
+      "original_duration": 12.571,
+      "trim_start": 0.0,
+      "trim_end": 12.571,
+      "duration": 12.571,
+      "offset": 10.222,
+      "words": [
+        {
+          "sentence": "c136-st03-s01",
+          "word": 0,
+          "text": "Like",
+          "start": 0.16,
+          "end": 1.657,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 1,
+          "text": "me",
+          "start": 1.657,
+          "end": 2.405,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 2,
+          "text": "he",
+          "start": 2.405,
+          "end": 3.154,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 3,
+          "text": "was",
+          "start": 3.154,
+          "end": 4.277,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 4,
+          "text": "born",
+          "start": 4.277,
+          "end": 5.774,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 5,
+          "text": "on",
+          "start": 5.774,
+          "end": 6.522,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 6,
+          "text": "United",
+          "start": 6.522,
+          "end": 8.768,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 7,
+          "text": "States",
+          "start": 8.768,
+          "end": 11.013,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st03-s01",
+          "word": 8,
+          "text": "soil",
+          "start": 11.013,
+          "end": 12.51,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1136,
+      "chapter": 136,
+      "sentence_id": "c136-st04-s01",
+      "paragraph_id": "c136-st04",
+      "scene_ids": [
+        "p185"
+      ],
+      "pages": [
+        185
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Like me, he recites the Pledge of Allegiance every morning at school. . . . with liberty and justice for all.",
+      "src": "audio/clips/SOLT_C136_V02_C136-ST04-S01_ROBERTO_bef9b0041112.mp3",
+      "original_duration": 8.731,
+      "trim_start": 0.0,
+      "trim_end": 8.731,
+      "duration": 8.731,
+      "offset": 22.793,
+      "words": [
+        {
+          "sentence": "c136-st04-s01",
+          "word": 0,
+          "text": "Like",
+          "start": 0.19,
+          "end": 0.6,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 1,
+          "text": "me",
+          "start": 0.6,
+          "end": 0.805,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 2,
+          "text": "he",
+          "start": 0.805,
+          "end": 1.01,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 3,
+          "text": "recites",
+          "start": 1.01,
+          "end": 1.728,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.728,
+          "end": 2.036,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 5,
+          "text": "Pledge",
+          "start": 2.036,
+          "end": 2.651,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.651,
+          "end": 2.856,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 7,
+          "text": "Allegiance",
+          "start": 2.856,
+          "end": 3.881,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 8,
+          "text": "every",
+          "start": 3.881,
+          "end": 4.394,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 9,
+          "text": "morning",
+          "start": 4.394,
+          "end": 5.111,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 10,
+          "text": "at",
+          "start": 5.111,
+          "end": 5.317,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 11,
+          "text": "school",
+          "start": 5.317,
+          "end": 5.932,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 12,
+          "text": "with",
+          "start": 5.932,
+          "end": 6.342,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 13,
+          "text": "liberty",
+          "start": 6.342,
+          "end": 7.06,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 14,
+          "text": "and",
+          "start": 7.06,
+          "end": 7.367,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 15,
+          "text": "justice",
+          "start": 7.367,
+          "end": 8.085,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 16,
+          "text": "for",
+          "start": 8.085,
+          "end": 8.392,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st04-s01",
+          "word": 17,
+          "text": "all",
+          "start": 8.392,
+          "end": 8.7,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1137,
+      "chapter": 136,
+      "sentence_id": "c136-st05-s01",
+      "paragraph_id": "c136-st05",
+      "scene_ids": [
+        "p185"
+      ],
+      "pages": [
+        185
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But there is no liberty, there is no justice for us.",
+      "src": "audio/clips/SOLT_C136_V02_C136-ST05-S01_ROBERTO_889571fca77c.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.28,
+      "duration": 5.28,
+      "offset": 31.524,
+      "words": [
+        {
+          "sentence": "c136-st05-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.15,
+          "end": 0.535,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 1,
+          "text": "there",
+          "start": 0.535,
+          "end": 1.176,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.176,
+          "end": 1.432,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 3,
+          "text": "no",
+          "start": 1.432,
+          "end": 1.689,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 4,
+          "text": "liberty",
+          "start": 1.689,
+          "end": 2.587,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 5,
+          "text": "there",
+          "start": 2.587,
+          "end": 3.228,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 6,
+          "text": "is",
+          "start": 3.228,
+          "end": 3.484,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 7,
+          "text": "no",
+          "start": 3.484,
+          "end": 3.741,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 8,
+          "text": "justice",
+          "start": 3.741,
+          "end": 4.639,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 9,
+          "text": "for",
+          "start": 4.639,
+          "end": 5.024,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s01",
+          "word": 10,
+          "text": "us",
+          "start": 5.024,
+          "end": 5.28,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1138,
+      "chapter": 136,
+      "sentence_id": "c136-st05-s02",
+      "paragraph_id": "c136-st05",
+      "scene_ids": [
+        "p185"
+      ],
+      "pages": [
+        185
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And I can’t understand why.",
+      "src": "audio/clips/SOLT_C136_V02_C136-ST05-S02_ROBERTO_396442a7fa41.mp3",
+      "original_duration": 6.811,
+      "trim_start": 0.2,
+      "trim_end": 6.811,
+      "duration": 6.611,
+      "offset": 36.804,
+      "words": [
+        {
+          "sentence": "c136-st05-s02",
+          "word": 0,
+          "text": "And",
+          "start": 0.2,
+          "end": 1.069,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s02",
+          "word": 1,
+          "text": "I",
+          "start": 1.069,
+          "end": 1.358,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s02",
+          "word": 2,
+          "text": "can’t",
+          "start": 1.358,
+          "end": 2.806,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s02",
+          "word": 3,
+          "text": "understand",
+          "start": 2.806,
+          "end": 5.701,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c136-st05-s02",
+          "word": 4,
+          "text": "why",
+          "start": 5.701,
+          "end": 6.57,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

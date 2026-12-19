@@ -1,0 +1,1412 @@
+{
+  "chapter": 111,
+  "title": "THIS IS NOT UNHEARD OF,",
+  "duration": 141.657,
+  "timing_coverage": 0.9912,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 944,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s01",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THIS IS NOT UNHEARD OF, says Mr. Noon.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S01_ROBERTO_bca460e54c46.mp3",
+      "original_duration": 7.931,
+      "trim_start": 0.0,
+      "trim_end": 7.86,
+      "duration": 7.86,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c111-st01-s01",
+          "word": 0,
+          "text": "THIS",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.453
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 1,
+          "text": "IS",
+          "start": 0.58,
+          "end": 1.04,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 2,
+          "text": "NOT",
+          "start": 1.04,
+          "end": 1.5,
+          "prob": 0.092
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 3,
+          "text": "UNHEARD",
+          "start": 1.5,
+          "end": 2.28,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 4,
+          "text": "OF",
+          "start": 2.28,
+          "end": 2.68,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 5,
+          "text": "says",
+          "start": 2.78,
+          "end": 3.06,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 6,
+          "text": "Mr",
+          "start": 3.06,
+          "end": 3.42,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c111-st01-s01",
+          "word": 7,
+          "text": "Noon",
+          "start": 3.58,
+          "end": 3.82,
+          "prob": 0.643
+        }
+      ]
+    },
+    {
+      "order": 945,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s02",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "What do you mean?",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S02_ROBERTO_91cc841eed7d.mp3",
+      "original_duration": 9.171,
+      "trim_start": 0.19,
+      "trim_end": 9.171,
+      "duration": 8.981,
+      "offset": 7.86,
+      "words": [
+        {
+          "sentence": "c111-st01-s02",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c111-st01-s02",
+          "word": 1,
+          "text": "do",
+          "start": 0.54,
+          "end": 0.74,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c111-st01-s02",
+          "word": 2,
+          "text": "you",
+          "start": 0.74,
+          "end": 0.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c111-st01-s02",
+          "word": 3,
+          "text": "mean",
+          "start": 0.86,
+          "end": 1.32,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "order": 946,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s03",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I ask.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S03_ROBERTO_4e67793b335b.mp3",
+      "original_duration": 6.211,
+      "trim_start": 0.2,
+      "trim_end": 5.7,
+      "duration": 5.5,
+      "offset": 16.841,
+      "words": [
+        {
+          "sentence": "c111-st01-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c111-st01-s03",
+          "word": 1,
+          "text": "ask",
+          "start": 0.4,
+          "end": 0.86,
+          "prob": 0.925
+        }
+      ]
+    },
+    {
+      "order": 947,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s04",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mr_brinkley",
+      "speaker": "Mr. A. C. Brinkley",
+      "voice": "Algieba",
+      "kind": "dialogue",
+      "text": "Segregation is nothing new,",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S04_MR_BRINKLEY_35a23eb408ae.mp3",
+      "original_duration": 10.251,
+      "trim_start": 0.19,
+      "trim_end": 10.251,
+      "duration": 10.061,
+      "offset": 22.341,
+      "words": [
+        {
+          "sentence": "c111-st01-s04",
+          "word": 0,
+          "text": "Segregation",
+          "start": 0.0,
+          "end": 1.4,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c111-st01-s04",
+          "word": 1,
+          "text": "is",
+          "start": 1.4,
+          "end": 1.76,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c111-st01-s04",
+          "word": 2,
+          "text": "nothing",
+          "start": 1.76,
+          "end": 2.22,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c111-st01-s04",
+          "word": 3,
+          "text": "new",
+          "start": 2.22,
+          "end": 2.66,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 948,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s05",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Mr. Brinkley.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S05_ROBERTO_d933e2c349d8.mp3",
+      "original_duration": 4.171,
+      "trim_start": 0.04,
+      "trim_end": 4.01,
+      "duration": 3.97,
+      "offset": 32.402,
+      "words": [
+        {
+          "sentence": "c111-st01-s05",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.648
+        },
+        {
+          "sentence": "c111-st01-s05",
+          "word": 1,
+          "text": "Mr",
+          "start": 0.46,
+          "end": 1.04,
+          "prob": 0.719
+        },
+        {
+          "sentence": "c111-st01-s05",
+          "word": 2,
+          "text": "Brinkley",
+          "start": 1.3,
+          "end": 1.78,
+          "prob": 0.895
+        }
+      ]
+    },
+    {
+      "order": 949,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s06",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Nothing new?",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S06_PAPA_66077c156f26.mp3",
+      "original_duration": 2.771,
+      "trim_start": 0.18,
+      "trim_end": 2.73,
+      "duration": 2.55,
+      "offset": 36.372,
+      "words": [
+        {
+          "sentence": "c111-st01-s06",
+          "word": 0,
+          "text": "Nothing",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.522
+        },
+        {
+          "sentence": "c111-st01-s06",
+          "word": 1,
+          "text": "new",
+          "start": 0.62,
+          "end": 0.9,
+          "prob": 0.849
+        }
+      ]
+    },
+    {
+      "order": 950,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s07",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Papá.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S07_ROBERTO_e2b1f1fd8432.mp3",
+      "original_duration": 4.531,
+      "trim_start": 0.21,
+      "trim_end": 4.45,
+      "duration": 4.24,
+      "offset": 38.922,
+      "words": [
+        {
+          "sentence": "c111-st01-s07",
+          "word": 0,
+          "text": "asks",
+          "start": 3.56,
+          "end": 4.18,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c111-st01-s07",
+          "word": 1,
+          "text": "Papá",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 951,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s08",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "This is the first time this has ever happened here.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S08_PAPA_5df6e9007ee1.mp3",
+      "original_duration": 9.131,
+      "trim_start": 0.14,
+      "trim_end": 9.05,
+      "duration": 8.91,
+      "offset": 43.162,
+      "words": [
+        {
+          "sentence": "c111-st01-s08",
+          "word": 0,
+          "text": "This",
+          "start": 0.14,
+          "end": 1.009,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 1,
+          "text": "is",
+          "start": 1.009,
+          "end": 1.444,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 2,
+          "text": "the",
+          "start": 1.444,
+          "end": 2.096,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 3,
+          "text": "first",
+          "start": 2.096,
+          "end": 3.182,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 4,
+          "text": "time",
+          "start": 3.182,
+          "end": 4.052,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 5,
+          "text": "this",
+          "start": 4.052,
+          "end": 4.921,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 6,
+          "text": "has",
+          "start": 4.921,
+          "end": 5.573,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 7,
+          "text": "ever",
+          "start": 5.573,
+          "end": 6.442,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 8,
+          "text": "happened",
+          "start": 6.442,
+          "end": 8.181,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s08",
+          "word": 9,
+          "text": "here",
+          "start": 8.181,
+          "end": 9.05,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 952,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s09",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mr_noon",
+      "speaker": "Mr. Fred Noon",
+      "voice": "Algenib",
+      "kind": "dialogue",
+      "text": "This happens in other places across America,",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S09_MR_NOON_4eaff94dc376.mp3",
+      "original_duration": 5.811,
+      "trim_start": 0.1,
+      "trim_end": 5.7,
+      "duration": 5.6,
+      "offset": 52.072,
+      "words": [
+        {
+          "sentence": "c111-st01-s09",
+          "word": 0,
+          "text": "This",
+          "start": 0.1,
+          "end": 0.705,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s09",
+          "word": 1,
+          "text": "happens",
+          "start": 0.705,
+          "end": 1.765,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s09",
+          "word": 2,
+          "text": "in",
+          "start": 1.765,
+          "end": 2.068,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s09",
+          "word": 3,
+          "text": "other",
+          "start": 2.068,
+          "end": 2.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s09",
+          "word": 4,
+          "text": "places",
+          "start": 2.824,
+          "end": 3.732,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s09",
+          "word": 5,
+          "text": "across",
+          "start": 3.732,
+          "end": 4.641,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s09",
+          "word": 6,
+          "text": "America",
+          "start": 4.641,
+          "end": 5.7,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 953,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s10",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Mr. Noon.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S10_ROBERTO_7384fd339824.mp3",
+      "original_duration": 7.851,
+      "trim_start": 0.14,
+      "trim_end": 7.83,
+      "duration": 7.69,
+      "offset": 57.672,
+      "words": [
+        {
+          "sentence": "c111-st01-s10",
+          "word": 0,
+          "text": "says",
+          "start": 0.14,
+          "end": 3.216,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s10",
+          "word": 1,
+          "text": "Mr",
+          "start": 3.216,
+          "end": 4.754,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s10",
+          "word": 2,
+          "text": "Noon",
+          "start": 4.754,
+          "end": 7.83,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 954,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s11",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mr_noon",
+      "speaker": "Mr. Fred Noon",
+      "voice": "Algenib",
+      "kind": "dialogue",
+      "text": "Students are separated by the color of their skin.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S11_MR_NOON_b0c763f42278.mp3",
+      "original_duration": 4.651,
+      "trim_start": 0.17,
+      "trim_end": 4.58,
+      "duration": 4.41,
+      "offset": 65.362,
+      "words": [
+        {
+          "sentence": "c111-st01-s11",
+          "word": 0,
+          "text": "Students",
+          "start": 0.17,
+          "end": 1.03,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 1,
+          "text": "are",
+          "start": 1.03,
+          "end": 1.353,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 2,
+          "text": "separated",
+          "start": 1.353,
+          "end": 2.321,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 3,
+          "text": "by",
+          "start": 2.321,
+          "end": 2.536,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 4,
+          "text": "the",
+          "start": 2.536,
+          "end": 2.859,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 5,
+          "text": "color",
+          "start": 2.859,
+          "end": 3.397,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 6,
+          "text": "of",
+          "start": 3.397,
+          "end": 3.612,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 7,
+          "text": "their",
+          "start": 3.612,
+          "end": 4.15,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s11",
+          "word": 8,
+          "text": "skin",
+          "start": 4.15,
+          "end": 4.58,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 955,
+      "chapter": 111,
+      "sentence_id": "c111-st01-s12",
+      "paragraph_id": "c111-st01",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mr_noon",
+      "speaker": "Mr. Fred Noon",
+      "voice": "Algenib",
+      "kind": "dialogue",
+      "text": "A school for white children, a school for Black children, entire schools separated by race.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST01-S12_MR_NOON_6a3fda39fa8b.mp3",
+      "original_duration": 8.371,
+      "trim_start": 0.2,
+      "trim_end": 8.371,
+      "duration": 8.171,
+      "offset": 69.772,
+      "words": [
+        {
+          "sentence": "c111-st01-s12",
+          "word": 0,
+          "text": "A",
+          "start": 0.2,
+          "end": 0.31,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 1,
+          "text": "school",
+          "start": 0.31,
+          "end": 0.973,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 2,
+          "text": "for",
+          "start": 0.973,
+          "end": 1.304,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 3,
+          "text": "white",
+          "start": 1.304,
+          "end": 1.856,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 4,
+          "text": "children",
+          "start": 1.856,
+          "end": 2.739,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 5,
+          "text": "a",
+          "start": 2.739,
+          "end": 2.85,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 6,
+          "text": "school",
+          "start": 2.85,
+          "end": 3.512,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 7,
+          "text": "for",
+          "start": 3.512,
+          "end": 3.843,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 8,
+          "text": "Black",
+          "start": 3.843,
+          "end": 4.395,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 9,
+          "text": "children",
+          "start": 4.395,
+          "end": 5.279,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 10,
+          "text": "entire",
+          "start": 5.279,
+          "end": 5.941,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 11,
+          "text": "schools",
+          "start": 5.941,
+          "end": 6.714,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 12,
+          "text": "separated",
+          "start": 6.714,
+          "end": 7.708,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 13,
+          "text": "by",
+          "start": 7.708,
+          "end": 7.928,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st01-s12",
+          "word": 14,
+          "text": "race",
+          "start": 7.928,
+          "end": 8.37,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 956,
+      "chapter": 111,
+      "sentence_id": "c111-st02-s01",
+      "paragraph_id": "c111-st02",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá’s sigh is loud, sad, and tired.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST02-S01_ROBERTO_42aeb27dd1d8.mp3",
+      "original_duration": 5.131,
+      "trim_start": 0.0,
+      "trim_end": 5.09,
+      "duration": 5.09,
+      "offset": 77.943,
+      "words": [
+        {
+          "sentence": "c111-st02-s01",
+          "word": 0,
+          "text": "Mamá’s",
+          "start": 0.15,
+          "end": 1.248,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s01",
+          "word": 1,
+          "text": "sigh",
+          "start": 1.248,
+          "end": 1.98,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.98,
+          "end": 2.346,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s01",
+          "word": 3,
+          "text": "loud",
+          "start": 2.346,
+          "end": 3.077,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s01",
+          "word": 4,
+          "text": "sad",
+          "start": 3.077,
+          "end": 3.626,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 3.626,
+          "end": 4.175,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s01",
+          "word": 6,
+          "text": "tired",
+          "start": 4.175,
+          "end": 5.09,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 957,
+      "chapter": 111,
+      "sentence_id": "c111-st02-s02",
+      "paragraph_id": "c111-st02",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "¿A poco?",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST02-S02_MAMA_0e635c7b12cd.mp3",
+      "original_duration": 2.891,
+      "trim_start": 0.2,
+      "trim_end": 2.891,
+      "duration": 2.691,
+      "offset": 83.033,
+      "words": [
+        {
+          "sentence": "c111-st02-s02",
+          "word": 0,
+          "text": "A",
+          "start": 0.2,
+          "end": 0.704,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st02-s02",
+          "word": 1,
+          "text": "poco",
+          "start": 0.704,
+          "end": 2.72,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 958,
+      "chapter": 111,
+      "sentence_id": "c111-st03-s01",
+      "paragraph_id": "c111-st03",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mr. Brinkley’s smile is not a smile.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST03-S01_ROBERTO_d53bda221c1f.mp3",
+      "original_duration": 8.251,
+      "trim_start": 0.0,
+      "trim_end": 7.88,
+      "duration": 7.88,
+      "offset": 85.724,
+      "words": [
+        {
+          "sentence": "c111-st03-s01",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.22,
+          "end": 0.767,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s01",
+          "word": 1,
+          "text": "Brinkley’s",
+          "start": 0.767,
+          "end": 3.503,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s01",
+          "word": 2,
+          "text": "smile",
+          "start": 3.503,
+          "end": 4.871,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s01",
+          "word": 3,
+          "text": "is",
+          "start": 4.871,
+          "end": 5.418,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s01",
+          "word": 4,
+          "text": "not",
+          "start": 5.418,
+          "end": 6.239,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s01",
+          "word": 5,
+          "text": "a",
+          "start": 6.239,
+          "end": 6.512,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s01",
+          "word": 6,
+          "text": "smile",
+          "start": 6.512,
+          "end": 7.88,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 959,
+      "chapter": 111,
+      "sentence_id": "c111-st03-s02",
+      "paragraph_id": "c111-st03",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mr_brinkley",
+      "speaker": "Mr. A. C. Brinkley",
+      "voice": "Algieba",
+      "kind": "dialogue",
+      "text": "And people have been fighting it for a long time,",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST03-S02_MR_BRINKLEY_311dc32a99a8.mp3",
+      "original_duration": 7.291,
+      "trim_start": 0.18,
+      "trim_end": 7.28,
+      "duration": 7.1,
+      "offset": 93.604,
+      "words": [
+        {
+          "sentence": "c111-st03-s02",
+          "word": 0,
+          "text": "And",
+          "start": 0.18,
+          "end": 0.726,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 1,
+          "text": "people",
+          "start": 0.726,
+          "end": 1.818,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 2,
+          "text": "have",
+          "start": 1.818,
+          "end": 2.547,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 3,
+          "text": "been",
+          "start": 2.547,
+          "end": 3.275,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 4,
+          "text": "fighting",
+          "start": 3.275,
+          "end": 4.731,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 5,
+          "text": "it",
+          "start": 4.731,
+          "end": 5.095,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 6,
+          "text": "for",
+          "start": 5.095,
+          "end": 5.642,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 7,
+          "text": "a",
+          "start": 5.642,
+          "end": 5.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 8,
+          "text": "long",
+          "start": 5.824,
+          "end": 6.552,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s02",
+          "word": 9,
+          "text": "time",
+          "start": 6.552,
+          "end": 7.28,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 960,
+      "chapter": 111,
+      "sentence_id": "c111-st03-s03",
+      "paragraph_id": "c111-st03",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he says.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST03-S03_ROBERTO_04977f4abb20.mp3",
+      "original_duration": 4.851,
+      "trim_start": 0.19,
+      "trim_end": 4.78,
+      "duration": 4.59,
+      "offset": 100.704,
+      "words": [
+        {
+          "sentence": "c111-st03-s03",
+          "word": 0,
+          "text": "he",
+          "start": 0.19,
+          "end": 1.72,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s03",
+          "word": 1,
+          "text": "says",
+          "start": 1.72,
+          "end": 4.78,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 961,
+      "chapter": 111,
+      "sentence_id": "c111-st03-s04",
+      "paragraph_id": "c111-st03",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "mr_brinkley",
+      "speaker": "Mr. A. C. Brinkley",
+      "voice": "Algieba",
+      "kind": "dialogue",
+      "text": "And so will we.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST03-S04_MR_BRINKLEY_df2f78f02aad.mp3",
+      "original_duration": 10.291,
+      "trim_start": 0.19,
+      "trim_end": 10.291,
+      "duration": 10.101,
+      "offset": 105.294,
+      "words": [
+        {
+          "sentence": "c111-st03-s04",
+          "word": 0,
+          "text": "And",
+          "start": 0.19,
+          "end": 2.928,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s04",
+          "word": 1,
+          "text": "so",
+          "start": 2.928,
+          "end": 4.754,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s04",
+          "word": 2,
+          "text": "will",
+          "start": 4.754,
+          "end": 8.405,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st03-s04",
+          "word": 3,
+          "text": "we",
+          "start": 8.405,
+          "end": 10.23,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 962,
+      "chapter": 111,
+      "sentence_id": "c111-st04-s01",
+      "paragraph_id": "c111-st04",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This is something I did not know.",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST04-S01_ROBERTO_3e3bb5c0b018.mp3",
+      "original_duration": 17.331,
+      "trim_start": 0.0,
+      "trim_end": 17.331,
+      "duration": 17.331,
+      "offset": 115.395,
+      "words": [
+        {
+          "sentence": "c111-st04-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.15,
+          "end": 2.782,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st04-s01",
+          "word": 1,
+          "text": "is",
+          "start": 2.782,
+          "end": 4.098,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st04-s01",
+          "word": 2,
+          "text": "something",
+          "start": 4.098,
+          "end": 10.021,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st04-s01",
+          "word": 3,
+          "text": "I",
+          "start": 10.021,
+          "end": 10.679,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st04-s01",
+          "word": 4,
+          "text": "did",
+          "start": 10.679,
+          "end": 12.653,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st04-s01",
+          "word": 5,
+          "text": "not",
+          "start": 12.653,
+          "end": 14.628,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st04-s01",
+          "word": 6,
+          "text": "know",
+          "start": 14.628,
+          "end": 17.26,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 963,
+      "chapter": 111,
+      "sentence_id": "c111-st05-s01",
+      "paragraph_id": "c111-st05",
+      "scene_ids": [
+        "p151"
+      ],
+      "pages": [
+        151
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What else don’t I know?",
+      "src": "audio/clips/SOLT_C111_V02_C111-ST05-S01_ROBERTO_a7886f6d65b8.mp3",
+      "original_duration": 8.931,
+      "trim_start": 0.0,
+      "trim_end": 8.931,
+      "duration": 8.931,
+      "offset": 132.726,
+      "words": [
+        {
+          "sentence": "c111-st05-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.21,
+          "end": 2.123,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st05-s01",
+          "word": 1,
+          "text": "else",
+          "start": 2.123,
+          "end": 4.037,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st05-s01",
+          "word": 2,
+          "text": "don’t",
+          "start": 4.037,
+          "end": 6.428,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st05-s01",
+          "word": 3,
+          "text": "I",
+          "start": 6.428,
+          "end": 6.907,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c111-st05-s01",
+          "word": 4,
+          "text": "know",
+          "start": 6.907,
+          "end": 8.82,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

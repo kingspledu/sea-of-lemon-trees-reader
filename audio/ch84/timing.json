@@ -1,0 +1,815 @@
+{
+  "chapter": 84,
+  "title": "MIS ZAPATOS",
+  "duration": 41.475,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 668,
+      "chapter": 84,
+      "sentence_id": "c84-st01-s01",
+      "paragraph_id": "c84-st01",
+      "scene_ids": [
+        "p108"
+      ],
+      "pages": [
+        108
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MIS ZAPATOS look lonely by themselves outside the door.",
+      "src": "audio/clips/SOLT_C084_V02_C84-ST01-S01_ROBERTO_ab30ce01f4e2.mp3",
+      "original_duration": 5.411,
+      "trim_start": 0.0,
+      "trim_end": 5.411,
+      "duration": 5.411,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c84-st01-s01",
+          "word": 0,
+          "text": "MIS",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.028
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 1,
+          "text": "ZAPATOS",
+          "start": 0.54,
+          "end": 1.32,
+          "prob": 0.524
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 2,
+          "text": "look",
+          "start": 1.32,
+          "end": 1.86,
+          "prob": 0.09
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 3,
+          "text": "lonely",
+          "start": 1.86,
+          "end": 2.32,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 4,
+          "text": "by",
+          "start": 2.32,
+          "end": 2.68,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 5,
+          "text": "themselves",
+          "start": 2.68,
+          "end": 3.34,
+          "prob": 0.315
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 6,
+          "text": "outside",
+          "start": 3.34,
+          "end": 3.88,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 7,
+          "text": "the",
+          "start": 3.88,
+          "end": 4.26,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c84-st01-s01",
+          "word": 8,
+          "text": "door",
+          "start": 4.26,
+          "end": 4.56,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 669,
+      "chapter": 84,
+      "sentence_id": "c84-st02-s01",
+      "paragraph_id": "c84-st02",
+      "scene_ids": [
+        "p108"
+      ],
+      "pages": [
+        108
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Antonio says putting your shoes out for el Día de los Reyes is for little kids, which he is not anymore.",
+      "src": "audio/clips/SOLT_C084_V02_C84-ST02-S01_ROBERTO_cce395ab58e4.mp3",
+      "original_duration": 9.411,
+      "trim_start": 0.0,
+      "trim_end": 9.411,
+      "duration": 9.411,
+      "offset": 5.411,
+      "words": [
+        {
+          "sentence": "c84-st02-s01",
+          "word": 0,
+          "text": "Antonio",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 1,
+          "text": "says",
+          "start": 0.82,
+          "end": 1.4,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 2,
+          "text": "putting",
+          "start": 1.4,
+          "end": 1.98,
+          "prob": 0.574
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 3,
+          "text": "your",
+          "start": 1.98,
+          "end": 2.22,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 4,
+          "text": "shoes",
+          "start": 2.22,
+          "end": 2.56,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 5,
+          "text": "out",
+          "start": 2.56,
+          "end": 3.04,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 6,
+          "text": "for",
+          "start": 3.04,
+          "end": 3.32,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 7,
+          "text": "el",
+          "start": 3.32,
+          "end": 3.62,
+          "prob": 0.103
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 8,
+          "text": "Día",
+          "start": 3.62,
+          "end": 4.02,
+          "prob": 0.398
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 9,
+          "text": "de",
+          "start": 4.02,
+          "end": 4.14,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 10,
+          "text": "los",
+          "start": 4.14,
+          "end": 4.36,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 11,
+          "text": "Reyes",
+          "start": 4.36,
+          "end": 4.8,
+          "prob": 0.358
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 12,
+          "text": "is",
+          "start": 4.8,
+          "end": 5.36,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 13,
+          "text": "for",
+          "start": 5.36,
+          "end": 5.58,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 14,
+          "text": "little",
+          "start": 5.58,
+          "end": 5.92,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 15,
+          "text": "kids",
+          "start": 5.92,
+          "end": 6.56,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 16,
+          "text": "which",
+          "start": 6.92,
+          "end": 7.22,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 17,
+          "text": "he",
+          "start": 7.22,
+          "end": 7.56,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 18,
+          "text": "is",
+          "start": 7.56,
+          "end": 7.94,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 19,
+          "text": "not",
+          "start": 7.94,
+          "end": 8.26,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c84-st02-s01",
+          "word": 20,
+          "text": "anymore",
+          "start": 8.26,
+          "end": 9.0,
+          "prob": 0.891
+        }
+      ]
+    },
+    {
+      "order": 670,
+      "chapter": 84,
+      "sentence_id": "c84-st03-s01",
+      "paragraph_id": "c84-st03",
+      "scene_ids": [
+        "p108"
+      ],
+      "pages": [
+        108
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I do not feel like a little kid or a teenager.",
+      "src": "audio/clips/SOLT_C084_V02_C84-ST03-S01_ROBERTO_624b100b1e42.mp3",
+      "original_duration": 4.931,
+      "trim_start": 0.0,
+      "trim_end": 4.74,
+      "duration": 4.74,
+      "offset": 14.822,
+      "words": [
+        {
+          "sentence": "c84-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.758
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 1,
+          "text": "do",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.7,
+          "end": 0.92,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 3,
+          "text": "feel",
+          "start": 0.92,
+          "end": 1.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 4,
+          "text": "like",
+          "start": 1.34,
+          "end": 1.78,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 5,
+          "text": "a",
+          "start": 1.78,
+          "end": 1.94,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 6,
+          "text": "little",
+          "start": 1.94,
+          "end": 2.16,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 7,
+          "text": "kid",
+          "start": 2.16,
+          "end": 2.54,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 8,
+          "text": "or",
+          "start": 2.54,
+          "end": 3.42,
+          "prob": 0.681
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.42,
+          "end": 3.74,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c84-st03-s01",
+          "word": 10,
+          "text": "teenager",
+          "start": 3.74,
+          "end": 4.46,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 671,
+      "chapter": 84,
+      "sentence_id": "c84-st03-s02",
+      "paragraph_id": "c84-st03",
+      "scene_ids": [
+        "p108"
+      ],
+      "pages": [
+        108
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am in between, straddling, bordering two possibilities.",
+      "src": "audio/clips/SOLT_C084_V02_C84-ST03-S02_ROBERTO_32bbc9ca647a.mp3",
+      "original_duration": 6.171,
+      "trim_start": 0.24,
+      "trim_end": 6.171,
+      "duration": 5.931,
+      "offset": 19.562,
+      "words": [
+        {
+          "sentence": "c84-st03-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 1,
+          "text": "am",
+          "start": 0.56,
+          "end": 0.84,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 2,
+          "text": "in",
+          "start": 0.84,
+          "end": 1.18,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 3,
+          "text": "between",
+          "start": 1.18,
+          "end": 1.62,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 4,
+          "text": "straddling",
+          "start": 2.32,
+          "end": 3.18,
+          "prob": 0.869
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 5,
+          "text": "bordering",
+          "start": 3.76,
+          "end": 4.46,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 6,
+          "text": "two",
+          "start": 4.46,
+          "end": 4.94,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c84-st03-s02",
+          "word": 7,
+          "text": "possibilities",
+          "start": 4.94,
+          "end": 5.7,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 672,
+      "chapter": 84,
+      "sentence_id": "c84-st04-s01",
+      "paragraph_id": "c84-st04",
+      "scene_ids": [
+        "p108"
+      ],
+      "pages": [
+        108
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The same way I exist between English and Spanish, Mexican and American.",
+      "src": "audio/clips/SOLT_C084_V02_C84-ST04-S01_ROBERTO_05c3b55041db.mp3",
+      "original_duration": 7.131,
+      "trim_start": 0.0,
+      "trim_end": 7.131,
+      "duration": 7.131,
+      "offset": 25.493,
+      "words": [
+        {
+          "sentence": "c84-st04-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 1,
+          "text": "same",
+          "start": 0.4,
+          "end": 0.74,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 2,
+          "text": "way",
+          "start": 0.74,
+          "end": 1.14,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.14,
+          "end": 1.6,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 4,
+          "text": "exist",
+          "start": 1.6,
+          "end": 2.08,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 5,
+          "text": "between",
+          "start": 2.08,
+          "end": 2.64,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 6,
+          "text": "English",
+          "start": 2.64,
+          "end": 3.22,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.22,
+          "end": 3.64,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 8,
+          "text": "Spanish",
+          "start": 3.64,
+          "end": 4.16,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 9,
+          "text": "Mexican",
+          "start": 4.98,
+          "end": 5.46,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 10,
+          "text": "and",
+          "start": 5.46,
+          "end": 6.02,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c84-st04-s01",
+          "word": 11,
+          "text": "American",
+          "start": 6.02,
+          "end": 6.58,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 673,
+      "chapter": 84,
+      "sentence_id": "c84-st05-s01",
+      "paragraph_id": "c84-st05",
+      "scene_ids": [
+        "p108"
+      ],
+      "pages": [
+        108
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But tomorrow is still el Día de los Reyes, and I am hoping for a sweet treat after this bitter day.",
+      "src": "audio/clips/SOLT_C084_V02_C84-ST05-S01_ROBERTO_3e85d67d2e9f.mp3",
+      "original_duration": 8.851,
+      "trim_start": 0.0,
+      "trim_end": 8.851,
+      "duration": 8.851,
+      "offset": 32.624,
+      "words": [
+        {
+          "sentence": "c84-st05-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 1,
+          "text": "tomorrow",
+          "start": 0.42,
+          "end": 1.02,
+          "prob": 0.451
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.02,
+          "end": 1.5,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 3,
+          "text": "still",
+          "start": 1.5,
+          "end": 2.0,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 4,
+          "text": "el",
+          "start": 2.0,
+          "end": 2.46,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 5,
+          "text": "Día",
+          "start": 2.46,
+          "end": 2.88,
+          "prob": 0.444
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 6,
+          "text": "de",
+          "start": 2.88,
+          "end": 3.02,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 7,
+          "text": "los",
+          "start": 3.02,
+          "end": 3.24,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 8,
+          "text": "Reyes",
+          "start": 3.24,
+          "end": 3.7,
+          "prob": 0.775
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 9,
+          "text": "and",
+          "start": 4.22,
+          "end": 4.46,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 10,
+          "text": "I",
+          "start": 4.46,
+          "end": 4.7,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 11,
+          "text": "am",
+          "start": 4.7,
+          "end": 4.9,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 12,
+          "text": "hoping",
+          "start": 4.9,
+          "end": 5.3,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 13,
+          "text": "for",
+          "start": 5.3,
+          "end": 5.66,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 14,
+          "text": "a",
+          "start": 5.66,
+          "end": 5.86,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 15,
+          "text": "sweet",
+          "start": 5.86,
+          "end": 6.18,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 16,
+          "text": "treat",
+          "start": 6.18,
+          "end": 6.66,
+          "prob": 0.26
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 17,
+          "text": "after",
+          "start": 6.66,
+          "end": 7.38,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 18,
+          "text": "this",
+          "start": 7.38,
+          "end": 7.68,
+          "prob": 0.505
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 19,
+          "text": "bitter",
+          "start": 7.68,
+          "end": 8.16,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c84-st05-s01",
+          "word": 20,
+          "text": "day",
+          "start": 8.16,
+          "end": 8.5,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

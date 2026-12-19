@@ -1,0 +1,1204 @@
+{
+  "chapter": 100,
+  "title": "AT FIRST",
+  "duration": 101.848,
+  "timing_coverage": 0.96,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 831,
+      "chapter": 100,
+      "sentence_id": "c100-st01-s01",
+      "paragraph_id": "c100-st01",
+      "scene_ids": [
+        "p132"
+      ],
+      "pages": [
+        132
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "AT FIRST el Comité de Vecinos de Lemon Grove is like a tiny seed.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST01-S01_ROBERTO_a12816ae4574.mp3",
+      "original_duration": 6.971,
+      "trim_start": 0.0,
+      "trim_end": 6.971,
+      "duration": 6.971,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c100-st01-s01",
+          "word": 0,
+          "text": "AT",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 1,
+          "text": "FIRST",
+          "start": 0.46,
+          "end": 1.18,
+          "prob": 0.501
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 2,
+          "text": "el",
+          "start": 1.18,
+          "end": 1.66,
+          "prob": 0.101
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 3,
+          "text": "Comité",
+          "start": 1.66,
+          "end": 2.3,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 4,
+          "text": "de",
+          "start": 2.3,
+          "end": 2.6,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 5,
+          "text": "Vecinos",
+          "start": 2.6,
+          "end": 3.24,
+          "prob": 0.535
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 6,
+          "text": "de",
+          "start": 3.24,
+          "end": 3.56,
+          "prob": 0.645
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 7,
+          "text": "Lemon",
+          "start": 3.56,
+          "end": 3.98,
+          "prob": 0.466
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 8,
+          "text": "Grove",
+          "start": 3.98,
+          "end": 4.46,
+          "prob": 0.764
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 9,
+          "text": "is",
+          "start": 4.46,
+          "end": 4.96,
+          "prob": 0.021
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 10,
+          "text": "like",
+          "start": 4.96,
+          "end": 5.22,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 11,
+          "text": "a",
+          "start": 5.22,
+          "end": 5.4,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 12,
+          "text": "tiny",
+          "start": 5.4,
+          "end": 6.0,
+          "prob": 0.273
+        },
+        {
+          "sentence": "c100-st01-s01",
+          "word": 13,
+          "text": "seed",
+          "start": 6.0,
+          "end": 6.74,
+          "prob": 0.963
+        }
+      ]
+    },
+    {
+      "order": 832,
+      "chapter": 100,
+      "sentence_id": "c100-st02-s01",
+      "paragraph_id": "c100-st02",
+      "scene_ids": [
+        "p132"
+      ],
+      "pages": [
+        132
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But as more people join, bit by bit, the tiny seed breaks its shell and begins to grow and grow into something more.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST02-S01_ROBERTO_4a70fbe2a2e8.mp3",
+      "original_duration": 11.331,
+      "trim_start": 0.0,
+      "trim_end": 11.331,
+      "duration": 11.331,
+      "offset": 6.971,
+      "words": [
+        {
+          "sentence": "c100-st02-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.699
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 1,
+          "text": "as",
+          "start": 0.38,
+          "end": 0.56,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 2,
+          "text": "more",
+          "start": 0.56,
+          "end": 0.82,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 3,
+          "text": "people",
+          "start": 0.82,
+          "end": 1.2,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 4,
+          "text": "join",
+          "start": 1.2,
+          "end": 1.74,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 5,
+          "text": "bit",
+          "start": 2.12,
+          "end": 2.48,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 6,
+          "text": "by",
+          "start": 2.48,
+          "end": 2.8,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 7,
+          "text": "bit",
+          "start": 2.8,
+          "end": 3.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.54,
+          "end": 3.84,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 9,
+          "text": "tiny",
+          "start": 3.84,
+          "end": 4.26,
+          "prob": 0.324
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 10,
+          "text": "seed",
+          "start": 4.26,
+          "end": 4.74,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 11,
+          "text": "breaks",
+          "start": 4.74,
+          "end": 5.32,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 12,
+          "text": "its",
+          "start": 5.32,
+          "end": 5.6,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 13,
+          "text": "shell",
+          "start": 5.6,
+          "end": 5.96,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.96,
+          "end": 6.76,
+          "prob": 0.673
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 15,
+          "text": "begins",
+          "start": 6.76,
+          "end": 7.1,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 16,
+          "text": "to",
+          "start": 7.1,
+          "end": 7.42,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 17,
+          "text": "grow",
+          "start": 7.42,
+          "end": 7.82,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 18,
+          "text": "and",
+          "start": 7.82,
+          "end": 8.4,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 19,
+          "text": "grow",
+          "start": 8.4,
+          "end": 8.92,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 20,
+          "text": "into",
+          "start": 8.92,
+          "end": 9.82,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 21,
+          "text": "something",
+          "start": 9.82,
+          "end": 10.42,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c100-st02-s01",
+          "word": 22,
+          "text": "more",
+          "start": 10.42,
+          "end": 10.9,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "order": 833,
+      "chapter": 100,
+      "sentence_id": "c100-st03-s01",
+      "paragraph_id": "c100-st03",
+      "scene_ids": [
+        "p132"
+      ],
+      "pages": [
+        132
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The whole colonia comes together to nurture this tender sprout.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST03-S01_ROBERTO_2455335ede1c.mp3",
+      "original_duration": 24.491,
+      "trim_start": 0.0,
+      "trim_end": 24.491,
+      "duration": 24.491,
+      "offset": 18.302,
+      "words": [
+        {
+          "sentence": "c100-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.785
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 1,
+          "text": "whole",
+          "start": 0.46,
+          "end": 0.92,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 2,
+          "text": "colonia",
+          "start": 0.92,
+          "end": 1.78,
+          "prob": 0.593
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 3,
+          "text": "comes",
+          "start": 1.78,
+          "end": 2.16,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 4,
+          "text": "together",
+          "start": 2.16,
+          "end": 2.78,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 5,
+          "text": "to",
+          "start": 2.78,
+          "end": 3.18,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 6,
+          "text": "nurture",
+          "start": 3.18,
+          "end": 3.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 7,
+          "text": "this",
+          "start": 3.72,
+          "end": 4.2,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 8,
+          "text": "tender",
+          "start": 4.2,
+          "end": 4.68,
+          "prob": 0.18
+        },
+        {
+          "sentence": "c100-st03-s01",
+          "word": 9,
+          "text": "sprout",
+          "start": 4.68,
+          "end": 5.28,
+          "prob": 0.909
+        }
+      ]
+    },
+    {
+      "order": 834,
+      "chapter": 100,
+      "sentence_id": "c100-st04-s01",
+      "paragraph_id": "c100-st04",
+      "scene_ids": [
+        "p132"
+      ],
+      "pages": [
+        132
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "El Comité de Vecinos de Lemon Grove is made up of people who are more than just neighbors, somos: padrinos, tíos, primos, amigos.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST04-S01_ROBERTO_80c48d8e5855.mp3",
+      "original_duration": 11.411,
+      "trim_start": 0.0,
+      "trim_end": 11.411,
+      "duration": 11.411,
+      "offset": 42.793,
+      "words": [
+        {
+          "sentence": "c100-st04-s01",
+          "word": 0,
+          "text": "El",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.699
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 1,
+          "text": "Comité",
+          "start": 0.44,
+          "end": 0.98,
+          "prob": 0.826
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 2,
+          "text": "de",
+          "start": 0.98,
+          "end": 1.26,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 3,
+          "text": "Vecinos",
+          "start": 1.26,
+          "end": 1.82,
+          "prob": 0.452
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 4,
+          "text": "de",
+          "start": 1.82,
+          "end": 2.08,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 5,
+          "text": "Lemon",
+          "start": 2.08,
+          "end": 2.38,
+          "prob": 0.393
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 6,
+          "text": "Grove",
+          "start": 2.38,
+          "end": 2.98,
+          "prob": 0.872
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 7,
+          "text": "is",
+          "start": 2.98,
+          "end": 3.5,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 8,
+          "text": "made",
+          "start": 3.5,
+          "end": 3.74,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 9,
+          "text": "up",
+          "start": 3.74,
+          "end": 4.04,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 10,
+          "text": "of",
+          "start": 4.04,
+          "end": 4.18,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 11,
+          "text": "people",
+          "start": 4.18,
+          "end": 4.62,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 12,
+          "text": "who",
+          "start": 4.62,
+          "end": 4.98,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 13,
+          "text": "are",
+          "start": 4.98,
+          "end": 5.1,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 14,
+          "text": "more",
+          "start": 5.1,
+          "end": 5.44,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 15,
+          "text": "than",
+          "start": 5.44,
+          "end": 5.7,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 16,
+          "text": "just",
+          "start": 5.7,
+          "end": 5.98,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 17,
+          "text": "neighbors",
+          "start": 5.98,
+          "end": 6.42,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 18,
+          "text": "somos",
+          "start": 7.0,
+          "end": 7.38,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 19,
+          "text": "padrinos",
+          "start": 7.38,
+          "end": 8.4,
+          "prob": 0.679
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 20,
+          "text": "tíos",
+          "start": 8.7,
+          "end": 9.26,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 21,
+          "text": "primos",
+          "start": 9.54,
+          "end": 10.18,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c100-st04-s01",
+          "word": 22,
+          "text": "amigos",
+          "start": 10.52,
+          "end": 10.84,
+          "prob": 0.957
+        }
+      ]
+    },
+    {
+      "order": 835,
+      "chapter": 100,
+      "sentence_id": "c100-st05-s01",
+      "paragraph_id": "c100-st05",
+      "scene_ids": [
+        "p132"
+      ],
+      "pages": [
+        132
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Even la viuda Ramírez and Anastácio, who have no children, join.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST05-S01_ROBERTO_4005e1f3fcd7.mp3",
+      "original_duration": 6.251,
+      "trim_start": 0.0,
+      "trim_end": 6.251,
+      "duration": 6.251,
+      "offset": 54.204,
+      "words": [
+        {
+          "sentence": "c100-st05-s01",
+          "word": 0,
+          "text": "Even",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.522
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 1,
+          "text": "la",
+          "start": 0.7,
+          "end": 1.08,
+          "prob": 0.287
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 2,
+          "text": "viuda",
+          "start": 1.08,
+          "end": 1.52,
+          "prob": 0.534
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 3,
+          "text": "Ramírez",
+          "start": 1.52,
+          "end": 2.36,
+          "prob": 0.51
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.36,
+          "end": 2.7,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 5,
+          "text": "Anastácio",
+          "start": 2.7,
+          "end": 3.56,
+          "prob": 0.711
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 6,
+          "text": "who",
+          "start": 3.74,
+          "end": 3.98,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 7,
+          "text": "have",
+          "start": 3.98,
+          "end": 4.2,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 8,
+          "text": "no",
+          "start": 4.2,
+          "end": 4.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 9,
+          "text": "children",
+          "start": 4.48,
+          "end": 5.04,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c100-st05-s01",
+          "word": 10,
+          "text": "join",
+          "start": 5.52,
+          "end": 5.82,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 836,
+      "chapter": 100,
+      "sentence_id": "c100-st06-s01",
+      "paragraph_id": "c100-st06",
+      "scene_ids": [
+        "p133"
+      ],
+      "pages": [
+        133
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What started as door knocking became house meetings, an organization.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST06-S01_ROBERTO_a63a9edc5a4e.mp3",
+      "original_duration": 6.131,
+      "trim_start": 0.0,
+      "trim_end": 6.131,
+      "duration": 6.131,
+      "offset": 60.455,
+      "words": [
+        {
+          "sentence": "c100-st06-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.628
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 1,
+          "text": "started",
+          "start": 0.42,
+          "end": 0.98,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 2,
+          "text": "as",
+          "start": 0.98,
+          "end": 1.36,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 3,
+          "text": "door",
+          "start": 1.36,
+          "end": 1.64,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 4,
+          "text": "knocking",
+          "start": 1.64,
+          "end": 2.06,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 5,
+          "text": "became",
+          "start": 2.06,
+          "end": 2.88,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 6,
+          "text": "house",
+          "start": 2.88,
+          "end": 3.34,
+          "prob": 0.884
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 7,
+          "text": "meetings",
+          "start": 3.34,
+          "end": 3.82,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 8,
+          "text": "an",
+          "start": 4.4,
+          "end": 4.74,
+          "prob": 0.698
+        },
+        {
+          "sentence": "c100-st06-s01",
+          "word": 9,
+          "text": "organization",
+          "start": 4.74,
+          "end": 5.66,
+          "prob": 0.934
+        }
+      ]
+    },
+    {
+      "order": 837,
+      "chapter": 100,
+      "sentence_id": "c100-st07-s01",
+      "paragraph_id": "c100-st07",
+      "scene_ids": [
+        "p133"
+      ],
+      "pages": [
+        133
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Papá, Tío Tiburcio, and Señor González spend all their free time lifting spirits, easing worries, telling anyone who will listen que tenemos que ser firmes in our actions.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST07-S01_ROBERTO_d60110d45648.mp3",
+      "original_duration": 15.411,
+      "trim_start": 0.0,
+      "trim_end": 15.411,
+      "duration": 15.411,
+      "offset": 66.586,
+      "words": [
+        {
+          "sentence": "c100-st07-s01",
+          "word": 0,
+          "text": "Papá",
+          "start": 0.0,
+          "end": 0.88,
+          "prob": 0.508
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 1,
+          "text": "Tío",
+          "start": 1.34,
+          "end": 1.66,
+          "prob": 0.288
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 2,
+          "text": "Tiburcio",
+          "start": 1.66,
+          "end": 2.38,
+          "prob": 0.622
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 3,
+          "text": "and",
+          "start": 2.94,
+          "end": 3.0,
+          "prob": 0.275
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 4,
+          "text": "Señor",
+          "start": 3.0,
+          "end": 3.44,
+          "prob": 0.689
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 5,
+          "text": "González",
+          "start": 3.44,
+          "end": 4.22,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 6,
+          "text": "spend",
+          "start": 4.22,
+          "end": 4.84,
+          "prob": 0.248
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 7,
+          "text": "all",
+          "start": 4.84,
+          "end": 5.32,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 8,
+          "text": "their",
+          "start": 5.32,
+          "end": 5.58,
+          "prob": 0.329
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 9,
+          "text": "free",
+          "start": 5.58,
+          "end": 5.84,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 10,
+          "text": "time",
+          "start": 5.84,
+          "end": 6.26,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 11,
+          "text": "lifting",
+          "start": 6.26,
+          "end": 6.76,
+          "prob": 0.803
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 12,
+          "text": "spirits",
+          "start": 6.76,
+          "end": 7.48,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 13,
+          "text": "easing",
+          "start": 8.0,
+          "end": 8.42,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 14,
+          "text": "worries",
+          "start": 8.42,
+          "end": 8.94,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 15,
+          "text": "telling",
+          "start": 8.94,
+          "end": 9.68,
+          "prob": 0.792
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 16,
+          "text": "anyone",
+          "start": 9.68,
+          "end": 10.44,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 17,
+          "text": "who",
+          "start": 10.44,
+          "end": 10.68,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 18,
+          "text": "will",
+          "start": 10.68,
+          "end": 10.84,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 19,
+          "text": "listen",
+          "start": 10.84,
+          "end": 11.26,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 20,
+          "text": "que",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 21,
+          "text": "tenemos",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 22,
+          "text": "que",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 23,
+          "text": "ser",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 24,
+          "text": "firmes",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 25,
+          "text": "in",
+          "start": 13.54,
+          "end": 14.08,
+          "prob": 0.866
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 26,
+          "text": "our",
+          "start": 14.08,
+          "end": 14.28,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c100-st07-s01",
+          "word": 27,
+          "text": "actions",
+          "start": 14.28,
+          "end": 14.76,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 838,
+      "chapter": 100,
+      "sentence_id": "c100-st08-s01",
+      "paragraph_id": "c100-st08",
+      "scene_ids": [
+        "p133"
+      ],
+      "pages": [
+        133
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Together we will rise . . . or fall.",
+      "src": "audio/clips/SOLT_C100_V02_C100-ST08-S01_ROBERTO_bac27c8b5488.mp3",
+      "original_duration": 19.851,
+      "trim_start": 0.0,
+      "trim_end": 19.851,
+      "duration": 19.851,
+      "offset": 81.997,
+      "words": [
+        {
+          "sentence": "c100-st08-s01",
+          "word": 0,
+          "text": "Together",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.508
+        },
+        {
+          "sentence": "c100-st08-s01",
+          "word": 1,
+          "text": "we",
+          "start": 0.64,
+          "end": 1.46,
+          "prob": 0.722
+        },
+        {
+          "sentence": "c100-st08-s01",
+          "word": 2,
+          "text": "will",
+          "start": 1.46,
+          "end": 1.96,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c100-st08-s01",
+          "word": 3,
+          "text": "rise",
+          "start": 1.96,
+          "end": 2.62,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c100-st08-s01",
+          "word": 4,
+          "text": "or",
+          "start": 3.7,
+          "end": 3.82,
+          "prob": 0.618
+        },
+        {
+          "sentence": "c100-st08-s01",
+          "word": 5,
+          "text": "fall",
+          "start": 3.82,
+          "end": 4.8,
+          "prob": 0.93
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,888 @@
+{
+  "chapter": 146,
+  "title": "WHEN I AM DONE",
+  "duration": 79.105,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1205,
+      "chapter": 146,
+      "sentence_id": "c146-st01-s01",
+      "paragraph_id": "c146-st01",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHEN I AM DONE with Papá’s lecture, my siblings’ disappointed glares, and Mamá’s quehaceres, I walk to David’s house, next to the sprawling pine, in the sea of lemon trees.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST01-S01_ROBERTO_2bc731ee3b35.mp3",
+      "original_duration": 16.051,
+      "trim_start": 0.0,
+      "trim_end": 16.051,
+      "duration": 16.051,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c146-st01-s01",
+          "word": 0,
+          "text": "WHEN",
+          "start": 0.28,
+          "end": 0.739,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.739,
+          "end": 0.854,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 2,
+          "text": "AM",
+          "start": 0.854,
+          "end": 1.083,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 3,
+          "text": "DONE",
+          "start": 1.083,
+          "end": 1.543,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 4,
+          "text": "with",
+          "start": 1.543,
+          "end": 2.002,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 5,
+          "text": "Papá’s",
+          "start": 2.002,
+          "end": 2.69,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 6,
+          "text": "lecture",
+          "start": 2.69,
+          "end": 3.494,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 7,
+          "text": "my",
+          "start": 3.494,
+          "end": 3.723,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 8,
+          "text": "siblings",
+          "start": 3.723,
+          "end": 4.642,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 9,
+          "text": "disappointed",
+          "start": 4.642,
+          "end": 6.019,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 10,
+          "text": "glares",
+          "start": 6.019,
+          "end": 6.708,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 11,
+          "text": "and",
+          "start": 6.708,
+          "end": 7.052,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 12,
+          "text": "Mamá’s",
+          "start": 7.052,
+          "end": 7.741,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 13,
+          "text": "quehaceres",
+          "start": 7.741,
+          "end": 8.888,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 14,
+          "text": "I",
+          "start": 8.888,
+          "end": 9.003,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 15,
+          "text": "walk",
+          "start": 9.003,
+          "end": 9.462,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 16,
+          "text": "to",
+          "start": 9.462,
+          "end": 9.692,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 17,
+          "text": "David’s",
+          "start": 9.692,
+          "end": 10.495,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 18,
+          "text": "house",
+          "start": 10.495,
+          "end": 11.069,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 19,
+          "text": "next",
+          "start": 11.069,
+          "end": 11.528,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 20,
+          "text": "to",
+          "start": 11.528,
+          "end": 11.758,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 21,
+          "text": "the",
+          "start": 11.758,
+          "end": 12.102,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 22,
+          "text": "sprawling",
+          "start": 12.102,
+          "end": 13.135,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 23,
+          "text": "pine",
+          "start": 13.135,
+          "end": 13.594,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 24,
+          "text": "in",
+          "start": 13.594,
+          "end": 13.824,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 25,
+          "text": "the",
+          "start": 13.824,
+          "end": 14.168,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 26,
+          "text": "sea",
+          "start": 14.168,
+          "end": 14.513,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 27,
+          "text": "of",
+          "start": 14.513,
+          "end": 14.742,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 28,
+          "text": "lemon",
+          "start": 14.742,
+          "end": 15.316,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st01-s01",
+          "word": 29,
+          "text": "trees",
+          "start": 15.316,
+          "end": 15.89,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1206,
+      "chapter": 146,
+      "sentence_id": "c146-st02-s01",
+      "paragraph_id": "c146-st02",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I look left, right, left.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST02-S01_ROBERTO_e0363b09a818.mp3",
+      "original_duration": 4.411,
+      "trim_start": 0.0,
+      "trim_end": 4.28,
+      "duration": 4.28,
+      "offset": 16.051,
+      "words": [
+        {
+          "sentence": "c146-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.21,
+          "end": 0.436,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s01",
+          "word": 1,
+          "text": "look",
+          "start": 0.436,
+          "end": 1.341,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s01",
+          "word": 2,
+          "text": "left",
+          "start": 1.341,
+          "end": 2.245,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s01",
+          "word": 3,
+          "text": "right",
+          "start": 2.245,
+          "end": 3.376,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s01",
+          "word": 4,
+          "text": "left",
+          "start": 3.376,
+          "end": 4.28,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1207,
+      "chapter": 146,
+      "sentence_id": "c146-st02-s02",
+      "paragraph_id": "c146-st02",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Unlatch the rickety gate and walk up the stone pathway.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST02-S02_ROBERTO_57a0481c619f.mp3",
+      "original_duration": 14.371,
+      "trim_start": 0.26,
+      "trim_end": 14.09,
+      "duration": 13.83,
+      "offset": 20.331,
+      "words": [
+        {
+          "sentence": "c146-st02-s02",
+          "word": 0,
+          "text": "Unlatch",
+          "start": 0.26,
+          "end": 2.411,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 1,
+          "text": "the",
+          "start": 2.411,
+          "end": 3.333,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 2,
+          "text": "rickety",
+          "start": 3.333,
+          "end": 5.485,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 3,
+          "text": "gate",
+          "start": 5.485,
+          "end": 6.714,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 4,
+          "text": "and",
+          "start": 6.714,
+          "end": 7.636,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 5,
+          "text": "walk",
+          "start": 7.636,
+          "end": 8.865,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 6,
+          "text": "up",
+          "start": 8.865,
+          "end": 9.48,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 7,
+          "text": "the",
+          "start": 9.48,
+          "end": 10.402,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 8,
+          "text": "stone",
+          "start": 10.402,
+          "end": 11.939,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s02",
+          "word": 9,
+          "text": "pathway",
+          "start": 11.939,
+          "end": 14.09,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1208,
+      "chapter": 146,
+      "sentence_id": "c146-st02-s03",
+      "paragraph_id": "c146-st02",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I knock on the door, pretend for a moment that he will answer it.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST02-S03_ROBERTO_67371ffdabfc.mp3",
+      "original_duration": 6.651,
+      "trim_start": 0.22,
+      "trim_end": 6.651,
+      "duration": 6.431,
+      "offset": 34.161,
+      "words": [
+        {
+          "sentence": "c146-st02-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.22,
+          "end": 0.335,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 1,
+          "text": "knock",
+          "start": 0.335,
+          "end": 0.909,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 2,
+          "text": "on",
+          "start": 0.909,
+          "end": 1.138,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 3,
+          "text": "the",
+          "start": 1.138,
+          "end": 1.483,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 4,
+          "text": "door",
+          "start": 1.483,
+          "end": 1.942,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 5,
+          "text": "pretend",
+          "start": 1.942,
+          "end": 2.746,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 6,
+          "text": "for",
+          "start": 2.746,
+          "end": 3.09,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 7,
+          "text": "a",
+          "start": 3.09,
+          "end": 3.205,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 8,
+          "text": "moment",
+          "start": 3.205,
+          "end": 3.894,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 9,
+          "text": "that",
+          "start": 3.894,
+          "end": 4.353,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 10,
+          "text": "he",
+          "start": 4.353,
+          "end": 4.582,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 11,
+          "text": "will",
+          "start": 4.582,
+          "end": 5.042,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 12,
+          "text": "answer",
+          "start": 5.042,
+          "end": 5.73,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st02-s03",
+          "word": 13,
+          "text": "it",
+          "start": 5.73,
+          "end": 5.96,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1209,
+      "chapter": 146,
+      "sentence_id": "c146-st03-s01",
+      "paragraph_id": "c146-st03",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I open the door and listen to my voice echo inside the empty house.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST03-S01_ROBERTO_86a7d52f6d8d.mp3",
+      "original_duration": 6.411,
+      "trim_start": 0.0,
+      "trim_end": 6.411,
+      "duration": 6.411,
+      "offset": 40.592,
+      "words": [
+        {
+          "sentence": "c146-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.2,
+          "end": 0.313,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 1,
+          "text": "open",
+          "start": 0.313,
+          "end": 0.763,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.763,
+          "end": 1.101,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 3,
+          "text": "door",
+          "start": 1.101,
+          "end": 1.552,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.552,
+          "end": 1.89,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 5,
+          "text": "listen",
+          "start": 1.89,
+          "end": 2.565,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.565,
+          "end": 2.791,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 7,
+          "text": "my",
+          "start": 2.791,
+          "end": 3.016,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 8,
+          "text": "voice",
+          "start": 3.016,
+          "end": 3.579,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 9,
+          "text": "echo",
+          "start": 3.579,
+          "end": 4.03,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 10,
+          "text": "inside",
+          "start": 4.03,
+          "end": 4.706,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.706,
+          "end": 5.044,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 12,
+          "text": "empty",
+          "start": 5.044,
+          "end": 5.607,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st03-s01",
+          "word": 13,
+          "text": "house",
+          "start": 5.607,
+          "end": 6.17,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1210,
+      "chapter": 146,
+      "sentence_id": "c146-st04-s01",
+      "paragraph_id": "c146-st04",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I make friends with the silence.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST04-S01_ROBERTO_3691c6ed02ce.mp3",
+      "original_duration": 3.251,
+      "trim_start": 0.0,
+      "trim_end": 3.251,
+      "duration": 3.251,
+      "offset": 47.003,
+      "words": [
+        {
+          "sentence": "c146-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.19,
+          "end": 0.278,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st04-s01",
+          "word": 1,
+          "text": "make",
+          "start": 0.278,
+          "end": 0.632,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st04-s01",
+          "word": 2,
+          "text": "friends",
+          "start": 0.632,
+          "end": 1.252,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st04-s01",
+          "word": 3,
+          "text": "with",
+          "start": 1.252,
+          "end": 1.605,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.605,
+          "end": 1.871,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st04-s01",
+          "word": 5,
+          "text": "silence",
+          "start": 1.871,
+          "end": 2.49,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1211,
+      "chapter": 146,
+      "sentence_id": "c146-st05-s01",
+      "paragraph_id": "c146-st05",
+      "scene_ids": [
+        "p198"
+      ],
+      "pages": [
+        198
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I make a promise to no one and everyone.",
+      "src": "audio/clips/SOLT_C146_V02_C146-ST05-S01_ROBERTO_13190df632dc.mp3",
+      "original_duration": 28.851,
+      "trim_start": 0.0,
+      "trim_end": 28.851,
+      "duration": 28.851,
+      "offset": 50.254,
+      "words": [
+        {
+          "sentence": "c146-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.19,
+          "end": 1.115,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 1,
+          "text": "make",
+          "start": 1.115,
+          "end": 4.813,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 2,
+          "text": "a",
+          "start": 4.813,
+          "end": 5.737,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 3,
+          "text": "promise",
+          "start": 5.737,
+          "end": 12.209,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 4,
+          "text": "to",
+          "start": 12.209,
+          "end": 14.058,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 5,
+          "text": "no",
+          "start": 14.058,
+          "end": 15.907,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 6,
+          "text": "one",
+          "start": 15.907,
+          "end": 18.681,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 7,
+          "text": "and",
+          "start": 18.681,
+          "end": 21.455,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c146-st05-s01",
+          "word": 8,
+          "text": "everyone",
+          "start": 21.455,
+          "end": 28.851,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}

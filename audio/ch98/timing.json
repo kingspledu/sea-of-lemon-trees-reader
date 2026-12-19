@@ -1,0 +1,828 @@
+{
+  "chapter": 98,
+  "title": "LA VUIDA RAMÍREZ SAYS",
+  "duration": 40.295,
+  "timing_coverage": 0.977,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 814,
+      "chapter": 98,
+      "sentence_id": "c98-st01-s01",
+      "paragraph_id": "c98-st01",
+      "scene_ids": [
+        "p129"
+      ],
+      "pages": [
+        129
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "LA VUIDA RAMÍREZ SAYS she will give us each a penny if we find her lost gallo.",
+      "src": "audio/clips/SOLT_C098_V02_C98-ST01-S01_ROBERTO_0e5cde9136e5.mp3",
+      "original_duration": 6.851,
+      "trim_start": 0.0,
+      "trim_end": 6.851,
+      "duration": 6.851,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c98-st01-s01",
+          "word": 0,
+          "text": "LA",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 1,
+          "text": "VUIDA",
+          "start": 0.46,
+          "end": 1.02,
+          "prob": 0.259
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 2,
+          "text": "RAMÍREZ",
+          "start": 1.02,
+          "end": 1.84,
+          "prob": 0.275
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 3,
+          "text": "SAYS",
+          "start": 1.84,
+          "end": 2.2,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 4,
+          "text": "she",
+          "start": 2.2,
+          "end": 2.66,
+          "prob": 0.047
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 5,
+          "text": "will",
+          "start": 2.66,
+          "end": 2.82,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 6,
+          "text": "give",
+          "start": 2.82,
+          "end": 3.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 7,
+          "text": "us",
+          "start": 3.06,
+          "end": 3.36,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 8,
+          "text": "each",
+          "start": 3.36,
+          "end": 3.74,
+          "prob": 0.887
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.74,
+          "end": 3.96,
+          "prob": 0.877
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 10,
+          "text": "penny",
+          "start": 3.96,
+          "end": 4.42,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 11,
+          "text": "if",
+          "start": 4.42,
+          "end": 4.88,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 12,
+          "text": "we",
+          "start": 4.88,
+          "end": 5.0,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 13,
+          "text": "find",
+          "start": 5.0,
+          "end": 5.4,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 14,
+          "text": "her",
+          "start": 5.4,
+          "end": 5.58,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 15,
+          "text": "lost",
+          "start": 5.58,
+          "end": 6.02,
+          "prob": 0.868
+        },
+        {
+          "sentence": "c98-st01-s01",
+          "word": 16,
+          "text": "gallo",
+          "start": 6.02,
+          "end": 6.82,
+          "prob": 0.498
+        }
+      ]
+    },
+    {
+      "order": 815,
+      "chapter": 98,
+      "sentence_id": "c98-st02-s01",
+      "paragraph_id": "c98-st02",
+      "scene_ids": [
+        "p129"
+      ],
+      "pages": [
+        129
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "David takes the north side, and I take the south side of la colonia.",
+      "src": "audio/clips/SOLT_C098_V02_C98-ST02-S01_ROBERTO_6f61ead2ab05.mp3",
+      "original_duration": 6.851,
+      "trim_start": 0.0,
+      "trim_end": 6.851,
+      "duration": 6.851,
+      "offset": 6.851,
+      "words": [
+        {
+          "sentence": "c98-st02-s01",
+          "word": 0,
+          "text": "David",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 1,
+          "text": "takes",
+          "start": 0.72,
+          "end": 1.4,
+          "prob": 0.332
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 2,
+          "text": "the",
+          "start": 1.4,
+          "end": 1.66,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 3,
+          "text": "north",
+          "start": 1.66,
+          "end": 1.92,
+          "prob": 0.772
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 4,
+          "text": "side",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.909
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.82,
+          "end": 3.18,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 6,
+          "text": "I",
+          "start": 3.18,
+          "end": 3.38,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 7,
+          "text": "take",
+          "start": 3.38,
+          "end": 3.78,
+          "prob": 0.065
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.78,
+          "end": 4.08,
+          "prob": 0.256
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 9,
+          "text": "south",
+          "start": 4.08,
+          "end": 4.46,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 10,
+          "text": "side",
+          "start": 4.46,
+          "end": 4.9,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.9,
+          "end": 5.68,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 12,
+          "text": "la",
+          "start": 5.68,
+          "end": 5.98,
+          "prob": 0.163
+        },
+        {
+          "sentence": "c98-st02-s01",
+          "word": 13,
+          "text": "colonia",
+          "start": 5.98,
+          "end": 6.62,
+          "prob": 0.518
+        }
+      ]
+    },
+    {
+      "order": 816,
+      "chapter": 98,
+      "sentence_id": "c98-st03-s01",
+      "paragraph_id": "c98-st03",
+      "scene_ids": [
+        "p129"
+      ],
+      "pages": [
+        129
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I walk quietly through kitchen gardens, sometimes startling ladies hanging the wash, listening for the soft bock bock bock or maybe even a ki ki ri ki.",
+      "src": "audio/clips/SOLT_C098_V02_C98-ST03-S01_ROBERTO_bf5f2554993f.mp3",
+      "original_duration": 13.371,
+      "trim_start": 0.0,
+      "trim_end": 13.371,
+      "duration": 13.371,
+      "offset": 13.702,
+      "words": [
+        {
+          "sentence": "c98-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 1,
+          "text": "walk",
+          "start": 0.44,
+          "end": 0.86,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 2,
+          "text": "quietly",
+          "start": 0.86,
+          "end": 1.46,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 3,
+          "text": "through",
+          "start": 1.46,
+          "end": 1.92,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 4,
+          "text": "kitchen",
+          "start": 1.92,
+          "end": 2.34,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 5,
+          "text": "gardens",
+          "start": 2.34,
+          "end": 2.92,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 6,
+          "text": "sometimes",
+          "start": 3.42,
+          "end": 4.18,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 7,
+          "text": "startling",
+          "start": 4.18,
+          "end": 4.96,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 8,
+          "text": "ladies",
+          "start": 4.96,
+          "end": 5.46,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 9,
+          "text": "hanging",
+          "start": 5.46,
+          "end": 5.94,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 10,
+          "text": "the",
+          "start": 5.94,
+          "end": 6.22,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 11,
+          "text": "wash",
+          "start": 6.22,
+          "end": 6.7,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 12,
+          "text": "listening",
+          "start": 7.02,
+          "end": 7.58,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 13,
+          "text": "for",
+          "start": 7.58,
+          "end": 7.92,
+          "prob": 0.653
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 14,
+          "text": "the",
+          "start": 7.92,
+          "end": 8.1,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 15,
+          "text": "soft",
+          "start": 8.1,
+          "end": 8.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 16,
+          "text": "bock",
+          "start": 8.8,
+          "end": 9.06,
+          "prob": 0.325
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 17,
+          "text": "bock",
+          "start": 9.28,
+          "end": 9.54,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 18,
+          "text": "bock",
+          "start": 9.54,
+          "end": 9.96,
+          "prob": 0.675
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 19,
+          "text": "or",
+          "start": 10.06,
+          "end": 10.46,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 20,
+          "text": "maybe",
+          "start": 10.46,
+          "end": 10.82,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 21,
+          "text": "even",
+          "start": 10.82,
+          "end": 11.48,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 22,
+          "text": "a",
+          "start": 11.48,
+          "end": 11.7,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 23,
+          "text": "ki",
+          "start": 11.7,
+          "end": 12.0,
+          "prob": 0.152
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 24,
+          "text": "ki",
+          "start": 12.0,
+          "end": 12.4,
+          "prob": 0.522
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 25,
+          "text": "ri",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c98-st03-s01",
+          "word": 26,
+          "text": "ki",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "order": 817,
+      "chapter": 98,
+      "sentence_id": "c98-st04-s01",
+      "paragraph_id": "c98-st04",
+      "scene_ids": [
+        "p129"
+      ],
+      "pages": [
+        129
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I find him pecking a tuft of scraggly grass.",
+      "src": "audio/clips/SOLT_C098_V02_C98-ST04-S01_ROBERTO_d817a335c514.mp3",
+      "original_duration": 4.851,
+      "trim_start": 0.0,
+      "trim_end": 4.851,
+      "duration": 4.851,
+      "offset": 27.073,
+      "words": [
+        {
+          "sentence": "c98-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.863
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 1,
+          "text": "find",
+          "start": 0.4,
+          "end": 0.82,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 2,
+          "text": "him",
+          "start": 0.82,
+          "end": 1.12,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 3,
+          "text": "pecking",
+          "start": 1.12,
+          "end": 1.7,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.7,
+          "end": 2.1,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 5,
+          "text": "tuft",
+          "start": 2.1,
+          "end": 2.56,
+          "prob": 0.328
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.56,
+          "end": 2.74,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 7,
+          "text": "scraggly",
+          "start": 2.74,
+          "end": 3.32,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c98-st04-s01",
+          "word": 8,
+          "text": "grass",
+          "start": 3.32,
+          "end": 3.64,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "order": 818,
+      "chapter": 98,
+      "sentence_id": "c98-st05-s01",
+      "paragraph_id": "c98-st05",
+      "scene_ids": [
+        "p129"
+      ],
+      "pages": [
+        129
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I scoop him in my arms, ignoring his pecking beak and scratching feet, whooping as I run to find David.",
+      "src": "audio/clips/SOLT_C098_V02_C98-ST05-S01_ROBERTO_8d109a62897d.mp3",
+      "original_duration": 8.371,
+      "trim_start": 0.0,
+      "trim_end": 8.371,
+      "duration": 8.371,
+      "offset": 31.924,
+      "words": [
+        {
+          "sentence": "c98-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 1,
+          "text": "scoop",
+          "start": 0.38,
+          "end": 0.76,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 2,
+          "text": "him",
+          "start": 0.76,
+          "end": 1.06,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.06,
+          "end": 1.2,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.2,
+          "end": 1.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 5,
+          "text": "arms",
+          "start": 1.38,
+          "end": 1.84,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 6,
+          "text": "ignoring",
+          "start": 2.3,
+          "end": 2.74,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 7,
+          "text": "his",
+          "start": 2.74,
+          "end": 3.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 8,
+          "text": "pecking",
+          "start": 3.16,
+          "end": 3.62,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 9,
+          "text": "beak",
+          "start": 3.62,
+          "end": 3.9,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 10,
+          "text": "and",
+          "start": 3.9,
+          "end": 4.26,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 11,
+          "text": "scratching",
+          "start": 4.26,
+          "end": 4.78,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 12,
+          "text": "feet",
+          "start": 4.78,
+          "end": 5.36,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 13,
+          "text": "whooping",
+          "start": 5.8,
+          "end": 6.2,
+          "prob": 0.745
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 14,
+          "text": "as",
+          "start": 6.2,
+          "end": 6.5,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 15,
+          "text": "I",
+          "start": 6.5,
+          "end": 6.66,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 16,
+          "text": "run",
+          "start": 6.66,
+          "end": 6.96,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 17,
+          "text": "to",
+          "start": 6.96,
+          "end": 7.3,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 18,
+          "text": "find",
+          "start": 7.3,
+          "end": 7.68,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c98-st05-s01",
+          "word": 19,
+          "text": "David",
+          "start": 7.68,
+          "end": 8.1,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

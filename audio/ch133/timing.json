@@ -1,0 +1,227 @@
+{
+  "chapter": 133,
+  "title": "THE LETTERS",
+  "duration": 32.782,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "segments": [
+    {
+      "order": 1127,
+      "chapter": 133,
+      "sentence_id": "c133-st01-s01",
+      "paragraph_id": "c133-st01",
+      "scene_ids": [
+        "p182"
+      ],
+      "pages": [
+        182
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE LETTERS cause panic, strife.",
+      "src": "audio/clips/SOLT_C133_V02_C133-ST01-S01_ROBERTO_529f3922ef7e.mp3",
+      "original_duration": 20.811,
+      "trim_start": 0.0,
+      "trim_end": 20.811,
+      "duration": 20.811,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c133-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.19,
+          "end": 2.569,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st01-s01",
+          "word": 1,
+          "text": "LETTERS",
+          "start": 2.569,
+          "end": 8.121,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st01-s01",
+          "word": 2,
+          "text": "cause",
+          "start": 8.121,
+          "end": 12.086,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st01-s01",
+          "word": 3,
+          "text": "panic",
+          "start": 12.086,
+          "end": 16.052,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st01-s01",
+          "word": 4,
+          "text": "strife",
+          "start": 16.052,
+          "end": 20.81,
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "order": 1128,
+      "chapter": 133,
+      "sentence_id": "c133-st02-s01",
+      "paragraph_id": "c133-st02",
+      "scene_ids": [
+        "p182"
+      ],
+      "pages": [
+        182
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Words shouted, doors slammed, the power of twenty-six letters strung into words and sentences, causing chaos.",
+      "src": "audio/clips/SOLT_C133_V02_C133-ST02-S01_ROBERTO_3cfed323409a.mp3",
+      "original_duration": 11.971,
+      "trim_start": 0.0,
+      "trim_end": 11.971,
+      "duration": 11.971,
+      "offset": 20.811,
+      "words": [
+        {
+          "sentence": "c133-st02-s01",
+          "word": 0,
+          "text": "Words",
+          "start": 0.18,
+          "end": 0.819,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 1,
+          "text": "shouted",
+          "start": 0.819,
+          "end": 1.713,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 2,
+          "text": "doors",
+          "start": 1.713,
+          "end": 2.352,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 3,
+          "text": "slammed",
+          "start": 2.352,
+          "end": 3.247,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 3.247,
+          "end": 3.63,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 5,
+          "text": "power",
+          "start": 3.63,
+          "end": 4.269,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 6,
+          "text": "of",
+          "start": 4.269,
+          "end": 4.524,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 7,
+          "text": "twenty-six",
+          "start": 4.524,
+          "end": 5.802,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 8,
+          "text": "letters",
+          "start": 5.802,
+          "end": 6.697,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 9,
+          "text": "strung",
+          "start": 6.697,
+          "end": 7.463,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 10,
+          "text": "into",
+          "start": 7.463,
+          "end": 7.974,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 11,
+          "text": "words",
+          "start": 7.974,
+          "end": 8.613,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 12,
+          "text": "and",
+          "start": 8.613,
+          "end": 8.997,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 13,
+          "text": "sentences",
+          "start": 8.997,
+          "end": 10.147,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 14,
+          "text": "causing",
+          "start": 10.147,
+          "end": 11.041,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c133-st02-s01",
+          "word": 15,
+          "text": "chaos",
+          "start": 11.041,
+          "end": 11.68,
+          "prob": 0.5
+        }
+      ]
+    }
+  ]
+}
