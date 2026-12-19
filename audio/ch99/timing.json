@@ -1,9 +1,10 @@
 {
   "chapter": 99,
   "title": "WE TAKE OUR PENNIES",
-  "duration": 131.149,
+  "duration": 63.88,
   "timing_coverage": 0.9843,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 819,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST01-S01_ROBERTO_080942fcc63a.mp3",
       "original_duration": 4.891,
       "trim_start": 0.0,
-      "trim_end": 4.891,
-      "duration": 4.891,
+      "trim_end": 4.16,
+      "duration": 4.16,
       "offset": 0.0,
       "words": [
         {
@@ -121,9 +122,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST02-S01_ROBERTO_5cb93864f6f0.mp3",
       "original_duration": 5.571,
       "trim_start": 0.0,
-      "trim_end": 5.55,
-      "duration": 5.55,
-      "offset": 4.891,
+      "trim_end": 5.4,
+      "duration": 5.4,
+      "offset": 4.16,
       "words": [
         {
           "sentence": "c99-st02-s01",
@@ -249,10 +250,10 @@
       "text": "Good day, sir,",
       "src": "audio/clips/SOLT_C099_V02_C99-ST02-S02_ROBERTO_c01ae646d1b2.mp3",
       "original_duration": 9.131,
-      "trim_start": 0.18,
-      "trim_end": 9.03,
-      "duration": 8.85,
-      "offset": 10.441,
+      "trim_start": 0.0,
+      "trim_end": 1.42,
+      "duration": 1.42,
+      "offset": 9.56,
       "words": [
         {
           "sentence": "c99-st02-s02",
@@ -298,10 +299,10 @@
       "text": "we say to Mr. Sonka.",
       "src": "audio/clips/SOLT_C099_V02_C99-ST02-S03_ROBERTO_9abf13053b37.mp3",
       "original_duration": 7.371,
-      "trim_start": 0.19,
-      "trim_end": 7.371,
-      "duration": 7.181,
-      "offset": 19.291,
+      "trim_start": 0.0,
+      "trim_end": 2.24,
+      "duration": 2.24,
+      "offset": 10.98,
       "words": [
         {
           "sentence": "c99-st02-s03",
@@ -364,9 +365,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST03-S01_ROBERTO_5980031d0cdb.mp3",
       "original_duration": 9.571,
       "trim_start": 0.0,
-      "trim_end": 9.571,
-      "duration": 9.571,
-      "offset": 26.472,
+      "trim_end": 9.2,
+      "duration": 9.2,
+      "offset": 13.22,
       "words": [
         {
           "sentence": "c99-st03-s01",
@@ -548,9 +549,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST04-S01_ROBERTO_1ada30b9aff4.mp3",
       "original_duration": 18.451,
       "trim_start": 0.0,
-      "trim_end": 18.41,
-      "duration": 18.41,
-      "offset": 36.043,
+      "trim_end": 18.28,
+      "duration": 18.28,
+      "offset": 22.42,
       "words": [
         {
           "sentence": "c99-st04-s01",
@@ -803,10 +804,10 @@
       "text": "They can never linger on one brightly colored package for too long.",
       "src": "audio/clips/SOLT_C099_V02_C99-ST04-S02_ROBERTO_7f59fd5a0890.mp3",
       "original_duration": 15.771,
-      "trim_start": 0.17,
-      "trim_end": 15.771,
-      "duration": 15.601,
-      "offset": 54.453,
+      "trim_start": 0.0,
+      "trim_end": 5.36,
+      "duration": 5.36,
+      "offset": 40.7,
       "words": [
         {
           "sentence": "c99-st04-s02",
@@ -925,9 +926,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST05-S01_ROBERTO_e71e09bafda2.mp3",
       "original_duration": 5.691,
       "trim_start": 0.0,
-      "trim_end": 5.691,
-      "duration": 5.691,
-      "offset": 70.054,
+      "trim_end": 4.08,
+      "duration": 4.08,
+      "offset": 46.06,
       "words": [
         {
           "sentence": "c99-st05-s01",
@@ -1014,9 +1015,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST06-S01_ROBERTO_aff484ebe420.mp3",
       "original_duration": 15.691,
       "trim_start": 0.0,
-      "trim_end": 15.691,
-      "duration": 15.691,
-      "offset": 75.745,
+      "trim_end": 4.64,
+      "duration": 4.64,
+      "offset": 50.14,
       "words": [
         {
           "sentence": "c99-st06-s01",
@@ -1119,9 +1120,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST07-S01_ROBERTO_be1e516a0d77.mp3",
       "original_duration": 4.291,
       "trim_start": 0.0,
-      "trim_end": 4.291,
-      "duration": 4.291,
-      "offset": 91.436,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 54.78,
       "words": [
         {
           "sentence": "c99-st07-s01",
@@ -1216,9 +1217,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST08-S01_ROBERTO_80250a4d6aa8.mp3",
       "original_duration": 15.051,
       "trim_start": 0.0,
-      "trim_end": 15.051,
-      "duration": 15.051,
-      "offset": 95.727,
+      "trim_end": 2.18,
+      "duration": 2.18,
+      "offset": 58.28,
       "words": [
         {
           "sentence": "c99-st08-s01",
@@ -1257,9 +1258,9 @@
       "src": "audio/clips/SOLT_C099_V02_C99-ST09-S01_ROBERTO_2e6b488b11ce.mp3",
       "original_duration": 20.371,
       "trim_start": 0.0,
-      "trim_end": 20.371,
-      "duration": 20.371,
-      "offset": 110.778,
+      "trim_end": 3.42,
+      "duration": 3.42,
+      "offset": 60.46,
       "words": [
         {
           "sentence": "c99-st09-s01",

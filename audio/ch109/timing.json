@@ -1,9 +1,10 @@
 {
   "chapter": 109,
   "title": "EL CÓNSUL",
-  "duration": 308.227,
+  "duration": 98.561,
   "timing_coverage": 0.9531,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 903,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST01-S01_ROBERTO_eff6bba96f93.mp3",
       "original_duration": 7.131,
       "trim_start": 0.0,
-      "trim_end": 6.84,
-      "duration": 6.84,
+      "trim_end": 6.72,
+      "duration": 6.72,
       "offset": 0.0,
       "words": [
         {
@@ -176,10 +177,10 @@
       "text": "He looks at Mamá, Señor González, me.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST01-S02_ROBERTO_eb0d0936b8de.mp3",
       "original_duration": 4.491,
-      "trim_start": 0.17,
-      "trim_end": 4.491,
-      "duration": 4.321,
-      "offset": 6.84,
+      "trim_start": 0.0,
+      "trim_end": 4.26,
+      "duration": 4.26,
+      "offset": 6.72,
       "words": [
         {
           "sentence": "c109-st01-s02",
@@ -258,9 +259,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST02-S01_ROBERTO_18f7a984bbd3.mp3",
       "original_duration": 7.171,
       "trim_start": 0.0,
-      "trim_end": 7.171,
-      "duration": 7.171,
-      "offset": 11.161,
+      "trim_end": 6.98,
+      "duration": 6.98,
+      "offset": 10.98,
       "words": [
         {
           "sentence": "c109-st02-s01",
@@ -395,9 +396,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST03-S01_ROBERTO_6d2099df1516.mp3",
       "original_duration": 6.371,
       "trim_start": 0.0,
-      "trim_end": 6.371,
-      "duration": 6.371,
-      "offset": 18.332,
+      "trim_end": 1.3,
+      "duration": 1.3,
+      "offset": 17.96,
       "words": [
         {
           "sentence": "c109-st03-s01",
@@ -444,9 +445,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST04-S01_ROBERTO_4d3a95d317f7.mp3",
       "original_duration": 6.971,
       "trim_start": 0.0,
-      "trim_end": 6.91,
-      "duration": 6.91,
-      "offset": 24.703,
+      "trim_end": 6.971,
+      "duration": 6.971,
+      "offset": 19.26,
       "words": [
         {
           "sentence": "c109-st04-s01",
@@ -610,10 +611,10 @@
       "text": "Finally, he says,",
       "src": "audio/clips/SOLT_C109_V02_C109-ST04-S02_ROBERTO_b435c5eef04b.mp3",
       "original_duration": 15.691,
-      "trim_start": 0.3,
-      "trim_end": 15.691,
-      "duration": 15.391,
-      "offset": 31.613,
+      "trim_start": 0.0,
+      "trim_end": 1.8,
+      "duration": 1.8,
+      "offset": 26.231,
       "words": [
         {
           "sentence": "c109-st04-s02",
@@ -659,10 +660,10 @@
       "text": "The Mexican government does not like the idea of Mexicans being discriminated against, however . . .",
       "src": "audio/clips/SOLT_C109_V02_C109-ST04-S03_CONSUL_FERREIRA_5ead7e74d65b.mp3",
       "original_duration": 7.411,
-      "trim_start": 0.2,
-      "trim_end": 7.411,
-      "duration": 7.211,
-      "offset": 47.004,
+      "trim_start": 0.0,
+      "trim_end": 7.1,
+      "duration": 7.1,
+      "offset": 28.031,
       "words": [
         {
           "sentence": "c109-st04-s03",
@@ -797,9 +798,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST05-S01_ROBERTO_ecd07b49e8ad.mp3",
       "original_duration": 4.131,
       "trim_start": 0.0,
-      "trim_end": 4.07,
-      "duration": 4.07,
-      "offset": 54.215,
+      "trim_end": 3.94,
+      "duration": 3.94,
+      "offset": 35.131,
       "words": [
         {
           "sentence": "c109-st05-s01",
@@ -885,10 +886,10 @@
       "text": "Mr. Ferreira waits for her to leave before he finishes,",
       "src": "audio/clips/SOLT_C109_V02_C109-ST05-S02_ROBERTO_ff514b9d47f3.mp3",
       "original_duration": 27.451,
-      "trim_start": 0.19,
-      "trim_end": 27.451,
-      "duration": 27.261,
-      "offset": 58.285,
+      "trim_start": 0.0,
+      "trim_end": 4.94,
+      "duration": 4.94,
+      "offset": 39.071,
       "words": [
         {
           "sentence": "c109-st05-s02",
@@ -991,9 +992,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST06-S01_CONSUL_FERREIRA_2e6a1bc13d37.mp3",
       "original_duration": 5.371,
       "trim_start": 0.0,
-      "trim_end": 5.35,
-      "duration": 5.35,
-      "offset": 85.546,
+      "trim_end": 3.4,
+      "duration": 3.4,
+      "offset": 44.011,
       "words": [
         {
           "sentence": "c109-st06-s01",
@@ -1087,10 +1088,10 @@
       "text": "You will have to raise funds to cover part of the cost of retaining the attorneys.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST06-S02_CONSUL_FERREIRA_97b577e96c16.mp3",
       "original_duration": 6.731,
-      "trim_start": 0.19,
-      "trim_end": 6.731,
-      "duration": 6.541,
-      "offset": 90.896,
+      "trim_start": 0.0,
+      "trim_end": 6.34,
+      "duration": 6.34,
+      "offset": 47.411,
       "words": [
         {
           "sentence": "c109-st06-s02",
@@ -1237,9 +1238,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST07-S01_ROBERTO_b2a93f86f738.mp3",
       "original_duration": 16.171,
       "trim_start": 0.0,
-      "trim_end": 16.171,
-      "duration": 16.171,
-      "offset": 97.437,
+      "trim_end": 2.4,
+      "duration": 2.4,
+      "offset": 53.751,
       "words": [
         {
           "sentence": "c109-st07-s01",
@@ -1286,9 +1287,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST08-S01_ROBERTO_1ac676e6587d.mp3",
       "original_duration": 4.451,
       "trim_start": 0.0,
-      "trim_end": 4.451,
-      "duration": 4.451,
-      "offset": 113.608,
+      "trim_end": 4.24,
+      "duration": 4.24,
+      "offset": 56.151,
       "words": [
         {
           "sentence": "c109-st08-s01",
@@ -1407,9 +1408,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST09-S01_ROBERTO_8d55831b5503.mp3",
       "original_duration": 8.411,
       "trim_start": 0.0,
-      "trim_end": 8.411,
-      "duration": 8.411,
-      "offset": 118.059,
+      "trim_end": 2.4,
+      "duration": 2.4,
+      "offset": 60.391,
       "words": [
         {
           "sentence": "c109-st09-s01",
@@ -1464,9 +1465,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S01_ROBERTO_77fef60740f3.mp3",
       "original_duration": 5.011,
       "trim_start": 0.0,
-      "trim_end": 4.98,
-      "duration": 4.98,
-      "offset": 126.47,
+      "trim_end": 4.76,
+      "duration": 4.76,
+      "offset": 62.791,
       "words": [
         {
           "sentence": "c109-st10-s01",
@@ -1576,10 +1577,10 @@
       "text": "Maybe we can sell something,",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S02_ROBERTO_cd59e4b0e6cf.mp3",
       "original_duration": 10.451,
-      "trim_start": 0.24,
-      "trim_end": 10.451,
-      "duration": 10.211,
-      "offset": 131.45,
+      "trim_start": 0.0,
+      "trim_end": 2.42,
+      "duration": 2.42,
+      "offset": 67.551,
       "words": [
         {
           "sentence": "c109-st10-s02",
@@ -1641,10 +1642,10 @@
       "text": "I think out loud.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S03_ROBERTO_7d25ee2e7aa1.mp3",
       "original_duration": 29.211,
-      "trim_start": 0.17,
-      "trim_end": 29.17,
-      "duration": 29.0,
-      "offset": 141.661,
+      "trim_start": 0.0,
+      "trim_end": 1.48,
+      "duration": 1.48,
+      "offset": 69.971,
       "words": [
         {
           "sentence": "c109-st10-s03",
@@ -1698,10 +1699,10 @@
       "text": "Sí,",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S04_SENOR_GONZALEZ_8cc0d5c074ec.mp3",
       "original_duration": 17.971,
-      "trim_start": 0.19,
-      "trim_end": 17.971,
-      "duration": 17.781,
-      "offset": 170.661,
+      "trim_start": 0.0,
+      "trim_end": 0.7,
+      "duration": 0.7,
+      "offset": 71.451,
       "words": [
         {
           "sentence": "c109-st10-s04",
@@ -1731,10 +1732,10 @@
       "text": "Señor González agrees.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S05_ROBERTO_2701aa1e5fbf.mp3",
       "original_duration": 9.851,
-      "trim_start": 0.15,
-      "trim_end": 9.851,
-      "duration": 9.701,
-      "offset": 188.442,
+      "trim_start": 0.0,
+      "trim_end": 2.2,
+      "duration": 2.2,
+      "offset": 72.151,
       "words": [
         {
           "sentence": "c109-st10-s05",
@@ -1780,10 +1781,10 @@
       "text": "Like a rummage sale.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S06_SENOR_GONZALEZ_a8dc7e49e019.mp3",
       "original_duration": 8.811,
-      "trim_start": 0.21,
-      "trim_end": 8.72,
-      "duration": 8.51,
-      "offset": 198.143,
+      "trim_start": 0.0,
+      "trim_end": 1.78,
+      "duration": 1.78,
+      "offset": 74.351,
       "words": [
         {
           "sentence": "c109-st10-s06",
@@ -1837,10 +1838,10 @@
       "text": "Food too,",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S07_MAMA_403f969063e7.mp3",
       "original_duration": 5.611,
-      "trim_start": 0.2,
-      "trim_end": 5.611,
-      "duration": 5.411,
-      "offset": 206.653,
+      "trim_start": 0.0,
+      "trim_end": 1.46,
+      "duration": 1.46,
+      "offset": 76.131,
       "words": [
         {
           "sentence": "c109-st10-s07",
@@ -1878,10 +1879,10 @@
       "text": "adds Mamá.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S08_ROBERTO_e4ad500f2cac.mp3",
       "original_duration": 1.691,
-      "trim_start": 0.25,
-      "trim_end": 1.47,
-      "duration": 1.22,
-      "offset": 212.064,
+      "trim_start": 0.0,
+      "trim_end": 1.58,
+      "duration": 1.58,
+      "offset": 77.591,
       "words": [
         {
           "sentence": "c109-st10-s08",
@@ -1919,10 +1920,10 @@
       "text": "Excelente,",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S09_CONSUL_FERREIRA_00477abe405c.mp3",
       "original_duration": 65.651,
-      "trim_start": 0.24,
-      "trim_end": 65.651,
-      "duration": 65.411,
-      "offset": 213.284,
+      "trim_start": 0.0,
+      "trim_end": 1.44,
+      "duration": 1.44,
+      "offset": 79.171,
       "words": [
         {
           "sentence": "c109-st10-s09",
@@ -1952,10 +1953,10 @@
       "text": "says Cónsul Enrique Ferreira.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S10_ROBERTO_a7e0d8ba72be.mp3",
       "original_duration": 8.051,
-      "trim_start": 0.16,
-      "trim_end": 7.9,
-      "duration": 7.74,
-      "offset": 278.695,
+      "trim_start": 0.17,
+      "trim_end": 2.58,
+      "duration": 2.41,
+      "offset": 80.611,
       "words": [
         {
           "sentence": "c109-st10-s10",
@@ -2008,10 +2009,10 @@
       "text": "You are a smart boy, Roberto.",
       "src": "audio/clips/SOLT_C109_V02_C109-ST10-S11_CONSUL_FERREIRA_293c3d0beb92.mp3",
       "original_duration": 8.931,
-      "trim_start": 0.19,
-      "trim_end": 8.931,
-      "duration": 8.741,
-      "offset": 286.435,
+      "trim_start": 0.0,
+      "trim_end": 2.78,
+      "duration": 2.78,
+      "offset": 83.021,
       "words": [
         {
           "sentence": "c109-st10-s11",
@@ -2084,9 +2085,9 @@
       "src": "audio/clips/SOLT_C109_V02_C109-ST11-S01_ROBERTO_086eb946dbfa.mp3",
       "original_duration": 13.051,
       "trim_start": 0.0,
-      "trim_end": 13.051,
-      "duration": 13.051,
-      "offset": 295.176,
+      "trim_end": 12.76,
+      "duration": 12.76,
+      "offset": 85.801,
       "words": [
         {
           "sentence": "c109-st11-s01",

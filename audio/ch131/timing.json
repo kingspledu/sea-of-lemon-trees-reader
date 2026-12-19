@@ -1,9 +1,10 @@
 {
   "chapter": 131,
   "title": "I AM NOT THE ONLY ONE",
-  "duration": 10.651,
+  "duration": 4.72,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 1125,
@@ -23,90 +24,90 @@
       "text": "I AM NOT THE ONLY ONE who gets a letter.",
       "src": "audio/clips/SOLT_C131_V02_C131-ST01-S01_ROBERTO_28229be164e6.mp3",
       "original_duration": 10.651,
-      "trim_start": 0.0,
-      "trim_end": 10.651,
-      "duration": 10.651,
+      "trim_start": 5.72,
+      "trim_end": 10.44,
+      "duration": 4.72,
       "offset": 0.0,
       "words": [
         {
           "sentence": "c131-st01-s01",
           "word": 0,
           "text": "I",
-          "start": 0.22,
-          "end": 0.564,
-          "prob": 0.5
+          "start": 5.8,
+          "end": 6.64,
+          "prob": 0.951
         },
         {
           "sentence": "c131-st01-s01",
           "word": 1,
           "text": "AM",
-          "start": 0.564,
-          "end": 1.252,
-          "prob": 0.5
+          "start": 6.64,
+          "end": 7.02,
+          "prob": 0.904
         },
         {
           "sentence": "c131-st01-s01",
           "word": 2,
           "text": "NOT",
-          "start": 1.252,
-          "end": 2.284,
-          "prob": 0.5
+          "start": 7.02,
+          "end": 7.48,
+          "prob": 0.978
         },
         {
           "sentence": "c131-st01-s01",
           "word": 3,
           "text": "THE",
-          "start": 2.284,
-          "end": 3.316,
-          "prob": 0.5
+          "start": 7.48,
+          "end": 8.04,
+          "prob": 0.837
         },
         {
           "sentence": "c131-st01-s01",
           "word": 4,
           "text": "ONLY",
-          "start": 3.316,
-          "end": 4.692,
-          "prob": 0.5
+          "start": 8.04,
+          "end": 8.52,
+          "prob": 0.996
         },
         {
           "sentence": "c131-st01-s01",
           "word": 5,
           "text": "ONE",
-          "start": 4.692,
-          "end": 5.724,
-          "prob": 0.5
+          "start": 8.52,
+          "end": 8.92,
+          "prob": 0.987
         },
         {
           "sentence": "c131-st01-s01",
           "word": 6,
           "text": "who",
-          "start": 5.724,
-          "end": 6.756,
-          "prob": 0.5
+          "start": 8.92,
+          "end": 9.32,
+          "prob": 0.037
         },
         {
           "sentence": "c131-st01-s01",
           "word": 7,
           "text": "gets",
-          "start": 6.756,
-          "end": 8.132,
-          "prob": 0.5
+          "start": 9.32,
+          "end": 9.6,
+          "prob": 0.278
         },
         {
           "sentence": "c131-st01-s01",
           "word": 8,
           "text": "a",
-          "start": 8.132,
-          "end": 8.476,
-          "prob": 0.5
+          "start": 9.6,
+          "end": 9.96,
+          "prob": 0.987
         },
         {
           "sentence": "c131-st01-s01",
           "word": 9,
           "text": "letter",
-          "start": 8.476,
-          "end": 10.54,
-          "prob": 0.5
+          "start": 9.96,
+          "end": 10.28,
+          "prob": 0.903
         }
       ]
     }

@@ -1,9 +1,10 @@
 {
   "chapter": 116,
   "title": "THIN SLICES OF RED MEAT",
-  "duration": 53.495,
-  "timing_coverage": 1.0,
+  "duration": 46.671,
+  "timing_coverage": 0.9891,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 995,
@@ -24,145 +25,145 @@
       "src": "audio/clips/SOLT_C116_V02_C116-ST01-S01_ROBERTO_7970426dbd80.mp3",
       "original_duration": 9.331,
       "trim_start": 0.0,
-      "trim_end": 9.331,
-      "duration": 9.331,
+      "trim_end": 8.74,
+      "duration": 8.74,
       "offset": 0.0,
       "words": [
         {
           "sentence": "c116-st01-s01",
           "word": 0,
           "text": "THIN",
-          "start": 0.35,
-          "end": 0.824,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.325
         },
         {
           "sentence": "c116-st01-s01",
           "word": 1,
           "text": "SLICES",
-          "start": 0.824,
-          "end": 1.536,
-          "prob": 0.5
+          "start": 0.66,
+          "end": 1.24,
+          "prob": 0.078
         },
         {
           "sentence": "c116-st01-s01",
           "word": 2,
           "text": "OF",
-          "start": 1.536,
-          "end": 1.773,
-          "prob": 0.5
+          "start": 1.24,
+          "end": 1.62,
+          "prob": 0.95
         },
         {
           "sentence": "c116-st01-s01",
           "word": 3,
           "text": "RED",
-          "start": 1.773,
-          "end": 2.129,
-          "prob": 0.5
+          "start": 1.62,
+          "end": 1.94,
+          "prob": 0.031
         },
         {
           "sentence": "c116-st01-s01",
           "word": 4,
           "text": "MEAT",
-          "start": 2.129,
-          "end": 2.604,
-          "prob": 0.5
+          "start": 1.94,
+          "end": 2.54,
+          "prob": 0.287
         },
         {
           "sentence": "c116-st01-s01",
           "word": 5,
           "text": "for",
-          "start": 2.604,
-          "end": 2.959,
-          "prob": 0.5
+          "start": 2.54,
+          "end": 3.16,
+          "prob": 0.006
         },
         {
           "sentence": "c116-st01-s01",
           "word": 6,
           "text": "tacos",
-          "start": 2.959,
-          "end": 3.553,
-          "prob": 0.5
+          "start": 3.16,
+          "end": 3.86,
+          "prob": 0.47
         },
         {
           "sentence": "c116-st01-s01",
           "word": 7,
           "text": "de",
-          "start": 3.553,
-          "end": 3.79,
-          "prob": 0.5
+          "start": 3.86,
+          "end": 4.06,
+          "prob": 0.934
         },
         {
           "sentence": "c116-st01-s01",
           "word": 8,
           "text": "carne",
-          "start": 3.79,
-          "end": 4.383,
-          "prob": 0.5
+          "start": 4.06,
+          "end": 4.54,
+          "prob": 0.973
         },
         {
           "sentence": "c116-st01-s01",
           "word": 9,
           "text": "asada",
-          "start": 4.383,
-          "end": 4.976,
-          "prob": 0.5
+          "start": 4.54,
+          "end": 5.3,
+          "prob": 0.866
         },
         {
           "sentence": "c116-st01-s01",
           "word": 10,
           "text": "sizzle",
-          "start": 4.976,
-          "end": 5.688,
-          "prob": 0.5
+          "start": 5.3,
+          "end": 6.26,
+          "prob": 0.649
         },
         {
           "sentence": "c116-st01-s01",
           "word": 11,
           "text": "on",
-          "start": 5.688,
-          "end": 5.925,
-          "prob": 0.5
+          "start": 6.26,
+          "end": 6.44,
+          "prob": 0.977
         },
         {
           "sentence": "c116-st01-s01",
           "word": 12,
           "text": "the",
-          "start": 5.925,
-          "end": 6.281,
-          "prob": 0.5
+          "start": 6.44,
+          "end": 6.6,
+          "prob": 0.991
         },
         {
           "sentence": "c116-st01-s01",
           "word": 13,
           "text": "grill",
-          "start": 6.281,
-          "end": 6.874,
-          "prob": 0.5
+          "start": 6.6,
+          "end": 6.94,
+          "prob": 0.975
         },
         {
           "sentence": "c116-st01-s01",
           "word": 14,
           "text": "under",
-          "start": 6.874,
-          "end": 7.467,
-          "prob": 0.5
+          "start": 6.94,
+          "end": 7.42,
+          "prob": 0.912
         },
         {
           "sentence": "c116-st01-s01",
           "word": 15,
           "text": "watchful",
-          "start": 7.467,
-          "end": 8.416,
-          "prob": 0.5
+          "start": 7.42,
+          "end": 8.08,
+          "prob": 0.88
         },
         {
           "sentence": "c116-st01-s01",
           "word": 16,
           "text": "eyes",
-          "start": 8.416,
-          "end": 8.89,
-          "prob": 0.5
+          "start": 8.08,
+          "end": 8.58,
+          "prob": 0.984
         }
       ]
     },
@@ -187,135 +188,134 @@
       "trim_start": 0.0,
       "trim_end": 12.451,
       "duration": 12.451,
-      "offset": 9.331,
+      "offset": 8.74,
       "words": [
         {
           "sentence": "c116-st02-s01",
           "word": 0,
           "text": "Knives",
-          "start": 0.21,
-          "end": 1.017,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.94,
+          "prob": 0.549
         },
         {
           "sentence": "c116-st02-s01",
           "word": 1,
           "text": "staccato",
-          "start": 1.017,
-          "end": 2.093,
-          "prob": 0.5
+          "start": 0.94,
+          "end": 1.86,
+          "prob": 0.579
         },
         {
           "sentence": "c116-st02-s01",
           "word": 2,
           "text": "chop",
-          "start": 2.093,
-          "end": 2.631,
-          "prob": 0.5
+          "start": 1.86,
+          "end": 2.32,
+          "prob": 0.055
         },
         {
           "sentence": "c116-st02-s01",
           "word": 3,
           "text": "chop",
-          "start": 2.631,
-          "end": 3.169,
-          "prob": 0.5
+          "start": 2.32,
+          "end": 3.26,
+          "prob": 0.898
         },
         {
           "sentence": "c116-st02-s01",
           "word": 4,
           "text": "chop",
-          "start": 3.169,
-          "end": 3.707,
-          "prob": 0.5
+          "start": 3.26,
+          "end": 3.76,
+          "prob": 0.946
         },
         {
           "sentence": "c116-st02-s01",
           "word": 5,
           "text": "dicing",
-          "start": 3.707,
-          "end": 4.515,
-          "prob": 0.5
+          "start": 3.76,
+          "end": 4.76,
+          "prob": 0.153
         },
         {
           "sentence": "c116-st02-s01",
           "word": 6,
           "text": "onions",
-          "start": 4.515,
-          "end": 5.322,
-          "prob": 0.5
+          "start": 4.76,
+          "end": 5.44,
+          "prob": 0.813
         },
         {
           "sentence": "c116-st02-s01",
           "word": 7,
           "text": "cilantro",
-          "start": 5.322,
-          "end": 6.398,
-          "prob": 0.5
+          "start": 5.92,
+          "end": 6.4,
+          "prob": 0.943
         },
         {
           "sentence": "c116-st02-s01",
           "word": 8,
           "text": "tomatoes",
-          "start": 6.398,
-          "end": 7.474,
-          "prob": 0.5
+          "start": 7.02,
+          "end": 7.8,
+          "prob": 0.285
         },
         {
           "sentence": "c116-st02-s01",
           "word": 9,
           "text": "jalapeños",
-          "start": 7.474,
-          "end": 8.685,
-          "prob": 0.5
+          "start": 8.38,
+          "end": 9.3,
+          "prob": 0.821
         },
         {
           "sentence": "c116-st02-s01",
           "word": 10,
           "text": "into",
-          "start": 8.685,
-          "end": 9.223,
-          "prob": 0.5
+          "start": 9.3,
+          "end": 10.0,
+          "prob": 0.666
         },
         {
           "sentence": "c116-st02-s01",
           "word": 11,
           "text": "a",
-          "start": 9.223,
-          "end": 9.357,
-          "prob": 0.5
+          "start": 10.0,
+          "end": 10.22,
+          "prob": 0.879
         },
         {
           "sentence": "c116-st02-s01",
           "word": 12,
           "text": "lip-tingling",
-          "start": 9.357,
-          "end": 10.971,
-          "prob": 0.5
+          "start": null,
+          "end": null
         },
         {
           "sentence": "c116-st02-s01",
           "word": 13,
           "text": "pico",
-          "start": 10.971,
-          "end": 11.509,
-          "prob": 0.5
+          "start": 11.12,
+          "end": 11.7,
+          "prob": 0.711
         },
         {
           "sentence": "c116-st02-s01",
           "word": 14,
           "text": "de",
-          "start": 11.509,
-          "end": 11.778,
-          "prob": 0.5
+          "start": 11.7,
+          "end": 11.84,
+          "prob": 0.8
         },
         {
           "sentence": "c116-st02-s01",
           "word": 15,
           "text": "gallo",
-          "start": 11.778,
-          "end": 12.451,
-          "prob": 0.5
+          "start": 11.84,
+          "end": 12.38,
+          "prob": 0.652
         }
       ]
     },
@@ -338,209 +338,209 @@
       "src": "audio/clips/SOLT_C116_V02_C116-ST03-S01_ROBERTO_6ed522845202.mp3",
       "original_duration": 10.811,
       "trim_start": 0.0,
-      "trim_end": 10.811,
-      "duration": 10.811,
-      "offset": 21.782,
+      "trim_end": 10.36,
+      "duration": 10.36,
+      "offset": 21.191,
       "words": [
         {
           "sentence": "c116-st03-s01",
           "word": 0,
           "text": "People",
-          "start": 0.21,
-          "end": 0.847,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.615
         },
         {
           "sentence": "c116-st03-s01",
           "word": 1,
           "text": "I",
-          "start": 0.847,
-          "end": 0.953,
-          "prob": 0.5
+          "start": 0.62,
+          "end": 1.12,
+          "prob": 0.656
         },
         {
           "sentence": "c116-st03-s01",
           "word": 2,
           "text": "have",
-          "start": 0.953,
-          "end": 1.377,
-          "prob": 0.5
+          "start": 1.12,
+          "end": 1.32,
+          "prob": 0.985
         },
         {
           "sentence": "c116-st03-s01",
           "word": 3,
           "text": "never",
-          "start": 1.377,
-          "end": 1.908,
-          "prob": 0.5
+          "start": 1.32,
+          "end": 1.66,
+          "prob": 0.997
         },
         {
           "sentence": "c116-st03-s01",
           "word": 4,
           "text": "seen",
-          "start": 1.908,
-          "end": 2.332,
-          "prob": 0.5
+          "start": 1.66,
+          "end": 2.1,
+          "prob": 0.997
         },
         {
           "sentence": "c116-st03-s01",
           "word": 5,
           "text": "before",
-          "start": 2.332,
-          "end": 2.969,
-          "prob": 0.5
+          "start": 2.1,
+          "end": 2.56,
+          "prob": 0.999
         },
         {
           "sentence": "c116-st03-s01",
           "word": 6,
           "text": "help",
-          "start": 2.969,
-          "end": 3.394,
-          "prob": 0.5
+          "start": 2.56,
+          "end": 3.24,
+          "prob": 0.543
         },
         {
           "sentence": "c116-st03-s01",
           "word": 7,
           "text": "us",
-          "start": 3.394,
-          "end": 3.606,
-          "prob": 0.5
+          "start": 3.24,
+          "end": 3.54,
+          "prob": 0.997
         },
         {
           "sentence": "c116-st03-s01",
           "word": 8,
           "text": "raise",
-          "start": 3.606,
-          "end": 4.137,
-          "prob": 0.5
+          "start": 3.54,
+          "end": 3.84,
+          "prob": 0.994
         },
         {
           "sentence": "c116-st03-s01",
           "word": 9,
           "text": "money",
-          "start": 4.137,
-          "end": 4.667,
-          "prob": 0.5
+          "start": 3.84,
+          "end": 4.38,
+          "prob": 0.998
         },
         {
           "sentence": "c116-st03-s01",
           "word": 10,
           "text": "to",
-          "start": 4.667,
-          "end": 4.879,
-          "prob": 0.5
+          "start": 4.38,
+          "end": 4.62,
+          "prob": 0.0
         },
         {
           "sentence": "c116-st03-s01",
           "word": 11,
           "text": "pay",
-          "start": 4.879,
-          "end": 5.198,
-          "prob": 0.5
+          "start": 4.62,
+          "end": 4.92,
+          "prob": 0.997
         },
         {
           "sentence": "c116-st03-s01",
           "word": 12,
           "text": "Mr",
-          "start": 5.198,
-          "end": 5.41,
-          "prob": 0.5
+          "start": 4.92,
+          "end": 5.32,
+          "prob": 0.948
         },
         {
           "sentence": "c116-st03-s01",
           "word": 13,
           "text": "Noon",
-          "start": 5.41,
-          "end": 5.834,
-          "prob": 0.5
+          "start": 5.54,
+          "end": 5.88,
+          "prob": 0.822
         },
         {
           "sentence": "c116-st03-s01",
           "word": 14,
           "text": "and",
-          "start": 5.834,
-          "end": 6.153,
-          "prob": 0.5
+          "start": 5.88,
+          "end": 6.24,
+          "prob": 0.918
         },
         {
           "sentence": "c116-st03-s01",
           "word": 15,
           "text": "Mr",
-          "start": 6.153,
-          "end": 6.365,
-          "prob": 0.5
+          "start": 6.24,
+          "end": 6.56,
+          "prob": 0.966
         },
         {
           "sentence": "c116-st03-s01",
           "word": 16,
           "text": "Brinkley",
-          "start": 6.365,
-          "end": 7.214,
-          "prob": 0.5
+          "start": 6.78,
+          "end": 7.22,
+          "prob": 0.893
         },
         {
           "sentence": "c116-st03-s01",
           "word": 17,
           "text": "helping",
-          "start": 7.214,
-          "end": 7.957,
-          "prob": 0.5
+          "start": 7.54,
+          "end": 8.0,
+          "prob": 0.99
         },
         {
           "sentence": "c116-st03-s01",
           "word": 18,
           "text": "us",
-          "start": 7.957,
-          "end": 8.169,
-          "prob": 0.5
+          "start": 8.0,
+          "end": 8.24,
+          "prob": 0.996
         },
         {
           "sentence": "c116-st03-s01",
           "word": 19,
           "text": "fight",
-          "start": 8.169,
-          "end": 8.7,
-          "prob": 0.5
+          "start": 8.24,
+          "end": 8.64,
+          "prob": 0.968
         },
         {
           "sentence": "c116-st03-s01",
           "word": 20,
           "text": "our",
-          "start": 8.7,
-          "end": 9.018,
-          "prob": 0.5
+          "start": 8.64,
+          "end": 8.82,
+          "prob": 0.992
         },
         {
           "sentence": "c116-st03-s01",
           "word": 21,
           "text": "way",
-          "start": 9.018,
-          "end": 9.337,
-          "prob": 0.5
+          "start": 8.82,
+          "end": 9.12,
+          "prob": 0.999
         },
         {
           "sentence": "c116-st03-s01",
           "word": 22,
           "text": "back",
-          "start": 9.337,
-          "end": 9.761,
-          "prob": 0.5
+          "start": 9.12,
+          "end": 9.56,
+          "prob": 0.994
         },
         {
           "sentence": "c116-st03-s01",
           "word": 23,
           "text": "to",
-          "start": 9.761,
-          "end": 9.973,
-          "prob": 0.5
+          "start": 9.56,
+          "end": 9.84,
+          "prob": 0.992
         },
         {
           "sentence": "c116-st03-s01",
           "word": 24,
           "text": "school",
-          "start": 9.973,
-          "end": 10.61,
-          "prob": 0.5
+          "start": 9.84,
+          "end": 10.2,
+          "prob": 0.996
         }
       ]
     },
@@ -563,121 +563,121 @@
       "src": "audio/clips/SOLT_C116_V02_C116-ST04-S01_ROBERTO_adb454561fdb.mp3",
       "original_duration": 11.211,
       "trim_start": 0.0,
-      "trim_end": 11.211,
-      "duration": 11.211,
-      "offset": 32.593,
+      "trim_end": 5.62,
+      "duration": 5.62,
+      "offset": 31.551,
       "words": [
         {
           "sentence": "c116-st04-s01",
           "word": 0,
           "text": "I",
-          "start": 0.23,
-          "end": 0.437,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.815
         },
         {
           "sentence": "c116-st04-s01",
           "word": 1,
           "text": "cannot",
-          "start": 0.437,
-          "end": 1.68,
-          "prob": 0.5
+          "start": 0.38,
+          "end": 0.8,
+          "prob": 0.845
         },
         {
           "sentence": "c116-st04-s01",
           "word": 2,
           "text": "believe",
-          "start": 1.68,
-          "end": 3.13,
-          "prob": 0.5
+          "start": 0.8,
+          "end": 1.3,
+          "prob": 0.998
         },
         {
           "sentence": "c116-st04-s01",
           "word": 3,
           "text": "so",
-          "start": 3.13,
-          "end": 3.545,
-          "prob": 0.5
+          "start": 1.3,
+          "end": 1.84,
+          "prob": 0.983
         },
         {
           "sentence": "c116-st04-s01",
           "word": 4,
           "text": "many",
-          "start": 3.545,
-          "end": 4.373,
-          "prob": 0.5
+          "start": 1.84,
+          "end": 2.2,
+          "prob": 0.999
         },
         {
           "sentence": "c116-st04-s01",
           "word": 5,
           "text": "people",
-          "start": 4.373,
-          "end": 5.616,
-          "prob": 0.5
+          "start": 2.2,
+          "end": 2.7,
+          "prob": 0.999
         },
         {
           "sentence": "c116-st04-s01",
           "word": 6,
           "text": "we",
-          "start": 5.616,
-          "end": 6.031,
-          "prob": 0.5
+          "start": 2.7,
+          "end": 2.92,
+          "prob": 0.914
         },
         {
           "sentence": "c116-st04-s01",
           "word": 7,
           "text": "do",
-          "start": 6.031,
-          "end": 6.445,
-          "prob": 0.5
+          "start": 2.92,
+          "end": 3.06,
+          "prob": 0.987
         },
         {
           "sentence": "c116-st04-s01",
           "word": 8,
           "text": "not",
-          "start": 6.445,
-          "end": 7.067,
-          "prob": 0.5
+          "start": 3.06,
+          "end": 3.24,
+          "prob": 0.996
         },
         {
           "sentence": "c116-st04-s01",
           "word": 9,
           "text": "know",
-          "start": 7.067,
-          "end": 7.895,
-          "prob": 0.5
+          "start": 3.24,
+          "end": 3.64,
+          "prob": 0.997
         },
         {
           "sentence": "c116-st04-s01",
           "word": 10,
           "text": "are",
-          "start": 7.895,
-          "end": 8.517,
-          "prob": 0.5
+          "start": 3.64,
+          "end": 4.24,
+          "prob": 0.985
         },
         {
           "sentence": "c116-st04-s01",
           "word": 11,
           "text": "willing",
-          "start": 8.517,
-          "end": 9.967,
-          "prob": 0.5
+          "start": 4.24,
+          "end": 4.66,
+          "prob": 0.999
         },
         {
           "sentence": "c116-st04-s01",
           "word": 12,
           "text": "to",
-          "start": 9.967,
-          "end": 10.381,
-          "prob": 0.5
+          "start": 4.66,
+          "end": 4.94,
+          "prob": 0.998
         },
         {
           "sentence": "c116-st04-s01",
           "word": 13,
           "text": "help",
-          "start": 10.381,
-          "end": 11.21,
-          "prob": 0.5
+          "start": 4.94,
+          "end": 5.46,
+          "prob": 0.999
         }
       ]
     },
@@ -700,169 +700,169 @@
       "src": "audio/clips/SOLT_C116_V02_C116-ST05-S01_ROBERTO_939ea9247a28.mp3",
       "original_duration": 9.691,
       "trim_start": 0.0,
-      "trim_end": 9.691,
-      "duration": 9.691,
-      "offset": 43.804,
+      "trim_end": 9.5,
+      "duration": 9.5,
+      "offset": 37.171,
       "words": [
         {
           "sentence": "c116-st05-s01",
           "word": 0,
           "text": "It",
-          "start": 0.23,
-          "end": 0.432,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.71
         },
         {
           "sentence": "c116-st05-s01",
           "word": 1,
           "text": "fills",
-          "start": 0.432,
-          "end": 0.936,
-          "prob": 0.5
+          "start": 0.4,
+          "end": 0.82,
+          "prob": 0.001
         },
         {
           "sentence": "c116-st05-s01",
           "word": 2,
           "text": "mi",
-          "start": 0.936,
-          "end": 1.138,
-          "prob": 0.5
+          "start": 0.82,
+          "end": 1.18,
+          "prob": 0.044
         },
         {
           "sentence": "c116-st05-s01",
           "word": 3,
           "text": "corazón",
-          "start": 1.138,
-          "end": 1.844,
-          "prob": 0.5
+          "start": 1.18,
+          "end": 1.66,
+          "prob": 0.942
         },
         {
           "sentence": "c116-st05-s01",
           "word": 4,
           "text": "with",
-          "start": 1.844,
-          "end": 2.247,
-          "prob": 0.5
+          "start": 1.66,
+          "end": 2.5,
+          "prob": 0.32
         },
         {
           "sentence": "c116-st05-s01",
           "word": 5,
           "text": "something",
-          "start": 2.247,
-          "end": 3.155,
-          "prob": 0.5
+          "start": 2.5,
+          "end": 3.06,
+          "prob": 0.975
         },
         {
           "sentence": "c116-st05-s01",
           "word": 6,
           "text": "I",
-          "start": 3.155,
-          "end": 3.256,
-          "prob": 0.5
+          "start": 3.06,
+          "end": 3.4,
+          "prob": 0.979
         },
         {
           "sentence": "c116-st05-s01",
           "word": 7,
           "text": "have",
-          "start": 3.256,
-          "end": 3.659,
-          "prob": 0.5
+          "start": 3.4,
+          "end": 3.54,
+          "prob": 0.983
         },
         {
           "sentence": "c116-st05-s01",
           "word": 8,
           "text": "not",
-          "start": 3.659,
-          "end": 3.962,
-          "prob": 0.5
+          "start": 3.54,
+          "end": 3.8,
+          "prob": 0.995
         },
         {
           "sentence": "c116-st05-s01",
           "word": 9,
           "text": "felt",
-          "start": 3.962,
-          "end": 4.365,
-          "prob": 0.5
+          "start": 3.8,
+          "end": 4.22,
+          "prob": 0.994
         },
         {
           "sentence": "c116-st05-s01",
           "word": 10,
           "text": "in",
-          "start": 4.365,
-          "end": 4.567,
-          "prob": 0.5
+          "start": 4.22,
+          "end": 4.5,
+          "prob": 0.995
         },
         {
           "sentence": "c116-st05-s01",
           "word": 11,
           "text": "a",
-          "start": 4.567,
-          "end": 4.668,
-          "prob": 0.5
+          "start": 4.5,
+          "end": 4.6,
+          "prob": 0.998
         },
         {
           "sentence": "c116-st05-s01",
           "word": 12,
           "text": "little",
-          "start": 4.668,
-          "end": 5.273,
-          "prob": 0.5
+          "start": 4.6,
+          "end": 4.84,
+          "prob": 0.994
         },
         {
           "sentence": "c116-st05-s01",
           "word": 13,
           "text": "while",
-          "start": 5.273,
-          "end": 5.777,
-          "prob": 0.5
+          "start": 4.84,
+          "end": 5.5,
+          "prob": 0.999
         },
         {
           "sentence": "c116-st05-s01",
           "word": 14,
           "text": "something",
-          "start": 5.777,
-          "end": 6.685,
-          "prob": 0.5
+          "start": 5.76,
+          "end": 6.4,
+          "prob": 0.94
         },
         {
           "sentence": "c116-st05-s01",
           "word": 15,
           "text": "with",
-          "start": 6.685,
-          "end": 7.088,
-          "prob": 0.5
+          "start": 6.4,
+          "end": 6.72,
+          "prob": 0.996
         },
         {
           "sentence": "c116-st05-s01",
           "word": 16,
           "text": "feathers",
-          "start": 7.088,
-          "end": 7.895,
-          "prob": 0.5
+          "start": 6.72,
+          "end": 7.14,
+          "prob": 0.992
         },
         {
           "sentence": "c116-st05-s01",
           "word": 17,
           "text": "something",
-          "start": 7.895,
-          "end": 8.803,
-          "prob": 0.5
+          "start": 7.68,
+          "end": 8.32,
+          "prob": 0.993
         },
         {
           "sentence": "c116-st05-s01",
           "word": 18,
           "text": "like",
-          "start": 8.803,
-          "end": 9.207,
-          "prob": 0.5
+          "start": 8.32,
+          "end": 8.9,
+          "prob": 0.99
         },
         {
           "sentence": "c116-st05-s01",
           "word": 19,
           "text": "hope",
-          "start": 9.207,
-          "end": 9.61,
-          "prob": 0.5
+          "start": 8.9,
+          "end": 9.34,
+          "prob": 0.852
         }
       ]
     }

@@ -1,9 +1,10 @@
 {
   "chapter": 83,
   "title": "EVEN LOS GALLOS",
-  "duration": 38.006,
+  "duration": 35.08,
   "timing_coverage": 0.9859,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 661,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C083_V02_C83-ST01-S01_ROBERTO_6f037e3fe38b.mp3",
       "original_duration": 4.491,
       "trim_start": 0.0,
-      "trim_end": 4.491,
-      "duration": 4.491,
+      "trim_end": 4.0,
+      "duration": 4.0,
       "offset": 0.0,
       "words": [
         {
@@ -97,9 +98,9 @@
       "src": "audio/clips/SOLT_C083_V02_C83-ST02-S01_ROBERTO_e04d4f58334e.mp3",
       "original_duration": 9.331,
       "trim_start": 0.0,
-      "trim_end": 9.331,
-      "duration": 9.331,
-      "offset": 4.491,
+      "trim_end": 9.26,
+      "duration": 9.26,
+      "offset": 4.0,
       "words": [
         {
           "sentence": "c83-st02-s01",
@@ -265,9 +266,9 @@
       "src": "audio/clips/SOLT_C083_V02_C83-ST03-S01_ROBERTO_f856b351d3d3.mp3",
       "original_duration": 3.691,
       "trim_start": 0.0,
-      "trim_end": 3.691,
-      "duration": 3.691,
-      "offset": 13.822,
+      "trim_end": 2.32,
+      "duration": 2.32,
+      "offset": 13.26,
       "words": [
         {
           "sentence": "c83-st03-s01",
@@ -322,9 +323,9 @@
       "src": "audio/clips/SOLT_C083_V02_C83-ST04-S01_ROBERTO_9801d6a62026.mp3",
       "original_duration": 7.211,
       "trim_start": 0.0,
-      "trim_end": 7.18,
-      "duration": 7.18,
-      "offset": 17.513,
+      "trim_end": 7.14,
+      "duration": 7.14,
+      "offset": 15.58,
       "words": [
         {
           "sentence": "c83-st04-s01",
@@ -474,10 +475,10 @@
       "text": "Buenas tardes, ¿cómo estás?",
       "src": "audio/clips/SOLT_C083_V02_C83-ST04-S02_ROBERTO_b401be7de204.mp3",
       "original_duration": 2.931,
-      "trim_start": 0.2,
-      "trim_end": 2.931,
-      "duration": 2.731,
-      "offset": 24.693,
+      "trim_start": 0.0,
+      "trim_end": 2.5,
+      "duration": 2.5,
+      "offset": 22.72,
       "words": [
         {
           "sentence": "c83-st04-s02",
@@ -532,9 +533,9 @@
       "src": "audio/clips/SOLT_C083_V02_C83-ST05-S01_ROBERTO_1ba7a2ab4a6a.mp3",
       "original_duration": 5.731,
       "trim_start": 0.0,
-      "trim_end": 5.731,
-      "duration": 5.731,
-      "offset": 27.424,
+      "trim_end": 5.5,
+      "duration": 5.5,
+      "offset": 25.22,
       "words": [
         {
           "sentence": "c83-st05-s01",
@@ -645,9 +646,9 @@
       "src": "audio/clips/SOLT_C083_V02_C83-ST06-S01_ROBERTO_b6a0af6e9ce8.mp3",
       "original_duration": 4.851,
       "trim_start": 0.0,
-      "trim_end": 4.851,
-      "duration": 4.851,
-      "offset": 33.155,
+      "trim_end": 4.36,
+      "duration": 4.36,
+      "offset": 30.72,
       "words": [
         {
           "sentence": "c83-st06-s01",

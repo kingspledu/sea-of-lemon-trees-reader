@@ -1,9 +1,10 @@
 {
   "chapter": 101,
   "title": "ONLY THE FARRIER",
-  "duration": 138.383,
+  "duration": 65.12,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 839,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST01-S01_ROBERTO_cce383567b13.mp3",
       "original_duration": 24.811,
       "trim_start": 0.0,
-      "trim_end": 24.811,
-      "duration": 24.811,
+      "trim_end": 4.66,
+      "duration": 4.66,
       "offset": 0.0,
       "words": [
         {
@@ -137,9 +138,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST02-S01_ROBERTO_7c7782736297.mp3",
       "original_duration": 12.651,
       "trim_start": 0.0,
-      "trim_end": 12.651,
-      "duration": 12.651,
-      "offset": 24.811,
+      "trim_end": 4.36,
+      "duration": 4.36,
+      "offset": 4.66,
       "words": [
         {
           "sentence": "c101-st02-s01",
@@ -242,9 +243,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST03-S01_ROBERTO_9220d20ac94e.mp3",
       "original_duration": 20.291,
       "trim_start": 0.0,
-      "trim_end": 20.291,
-      "duration": 20.291,
-      "offset": 37.462,
+      "trim_end": 5.96,
+      "duration": 5.96,
+      "offset": 9.02,
       "words": [
         {
           "sentence": "c101-st03-s01",
@@ -355,9 +356,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST04-S01_ROBERTO_54d005237e1f.mp3",
       "original_duration": 6.571,
       "trim_start": 0.0,
-      "trim_end": 6.571,
-      "duration": 6.571,
-      "offset": 57.753,
+      "trim_end": 6.36,
+      "duration": 6.36,
+      "offset": 14.98,
       "words": [
         {
           "sentence": "c101-st04-s01",
@@ -508,9 +509,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST05-S01_ROBERTO_53d3d49e1b3d.mp3",
       "original_duration": 8.411,
       "trim_start": 0.0,
-      "trim_end": 8.411,
-      "duration": 8.411,
-      "offset": 64.324,
+      "trim_end": 8.14,
+      "duration": 8.14,
+      "offset": 21.34,
       "words": [
         {
           "sentence": "c101-st05-s01",
@@ -661,9 +662,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST06-S01_ROBERTO_1cc27ec6a287.mp3",
       "original_duration": 8.571,
       "trim_start": 0.0,
-      "trim_end": 8.571,
-      "duration": 8.571,
-      "offset": 72.735,
+      "trim_end": 3.5,
+      "duration": 3.5,
+      "offset": 29.48,
       "words": [
         {
           "sentence": "c101-st06-s01",
@@ -758,9 +759,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST07-S01_ROBERTO_efdf7b4a1863.mp3",
       "original_duration": 2.771,
       "trim_start": 0.0,
-      "trim_end": 2.771,
-      "duration": 2.771,
-      "offset": 81.306,
+      "trim_end": 2.46,
+      "duration": 2.46,
+      "offset": 32.98,
       "words": [
         {
           "sentence": "c101-st07-s01",
@@ -831,9 +832,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST08-S01_ROBERTO_0fd4c22f0c27.mp3",
       "original_duration": 15.371,
       "trim_start": 0.0,
-      "trim_end": 15.371,
-      "duration": 15.371,
-      "offset": 84.077,
+      "trim_end": 2.2,
+      "duration": 2.2,
+      "offset": 35.44,
       "words": [
         {
           "sentence": "c101-st08-s01",
@@ -888,9 +889,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST09-S01_ROBERTO_487520556a35.mp3",
       "original_duration": 3.531,
       "trim_start": 0.0,
-      "trim_end": 3.531,
-      "duration": 3.531,
-      "offset": 99.448,
+      "trim_end": 2.74,
+      "duration": 2.74,
+      "offset": 37.64,
       "words": [
         {
           "sentence": "c101-st09-s01",
@@ -961,9 +962,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST10-S01_ROBERTO_2bdefddaf5d1.mp3",
       "original_duration": 7.051,
       "trim_start": 0.0,
-      "trim_end": 7.051,
-      "duration": 7.051,
-      "offset": 102.979,
+      "trim_end": 6.46,
+      "duration": 6.46,
+      "offset": 40.38,
       "words": [
         {
           "sentence": "c101-st10-s01",
@@ -1082,9 +1083,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST11-S01_ROBERTO_93ac09e4db73.mp3",
       "original_duration": 4.651,
       "trim_start": 0.0,
-      "trim_end": 4.651,
-      "duration": 4.651,
-      "offset": 110.03,
+      "trim_end": 4.24,
+      "duration": 4.24,
+      "offset": 46.84,
       "words": [
         {
           "sentence": "c101-st11-s01",
@@ -1179,9 +1180,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST12-S01_ROBERTO_e4d48e123416.mp3",
       "original_duration": 11.171,
       "trim_start": 0.0,
-      "trim_end": 11.171,
-      "duration": 11.171,
-      "offset": 114.681,
+      "trim_end": 10.92,
+      "duration": 10.92,
+      "offset": 51.08,
       "words": [
         {
           "sentence": "c101-st12-s01",
@@ -1420,9 +1421,9 @@
       "src": "audio/clips/SOLT_C101_V02_C101-ST13-S01_ROBERTO_650e683c4313.mp3",
       "original_duration": 12.531,
       "trim_start": 0.0,
-      "trim_end": 12.531,
-      "duration": 12.531,
-      "offset": 125.852,
+      "trim_end": 3.12,
+      "duration": 3.12,
+      "offset": 62.0,
       "words": [
         {
           "sentence": "c101-st13-s01",

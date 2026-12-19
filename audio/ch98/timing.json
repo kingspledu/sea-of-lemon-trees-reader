@@ -1,9 +1,10 @@
 {
   "chapter": 98,
   "title": "LA VUIDA RAMÍREZ SAYS",
-  "duration": 40.295,
+  "duration": 39.051,
   "timing_coverage": 0.977,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 814,
@@ -185,8 +186,8 @@
       "src": "audio/clips/SOLT_C098_V02_C98-ST02-S01_ROBERTO_6f61ead2ab05.mp3",
       "original_duration": 6.851,
       "trim_start": 0.0,
-      "trim_end": 6.851,
-      "duration": 6.851,
+      "trim_end": 6.78,
+      "duration": 6.78,
       "offset": 6.851,
       "words": [
         {
@@ -322,9 +323,9 @@
       "src": "audio/clips/SOLT_C098_V02_C98-ST03-S01_ROBERTO_bf5f2554993f.mp3",
       "original_duration": 13.371,
       "trim_start": 0.0,
-      "trim_end": 13.371,
-      "duration": 13.371,
-      "offset": 13.702,
+      "trim_end": 13.36,
+      "duration": 13.36,
+      "offset": 13.631,
       "words": [
         {
           "sentence": "c98-st03-s01",
@@ -561,9 +562,9 @@
       "src": "audio/clips/SOLT_C098_V02_C98-ST04-S01_ROBERTO_d817a335c514.mp3",
       "original_duration": 4.851,
       "trim_start": 0.0,
-      "trim_end": 4.851,
-      "duration": 4.851,
-      "offset": 27.073,
+      "trim_end": 3.8,
+      "duration": 3.8,
+      "offset": 26.991,
       "words": [
         {
           "sentence": "c98-st04-s01",
@@ -658,9 +659,9 @@
       "src": "audio/clips/SOLT_C098_V02_C98-ST05-S01_ROBERTO_8d109a62897d.mp3",
       "original_duration": 8.371,
       "trim_start": 0.0,
-      "trim_end": 8.371,
-      "duration": 8.371,
-      "offset": 31.924,
+      "trim_end": 8.26,
+      "duration": 8.26,
+      "offset": 30.791,
       "words": [
         {
           "sentence": "c98-st05-s01",

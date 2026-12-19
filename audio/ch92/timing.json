@@ -1,9 +1,10 @@
 {
   "chapter": 92,
   "title": "MOTHS FLUTTER",
-  "duration": 176.894,
+  "duration": 107.43,
   "timing_coverage": 0.938,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 749,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST01-S01_ROBERTO_cc54fd867c73.mp3",
       "original_duration": 5.571,
       "trim_start": 0.0,
-      "trim_end": 5.571,
-      "duration": 5.571,
+      "trim_end": 5.5,
+      "duration": 5.5,
       "offset": 0.0,
       "words": [
         {
@@ -137,9 +138,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST02-S01_ROBERTO_ed7137ce4c8f.mp3",
       "original_duration": 6.171,
       "trim_start": 0.0,
-      "trim_end": 6.171,
-      "duration": 6.171,
-      "offset": 5.571,
+      "trim_end": 5.96,
+      "duration": 5.96,
+      "offset": 5.5,
       "words": [
         {
           "sentence": "c92-st02-s01",
@@ -247,9 +248,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST03-S01_CLASSMATE_GIRL_6e708469d4a5.mp3",
       "original_duration": 4.411,
       "trim_start": 0.0,
-      "trim_end": 4.38,
-      "duration": 4.38,
-      "offset": 11.742,
+      "trim_end": 4.2,
+      "duration": 4.2,
+      "offset": 11.46,
       "words": [
         {
           "sentence": "c92-st03-s01",
@@ -367,10 +368,10 @@
       "text": "says a girl with dark brown trenzas.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST03-S02_ROBERTO_d33a8104814f.mp3",
       "original_duration": 9.491,
-      "trim_start": 0.16,
-      "trim_end": 9.491,
-      "duration": 9.331,
-      "offset": 16.122,
+      "trim_start": 0.0,
+      "trim_end": 2.7,
+      "duration": 2.7,
+      "offset": 15.66,
       "words": [
         {
           "sentence": "c92-st03-s02",
@@ -448,10 +449,10 @@
       "text": "Her sister hugs her rag doll a little closer.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST04-S01_ROBERTO_470506e7bb5a.mp3",
       "original_duration": 9.131,
-      "trim_start": 0.0,
-      "trim_end": 9.131,
-      "duration": 9.131,
-      "offset": 25.453,
+      "trim_start": 4.36,
+      "trim_end": 8.96,
+      "duration": 4.6,
+      "offset": 18.36,
       "words": [
         {
           "sentence": "c92-st04-s01",
@@ -545,10 +546,10 @@
       "text": "They will call emigración,",
       "src": "audio/clips/SOLT_C092_V02_C92-ST04-S02_PANCHO_5599393fddf1.mp3",
       "original_duration": 2.931,
-      "trim_start": 0.16,
-      "trim_end": 2.9,
-      "duration": 2.74,
-      "offset": 34.584,
+      "trim_start": 0.0,
+      "trim_end": 2.68,
+      "duration": 2.68,
+      "offset": 22.96,
       "words": [
         {
           "sentence": "c92-st04-s02",
@@ -602,10 +603,10 @@
       "text": "says Pancho.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST04-S03_ROBERTO_46af2be9514e.mp3",
       "original_duration": 5.211,
-      "trim_start": 0.12,
-      "trim_end": 5.211,
-      "duration": 5.091,
-      "offset": 37.324,
+      "trim_start": 0.03,
+      "trim_end": 1.2,
+      "duration": 1.17,
+      "offset": 25.64,
       "words": [
         {
           "sentence": "c92-st04-s03",
@@ -642,10 +643,10 @@
       "text": "My mother says we are not going back to la caballeriza, no matter what,",
       "src": "audio/clips/SOLT_C092_V02_C92-ST04-S04_DAVID_d6c9ef8c9d99.mp3",
       "original_duration": 6.251,
-      "trim_start": 0.19,
-      "trim_end": 6.12,
-      "duration": 5.93,
-      "offset": 42.415,
+      "trim_start": 0.0,
+      "trim_end": 5.92,
+      "duration": 5.92,
+      "offset": 26.81,
       "words": [
         {
           "sentence": "c92-st04-s04",
@@ -768,10 +769,10 @@
       "text": "says David, crossing his arms.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST04-S05_ROBERTO_f79f92a29722.mp3",
       "original_duration": 2.771,
-      "trim_start": 0.18,
-      "trim_end": 2.771,
-      "duration": 2.591,
-      "offset": 48.345,
+      "trim_start": 0.0,
+      "trim_end": 2.62,
+      "duration": 2.62,
+      "offset": 32.73,
       "words": [
         {
           "sentence": "c92-st04-s05",
@@ -834,9 +835,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST05-S01_ROBERTO_086e48c14b14.mp3",
       "original_duration": 19.891,
       "trim_start": 0.0,
-      "trim_end": 19.891,
-      "duration": 19.891,
-      "offset": 50.936,
+      "trim_end": 9.42,
+      "duration": 9.42,
+      "offset": 35.35,
       "words": [
         {
           "sentence": "c92-st05-s01",
@@ -1029,9 +1030,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST06-S01_ROBERTO_8b41e47af530.mp3",
       "original_duration": 3.051,
       "trim_start": 0.0,
-      "trim_end": 2.75,
-      "duration": 2.75,
-      "offset": 70.827,
+      "trim_end": 2.68,
+      "duration": 2.68,
+      "offset": 44.77,
       "words": [
         {
           "sentence": "c92-st06-s01",
@@ -1127,10 +1128,10 @@
       "text": "I know I am willing to do whatever it takes.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST06-S02_ROBERTO_aea3b19a8e2b.mp3",
       "original_duration": 24.771,
-      "trim_start": 0.24,
-      "trim_end": 24.17,
-      "duration": 23.93,
-      "offset": 73.577,
+      "trim_start": 20.46,
+      "trim_end": 24.18,
+      "duration": 3.72,
+      "offset": 47.45,
       "words": [
         {
           "sentence": "c92-st06-s02",
@@ -1234,10 +1235,10 @@
       "text": "But my feelings get mixed up when I start thinking about what other people are risking.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST06-S03_ROBERTO_aa5034681ca9.mp3",
       "original_duration": 5.971,
-      "trim_start": 0.16,
-      "trim_end": 5.971,
-      "duration": 5.811,
-      "offset": 97.507,
+      "trim_start": 0.0,
+      "trim_end": 5.8,
+      "duration": 5.8,
+      "offset": 51.17,
       "words": [
         {
           "sentence": "c92-st06-s03",
@@ -1388,9 +1389,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST07-S01_ROBERTO_5ba866c8e992.mp3",
       "original_duration": 7.451,
       "trim_start": 0.0,
-      "trim_end": 7.451,
-      "duration": 7.451,
-      "offset": 103.318,
+      "trim_end": 7.26,
+      "duration": 7.26,
+      "offset": 56.97,
       "words": [
         {
           "sentence": "c92-st07-s01",
@@ -1524,10 +1525,10 @@
       "text": "At school, they told us that we are all equal . . .",
       "src": "audio/clips/SOLT_C092_V02_C92-ST07-S02_ROBERTO_2845944e14f4.mp3",
       "original_duration": 6.251,
-      "trim_start": 0.25,
-      "trim_end": 6.23,
-      "duration": 5.98,
-      "offset": 110.769,
+      "trim_start": 0.0,
+      "trim_end": 3.86,
+      "duration": 3.86,
+      "offset": 64.23,
       "words": [
         {
           "sentence": "c92-st07-s02",
@@ -1629,10 +1630,10 @@
       "text": "I start, unsure of what to say next.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST07-S03_ROBERTO_9c0468fbfdac.mp3",
       "original_duration": 3.931,
-      "trim_start": 0.24,
-      "trim_end": 3.931,
-      "duration": 3.691,
-      "offset": 116.749,
+      "trim_start": 0.0,
+      "trim_end": 3.62,
+      "duration": 3.62,
+      "offset": 68.09,
       "words": [
         {
           "sentence": "c92-st07-s03",
@@ -1719,9 +1720,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST08-S01_ROBERTO_956ddeb752c6.mp3",
       "original_duration": 22.971,
       "trim_start": 0.0,
-      "trim_end": 22.93,
-      "duration": 22.93,
-      "offset": 120.44,
+      "trim_end": 5.78,
+      "duration": 5.78,
+      "offset": 71.71,
       "words": [
         {
           "sentence": "c92-st08-s01",
@@ -1863,10 +1864,10 @@
       "text": "And la caballeriza is not equal.",
       "src": "audio/clips/SOLT_C092_V02_C92-ST08-S02_ROBERTO_5cfa3d5f0c82.mp3",
       "original_duration": 3.451,
-      "trim_start": 0.2,
-      "trim_end": 3.451,
-      "duration": 3.251,
-      "offset": 143.37,
+      "trim_start": 0.0,
+      "trim_end": 3.36,
+      "duration": 3.36,
+      "offset": 77.49,
       "words": [
         {
           "sentence": "c92-st08-s02",
@@ -1937,9 +1938,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST09-S01_ROBERTO_8f3e708d83cd.mp3",
       "original_duration": 6.131,
       "trim_start": 0.0,
-      "trim_end": 6.131,
-      "duration": 6.131,
-      "offset": 146.621,
+      "trim_end": 2.86,
+      "duration": 2.86,
+      "offset": 80.85,
       "words": [
         {
           "sentence": "c92-st09-s01",
@@ -2010,9 +2011,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST10-S01_ROBERTO_d60ccf758ac0.mp3",
       "original_duration": 11.171,
       "trim_start": 0.0,
-      "trim_end": 11.171,
-      "duration": 11.171,
-      "offset": 152.752,
+      "trim_end": 10.84,
+      "duration": 10.84,
+      "offset": 83.71,
       "words": [
         {
           "sentence": "c92-st10-s01",
@@ -2219,9 +2220,9 @@
       "src": "audio/clips/SOLT_C092_V02_C92-ST11-S01_ROBERTO_42c8d798252d.mp3",
       "original_duration": 12.971,
       "trim_start": 0.0,
-      "trim_end": 12.971,
-      "duration": 12.971,
-      "offset": 163.923,
+      "trim_end": 12.88,
+      "duration": 12.88,
+      "offset": 94.55,
       "words": [
         {
           "sentence": "c92-st11-s01",

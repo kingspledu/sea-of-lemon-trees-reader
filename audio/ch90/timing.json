@@ -1,9 +1,10 @@
 {
   "chapter": 90,
   "title": "PAPÁ IS POINTING",
-  "duration": 93.669,
+  "duration": 71.94,
   "timing_coverage": 0.9932,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 732,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST01-S01_ROBERTO_6efdf87fd792.mp3",
       "original_duration": 8.171,
       "trim_start": 0.0,
-      "trim_end": 8.171,
-      "duration": 8.171,
+      "trim_end": 8.12,
+      "duration": 8.12,
       "offset": 0.0,
       "words": [
         {
@@ -209,9 +210,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST02-S01_ROBERTO_eecd05ffb932.mp3",
       "original_duration": 8.731,
       "trim_start": 0.0,
-      "trim_end": 8.7,
-      "duration": 8.7,
-      "offset": 8.171,
+      "trim_end": 1.82,
+      "duration": 1.82,
+      "offset": 8.12,
       "words": [
         {
           "sentence": "c90-st02-s01",
@@ -257,10 +258,10 @@
       "text": "Hola, Ursino y Roberto, ¿qué tal?",
       "src": "audio/clips/SOLT_C090_V02_C90-ST02-S02_ANASTACIO_2fe646b9c664.mp3",
       "original_duration": 10.971,
-      "trim_start": 0.21,
-      "trim_end": 10.971,
-      "duration": 10.761,
-      "offset": 16.871,
+      "trim_start": 0.0,
+      "trim_end": 3.98,
+      "duration": 3.98,
+      "offset": 9.94,
       "words": [
         {
           "sentence": "c90-st02-s02",
@@ -331,9 +332,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST03-S01_ROBERTO_b95b811b9c9c.mp3",
       "original_duration": 9.131,
       "trim_start": 0.0,
-      "trim_end": 9.131,
-      "duration": 9.131,
-      "offset": 27.632,
+      "trim_end": 8.74,
+      "duration": 8.74,
+      "offset": 13.92,
       "words": [
         {
           "sentence": "c90-st03-s01",
@@ -459,9 +460,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST04-S01_ROBERTO_1af679c47414.mp3",
       "original_duration": 16.211,
       "trim_start": 0.0,
-      "trim_end": 16.211,
-      "duration": 16.211,
-      "offset": 36.763,
+      "trim_end": 15.72,
+      "duration": 15.72,
+      "offset": 22.66,
       "words": [
         {
           "sentence": "c90-st04-s01",
@@ -780,9 +781,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST05-S01_ANASTACIO_2807cd7c644f.mp3",
       "original_duration": 12.851,
       "trim_start": 0.0,
-      "trim_end": 12.851,
-      "duration": 12.851,
-      "offset": 52.974,
+      "trim_end": 12.62,
+      "duration": 12.62,
+      "offset": 38.38,
       "words": [
         {
           "sentence": "c90-st05-s01",
@@ -941,9 +942,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST06-S01_ROBERTO_abda8974e73e.mp3",
       "original_duration": 6.891,
       "trim_start": 0.0,
-      "trim_end": 6.891,
-      "duration": 6.891,
-      "offset": 65.825,
+      "trim_end": 6.62,
+      "duration": 6.62,
+      "offset": 51.0,
       "words": [
         {
           "sentence": "c90-st06-s01",
@@ -1126,9 +1127,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST07-S01_ROBERTO_f6b624cec9a2.mp3",
       "original_duration": 7.251,
       "trim_start": 0.0,
-      "trim_end": 7.251,
-      "duration": 7.251,
-      "offset": 72.716,
+      "trim_end": 7.0,
+      "duration": 7.0,
+      "offset": 57.62,
       "words": [
         {
           "sentence": "c90-st07-s01",
@@ -1247,9 +1248,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST08-S01_ROBERTO_f5161d71297d.mp3",
       "original_duration": 4.011,
       "trim_start": 0.0,
-      "trim_end": 4.011,
-      "duration": 4.011,
-      "offset": 79.967,
+      "trim_end": 3.86,
+      "duration": 3.86,
+      "offset": 64.62,
       "words": [
         {
           "sentence": "c90-st08-s01",
@@ -1336,9 +1337,9 @@
       "src": "audio/clips/SOLT_C090_V02_C90-ST09-S01_ROBERTO_9ef718e54f80.mp3",
       "original_duration": 9.691,
       "trim_start": 0.0,
-      "trim_end": 9.691,
-      "duration": 9.691,
-      "offset": 83.978,
+      "trim_end": 3.46,
+      "duration": 3.46,
+      "offset": 68.48,
       "words": [
         {
           "sentence": "c90-st09-s01",

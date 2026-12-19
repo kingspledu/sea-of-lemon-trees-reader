@@ -1,9 +1,10 @@
 {
   "chapter": 134,
   "title": "THE MAN IN THE GRAY SUIT",
-  "duration": 43.191,
+  "duration": 10.38,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 1129,
@@ -24,105 +25,105 @@
       "src": "audio/clips/SOLT_C134_V02_C134-ST01-S01_ROBERTO_e7608bca215b.mp3",
       "original_duration": 21.651,
       "trim_start": 0.0,
-      "trim_end": 21.57,
-      "duration": 21.57,
+      "trim_end": 4.74,
+      "duration": 4.74,
       "offset": 0.0,
       "words": [
         {
           "sentence": "c134-st01-s01",
           "word": 0,
           "text": "THE",
-          "start": 0.14,
-          "end": 1.788,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.719
         },
         {
           "sentence": "c134-st01-s01",
           "word": 1,
           "text": "MAN",
-          "start": 1.788,
-          "end": 3.437,
-          "prob": 0.5
+          "start": 0.44,
+          "end": 0.86,
+          "prob": 0.968
         },
         {
           "sentence": "c134-st01-s01",
           "word": 2,
           "text": "IN",
-          "start": 3.437,
-          "end": 4.536,
-          "prob": 0.5
+          "start": 0.86,
+          "end": 1.22,
+          "prob": 0.997
         },
         {
           "sentence": "c134-st01-s01",
           "word": 3,
           "text": "THE",
-          "start": 4.536,
-          "end": 6.184,
-          "prob": 0.5
+          "start": 1.22,
+          "end": 1.42,
+          "prob": 0.984
         },
         {
           "sentence": "c134-st01-s01",
           "word": 4,
           "text": "GRAY",
-          "start": 6.184,
-          "end": 8.382,
-          "prob": 0.5
+          "start": 1.42,
+          "end": 1.74,
+          "prob": 0.596
         },
         {
           "sentence": "c134-st01-s01",
           "word": 5,
           "text": "SUIT",
-          "start": 8.382,
-          "end": 10.58,
-          "prob": 0.5
+          "start": 1.74,
+          "end": 2.24,
+          "prob": 0.994
         },
         {
           "sentence": "c134-st01-s01",
           "word": 6,
           "text": "is",
-          "start": 10.58,
-          "end": 11.679,
-          "prob": 0.5
+          "start": 2.24,
+          "end": 2.74,
+          "prob": 0.977
         },
         {
           "sentence": "c134-st01-s01",
           "word": 7,
           "text": "still",
-          "start": 11.679,
-          "end": 14.427,
-          "prob": 0.5
+          "start": 2.74,
+          "end": 3.38,
+          "prob": 0.999
         },
         {
           "sentence": "c134-st01-s01",
           "word": 8,
           "text": "not",
-          "start": 14.427,
-          "end": 16.075,
-          "prob": 0.5
+          "start": 3.38,
+          "end": 3.62,
+          "prob": 0.999
         },
         {
           "sentence": "c134-st01-s01",
           "word": 9,
           "text": "done",
-          "start": 16.075,
-          "end": 18.273,
-          "prob": 0.5
+          "start": 3.62,
+          "end": 3.94,
+          "prob": 0.997
         },
         {
           "sentence": "c134-st01-s01",
           "word": 10,
           "text": "with",
-          "start": 18.273,
-          "end": 20.471,
-          "prob": 0.5
+          "start": 3.94,
+          "end": 4.18,
+          "prob": 0.999
         },
         {
           "sentence": "c134-st01-s01",
           "word": 11,
           "text": "us",
-          "start": 20.471,
-          "end": 21.57,
-          "prob": 0.5
+          "start": 4.18,
+          "end": 4.58,
+          "prob": 0.999
         }
       ]
     },
@@ -144,90 +145,90 @@
       "text": "Another, smaller round of letters arrive to a select few.",
       "src": "audio/clips/SOLT_C134_V02_C134-ST01-S02_ROBERTO_a0974e8ff481.mp3",
       "original_duration": 21.811,
-      "trim_start": 0.19,
-      "trim_end": 21.811,
-      "duration": 21.621,
-      "offset": 21.57,
+      "trim_start": 0.0,
+      "trim_end": 5.64,
+      "duration": 5.64,
+      "offset": 4.74,
       "words": [
         {
           "sentence": "c134-st01-s02",
           "word": 0,
           "text": "Another",
-          "start": 0.19,
-          "end": 3.474,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.857
         },
         {
           "sentence": "c134-st01-s02",
           "word": 1,
           "text": "smaller",
-          "start": 3.474,
-          "end": 6.758,
-          "prob": 0.5
+          "start": 1.28,
+          "end": 1.94,
+          "prob": 0.98
         },
         {
           "sentence": "c134-st01-s02",
           "word": 2,
           "text": "round",
-          "start": 6.758,
-          "end": 9.103,
-          "prob": 0.5
+          "start": 1.94,
+          "end": 2.44,
+          "prob": 0.426
         },
         {
           "sentence": "c134-st01-s02",
           "word": 3,
           "text": "of",
-          "start": 9.103,
-          "end": 10.042,
-          "prob": 0.5
+          "start": 2.44,
+          "end": 2.72,
+          "prob": 0.954
         },
         {
           "sentence": "c134-st01-s02",
           "word": 4,
           "text": "letters",
-          "start": 10.042,
-          "end": 13.326,
-          "prob": 0.5
+          "start": 2.72,
+          "end": 3.12,
+          "prob": 0.999
         },
         {
           "sentence": "c134-st01-s02",
           "word": 5,
           "text": "arrive",
-          "start": 13.326,
-          "end": 16.14,
-          "prob": 0.5
+          "start": 3.12,
+          "end": 3.8,
+          "prob": 0.481
         },
         {
           "sentence": "c134-st01-s02",
           "word": 6,
           "text": "to",
-          "start": 16.14,
-          "end": 17.079,
-          "prob": 0.5
+          "start": 3.8,
+          "end": 4.18,
+          "prob": 0.997
         },
         {
           "sentence": "c134-st01-s02",
           "word": 7,
           "text": "a",
-          "start": 17.079,
-          "end": 17.548,
-          "prob": 0.5
+          "start": 4.18,
+          "end": 4.32,
+          "prob": 0.975
         },
         {
           "sentence": "c134-st01-s02",
           "word": 8,
           "text": "select",
-          "start": 17.548,
-          "end": 20.363,
-          "prob": 0.5
+          "start": 4.32,
+          "end": 4.8,
+          "prob": 0.97
         },
         {
           "sentence": "c134-st01-s02",
           "word": 9,
           "text": "few",
-          "start": 20.363,
-          "end": 21.77,
-          "prob": 0.5
+          "start": 4.8,
+          "end": 5.48,
+          "prob": 0.945
         }
       ]
     }

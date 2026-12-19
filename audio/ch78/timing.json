@@ -1,9 +1,10 @@
 {
   "chapter": 78,
   "title": "MR. GREEN’S SHOULDERS HUNCH",
-  "duration": 43.818,
+  "duration": 22.428,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 644,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C78_V02_0644_S373_ROBERTO_1751f83997d0.mp3",
       "original_duration": 22.56,
       "trim_start": 0.0,
-      "trim_end": 22.29,
-      "duration": 22.29,
+      "trim_end": 0.9,
+      "duration": 0.9,
       "offset": 0.0,
       "words": [
         {
@@ -59,7 +60,7 @@
       "trim_start": 0.24,
       "trim_end": 6.144,
       "duration": 5.904,
-      "offset": 22.29,
+      "offset": 0.9,
       "words": [
         {
           "sentence": "c78-st01-s02",
@@ -212,7 +213,7 @@
       "trim_start": 0.0,
       "trim_end": 2.04,
       "duration": 2.04,
-      "offset": 28.194,
+      "offset": 6.804,
       "words": [
         {
           "sentence": "c78-st02-s01",
@@ -277,7 +278,7 @@
       "trim_start": 0.0,
       "trim_end": 2.88,
       "duration": 2.88,
-      "offset": 30.234,
+      "offset": 8.844,
       "words": [
         {
           "sentence": "c78-st03-s01",
@@ -342,7 +343,7 @@
       "trim_start": 0.0,
       "trim_end": 6.432,
       "duration": 6.432,
-      "offset": 33.114,
+      "offset": 11.724,
       "words": [
         {
           "sentence": "c78-st04-s01",
@@ -471,7 +472,7 @@
       "trim_start": 0.0,
       "trim_end": 1.872,
       "duration": 1.872,
-      "offset": 39.546,
+      "offset": 18.156,
       "words": [
         {
           "sentence": "c78-st05-s01",
@@ -528,7 +529,7 @@
       "trim_start": 0.0,
       "trim_end": 2.4,
       "duration": 2.4,
-      "offset": 41.418,
+      "offset": 20.028,
       "words": [
         {
           "sentence": "c78-st06-s01",

@@ -1,9 +1,10 @@
 {
   "chapter": 110,
   "title": "THE LAWYERS",
-  "duration": 176.802,
+  "duration": 90.12,
   "timing_coverage": 0.9681,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 929,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST01-S01_ROBERTO_ad8d4cd89394.mp3",
       "original_duration": 9.171,
       "trim_start": 0.0,
-      "trim_end": 9.171,
-      "duration": 9.171,
+      "trim_end": 8.98,
+      "duration": 8.98,
       "offset": 0.0,
       "words": [
         {
@@ -193,9 +194,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST02-S01_ROBERTO_9e942f7b9bae.mp3",
       "original_duration": 6.011,
       "trim_start": 0.0,
-      "trim_end": 6.011,
-      "duration": 6.011,
-      "offset": 9.171,
+      "trim_end": 5.86,
+      "duration": 5.86,
+      "offset": 8.98,
       "words": [
         {
           "sentence": "c110-st02-s01",
@@ -338,9 +339,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST03-S01_ROBERTO_fc88d558a9d0.mp3",
       "original_duration": 5.931,
       "trim_start": 0.0,
-      "trim_end": 5.931,
-      "duration": 5.931,
-      "offset": 15.182,
+      "trim_end": 5.8,
+      "duration": 5.8,
+      "offset": 14.84,
       "words": [
         {
           "sentence": "c110-st03-s01",
@@ -491,9 +492,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST04-S01_ROBERTO_214e99fd11ac.mp3",
       "original_duration": 5.091,
       "trim_start": 0.0,
-      "trim_end": 5.091,
-      "duration": 5.091,
-      "offset": 21.113,
+      "trim_end": 4.94,
+      "duration": 4.94,
+      "offset": 20.64,
       "words": [
         {
           "sentence": "c110-st04-s01",
@@ -588,9 +589,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST05-S01_ROBERTO_76e134855ced.mp3",
       "original_duration": 12.291,
       "trim_start": 0.0,
-      "trim_end": 12.291,
-      "duration": 12.291,
-      "offset": 26.204,
+      "trim_end": 4.4,
+      "duration": 4.4,
+      "offset": 25.58,
       "words": [
         {
           "sentence": "c110-st05-s01",
@@ -700,10 +701,10 @@
       "text": "Words I have never heard like: brief, deposition, prosecutor, addendums.",
       "src": "audio/clips/SOLT_C110_V02_C110-ST06-S01_ROBERTO_8dfab32131ef.mp3",
       "original_duration": 25.011,
-      "trim_start": 0.0,
-      "trim_end": 25.011,
-      "duration": 25.011,
-      "offset": 38.495,
+      "trim_start": 1.02,
+      "trim_end": 8.66,
+      "duration": 7.64,
+      "offset": 29.98,
       "words": [
         {
           "sentence": "c110-st06-s01",
@@ -800,9 +801,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST07-S01_ROBERTO_159f0f55c906.mp3",
       "original_duration": 14.731,
       "trim_start": 0.0,
-      "trim_end": 14.731,
-      "duration": 14.731,
-      "offset": 63.506,
+      "trim_end": 14.52,
+      "duration": 14.52,
+      "offset": 37.62,
       "words": [
         {
           "sentence": "c110-st07-s01",
@@ -1048,10 +1049,10 @@
       "text": "Roberto, we have all agreed you are going to be the lead codefendant . . .",
       "src": "audio/clips/SOLT_C110_V02_C110-ST07-S02_MR_NOON_7fdf2f27138a.mp3",
       "original_duration": 6.691,
-      "trim_start": 0.2,
-      "trim_end": 6.691,
-      "duration": 6.491,
-      "offset": 78.237,
+      "trim_start": 0.0,
+      "trim_end": 6.46,
+      "duration": 6.46,
+      "offset": 52.14,
       "words": [
         {
           "sentence": "c110-st07-s02",
@@ -1178,9 +1179,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST08-S01_ROBERTO_2e68c31ea09c.mp3",
       "original_duration": 4.211,
       "trim_start": 0.0,
-      "trim_end": 4.07,
-      "duration": 4.07,
-      "offset": 84.728,
+      "trim_end": 3.82,
+      "duration": 3.82,
+      "offset": 58.6,
       "words": [
         {
           "sentence": "c110-st08-s01",
@@ -1274,10 +1275,10 @@
       "text": "They can also read minds because then they say,",
       "src": "audio/clips/SOLT_C110_V02_C110-ST08-S02_ROBERTO_b482376f9a5b.mp3",
       "original_duration": 18.131,
-      "trim_start": 0.23,
-      "trim_end": 18.09,
-      "duration": 17.86,
-      "offset": 88.798,
+      "trim_start": 0.0,
+      "trim_end": 4.16,
+      "duration": 4.16,
+      "offset": 62.42,
       "words": [
         {
           "sentence": "c110-st08-s02",
@@ -1371,10 +1372,10 @@
       "text": "That means you will represent all the other Mexican students in court, do you understand?",
       "src": "audio/clips/SOLT_C110_V02_C110-ST08-S03_MR_NOON_b86dec1107fc.mp3",
       "original_duration": 7.771,
-      "trim_start": 0.2,
-      "trim_end": 7.771,
-      "duration": 7.571,
-      "offset": 106.658,
+      "trim_start": 0.0,
+      "trim_end": 7.4,
+      "duration": 7.4,
+      "offset": 66.58,
       "words": [
         {
           "sentence": "c110-st08-s03",
@@ -1517,9 +1518,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST09-S01_ROBERTO_5fbfd80ae762.mp3",
       "original_duration": 17.571,
       "trim_start": 0.0,
-      "trim_end": 17.54,
-      "duration": 17.54,
-      "offset": 114.229,
+      "trim_end": 0.86,
+      "duration": 0.86,
+      "offset": 73.98,
       "words": [
         {
           "sentence": "c110-st09-s01",
@@ -1557,10 +1558,10 @@
       "text": "I understand.",
       "src": "audio/clips/SOLT_C110_V02_C110-ST09-S02_ROBERTO_3488363ae6e9.mp3",
       "original_duration": 30.691,
-      "trim_start": 0.2,
-      "trim_end": 30.691,
-      "duration": 30.491,
-      "offset": 131.769,
+      "trim_start": 0.0,
+      "trim_end": 1.24,
+      "duration": 1.24,
+      "offset": 74.84,
       "words": [
         {
           "sentence": "c110-st09-s02",
@@ -1599,9 +1600,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST10-S01_ROBERTO_0c6ceb6cb24e.mp3",
       "original_duration": 4.571,
       "trim_start": 0.0,
-      "trim_end": 4.571,
-      "duration": 4.571,
-      "offset": 162.26,
+      "trim_end": 4.28,
+      "duration": 4.28,
+      "offset": 76.08,
       "words": [
         {
           "sentence": "c110-st10-s01",
@@ -1688,9 +1689,9 @@
       "src": "audio/clips/SOLT_C110_V02_C110-ST11-S01_ROBERTO_7c0f4de8827d.mp3",
       "original_duration": 9.971,
       "trim_start": 0.0,
-      "trim_end": 9.971,
-      "duration": 9.971,
-      "offset": 166.831,
+      "trim_end": 9.76,
+      "duration": 9.76,
+      "offset": 80.36,
       "words": [
         {
           "sentence": "c110-st11-s01",

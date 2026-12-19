@@ -4,6 +4,7 @@
   "duration": 50.86,
   "timing_coverage": 0.9913,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 417,

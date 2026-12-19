@@ -1,9 +1,10 @@
 {
   "chapter": 89,
   "title": "SEÑOR GONZÁLEZ AND ANTONIO",
-  "duration": 215.629,
+  "duration": 67.001,
   "timing_coverage": 0.9839,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 717,
@@ -23,9 +24,9 @@
       "text": "SEÑOR GONZÁLEZ AND ANTONIO walk north.",
       "src": "audio/clips/SOLT_C089_V02_C89-ST01-S01_ROBERTO_dee1d48708f5.mp3",
       "original_duration": 4.931,
-      "trim_start": 0.0,
-      "trim_end": 4.61,
-      "duration": 4.61,
+      "trim_start": 0.61,
+      "trim_end": 4.44,
+      "duration": 3.83,
       "offset": 0.0,
       "words": [
         {
@@ -94,10 +95,10 @@
       "text": "Papá and I head to the south side of la colonia.",
       "src": "audio/clips/SOLT_C089_V02_C89-ST01-S02_ROBERTO_ca5ad83f1f62.mp3",
       "original_duration": 4.371,
-      "trim_start": 0.28,
-      "trim_end": 4.371,
-      "duration": 4.091,
-      "offset": 4.61,
+      "trim_start": 0.0,
+      "trim_end": 4.22,
+      "duration": 4.22,
+      "offset": 3.83,
       "words": [
         {
           "sentence": "c89-st01-s02",
@@ -208,9 +209,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST02-S01_ROBERTO_5b2334444ac3.mp3",
       "original_duration": 6.251,
       "trim_start": 0.0,
-      "trim_end": 6.251,
-      "duration": 6.251,
-      "offset": 8.701,
+      "trim_end": 6.06,
+      "duration": 6.06,
+      "offset": 8.05,
       "words": [
         {
           "sentence": "c89-st02-s01",
@@ -329,9 +330,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST03-S01_ROBERTO_c9fdb6a4f151.mp3",
       "original_duration": 79.331,
       "trim_start": 0.0,
-      "trim_end": 79.03,
-      "duration": 79.03,
-      "offset": 14.952,
+      "trim_end": 4.34,
+      "duration": 4.34,
+      "offset": 14.11,
       "words": [
         {
           "sentence": "c89-st03-s01",
@@ -417,10 +418,10 @@
       "text": "Sometimes, they do not answer at all.",
       "src": "audio/clips/SOLT_C089_V02_C89-ST03-S02_ROBERTO_a650707d13b7.mp3",
       "original_duration": 17.171,
-      "trim_start": 0.23,
-      "trim_end": 17.171,
-      "duration": 16.941,
-      "offset": 93.982,
+      "trim_start": 0.0,
+      "trim_end": 3.28,
+      "duration": 3.28,
+      "offset": 18.45,
       "words": [
         {
           "sentence": "c89-st03-s02",
@@ -499,9 +500,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST04-S01_ROBERTO_1f75acf594c7.mp3",
       "original_duration": 11.491,
       "trim_start": 0.0,
-      "trim_end": 11.41,
-      "duration": 11.41,
-      "offset": 110.923,
+      "trim_end": 3.52,
+      "duration": 3.52,
+      "offset": 21.73,
       "words": [
         {
           "sentence": "c89-st04-s01",
@@ -579,10 +580,10 @@
       "text": "Do you really think we can do this?",
       "src": "audio/clips/SOLT_C089_V02_C89-ST04-S02_NEIGHBOR_COLONIA_df8e0120e4ed.mp3",
       "original_duration": 7.651,
-      "trim_start": 0.18,
-      "trim_end": 7.651,
-      "duration": 7.471,
-      "offset": 122.333,
+      "trim_start": 4.28,
+      "trim_end": 7.44,
+      "duration": 3.16,
+      "offset": 25.25,
       "words": [
         {
           "sentence": "c89-st04-s02",
@@ -669,9 +670,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST05-S01_ROBERTO_dfeef3f0db64.mp3",
       "original_duration": 26.091,
       "trim_start": 0.0,
-      "trim_end": 26.091,
-      "duration": 26.091,
-      "offset": 129.804,
+      "trim_end": 2.54,
+      "duration": 2.54,
+      "offset": 28.41,
       "words": [
         {
           "sentence": "c89-st05-s01",
@@ -734,9 +735,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST06-S01_ROBERTO_5834cf2a0c30.mp3",
       "original_duration": 15.091,
       "trim_start": 0.0,
-      "trim_end": 15.07,
-      "duration": 15.07,
-      "offset": 155.895,
+      "trim_end": 15.091,
+      "duration": 15.091,
+      "offset": 30.95,
       "words": [
         {
           "sentence": "c89-st06-s01",
@@ -878,10 +879,10 @@
       "text": "Mamá and my sisters are baking an enormous rosca!",
       "src": "audio/clips/SOLT_C089_V02_C89-ST06-S02_ROBERTO_9ab5e903281a.mp3",
       "original_duration": 4.531,
-      "trim_start": 0.17,
-      "trim_end": 4.531,
-      "duration": 4.361,
-      "offset": 170.965,
+      "trim_start": 0.0,
+      "trim_end": 4.42,
+      "duration": 4.42,
+      "offset": 46.041,
       "words": [
         {
           "sentence": "c89-st06-s02",
@@ -976,9 +977,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST07-S01_ROBERTO_ceff2ba70f09.mp3",
       "original_duration": 5.011,
       "trim_start": 0.0,
-      "trim_end": 4.97,
-      "duration": 4.97,
-      "offset": 175.326,
+      "trim_end": 4.84,
+      "duration": 4.84,
+      "offset": 50.461,
       "words": [
         {
           "sentence": "c89-st07-s01",
@@ -1064,10 +1065,10 @@
       "text": "We’ll see what you have to say.",
       "src": "audio/clips/SOLT_C089_V02_C89-ST07-S02_NEIGHBOR_COLONIA_bad820a67dbf.mp3",
       "original_duration": 8.451,
-      "trim_start": 0.19,
-      "trim_end": 8.451,
-      "duration": 8.261,
-      "offset": 180.296,
+      "trim_start": 0.0,
+      "trim_end": 2.26,
+      "duration": 2.26,
+      "offset": 55.301,
       "words": [
         {
           "sentence": "c89-st07-s02",
@@ -1146,9 +1147,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST08-S01_ROBERTO_5840c4b90a40.mp3",
       "original_duration": 16.491,
       "trim_start": 0.0,
-      "trim_end": 16.49,
-      "duration": 16.49,
-      "offset": 188.557,
+      "trim_end": 2.4,
+      "duration": 2.4,
+      "offset": 57.561,
       "words": [
         {
           "sentence": "c89-st08-s01",
@@ -1202,10 +1203,10 @@
       "text": "You have good instincts, mijo.",
       "src": "audio/clips/SOLT_C089_V02_C89-ST08-S02_PAPA_399375058ecd.mp3",
       "original_duration": 6.051,
-      "trim_start": 0.2,
-      "trim_end": 6.051,
-      "duration": 5.851,
-      "offset": 205.047,
+      "trim_start": 0.0,
+      "trim_end": 2.5,
+      "duration": 2.5,
+      "offset": 59.961,
       "words": [
         {
           "sentence": "c89-st08-s02",
@@ -1268,9 +1269,9 @@
       "src": "audio/clips/SOLT_C089_V02_C89-ST09-S01_ROBERTO_a2ab729a83c8.mp3",
       "original_duration": 4.731,
       "trim_start": 0.0,
-      "trim_end": 4.731,
-      "duration": 4.731,
-      "offset": 210.898,
+      "trim_end": 4.54,
+      "duration": 4.54,
+      "offset": 62.461,
       "words": [
         {
           "sentence": "c89-st09-s01",

@@ -1,9 +1,10 @@
 {
   "chapter": 88,
   "title": "PAPÁ HOLDS A NAIL BETWEEN HIS TEETH",
-  "duration": 179.655,
+  "duration": 92.65,
   "timing_coverage": 0.9845,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 692,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST01-S01_ROBERTO_ac74fd38f3ad.mp3",
       "original_duration": 7.171,
       "trim_start": 0.0,
-      "trim_end": 7.171,
-      "duration": 7.171,
+      "trim_end": 6.76,
+      "duration": 6.76,
       "offset": 0.0,
       "words": [
         {
@@ -177,9 +178,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST02-S01_ROBERTO_6ffc253202ee.mp3",
       "original_duration": 8.971,
       "trim_start": 0.0,
-      "trim_end": 8.971,
-      "duration": 8.971,
-      "offset": 7.171,
+      "trim_end": 8.86,
+      "duration": 8.86,
+      "offset": 6.76,
       "words": [
         {
           "sentence": "c88-st02-s01",
@@ -354,9 +355,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST03-S01_ROBERTO_9cab6f06f3f0.mp3",
       "original_duration": 2.731,
       "trim_start": 0.0,
-      "trim_end": 2.5,
-      "duration": 2.5,
-      "offset": 16.142,
+      "trim_end": 2.44,
+      "duration": 2.44,
+      "offset": 15.62,
       "words": [
         {
           "sentence": "c88-st03-s01",
@@ -410,10 +411,10 @@
       "text": "tap tap.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST03-S02_ROBERTO_c3dc2862468c.mp3",
       "original_duration": 2.331,
-      "trim_start": 0.28,
-      "trim_end": 2.04,
-      "duration": 1.76,
-      "offset": 18.642,
+      "trim_start": 0.0,
+      "trim_end": 1.78,
+      "duration": 1.78,
+      "offset": 18.06,
       "words": [
         {
           "sentence": "c88-st03-s02",
@@ -451,10 +452,10 @@
       "text": "Bien hecho,",
       "src": "audio/clips/SOLT_C088_V02_C88-ST03-S03_SENOR_GONZALEZ_ec7f1c931521.mp3",
       "original_duration": 15.851,
-      "trim_start": 0.16,
-      "trim_end": 15.851,
-      "duration": 15.691,
-      "offset": 20.402,
+      "trim_start": 0.0,
+      "trim_end": 1.3,
+      "duration": 1.3,
+      "offset": 19.84,
       "words": [
         {
           "sentence": "c88-st03-s03",
@@ -492,10 +493,10 @@
       "text": "says a voice behind us.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST03-S04_ROBERTO_4f5bc8401b95.mp3",
       "original_duration": 14.891,
-      "trim_start": 0.15,
-      "trim_end": 14.891,
-      "duration": 14.741,
-      "offset": 36.093,
+      "trim_start": 0.0,
+      "trim_end": 2.04,
+      "duration": 2.04,
+      "offset": 21.14,
       "words": [
         {
           "sentence": "c88-st03-s04",
@@ -558,9 +559,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST04-S01_ROBERTO_37f796007581.mp3",
       "original_duration": 4.571,
       "trim_start": 0.0,
-      "trim_end": 4.571,
-      "duration": 4.571,
-      "offset": 50.834,
+      "trim_end": 4.52,
+      "duration": 4.52,
+      "offset": 23.18,
       "words": [
         {
           "sentence": "c88-st04-s01",
@@ -663,9 +664,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST05-S01_ROBERTO_859332219a06.mp3",
       "original_duration": 6.331,
       "trim_start": 0.0,
-      "trim_end": 5.99,
-      "duration": 5.99,
-      "offset": 55.405,
+      "trim_end": 5.84,
+      "duration": 5.84,
+      "offset": 27.7,
       "words": [
         {
           "sentence": "c88-st05-s01",
@@ -775,10 +776,10 @@
       "text": "He shakes Papá’s hand, Antonio’s, then mine.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST05-S02_ROBERTO_d083b932db18.mp3",
       "original_duration": 4.051,
-      "trim_start": 0.22,
-      "trim_end": 4.04,
-      "duration": 3.82,
-      "offset": 61.395,
+      "trim_start": 0.0,
+      "trim_end": 3.92,
+      "duration": 3.92,
+      "offset": 33.54,
       "words": [
         {
           "sentence": "c88-st05-s02",
@@ -856,10 +857,10 @@
       "text": "Ursino, we need to spread word about the meeting,",
       "src": "audio/clips/SOLT_C088_V02_C88-ST05-S03_SENOR_GONZALEZ_6973515fe0dd.mp3",
       "original_duration": 4.971,
-      "trim_start": 0.2,
-      "trim_end": 4.53,
-      "duration": 4.33,
-      "offset": 65.215,
+      "trim_start": 0.0,
+      "trim_end": 4.38,
+      "duration": 4.38,
+      "offset": 37.46,
       "words": [
         {
           "sentence": "c88-st05-s03",
@@ -953,10 +954,10 @@
       "text": "he says.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST05-S04_ROBERTO_45a3a5105db1.mp3",
       "original_duration": 7.171,
-      "trim_start": 0.23,
-      "trim_end": 7.171,
-      "duration": 6.941,
-      "offset": 69.545,
+      "trim_start": 0.0,
+      "trim_end": 0.96,
+      "duration": 0.96,
+      "offset": 41.84,
       "words": [
         {
           "sentence": "c88-st05-s04",
@@ -995,9 +996,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST06-S01_ROBERTO_47f862147a08.mp3",
       "original_duration": 2.771,
       "trim_start": 0.0,
-      "trim_end": 2.62,
-      "duration": 2.62,
-      "offset": 76.486,
+      "trim_end": 2.38,
+      "duration": 2.38,
+      "offset": 42.8,
       "words": [
         {
           "sentence": "c88-st06-s01",
@@ -1051,10 +1052,10 @@
       "text": "They already understand, but I do not.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST06-S02_ROBERTO_b87db6f6fce1.mp3",
       "original_duration": 4.851,
-      "trim_start": 0.22,
-      "trim_end": 4.851,
-      "duration": 4.631,
-      "offset": 79.106,
+      "trim_start": 0.0,
+      "trim_end": 4.02,
+      "duration": 4.02,
+      "offset": 45.18,
       "words": [
         {
           "sentence": "c88-st06-s02",
@@ -1133,9 +1134,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST07-S01_ROBERTO_cf3372118a33.mp3",
       "original_duration": 4.851,
       "trim_start": 0.0,
-      "trim_end": 4.84,
-      "duration": 4.84,
-      "offset": 83.737,
+      "trim_end": 1.22,
+      "duration": 1.22,
+      "offset": 49.2,
       "words": [
         {
           "sentence": "c88-st07-s01",
@@ -1173,10 +1174,10 @@
       "text": "I ask.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST07-S02_ROBERTO_6841d776a4ce.mp3",
       "original_duration": 6.371,
-      "trim_start": 0.2,
-      "trim_end": 6.371,
-      "duration": 6.171,
-      "offset": 88.577,
+      "trim_start": 0.0,
+      "trim_end": 1.18,
+      "duration": 1.18,
+      "offset": 50.42,
       "words": [
         {
           "sentence": "c88-st07-s02",
@@ -1214,10 +1215,10 @@
       "text": "On how we’re going to get you kids back to school,",
       "src": "audio/clips/SOLT_C088_V02_C88-ST07-S03_SENOR_GONZALEZ_418341ac4f8f.mp3",
       "original_duration": 4.531,
-      "trim_start": 0.24,
-      "trim_end": 4.5,
-      "duration": 4.26,
-      "offset": 94.748,
+      "trim_start": 0.0,
+      "trim_end": 4.28,
+      "duration": 4.28,
+      "offset": 51.6,
       "words": [
         {
           "sentence": "c88-st07-s03",
@@ -1327,10 +1328,10 @@
       "text": "says Señor González.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST07-S04_ROBERTO_f93c44402f57.mp3",
       "original_duration": 16.171,
-      "trim_start": 0.13,
-      "trim_end": 16.171,
-      "duration": 16.041,
-      "offset": 99.008,
+      "trim_start": 0.0,
+      "trim_end": 1.86,
+      "duration": 1.86,
+      "offset": 55.88,
       "words": [
         {
           "sentence": "c88-st07-s04",
@@ -1377,9 +1378,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST08-S01_ROBERTO_292261cc6af5.mp3",
       "original_duration": 12.091,
       "trim_start": 0.0,
-      "trim_end": 12.091,
-      "duration": 12.091,
-      "offset": 115.049,
+      "trim_end": 11.76,
+      "duration": 11.76,
+      "offset": 57.74,
       "words": [
         {
           "sentence": "c88-st08-s01",
@@ -1618,9 +1619,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST09-S01_ROBERTO_9adc001f7e06.mp3",
       "original_duration": 6.051,
       "trim_start": 0.0,
-      "trim_end": 6.051,
-      "duration": 6.051,
-      "offset": 127.14,
+      "trim_end": 5.64,
+      "duration": 5.64,
+      "offset": 69.5,
       "words": [
         {
           "sentence": "c88-st09-s01",
@@ -1754,10 +1755,10 @@
       "text": "More than anything, I want to go back.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST10-S01_ROBERTO_0bf4aec44397.mp3",
       "original_duration": 13.651,
-      "trim_start": 0.0,
-      "trim_end": 13.61,
-      "duration": 13.61,
-      "offset": 133.191,
+      "trim_start": 2.23,
+      "trim_end": 5.72,
+      "duration": 3.49,
+      "offset": 75.14,
       "words": [
         {
           "sentence": "c88-st10-s01",
@@ -1840,10 +1841,10 @@
       "text": "To my desk, my class, my teacher, to the life I was living before Christmas vacation.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST10-S02_ROBERTO_f1198b0b43dd.mp3",
       "original_duration": 7.851,
-      "trim_start": 0.1,
-      "trim_end": 7.851,
-      "duration": 7.751,
-      "offset": 146.801,
+      "trim_start": 0.0,
+      "trim_end": 7.46,
+      "duration": 7.46,
+      "offset": 78.63,
       "words": [
         {
           "sentence": "c88-st10-s02",
@@ -1994,9 +1995,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST11-S01_PAPA_86418fb2ea7b.mp3",
       "original_duration": 6.051,
       "trim_start": 0.0,
-      "trim_end": 6.01,
-      "duration": 6.01,
-      "offset": 154.552,
+      "trim_end": 1.84,
+      "duration": 1.84,
+      "offset": 86.09,
       "words": [
         {
           "sentence": "c88-st11-s01",
@@ -2058,10 +2059,10 @@
       "text": "asks Papá.",
       "src": "audio/clips/SOLT_C088_V02_C88-ST11-S02_ROBERTO_bd65506a26e5.mp3",
       "original_duration": 4.411,
-      "trim_start": 0.18,
-      "trim_end": 4.411,
-      "duration": 4.231,
-      "offset": 160.562,
+      "trim_start": 0.0,
+      "trim_end": 1.48,
+      "duration": 1.48,
+      "offset": 87.93,
       "words": [
         {
           "sentence": "c88-st11-s02",
@@ -2100,9 +2101,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST12-S01_ROBERTO_6284cc4c0c37.mp3",
       "original_duration": 9.651,
       "trim_start": 0.0,
-      "trim_end": 9.651,
-      "duration": 9.651,
-      "offset": 164.793,
+      "trim_end": 2.4,
+      "duration": 2.4,
+      "offset": 89.41,
       "words": [
         {
           "sentence": "c88-st12-s01",
@@ -2157,9 +2158,9 @@
       "src": "audio/clips/SOLT_C088_V02_C88-ST13-S01_ROBERTO_4eb6d430ef54.mp3",
       "original_duration": 5.211,
       "trim_start": 0.0,
-      "trim_end": 5.211,
-      "duration": 5.211,
-      "offset": 174.444,
+      "trim_end": 0.84,
+      "duration": 0.84,
+      "offset": 91.81,
       "words": [
         {
           "sentence": "c88-st13-s01",

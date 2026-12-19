@@ -1,9 +1,10 @@
 {
   "chapter": 85,
   "title": "THE NEXT MORNING",
-  "duration": 24.124,
+  "duration": 18.02,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 674,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C085_V02_C85-ST01-S01_ROBERTO_ffeaad3ac381.mp3",
       "original_duration": 8.171,
       "trim_start": 0.0,
-      "trim_end": 8.171,
-      "duration": 8.171,
+      "trim_end": 8.02,
+      "duration": 8.02,
       "offset": 0.0,
       "words": [
         {
@@ -201,9 +202,9 @@
       "src": "audio/clips/SOLT_C085_V02_C85-ST02-S01_ROBERTO_b396ba164c29.mp3",
       "original_duration": 2.931,
       "trim_start": 0.0,
-      "trim_end": 2.931,
-      "duration": 2.931,
-      "offset": 8.171,
+      "trim_end": 2.68,
+      "duration": 2.68,
+      "offset": 8.02,
       "words": [
         {
           "sentence": "c85-st02-s01",
@@ -282,9 +283,9 @@
       "src": "audio/clips/SOLT_C085_V02_C85-ST03-S01_ROBERTO_456698278754.mp3",
       "original_duration": 8.291,
       "trim_start": 0.0,
-      "trim_end": 8.291,
-      "duration": 8.291,
-      "offset": 11.102,
+      "trim_end": 2.7,
+      "duration": 2.7,
+      "offset": 10.7,
       "words": [
         {
           "sentence": "c85-st03-s01",
@@ -355,9 +356,9 @@
       "src": "audio/clips/SOLT_C085_V02_C85-ST04-S01_ROBERTO_918864a29281.mp3",
       "original_duration": 4.731,
       "trim_start": 0.0,
-      "trim_end": 4.731,
-      "duration": 4.731,
-      "offset": 19.393,
+      "trim_end": 4.62,
+      "duration": 4.62,
+      "offset": 13.4,
       "words": [
         {
           "sentence": "c85-st04-s01",

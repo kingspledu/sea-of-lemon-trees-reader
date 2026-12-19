@@ -1,9 +1,10 @@
 {
   "chapter": 80,
   "title": "NO",
-  "duration": 39.815,
+  "duration": 33.2,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 652,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C080_V02_C80-ST01-S01_ROBERTO_fba23f851447.mp3",
       "original_duration": 9.651,
       "trim_start": 0.0,
-      "trim_end": 9.651,
-      "duration": 9.651,
+      "trim_end": 4.4,
+      "duration": 4.4,
       "offset": 0.0,
       "words": [
         {
@@ -113,9 +114,9 @@
       "src": "audio/clips/SOLT_C080_V02_C80-ST02-S01_ROBERTO_472ba7f68c85.mp3",
       "original_duration": 9.971,
       "trim_start": 0.0,
-      "trim_end": 9.971,
-      "duration": 9.971,
-      "offset": 9.651,
+      "trim_end": 9.56,
+      "duration": 9.56,
+      "offset": 4.4,
       "words": [
         {
           "sentence": "c80-st02-s01",
@@ -290,9 +291,9 @@
       "src": "audio/clips/SOLT_C080_V02_C80-ST03-S01_ROBERTO_667d6e79c7e4.mp3",
       "original_duration": 3.251,
       "trim_start": 0.0,
-      "trim_end": 3.251,
-      "duration": 3.251,
-      "offset": 19.622,
+      "trim_end": 2.74,
+      "duration": 2.74,
+      "offset": 13.96,
       "words": [
         {
           "sentence": "c80-st03-s01",
@@ -347,9 +348,9 @@
       "src": "audio/clips/SOLT_C080_V02_C80-ST04-S01_ROBERTO_5275f6be2c65.mp3",
       "original_duration": 10.811,
       "trim_start": 0.0,
-      "trim_end": 10.811,
-      "duration": 10.811,
-      "offset": 22.873,
+      "trim_end": 10.68,
+      "duration": 10.68,
+      "offset": 16.7,
       "words": [
         {
           "sentence": "c80-st04-s01",
@@ -532,9 +533,9 @@
       "src": "audio/clips/SOLT_C080_V02_C80-ST05-S01_ROBERTO_a5cf5eb981dc.mp3",
       "original_duration": 6.131,
       "trim_start": 0.0,
-      "trim_end": 6.131,
-      "duration": 6.131,
-      "offset": 33.684,
+      "trim_end": 5.82,
+      "duration": 5.82,
+      "offset": 27.38,
       "words": [
         {
           "sentence": "c80-st05-s01",

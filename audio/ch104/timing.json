@@ -1,9 +1,10 @@
 {
   "chapter": 104,
   "title": "AS THE COMITÉ FLOURISHES,",
-  "duration": 19.702,
+  "duration": 19.16,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 881,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C104_V02_C104-ST01-S01_ROBERTO_90e6079ff71b.mp3",
       "original_duration": 11.731,
       "trim_start": 0.0,
-      "trim_end": 11.731,
-      "duration": 11.731,
+      "trim_end": 11.44,
+      "duration": 11.44,
       "offset": 0.0,
       "words": [
         {
@@ -241,9 +242,9 @@
       "src": "audio/clips/SOLT_C104_V02_C104-ST02-S01_ROBERTO_597d266cd114.mp3",
       "original_duration": 7.971,
       "trim_start": 0.0,
-      "trim_end": 7.971,
-      "duration": 7.971,
-      "offset": 11.731,
+      "trim_end": 7.72,
+      "duration": 7.72,
+      "offset": 11.44,
       "words": [
         {
           "sentence": "c104-st02-s01",

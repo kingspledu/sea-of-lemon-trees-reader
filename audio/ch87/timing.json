@@ -1,9 +1,10 @@
 {
   "chapter": 87,
   "title": "THREE GIFTS,",
-  "duration": 38.255,
+  "duration": 37.48,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 687,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C087_V02_C87-ST01-S01_ROBERTO_99301017072b.mp3",
       "original_duration": 4.091,
       "trim_start": 0.0,
-      "trim_end": 4.091,
-      "duration": 4.091,
+      "trim_end": 4.04,
+      "duration": 4.04,
       "offset": 0.0,
       "words": [
         {
@@ -104,10 +105,10 @@
       "text": "Oranges, penny candy, and a wooden trompo carved by Antonio.",
       "src": "audio/clips/SOLT_C087_V02_C87-ST01-S02_ROBERTO_75605d1093c5.mp3",
       "original_duration": 6.571,
-      "trim_start": 0.24,
-      "trim_end": 6.571,
-      "duration": 6.331,
-      "offset": 4.091,
+      "trim_start": 0.0,
+      "trim_end": 6.32,
+      "duration": 6.32,
+      "offset": 4.04,
       "words": [
         {
           "sentence": "c87-st01-s02",
@@ -210,9 +211,9 @@
       "src": "audio/clips/SOLT_C087_V02_C87-ST02-S01_ROBERTO_7677d2e31aa4.mp3",
       "original_duration": 9.051,
       "trim_start": 0.0,
-      "trim_end": 9.051,
-      "duration": 9.051,
-      "offset": 10.422,
+      "trim_end": 8.7,
+      "duration": 8.7,
+      "offset": 10.36,
       "words": [
         {
           "sentence": "c87-st02-s01",
@@ -419,9 +420,9 @@
       "src": "audio/clips/SOLT_C087_V02_C87-ST03-S01_ROBERTO_dcc11bb22047.mp3",
       "original_duration": 9.651,
       "trim_start": 0.0,
-      "trim_end": 9.651,
-      "duration": 9.651,
-      "offset": 19.473,
+      "trim_end": 9.5,
+      "duration": 9.5,
+      "offset": 19.06,
       "words": [
         {
           "sentence": "c87-st03-s01",
@@ -636,9 +637,9 @@
       "src": "audio/clips/SOLT_C087_V02_C87-ST04-S01_ROBERTO_2d46ab8492db.mp3",
       "original_duration": 9.131,
       "trim_start": 0.0,
-      "trim_end": 9.131,
-      "duration": 9.131,
-      "offset": 29.124,
+      "trim_end": 8.92,
+      "duration": 8.92,
+      "offset": 28.56,
       "words": [
         {
           "sentence": "c87-st04-s01",

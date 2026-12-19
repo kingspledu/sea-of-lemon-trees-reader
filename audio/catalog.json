@@ -955,7 +955,7 @@
       "start_segment_index": 642,
       "timing": "audio/ch78/timing.json",
       "segments": 7,
-      "duration": 43.818,
+      "duration": 22.428,
       "word_timing_coverage": 1.0,
       "pages": [
         101
@@ -967,7 +967,7 @@
       "start_segment_index": 649,
       "timing": "audio/ch79/timing.json",
       "segments": 1,
-      "duration": 8.091,
+      "duration": 7.78,
       "word_timing_coverage": 1.0,
       "pages": [
         102
@@ -979,7 +979,7 @@
       "start_segment_index": 650,
       "timing": "audio/ch80/timing.json",
       "segments": 5,
-      "duration": 39.815,
+      "duration": 33.2,
       "word_timing_coverage": 1.0,
       "pages": [
         103
@@ -991,7 +991,7 @@
       "start_segment_index": 655,
       "timing": "audio/ch81/timing.json",
       "segments": 4,
-      "duration": 49.444,
+      "duration": 34.42,
       "word_timing_coverage": 1.0,
       "pages": [
         104
@@ -1003,7 +1003,7 @@
       "start_segment_index": 659,
       "timing": "audio/ch83/timing.json",
       "segments": 7,
-      "duration": 38.006,
+      "duration": 35.08,
       "word_timing_coverage": 0.9859,
       "pages": [
         107
@@ -1015,7 +1015,7 @@
       "start_segment_index": 666,
       "timing": "audio/ch84/timing.json",
       "segments": 6,
-      "duration": 41.475,
+      "duration": 39.76,
       "word_timing_coverage": 1.0,
       "pages": [
         108
@@ -1027,7 +1027,7 @@
       "start_segment_index": 672,
       "timing": "audio/ch85/timing.json",
       "segments": 4,
-      "duration": 24.124,
+      "duration": 18.02,
       "word_timing_coverage": 1.0,
       "pages": [
         109
@@ -1039,7 +1039,7 @@
       "start_segment_index": 676,
       "timing": "audio/ch86/timing.json",
       "segments": 9,
-      "duration": 57.495,
+      "duration": 46.2,
       "word_timing_coverage": 0.9902,
       "pages": [
         110
@@ -1051,7 +1051,7 @@
       "start_segment_index": 685,
       "timing": "audio/ch87/timing.json",
       "segments": 5,
-      "duration": 38.255,
+      "duration": 37.48,
       "word_timing_coverage": 1.0,
       "pages": [
         111
@@ -1063,7 +1063,7 @@
       "start_segment_index": 690,
       "timing": "audio/ch88/timing.json",
       "segments": 25,
-      "duration": 179.655,
+      "duration": 92.65,
       "word_timing_coverage": 0.9845,
       "pages": [
         112,
@@ -1076,7 +1076,7 @@
       "start_segment_index": 715,
       "timing": "audio/ch89/timing.json",
       "segments": 15,
-      "duration": 215.629,
+      "duration": 67.001,
       "word_timing_coverage": 0.9839,
       "pages": [
         114,
@@ -1089,7 +1089,7 @@
       "start_segment_index": 730,
       "timing": "audio/ch90/timing.json",
       "segments": 10,
-      "duration": 93.669,
+      "duration": 71.94,
       "word_timing_coverage": 0.9932,
       "pages": [
         116,
@@ -1102,7 +1102,7 @@
       "start_segment_index": 740,
       "timing": "audio/ch91/timing.json",
       "segments": 7,
-      "duration": 97.106,
+      "duration": 56.52,
       "word_timing_coverage": 0.9835,
       "pages": [
         118,
@@ -1115,7 +1115,7 @@
       "start_segment_index": 747,
       "timing": "audio/ch92/timing.json",
       "segments": 21,
-      "duration": 176.894,
+      "duration": 107.43,
       "word_timing_coverage": 0.938,
       "pages": [
         120,
@@ -1128,7 +1128,7 @@
       "start_segment_index": 768,
       "timing": "audio/ch93/timing.json",
       "segments": 23,
-      "duration": 268.237,
+      "duration": 119.82,
       "word_timing_coverage": 0.9732,
       "pages": [
         122,
@@ -1142,7 +1142,7 @@
       "start_segment_index": 791,
       "timing": "audio/ch94/timing.json",
       "segments": 4,
-      "duration": 32.284,
+      "duration": 31.18,
       "word_timing_coverage": 1.0,
       "pages": [
         125
@@ -1154,7 +1154,7 @@
       "start_segment_index": 795,
       "timing": "audio/ch95/timing.json",
       "segments": 6,
-      "duration": 48.826,
+      "duration": 43.62,
       "word_timing_coverage": 0.9905,
       "pages": [
         126
@@ -1166,7 +1166,7 @@
       "start_segment_index": 801,
       "timing": "audio/ch96/timing.json",
       "segments": 1,
-      "duration": 17.771,
+      "duration": 17.46,
       "word_timing_coverage": 1.0,
       "pages": [
         127
@@ -1178,7 +1178,7 @@
       "start_segment_index": 802,
       "timing": "audio/ch97/timing.json",
       "segments": 10,
-      "duration": 142.755,
+      "duration": 33.24,
       "word_timing_coverage": 1.0,
       "pages": [
         128
@@ -1190,7 +1190,7 @@
       "start_segment_index": 812,
       "timing": "audio/ch98/timing.json",
       "segments": 5,
-      "duration": 40.295,
+      "duration": 39.051,
       "word_timing_coverage": 0.977,
       "pages": [
         129
@@ -1202,7 +1202,7 @@
       "start_segment_index": 817,
       "timing": "audio/ch99/timing.json",
       "segments": 12,
-      "duration": 131.149,
+      "duration": 63.88,
       "word_timing_coverage": 0.9843,
       "pages": [
         130,
@@ -1215,7 +1215,7 @@
       "start_segment_index": 829,
       "timing": "audio/ch100/timing.json",
       "segments": 8,
-      "duration": 101.848,
+      "duration": 66.08,
       "word_timing_coverage": 0.96,
       "pages": [
         132,
@@ -1228,7 +1228,7 @@
       "start_segment_index": 837,
       "timing": "audio/ch101/timing.json",
       "segments": 13,
-      "duration": 138.383,
+      "duration": 65.12,
       "word_timing_coverage": 1.0,
       "pages": [
         134,
@@ -1241,7 +1241,7 @@
       "start_segment_index": 850,
       "timing": "audio/ch102/timing.json",
       "segments": 18,
-      "duration": 132.89,
+      "duration": 79.5,
       "word_timing_coverage": 0.9314,
       "pages": [
         136,
@@ -1254,7 +1254,7 @@
       "start_segment_index": 868,
       "timing": "audio/ch103/timing.json",
       "segments": 11,
-      "duration": 176.121,
+      "duration": 62.36,
       "word_timing_coverage": 0.9506,
       "pages": [
         138,
@@ -1267,7 +1267,7 @@
       "start_segment_index": 879,
       "timing": "audio/ch104/timing.json",
       "segments": 2,
-      "duration": 19.702,
+      "duration": 19.16,
       "word_timing_coverage": 1.0,
       "pages": [
         140
@@ -1279,7 +1279,7 @@
       "start_segment_index": 881,
       "timing": "audio/ch105/timing.json",
       "segments": 10,
-      "duration": 68.866,
+      "duration": 48.0,
       "word_timing_coverage": 0.9714,
       "pages": [
         141
@@ -1291,7 +1291,7 @@
       "start_segment_index": 891,
       "timing": "audio/ch106/timing.json",
       "segments": 4,
-      "duration": 46.044,
+      "duration": 31.04,
       "word_timing_coverage": 0.9733,
       "pages": [
         142
@@ -1303,7 +1303,7 @@
       "start_segment_index": 895,
       "timing": "audio/ch107/timing.json",
       "segments": 5,
-      "duration": 51.735,
+      "duration": 50.64,
       "word_timing_coverage": 1.0,
       "pages": [
         143,
@@ -1316,7 +1316,7 @@
       "start_segment_index": 900,
       "timing": "audio/ch108/timing.json",
       "segments": 1,
-      "duration": 9.811,
+      "duration": 8.4,
       "word_timing_coverage": 0.9,
       "pages": [
         145
@@ -1328,7 +1328,7 @@
       "start_segment_index": 901,
       "timing": "audio/ch109/timing.json",
       "segments": 26,
-      "duration": 308.227,
+      "duration": 98.561,
       "word_timing_coverage": 0.9531,
       "pages": [
         146,
@@ -1342,7 +1342,7 @@
       "start_segment_index": 927,
       "timing": "audio/ch110/timing.json",
       "segments": 15,
-      "duration": 176.802,
+      "duration": 90.12,
       "word_timing_coverage": 0.9681,
       "pages": [
         149,
@@ -1355,8 +1355,8 @@
       "start_segment_index": 942,
       "timing": "audio/ch111/timing.json",
       "segments": 20,
-      "duration": 141.657,
-      "word_timing_coverage": 0.9912,
+      "duration": 60.781,
+      "word_timing_coverage": 0.8319,
       "pages": [
         151
       ]
@@ -1367,7 +1367,7 @@
       "start_segment_index": 962,
       "timing": "audio/ch112/timing.json",
       "segments": 2,
-      "duration": 20.542,
+      "duration": 20.12,
       "word_timing_coverage": 1.0,
       "pages": [
         152
@@ -1379,8 +1379,8 @@
       "start_segment_index": 964,
       "timing": "audio/ch113/timing.json",
       "segments": 17,
-      "duration": 205.527,
-      "word_timing_coverage": 1.0,
+      "duration": 52.66,
+      "word_timing_coverage": 0.9917,
       "pages": [
         153,
         154
@@ -1392,8 +1392,8 @@
       "start_segment_index": 981,
       "timing": "audio/ch114/timing.json",
       "segments": 4,
-      "duration": 60.604,
-      "word_timing_coverage": 1.0,
+      "duration": 41.78,
+      "word_timing_coverage": 0.7632,
       "pages": [
         155
       ]
@@ -1404,8 +1404,8 @@
       "start_segment_index": 985,
       "timing": "audio/ch115/timing.json",
       "segments": 8,
-      "duration": 143.564,
-      "word_timing_coverage": 1.0,
+      "duration": 55.44,
+      "word_timing_coverage": 0.9907,
       "pages": [
         156
       ]
@@ -1416,8 +1416,8 @@
       "start_segment_index": 993,
       "timing": "audio/ch116/timing.json",
       "segments": 5,
-      "duration": 53.495,
-      "word_timing_coverage": 1.0,
+      "duration": 46.671,
+      "word_timing_coverage": 0.9891,
       "pages": [
         157
       ]
@@ -1428,8 +1428,8 @@
       "start_segment_index": 998,
       "timing": "audio/ch117/timing.json",
       "segments": 40,
-      "duration": 647.161,
-      "word_timing_coverage": 1.0,
+      "duration": 179.361,
+      "word_timing_coverage": 0.9695,
       "pages": [
         158,
         159,
@@ -1443,8 +1443,8 @@
       "start_segment_index": 1038,
       "timing": "audio/ch118/timing.json",
       "segments": 20,
-      "duration": 422.792,
-      "word_timing_coverage": 1.0,
+      "duration": 94.12,
+      "word_timing_coverage": 0.9886,
       "pages": [
         162,
         163
@@ -1456,8 +1456,8 @@
       "start_segment_index": 1058,
       "timing": "audio/ch119/timing.json",
       "segments": 14,
-      "duration": 126.649,
-      "word_timing_coverage": 1.0,
+      "duration": 68.44,
+      "word_timing_coverage": 0.971,
       "pages": [
         164,
         165
@@ -1469,7 +1469,7 @@
       "start_segment_index": 1072,
       "timing": "audio/ch120/timing.json",
       "segments": 9,
-      "duration": 93.196,
+      "duration": 31.3,
       "word_timing_coverage": 1.0,
       "pages": [
         166
@@ -1481,8 +1481,8 @@
       "start_segment_index": 1081,
       "timing": "audio/ch121/timing.json",
       "segments": 3,
-      "duration": 35.872,
-      "word_timing_coverage": 1.0,
+      "duration": 18.12,
+      "word_timing_coverage": 0.697,
       "pages": [
         167
       ]
@@ -1493,8 +1493,8 @@
       "start_segment_index": 1084,
       "timing": "audio/ch122/timing.json",
       "segments": 6,
-      "duration": 40.666,
-      "word_timing_coverage": 1.0,
+      "duration": 39.3,
+      "word_timing_coverage": 0.9674,
       "pages": [
         168
       ]
@@ -1505,7 +1505,7 @@
       "start_segment_index": 1090,
       "timing": "audio/ch123/timing.json",
       "segments": 1,
-      "duration": 6.931,
+      "duration": 4.66,
       "word_timing_coverage": 1.0,
       "pages": [
         169
@@ -1517,7 +1517,7 @@
       "start_segment_index": 1091,
       "timing": "audio/ch124/timing.json",
       "segments": 1,
-      "duration": 14.131,
+      "duration": 13.96,
       "word_timing_coverage": 1.0,
       "pages": [
         170
@@ -1529,7 +1529,7 @@
       "start_segment_index": 1092,
       "timing": "audio/ch125/timing.json",
       "segments": 1,
-      "duration": 11.171,
+      "duration": 11.02,
       "word_timing_coverage": 1.0,
       "pages": [
         171
@@ -1541,7 +1541,7 @@
       "start_segment_index": 1093,
       "timing": "audio/ch126/timing.json",
       "segments": 1,
-      "duration": 5.371,
+      "duration": 5.08,
       "word_timing_coverage": 1.0,
       "pages": [
         172
@@ -1553,7 +1553,7 @@
       "start_segment_index": 1094,
       "timing": "audio/ch127/timing.json",
       "segments": 4,
-      "duration": 31.604,
+      "duration": 24.12,
       "word_timing_coverage": 1.0,
       "pages": [
         173
@@ -1565,8 +1565,8 @@
       "start_segment_index": 1098,
       "timing": "audio/ch129/timing.json",
       "segments": 19,
-      "duration": 290.621,
-      "word_timing_coverage": 1.0,
+      "duration": 88.41,
+      "word_timing_coverage": 0.9949,
       "pages": [
         177,
         178
@@ -1578,7 +1578,7 @@
       "start_segment_index": 1117,
       "timing": "audio/ch130/timing.json",
       "segments": 6,
-      "duration": 60.645,
+      "duration": 24.38,
       "word_timing_coverage": 1.0,
       "pages": [
         179
@@ -1590,7 +1590,7 @@
       "start_segment_index": 1123,
       "timing": "audio/ch131/timing.json",
       "segments": 1,
-      "duration": 10.651,
+      "duration": 4.72,
       "word_timing_coverage": 1.0,
       "pages": [
         180
@@ -1602,7 +1602,7 @@
       "start_segment_index": 1124,
       "timing": "audio/ch132/timing.json",
       "segments": 1,
-      "duration": 15.971,
+      "duration": 15.72,
       "word_timing_coverage": 1.0,
       "pages": [
         181
@@ -1614,8 +1614,8 @@
       "start_segment_index": 1125,
       "timing": "audio/ch133/timing.json",
       "segments": 2,
-      "duration": 32.782,
-      "word_timing_coverage": 1.0,
+      "duration": 15.48,
+      "word_timing_coverage": 0.9524,
       "pages": [
         182
       ]
@@ -1626,7 +1626,7 @@
       "start_segment_index": 1127,
       "timing": "audio/ch134/timing.json",
       "segments": 2,
-      "duration": 43.191,
+      "duration": 10.38,
       "word_timing_coverage": 1.0,
       "pages": [
         183
@@ -1638,7 +1638,7 @@
       "start_segment_index": 1129,
       "timing": "audio/ch135/timing.json",
       "segments": 2,
-      "duration": 17.982,
+      "duration": 12.32,
       "word_timing_coverage": 1.0,
       "pages": [
         184
@@ -1650,7 +1650,7 @@
       "start_segment_index": 1131,
       "timing": "audio/ch136/timing.json",
       "segments": 6,
-      "duration": 43.415,
+      "duration": 29.72,
       "word_timing_coverage": 1.0,
       "pages": [
         185
@@ -1662,7 +1662,7 @@
       "start_segment_index": 1137,
       "timing": "audio/ch137/timing.json",
       "segments": 3,
-      "duration": 25.633,
+      "duration": 24.34,
       "word_timing_coverage": 1.0,
       "pages": [
         186
@@ -1674,8 +1674,8 @@
       "start_segment_index": 1140,
       "timing": "audio/ch138/timing.json",
       "segments": 8,
-      "duration": 60.122,
-      "word_timing_coverage": 1.0,
+      "duration": 17.531,
+      "word_timing_coverage": 0.963,
       "pages": [
         187
       ]
@@ -1686,7 +1686,7 @@
       "start_segment_index": 1148,
       "timing": "audio/ch139/timing.json",
       "segments": 2,
-      "duration": 31.391,
+      "duration": 10.18,
       "word_timing_coverage": 1.0,
       "pages": [
         188
@@ -1698,8 +1698,8 @@
       "start_segment_index": 1150,
       "timing": "audio/ch140/timing.json",
       "segments": 18,
-      "duration": 216.965,
-      "word_timing_coverage": 1.0,
+      "duration": 131.36,
+      "word_timing_coverage": 0.9891,
       "pages": [
         189,
         190,
@@ -1712,8 +1712,8 @@
       "start_segment_index": 1168,
       "timing": "audio/ch141/timing.json",
       "segments": 10,
-      "duration": 67.457,
-      "word_timing_coverage": 1.0,
+      "duration": 34.06,
+      "word_timing_coverage": 0.7529,
       "pages": [
         192,
         193
@@ -1725,7 +1725,7 @@
       "start_segment_index": 1178,
       "timing": "audio/ch142/timing.json",
       "segments": 7,
-      "duration": 57.357,
+      "duration": 44.14,
       "word_timing_coverage": 1.0,
       "pages": [
         194
@@ -1737,8 +1737,8 @@
       "start_segment_index": 1185,
       "timing": "audio/ch143/timing.json",
       "segments": 6,
-      "duration": 69.071,
-      "word_timing_coverage": 1.0,
+      "duration": 16.05,
+      "word_timing_coverage": 0.9706,
       "pages": [
         195
       ]
@@ -1749,8 +1749,8 @@
       "start_segment_index": 1191,
       "timing": "audio/ch144/timing.json",
       "segments": 9,
-      "duration": 91.617,
-      "word_timing_coverage": 1.0,
+      "duration": 33.3,
+      "word_timing_coverage": 0.8659,
       "pages": [
         196
       ]
@@ -1761,7 +1761,7 @@
       "start_segment_index": 1200,
       "timing": "audio/ch145/timing.json",
       "segments": 3,
-      "duration": 24.041,
+      "duration": 7.06,
       "word_timing_coverage": 1.0,
       "pages": [
         197
@@ -1773,7 +1773,7 @@
       "start_segment_index": 1203,
       "timing": "audio/ch146/timing.json",
       "segments": 7,
-      "duration": 79.105,
+      "duration": 43.28,
       "word_timing_coverage": 1.0,
       "pages": [
         198
@@ -1785,8 +1785,8 @@
       "start_segment_index": 1210,
       "timing": "audio/ch147/timing.json",
       "segments": 10,
-      "duration": 70.049,
-      "word_timing_coverage": 1.0,
+      "duration": 58.44,
+      "word_timing_coverage": 0.9493,
       "pages": [
         199,
         200
@@ -1798,6 +1798,6 @@
     "c76-st05-s02"
   ],
   "total_segments": 1220,
-  "total_duration": 8879.035,
-  "word_timing_coverage": 0.9891
+  "total_duration": 5519.759,
+  "word_timing_coverage": 0.9791
 }

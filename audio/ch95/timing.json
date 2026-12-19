@@ -1,9 +1,10 @@
 {
   "chapter": 95,
   "title": "THE NEXT DAY",
-  "duration": 48.826,
+  "duration": 43.62,
   "timing_coverage": 0.9905,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 797,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C095_V02_C95-ST01-S01_ROBERTO_a20780ddde5e.mp3",
       "original_duration": 5.811,
       "trim_start": 0.0,
-      "trim_end": 5.811,
-      "duration": 5.811,
+      "trim_end": 5.74,
+      "duration": 5.74,
       "offset": 0.0,
       "words": [
         {
@@ -153,9 +154,9 @@
       "src": "audio/clips/SOLT_C095_V02_C95-ST02-S01_ROBERTO_8e97cb5d716f.mp3",
       "original_duration": 11.531,
       "trim_start": 0.0,
-      "trim_end": 11.531,
-      "duration": 11.531,
-      "offset": 5.811,
+      "trim_end": 11.12,
+      "duration": 11.12,
+      "offset": 5.74,
       "words": [
         {
           "sentence": "c95-st02-s01",
@@ -386,9 +387,9 @@
       "src": "audio/clips/SOLT_C095_V02_C95-ST03-S01_ROBERTO_8baecd158d8d.mp3",
       "original_duration": 11.971,
       "trim_start": 0.0,
-      "trim_end": 11.971,
-      "duration": 11.971,
-      "offset": 17.342,
+      "trim_end": 11.88,
+      "duration": 11.88,
+      "offset": 16.86,
       "words": [
         {
           "sentence": "c95-st03-s01",
@@ -643,9 +644,9 @@
       "src": "audio/clips/SOLT_C095_V02_C95-ST04-S01_ROBERTO_cbcac918d372.mp3",
       "original_duration": 9.531,
       "trim_start": 0.0,
-      "trim_end": 9.531,
-      "duration": 9.531,
-      "offset": 29.313,
+      "trim_end": 9.26,
+      "duration": 9.26,
+      "offset": 28.74,
       "words": [
         {
           "sentence": "c95-st04-s01",
@@ -851,9 +852,9 @@
       "src": "audio/clips/SOLT_C095_V02_C95-ST05-S01_ROBERTO_3905f21cc3e8.mp3",
       "original_duration": 2.371,
       "trim_start": 0.0,
-      "trim_end": 2.371,
-      "duration": 2.371,
-      "offset": 38.844,
+      "trim_end": 2.16,
+      "duration": 2.16,
+      "offset": 38.0,
       "words": [
         {
           "sentence": "c95-st05-s01",
@@ -916,9 +917,9 @@
       "src": "audio/clips/SOLT_C095_V02_C95-ST06-S01_ROBERTO_fdd03f2aff4b.mp3",
       "original_duration": 7.611,
       "trim_start": 0.0,
-      "trim_end": 7.611,
-      "duration": 7.611,
-      "offset": 41.215,
+      "trim_end": 3.46,
+      "duration": 3.46,
+      "offset": 40.16,
       "words": [
         {
           "sentence": "c95-st06-s01",

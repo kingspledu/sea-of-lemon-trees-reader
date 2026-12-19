@@ -1,9 +1,10 @@
 {
   "chapter": 129,
   "title": "THE MAILMAN",
-  "duration": 290.621,
-  "timing_coverage": 1.0,
+  "duration": 88.41,
+  "timing_coverage": 0.9949,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 1100,
@@ -24,241 +25,241 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST01-S01_ROBERTO_d70e6ae8e016.mp3",
       "original_duration": 13.651,
       "trim_start": 0.0,
-      "trim_end": 13.651,
-      "duration": 13.651,
+      "trim_end": 13.32,
+      "duration": 13.32,
       "offset": 0.0,
       "words": [
         {
           "sentence": "c129-st01-s01",
           "word": 0,
           "text": "THE",
-          "start": 0.16,
-          "end": 0.448,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.837
         },
         {
           "sentence": "c129-st01-s01",
           "word": 1,
           "text": "MAILMAN",
-          "start": 0.448,
-          "end": 1.121,
-          "prob": 0.5
+          "start": 0.38,
+          "end": 1.18,
+          "prob": 0.687
         },
         {
           "sentence": "c129-st01-s01",
           "word": 2,
           "text": "comes",
-          "start": 1.121,
-          "end": 1.601,
-          "prob": 0.5
+          "start": 1.18,
+          "end": 1.6,
+          "prob": 0.996
         },
         {
           "sentence": "c129-st01-s01",
           "word": 3,
           "text": "early",
-          "start": 1.601,
-          "end": 2.082,
-          "prob": 0.5
+          "start": 1.6,
+          "end": 2.2,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st01-s01",
           "word": 4,
           "text": "in",
-          "start": 2.082,
-          "end": 2.274,
-          "prob": 0.5
+          "start": 2.2,
+          "end": 2.46,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st01-s01",
           "word": 5,
           "text": "the",
-          "start": 2.274,
-          "end": 2.562,
-          "prob": 0.5
+          "start": 2.46,
+          "end": 2.56,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st01-s01",
           "word": 6,
           "text": "morning",
-          "start": 2.562,
-          "end": 3.235,
-          "prob": 0.5
+          "start": 2.56,
+          "end": 3.02,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st01-s01",
           "word": 7,
           "text": "while",
-          "start": 3.235,
-          "end": 3.715,
-          "prob": 0.5
+          "start": 3.02,
+          "end": 3.5,
+          "prob": 0.914
         },
         {
           "sentence": "c129-st01-s01",
           "word": 8,
           "text": "I",
-          "start": 3.715,
-          "end": 3.811,
-          "prob": 0.5
+          "start": 3.5,
+          "end": 3.72,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st01-s01",
           "word": 9,
           "text": "am",
-          "start": 3.811,
-          "end": 4.003,
-          "prob": 0.5
+          "start": 3.72,
+          "end": 3.84,
+          "prob": 0.933
         },
         {
           "sentence": "c129-st01-s01",
           "word": 10,
           "text": "feeding",
-          "start": 4.003,
-          "end": 4.676,
-          "prob": 0.5
+          "start": 3.84,
+          "end": 4.26,
+          "prob": 0.934
         },
         {
           "sentence": "c129-st01-s01",
           "word": 11,
           "text": "las",
-          "start": 4.676,
-          "end": 4.964,
-          "prob": 0.5
+          "start": 4.26,
+          "end": 4.72,
+          "prob": 0.895
         },
         {
           "sentence": "c129-st01-s01",
           "word": 12,
           "text": "gallinas",
-          "start": 4.964,
-          "end": 5.733,
-          "prob": 0.5
+          "start": 4.72,
+          "end": 5.36,
+          "prob": 0.957
         },
         {
           "sentence": "c129-st01-s01",
           "word": 13,
           "text": "Antonio",
-          "start": 5.733,
-          "end": 6.406,
-          "prob": 0.5
+          "start": 6.02,
+          "end": 6.48,
+          "prob": 0.978
         },
         {
           "sentence": "c129-st01-s01",
           "word": 14,
           "text": "is",
-          "start": 6.406,
-          "end": 6.598,
-          "prob": 0.5
+          "start": 6.48,
+          "end": 6.94,
+          "prob": 0.995
         },
         {
           "sentence": "c129-st01-s01",
           "word": 15,
           "text": "pulling",
-          "start": 6.598,
-          "end": 7.27,
-          "prob": 0.5
+          "start": 6.94,
+          "end": 7.24,
+          "prob": 0.975
         },
         {
           "sentence": "c129-st01-s01",
           "word": 16,
           "text": "weeds",
-          "start": 7.27,
-          "end": 7.751,
-          "prob": 0.5
+          "start": 7.24,
+          "end": 7.78,
+          "prob": 0.977
         },
         {
           "sentence": "c129-st01-s01",
           "word": 17,
           "text": "and",
-          "start": 7.751,
-          "end": 8.039,
-          "prob": 0.5
+          "start": 8.22,
+          "end": 8.3,
+          "prob": 0.975
         },
         {
           "sentence": "c129-st01-s01",
           "word": 18,
           "text": "Mercedes",
-          "start": 8.039,
-          "end": 8.808,
-          "prob": 0.5
+          "start": 8.3,
+          "end": 8.74,
+          "prob": 0.976
         },
         {
           "sentence": "c129-st01-s01",
           "word": 19,
           "text": "and",
-          "start": 8.808,
-          "end": 9.096,
-          "prob": 0.5
+          "start": 8.74,
+          "end": 9.34,
+          "prob": 0.971
         },
         {
           "sentence": "c129-st01-s01",
           "word": 20,
           "text": "Beatrice",
-          "start": 9.096,
-          "end": 9.865,
-          "prob": 0.5
+          "start": 9.34,
+          "end": 9.9,
+          "prob": 0.472
         },
         {
           "sentence": "c129-st01-s01",
           "word": 21,
           "text": "are",
-          "start": 9.865,
-          "end": 10.153,
-          "prob": 0.5
+          "start": 9.9,
+          "end": 10.4,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st01-s01",
           "word": 22,
           "text": "helping",
-          "start": 10.153,
-          "end": 10.826,
-          "prob": 0.5
+          "start": 10.4,
+          "end": 10.8,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st01-s01",
           "word": 23,
           "text": "Mamá",
-          "start": 10.826,
-          "end": 11.21,
-          "prob": 0.5
+          "start": 10.8,
+          "end": 11.38,
+          "prob": 0.572
         },
         {
           "sentence": "c129-st01-s01",
           "word": 24,
           "text": "make",
-          "start": 11.21,
-          "end": 11.594,
-          "prob": 0.5
+          "start": 11.38,
+          "end": 11.72,
+          "prob": 0.993
         },
         {
           "sentence": "c129-st01-s01",
           "word": 25,
           "text": "chorizo",
-          "start": 11.594,
-          "end": 12.267,
-          "prob": 0.5
+          "start": 11.72,
+          "end": 12.34,
+          "prob": 0.97
         },
         {
           "sentence": "c129-st01-s01",
           "word": 26,
           "text": "in",
-          "start": 12.267,
-          "end": 12.459,
-          "prob": 0.5
+          "start": 12.34,
+          "end": 12.64,
+          "prob": 0.996
         },
         {
           "sentence": "c129-st01-s01",
           "word": 27,
           "text": "the",
-          "start": 12.459,
-          "end": 12.747,
-          "prob": 0.5
+          "start": 12.64,
+          "end": 12.78,
+          "prob": 0.996
         },
         {
           "sentence": "c129-st01-s01",
           "word": 28,
           "text": "kitchen",
-          "start": 12.747,
-          "end": 13.42,
-          "prob": 0.5
+          "start": 12.78,
+          "end": 13.16,
+          "prob": 0.992
         }
       ]
     },
@@ -281,129 +282,129 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST02-S01_ROBERTO_dbda5b9b41a0.mp3",
       "original_duration": 8.091,
       "trim_start": 0.0,
-      "trim_end": 8.091,
-      "duration": 8.091,
-      "offset": 13.651,
+      "trim_end": 7.84,
+      "duration": 7.84,
+      "offset": 13.32,
       "words": [
         {
           "sentence": "c129-st02-s01",
           "word": 0,
           "text": "The",
-          "start": 0.11,
-          "end": 0.466,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.712
         },
         {
           "sentence": "c129-st02-s01",
           "word": 1,
           "text": "envelope",
-          "start": 0.466,
-          "end": 1.414,
-          "prob": 0.5
+          "start": 0.42,
+          "end": 1.06,
+          "prob": 0.953
         },
         {
           "sentence": "c129-st02-s01",
           "word": 2,
           "text": "he",
-          "start": 1.414,
-          "end": 1.651,
-          "prob": 0.5
+          "start": 1.06,
+          "end": 1.44,
+          "prob": 0.961
         },
         {
           "sentence": "c129-st02-s01",
           "word": 3,
           "text": "hands",
-          "start": 1.651,
-          "end": 2.243,
-          "prob": 0.5
+          "start": 1.44,
+          "end": 1.82,
+          "prob": 0.904
         },
         {
           "sentence": "c129-st02-s01",
           "word": 4,
           "text": "me",
-          "start": 2.243,
-          "end": 2.48,
-          "prob": 0.5
+          "start": 1.82,
+          "end": 2.08,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st02-s01",
           "word": 5,
           "text": "is",
-          "start": 2.48,
-          "end": 2.717,
-          "prob": 0.5
+          "start": 2.08,
+          "end": 2.42,
+          "prob": 0.996
         },
         {
           "sentence": "c129-st02-s01",
           "word": 6,
           "text": "thick",
-          "start": 2.717,
-          "end": 3.31,
-          "prob": 0.5
+          "start": 2.42,
+          "end": 2.94,
+          "prob": 0.122
         },
         {
           "sentence": "c129-st02-s01",
           "word": 7,
           "text": "and",
-          "start": 3.31,
-          "end": 3.665,
-          "prob": 0.5
+          "start": 2.94,
+          "end": 3.5,
+          "prob": 0.635
         },
         {
           "sentence": "c129-st02-s01",
           "word": 8,
           "text": "addressed",
-          "start": 3.665,
-          "end": 4.732,
-          "prob": 0.5
+          "start": 3.5,
+          "end": 3.98,
+          "prob": 0.093
         },
         {
           "sentence": "c129-st02-s01",
           "word": 9,
           "text": "To",
-          "start": 4.732,
-          "end": 4.969,
-          "prob": 0.5
+          "start": 3.98,
+          "end": 4.64,
+          "prob": 0.0
         },
         {
           "sentence": "c129-st02-s01",
           "word": 10,
           "text": "the",
-          "start": 4.969,
-          "end": 5.324,
-          "prob": 0.5
+          "start": 4.64,
+          "end": 4.8,
+          "prob": 0.984
         },
         {
           "sentence": "c129-st02-s01",
           "word": 11,
           "text": "Parents",
-          "start": 5.324,
-          "end": 6.154,
-          "prob": 0.5
+          "start": 4.8,
+          "end": 5.4,
+          "prob": 0.185
         },
         {
           "sentence": "c129-st02-s01",
           "word": 12,
           "text": "of",
-          "start": 6.154,
-          "end": 6.391,
-          "prob": 0.5
+          "start": 5.4,
+          "end": 6.02,
+          "prob": 0.842
         },
         {
           "sentence": "c129-st02-s01",
           "word": 13,
           "text": "Roberto",
-          "start": 6.391,
-          "end": 7.22,
-          "prob": 0.5
+          "start": 6.02,
+          "end": 6.72,
+          "prob": 0.979
         },
         {
           "sentence": "c129-st02-s01",
           "word": 14,
           "text": "Alvarez",
-          "start": 7.22,
-          "end": 8.05,
-          "prob": 0.5
+          "start": 6.72,
+          "end": 7.68,
+          "prob": 0.848
         }
       ]
     },
@@ -426,161 +427,161 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST03-S01_ROBERTO_55713da0b4d5.mp3",
       "original_duration": 7.251,
       "trim_start": 0.0,
-      "trim_end": 7.251,
-      "duration": 7.251,
-      "offset": 21.742,
+      "trim_end": 7.22,
+      "duration": 7.22,
+      "offset": 21.16,
       "words": [
         {
           "sentence": "c129-st03-s01",
           "word": 0,
           "text": "Papá",
-          "start": 0.2,
-          "end": 0.646,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.111
         },
         {
           "sentence": "c129-st03-s01",
           "word": 1,
           "text": "is",
-          "start": 0.646,
-          "end": 0.87,
-          "prob": 0.5
+          "start": 0.66,
+          "end": 0.94,
+          "prob": 0.969
         },
         {
           "sentence": "c129-st03-s01",
           "word": 2,
           "text": "at",
-          "start": 0.87,
-          "end": 1.093,
-          "prob": 0.5
+          "start": 0.94,
+          "end": 1.1,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st03-s01",
           "word": 3,
           "text": "work",
-          "start": 1.093,
-          "end": 1.539,
-          "prob": 0.5
+          "start": 1.1,
+          "end": 1.44,
+          "prob": 1.0
         },
         {
           "sentence": "c129-st03-s01",
           "word": 4,
           "text": "and",
-          "start": 1.539,
-          "end": 1.874,
-          "prob": 0.5
+          "start": 1.44,
+          "end": 2.1,
+          "prob": 0.386
         },
         {
           "sentence": "c129-st03-s01",
           "word": 5,
           "text": "Mamá",
-          "start": 1.874,
-          "end": 2.32,
-          "prob": 0.5
+          "start": 2.1,
+          "end": 2.58,
+          "prob": 0.545
         },
         {
           "sentence": "c129-st03-s01",
           "word": 6,
           "text": "does",
-          "start": 2.32,
-          "end": 2.767,
-          "prob": 0.5
+          "start": 2.58,
+          "end": 2.88,
+          "prob": 0.983
         },
         {
           "sentence": "c129-st03-s01",
           "word": 7,
           "text": "not",
-          "start": 2.767,
-          "end": 3.101,
-          "prob": 0.5
+          "start": 2.88,
+          "end": 3.1,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st03-s01",
           "word": 8,
           "text": "read",
-          "start": 3.101,
-          "end": 3.548,
-          "prob": 0.5
+          "start": 3.1,
+          "end": 3.34,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st03-s01",
           "word": 9,
           "text": "English",
-          "start": 3.548,
-          "end": 4.329,
-          "prob": 0.5
+          "start": 3.34,
+          "end": 3.8,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st03-s01",
           "word": 10,
           "text": "so",
-          "start": 4.329,
-          "end": 4.552,
-          "prob": 0.5
+          "start": 4.2,
+          "end": 4.54,
+          "prob": 0.984
         },
         {
           "sentence": "c129-st03-s01",
           "word": 11,
           "text": "I",
-          "start": 4.552,
-          "end": 4.663,
-          "prob": 0.5
+          "start": 4.54,
+          "end": 4.7,
+          "prob": 0.992
         },
         {
           "sentence": "c129-st03-s01",
           "word": 12,
           "text": "dust",
-          "start": 4.663,
-          "end": 5.11,
-          "prob": 0.5
+          "start": 4.7,
+          "end": 5.0,
+          "prob": 0.975
         },
         {
           "sentence": "c129-st03-s01",
           "word": 13,
           "text": "my",
-          "start": 5.11,
-          "end": 5.333,
-          "prob": 0.5
+          "start": 5.0,
+          "end": 5.3,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st03-s01",
           "word": 14,
           "text": "hands",
-          "start": 5.333,
-          "end": 5.891,
-          "prob": 0.5
+          "start": 5.3,
+          "end": 5.66,
+          "prob": 0.978
         },
         {
           "sentence": "c129-st03-s01",
           "word": 15,
           "text": "off",
-          "start": 5.891,
-          "end": 6.226,
-          "prob": 0.5
+          "start": 5.66,
+          "end": 5.92,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st03-s01",
           "word": 16,
           "text": "and",
-          "start": 6.226,
-          "end": 6.56,
-          "prob": 0.5
+          "start": 5.92,
+          "end": 6.32,
+          "prob": 0.952
         },
         {
           "sentence": "c129-st03-s01",
           "word": 17,
           "text": "open",
-          "start": 6.56,
-          "end": 7.007,
-          "prob": 0.5
+          "start": 6.32,
+          "end": 6.74,
+          "prob": 0.993
         },
         {
           "sentence": "c129-st03-s01",
           "word": 18,
           "text": "it",
-          "start": 7.007,
-          "end": 7.23,
-          "prob": 0.5
+          "start": 6.74,
+          "end": 7.06,
+          "prob": 0.998
         }
       ]
     },
@@ -603,169 +604,169 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST04-S01_ROBERTO_4a56a3b3b1a0.mp3",
       "original_duration": 9.571,
       "trim_start": 0.0,
-      "trim_end": 9.571,
-      "duration": 9.571,
-      "offset": 28.993,
+      "trim_end": 9.36,
+      "duration": 9.36,
+      "offset": 28.38,
       "words": [
         {
           "sentence": "c129-st04-s01",
           "word": 0,
           "text": "The",
-          "start": 0.2,
-          "end": 0.537,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.813
         },
         {
           "sentence": "c129-st04-s01",
           "word": 1,
           "text": "words",
-          "start": 0.537,
-          "end": 1.098,
-          "prob": 0.5
+          "start": 0.46,
+          "end": 0.92,
+          "prob": 0.989
         },
         {
           "sentence": "c129-st04-s01",
           "word": 2,
           "text": "on",
-          "start": 1.098,
-          "end": 1.323,
-          "prob": 0.5
+          "start": 0.92,
+          "end": 1.2,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st04-s01",
           "word": 3,
           "text": "the",
-          "start": 1.323,
-          "end": 1.66,
-          "prob": 0.5
+          "start": 1.2,
+          "end": 1.36,
+          "prob": 0.004
         },
         {
           "sentence": "c129-st04-s01",
           "word": 4,
           "text": "letter",
-          "start": 1.66,
-          "end": 2.333,
-          "prob": 0.5
+          "start": 1.36,
+          "end": 1.72,
+          "prob": 0.976
         },
         {
           "sentence": "c129-st04-s01",
           "word": 5,
           "text": "stretch",
-          "start": 2.333,
-          "end": 3.12,
-          "prob": 0.5
+          "start": 1.72,
+          "end": 2.64,
+          "prob": 0.925
         },
         {
           "sentence": "c129-st04-s01",
           "word": 6,
           "text": "into",
-          "start": 3.12,
-          "end": 3.569,
-          "prob": 0.5
+          "start": 2.64,
+          "end": 3.26,
+          "prob": 0.979
         },
         {
           "sentence": "c129-st04-s01",
           "word": 7,
           "text": "gnarled",
-          "start": 3.569,
-          "end": 4.355,
-          "prob": 0.5
+          "start": 3.26,
+          "end": 3.96,
+          "prob": 0.811
         },
         {
           "sentence": "c129-st04-s01",
           "word": 8,
           "text": "tree",
-          "start": 4.355,
-          "end": 4.804,
-          "prob": 0.5
+          "start": 3.96,
+          "end": 4.48,
+          "prob": 0.284
         },
         {
           "sentence": "c129-st04-s01",
           "word": 9,
           "text": "roots",
-          "start": 4.804,
-          "end": 5.365,
-          "prob": 0.5
+          "start": 4.48,
+          "end": 4.82,
+          "prob": 0.668
         },
         {
           "sentence": "c129-st04-s01",
           "word": 10,
           "text": "as",
-          "start": 5.365,
-          "end": 5.59,
-          "prob": 0.5
+          "start": 4.82,
+          "end": 5.14,
+          "prob": 0.952
         },
         {
           "sentence": "c129-st04-s01",
           "word": 11,
           "text": "I",
-          "start": 5.59,
-          "end": 5.702,
-          "prob": 0.5
+          "start": 5.14,
+          "end": 5.32,
+          "prob": 0.946
         },
         {
           "sentence": "c129-st04-s01",
           "word": 12,
           "text": "read",
-          "start": 5.702,
-          "end": 6.151,
-          "prob": 0.5
+          "start": 5.32,
+          "end": 5.64,
+          "prob": 0.986
         },
         {
           "sentence": "c129-st04-s01",
           "word": 13,
           "text": "them",
-          "start": 6.151,
-          "end": 6.6,
-          "prob": 0.5
+          "start": 5.64,
+          "end": 5.96,
+          "prob": 0.026
         },
         {
           "sentence": "c129-st04-s01",
           "word": 14,
           "text": "a",
-          "start": 6.6,
-          "end": 6.713,
-          "prob": 0.5
+          "start": 6.44,
+          "end": 6.56,
+          "prob": 0.893
         },
         {
           "sentence": "c129-st04-s01",
           "word": 15,
           "text": "twisted",
-          "start": 6.713,
-          "end": 7.499,
-          "prob": 0.5
+          "start": 6.56,
+          "end": 7.2,
+          "prob": 0.348
         },
         {
           "sentence": "c129-st04-s01",
           "word": 16,
           "text": "mass",
-          "start": 7.499,
-          "end": 7.948,
-          "prob": 0.5
+          "start": 7.2,
+          "end": 7.68,
+          "prob": 0.482
         },
         {
           "sentence": "c129-st04-s01",
           "word": 17,
           "text": "I",
-          "start": 7.948,
-          "end": 8.06,
-          "prob": 0.5
+          "start": 7.68,
+          "end": 8.12,
+          "prob": 0.948
         },
         {
           "sentence": "c129-st04-s01",
           "word": 18,
           "text": "can’t",
-          "start": 8.06,
-          "end": 8.622,
-          "prob": 0.5
+          "start": 8.12,
+          "end": 8.66,
+          "prob": 0.273
         },
         {
           "sentence": "c129-st04-s01",
           "word": 19,
           "text": "decipher",
-          "start": 8.622,
-          "end": 9.52,
-          "prob": 0.5
+          "start": 8.66,
+          "end": 9.2,
+          "prob": 0.985
         }
       ]
     },
@@ -788,161 +789,161 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST05-S01_ROBERTO_4cf58b805848.mp3",
       "original_duration": 7.611,
       "trim_start": 0.0,
-      "trim_end": 7.611,
-      "duration": 7.611,
-      "offset": 38.564,
+      "trim_end": 7.26,
+      "duration": 7.26,
+      "offset": 37.74,
       "words": [
         {
           "sentence": "c129-st05-s01",
           "word": 0,
           "text": "Even",
-          "start": 0.16,
-          "end": 0.541,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.653
         },
         {
           "sentence": "c129-st05-s01",
           "word": 1,
           "text": "though",
-          "start": 0.541,
-          "end": 1.113,
-          "prob": 0.5
+          "start": 0.58,
+          "end": 1.02,
+          "prob": 0.002
         },
         {
           "sentence": "c129-st05-s01",
           "word": 2,
           "text": "I",
-          "start": 1.113,
-          "end": 1.209,
-          "prob": 0.5
+          "start": 1.02,
+          "end": 1.34,
+          "prob": 0.899
         },
         {
           "sentence": "c129-st05-s01",
           "word": 3,
           "text": "am",
-          "start": 1.209,
-          "end": 1.399,
-          "prob": 0.5
+          "start": 1.34,
+          "end": 1.46,
+          "prob": 0.947
         },
         {
           "sentence": "c129-st05-s01",
           "word": 4,
           "text": "the",
-          "start": 1.399,
-          "end": 1.685,
-          "prob": 0.5
+          "start": 1.46,
+          "end": 1.62,
+          "prob": 0.001
         },
         {
           "sentence": "c129-st05-s01",
           "word": 5,
           "text": "best",
-          "start": 1.685,
-          "end": 2.066,
-          "prob": 0.5
+          "start": 1.62,
+          "end": 2.08,
+          "prob": 0.941
         },
         {
           "sentence": "c129-st05-s01",
           "word": 6,
           "text": "reader",
-          "start": 2.066,
-          "end": 2.638,
-          "prob": 0.5
+          "start": 2.08,
+          "end": 2.5,
+          "prob": 0.972
         },
         {
           "sentence": "c129-st05-s01",
           "word": 7,
           "text": "in",
-          "start": 2.638,
-          "end": 2.829,
-          "prob": 0.5
+          "start": 2.5,
+          "end": 2.7,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st05-s01",
           "word": 8,
           "text": "my",
-          "start": 2.829,
-          "end": 3.02,
-          "prob": 0.5
+          "start": 2.7,
+          "end": 2.84,
+          "prob": 0.987
         },
         {
           "sentence": "c129-st05-s01",
           "word": 9,
           "text": "class",
-          "start": 3.02,
-          "end": 3.496,
-          "prob": 0.5
+          "start": 2.84,
+          "end": 3.26,
+          "prob": 0.984
         },
         {
           "sentence": "c129-st05-s01",
           "word": 10,
           "text": "I",
-          "start": 3.496,
-          "end": 3.592,
-          "prob": 0.5
+          "start": 4.04,
+          "end": 4.28,
+          "prob": 0.987
         },
         {
           "sentence": "c129-st05-s01",
           "word": 11,
           "text": "am",
-          "start": 3.592,
-          "end": 3.782,
-          "prob": 0.5
+          "start": 4.28,
+          "end": 4.4,
+          "prob": 0.952
         },
         {
           "sentence": "c129-st05-s01",
           "word": 12,
           "text": "having",
-          "start": 3.782,
-          "end": 4.354,
-          "prob": 0.5
+          "start": 4.4,
+          "end": 4.76,
+          "prob": 0.974
         },
         {
           "sentence": "c129-st05-s01",
           "word": 13,
           "text": "trouble",
-          "start": 4.354,
-          "end": 5.022,
-          "prob": 0.5
+          "start": 4.76,
+          "end": 5.28,
+          "prob": 0.299
         },
         {
           "sentence": "c129-st05-s01",
           "word": 14,
           "text": "understanding",
-          "start": 5.022,
-          "end": 6.261,
-          "prob": 0.5
+          "start": 5.28,
+          "end": 5.96,
+          "prob": 0.968
         },
         {
           "sentence": "c129-st05-s01",
           "word": 15,
           "text": "what",
-          "start": 6.261,
-          "end": 6.642,
-          "prob": 0.5
+          "start": 5.96,
+          "end": 6.44,
+          "prob": 0.759
         },
         {
           "sentence": "c129-st05-s01",
           "word": 16,
           "text": "I",
-          "start": 6.642,
-          "end": 6.737,
-          "prob": 0.5
+          "start": 6.44,
+          "end": 6.58,
+          "prob": 0.839
         },
         {
           "sentence": "c129-st05-s01",
           "word": 17,
           "text": "am",
-          "start": 6.737,
-          "end": 6.928,
-          "prob": 0.5
+          "start": 6.58,
+          "end": 6.7,
+          "prob": 0.778
         },
         {
           "sentence": "c129-st05-s01",
           "word": 18,
           "text": "seeing",
-          "start": 6.928,
-          "end": 7.5,
-          "prob": 0.5
+          "start": 6.7,
+          "end": 7.1,
+          "prob": 0.706
         }
       ]
     },
@@ -967,105 +968,105 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST06-S01_ROBERTO_f0f2d5c77be8.mp3",
       "original_duration": 7.451,
       "trim_start": 0.0,
-      "trim_end": 7.451,
-      "duration": 7.451,
-      "offset": 46.175,
+      "trim_end": 5.72,
+      "duration": 5.72,
+      "offset": 45.0,
       "words": [
         {
           "sentence": "c129-st06-s01",
           "word": 0,
           "text": "The",
-          "start": 0.21,
-          "end": 0.612,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.69
         },
         {
           "sentence": "c129-st06-s01",
           "word": 1,
           "text": "morning",
-          "start": 0.612,
-          "end": 1.551,
-          "prob": 0.5
+          "start": 0.42,
+          "end": 0.86,
+          "prob": 0.963
         },
         {
           "sentence": "c129-st06-s01",
           "word": 2,
           "text": "sun",
-          "start": 1.551,
-          "end": 1.953,
-          "prob": 0.5
+          "start": 0.86,
+          "end": 1.36,
+          "prob": 0.958
         },
         {
           "sentence": "c129-st06-s01",
           "word": 3,
           "text": "is",
-          "start": 1.953,
-          "end": 2.221,
-          "prob": 0.5
+          "start": 1.36,
+          "end": 1.66,
+          "prob": 0.996
         },
         {
           "sentence": "c129-st06-s01",
           "word": 4,
           "text": "too",
-          "start": 2.221,
-          "end": 2.624,
-          "prob": 0.5
+          "start": 1.66,
+          "end": 1.96,
+          "prob": 0.0
         },
         {
           "sentence": "c129-st06-s01",
           "word": 5,
           "text": "bright",
-          "start": 2.624,
-          "end": 3.428,
-          "prob": 0.5
+          "start": 1.96,
+          "end": 2.4,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st06-s01",
           "word": 6,
           "text": "assailing",
-          "start": 3.428,
-          "end": 4.635,
-          "prob": 0.5
+          "start": 2.86,
+          "end": 3.48,
+          "prob": 0.899
         },
         {
           "sentence": "c129-st06-s01",
           "word": 7,
           "text": "my",
-          "start": 4.635,
-          "end": 4.903,
-          "prob": 0.5
+          "start": 3.48,
+          "end": 3.76,
+          "prob": 0.992
         },
         {
           "sentence": "c129-st06-s01",
           "word": 8,
           "text": "eyes",
-          "start": 4.903,
-          "end": 5.44,
-          "prob": 0.5
+          "start": 3.76,
+          "end": 4.3,
+          "prob": 0.996
         },
         {
           "sentence": "c129-st06-s01",
           "word": 9,
           "text": "making",
-          "start": 5.44,
-          "end": 6.244,
-          "prob": 0.5
+          "start": 4.68,
+          "end": 4.98,
+          "prob": 0.968
         },
         {
           "sentence": "c129-st06-s01",
           "word": 10,
           "text": "them",
-          "start": 6.244,
-          "end": 6.781,
-          "prob": 0.5
+          "start": 4.98,
+          "end": 5.2,
+          "prob": 0.044
         },
         {
           "sentence": "c129-st06-s01",
           "word": 11,
           "text": "sting",
-          "start": 6.781,
-          "end": 7.451,
-          "prob": 0.5
+          "start": 5.2,
+          "end": 5.56,
+          "prob": 0.918
         }
       ]
     },
@@ -1088,97 +1089,97 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST07-S01_ROBERTO_c2e09d33f16d.mp3",
       "original_duration": 4.651,
       "trim_start": 0.0,
-      "trim_end": 4.651,
-      "duration": 4.651,
-      "offset": 53.626,
+      "trim_end": 4.4,
+      "duration": 4.4,
+      "offset": 50.72,
       "words": [
         {
           "sentence": "c129-st07-s01",
           "word": 0,
           "text": "I",
-          "start": 0.19,
-          "end": 0.293,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.878
         },
         {
           "sentence": "c129-st07-s01",
           "word": 1,
           "text": "swallow",
-          "start": 0.293,
-          "end": 1.017,
-          "prob": 0.5
+          "start": 0.34,
+          "end": 0.9,
+          "prob": 0.881
         },
         {
           "sentence": "c129-st07-s01",
           "word": 2,
           "text": "around",
-          "start": 1.017,
-          "end": 1.637,
-          "prob": 0.5
+          "start": 0.9,
+          "end": 1.34,
+          "prob": 0.975
         },
         {
           "sentence": "c129-st07-s01",
           "word": 3,
           "text": "the",
-          "start": 1.637,
-          "end": 1.947,
-          "prob": 0.5
+          "start": 1.34,
+          "end": 1.6,
+          "prob": 0.984
         },
         {
           "sentence": "c129-st07-s01",
           "word": 4,
           "text": "lump",
-          "start": 1.947,
-          "end": 2.36,
-          "prob": 0.5
+          "start": 1.6,
+          "end": 1.92,
+          "prob": 0.978
         },
         {
           "sentence": "c129-st07-s01",
           "word": 5,
           "text": "in",
-          "start": 2.36,
-          "end": 2.567,
-          "prob": 0.5
+          "start": 1.92,
+          "end": 2.1,
+          "prob": 0.978
         },
         {
           "sentence": "c129-st07-s01",
           "word": 6,
           "text": "my",
-          "start": 2.567,
-          "end": 2.773,
-          "prob": 0.5
+          "start": 2.1,
+          "end": 2.26,
+          "prob": 0.992
         },
         {
           "sentence": "c129-st07-s01",
           "word": 7,
           "text": "throat",
-          "start": 2.773,
-          "end": 3.393,
-          "prob": 0.5
+          "start": 2.26,
+          "end": 2.64,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st07-s01",
           "word": 8,
           "text": "and",
-          "start": 3.393,
-          "end": 3.703,
-          "prob": 0.5
+          "start": 2.64,
+          "end": 3.4,
+          "prob": 0.775
         },
         {
           "sentence": "c129-st07-s01",
           "word": 9,
           "text": "try",
-          "start": 3.703,
-          "end": 4.013,
-          "prob": 0.5
+          "start": 3.4,
+          "end": 3.78,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st07-s01",
           "word": 10,
           "text": "again",
-          "start": 4.013,
-          "end": 4.53,
-          "prob": 0.5
+          "start": 3.78,
+          "end": 4.24,
+          "prob": 0.996
         }
       ]
     },
@@ -1201,65 +1202,65 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST08-S01_ROBERTO_de4fc214a702.mp3",
       "original_duration": 46.451,
       "trim_start": 0.0,
-      "trim_end": 46.09,
-      "duration": 46.09,
-      "offset": 58.277,
+      "trim_end": 2.84,
+      "duration": 2.84,
+      "offset": 55.12,
       "words": [
         {
           "sentence": "c129-st08-s01",
           "word": 0,
           "text": "Some",
-          "start": 0.14,
-          "end": 6.947,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.884
         },
         {
           "sentence": "c129-st08-s01",
           "word": 1,
           "text": "of",
-          "start": 6.947,
-          "end": 10.351,
-          "prob": 0.5
+          "start": 0.56,
+          "end": 0.96,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st08-s01",
           "word": 2,
           "text": "the",
-          "start": 10.351,
-          "end": 15.457,
-          "prob": 0.5
+          "start": 0.96,
+          "end": 1.14,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st08-s01",
           "word": 3,
           "text": "words",
-          "start": 15.457,
-          "end": 23.966,
-          "prob": 0.5
+          "start": 1.14,
+          "end": 1.5,
+          "prob": 0.992
         },
         {
           "sentence": "c129-st08-s01",
           "word": 4,
           "text": "come",
-          "start": 23.966,
-          "end": 30.773,
-          "prob": 0.5
+          "start": 1.5,
+          "end": 1.96,
+          "prob": 0.981
         },
         {
           "sentence": "c129-st08-s01",
           "word": 5,
           "text": "into",
-          "start": 30.773,
-          "end": 37.581,
-          "prob": 0.5
+          "start": 1.96,
+          "end": 2.26,
+          "prob": 0.894
         },
         {
           "sentence": "c129-st08-s01",
           "word": 6,
           "text": "focus",
-          "start": 37.581,
-          "end": 46.09,
-          "prob": 0.5
+          "start": 2.26,
+          "end": 2.68,
+          "prob": 0.995
         }
       ]
     },
@@ -1281,98 +1282,98 @@
       "text": "Due to the truancy of Roberto Alvarez, he has been expelled . . .",
       "src": "audio/clips/SOLT_C129_V02_C129-ST08-S02_ROBERTO_3a528247e2bf.mp3",
       "original_duration": 19.131,
-      "trim_start": 0.17,
-      "trim_end": 19.131,
-      "duration": 18.961,
-      "offset": 104.367,
+      "trim_start": 0.0,
+      "trim_end": 5.64,
+      "duration": 5.64,
+      "offset": 57.96,
       "words": [
         {
           "sentence": "c129-st08-s02",
           "word": 0,
           "text": "Due",
-          "start": 0.17,
-          "end": 1.35,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.87
         },
         {
           "sentence": "c129-st08-s02",
           "word": 1,
           "text": "to",
-          "start": 1.35,
-          "end": 2.137,
-          "prob": 0.5
+          "start": 0.54,
+          "end": 0.88,
+          "prob": 0.008
         },
         {
           "sentence": "c129-st08-s02",
           "word": 2,
           "text": "the",
-          "start": 2.137,
-          "end": 3.317,
-          "prob": 0.5
+          "start": 0.88,
+          "end": 1.04,
+          "prob": 0.954
         },
         {
           "sentence": "c129-st08-s02",
           "word": 3,
           "text": "truancy",
-          "start": 3.317,
-          "end": 6.07,
-          "prob": 0.5
+          "start": 1.04,
+          "end": 1.66,
+          "prob": 0.211
         },
         {
           "sentence": "c129-st08-s02",
           "word": 4,
           "text": "of",
-          "start": 6.07,
-          "end": 6.857,
-          "prob": 0.5
+          "start": 1.66,
+          "end": 2.16,
+          "prob": 0.971
         },
         {
           "sentence": "c129-st08-s02",
           "word": 5,
           "text": "Roberto",
-          "start": 6.857,
-          "end": 9.61,
-          "prob": 0.5
+          "start": 2.16,
+          "end": 2.64,
+          "prob": 0.983
         },
         {
           "sentence": "c129-st08-s02",
           "word": 6,
           "text": "Alvarez",
-          "start": 9.61,
-          "end": 12.363,
-          "prob": 0.5
+          "start": 2.64,
+          "end": 3.34,
+          "prob": 0.618
         },
         {
           "sentence": "c129-st08-s02",
           "word": 7,
           "text": "he",
-          "start": 12.363,
-          "end": 13.15,
-          "prob": 0.5
+          "start": 4.08,
+          "end": 4.18,
+          "prob": 0.946
         },
         {
           "sentence": "c129-st08-s02",
           "word": 8,
           "text": "has",
-          "start": 13.15,
-          "end": 14.33,
-          "prob": 0.5
+          "start": 4.18,
+          "end": 4.46,
+          "prob": 0.993
         },
         {
           "sentence": "c129-st08-s02",
           "word": 9,
           "text": "been",
-          "start": 14.33,
-          "end": 15.903,
-          "prob": 0.5
+          "start": 4.46,
+          "end": 4.72,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st08-s02",
           "word": 10,
           "text": "expelled",
-          "start": 15.903,
-          "end": 19.05,
-          "prob": 0.5
+          "start": 4.72,
+          "end": 5.48,
+          "prob": 0.975
         }
       ]
     },
@@ -1395,105 +1396,105 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST09-S01_ROBERTO_5082b4c960c1.mp3",
       "original_duration": 5.771,
       "trim_start": 0.0,
-      "trim_end": 5.11,
-      "duration": 5.11,
-      "offset": 123.328,
+      "trim_end": 4.94,
+      "duration": 4.94,
+      "offset": 63.6,
       "words": [
         {
           "sentence": "c129-st09-s01",
           "word": 0,
           "text": "My",
-          "start": 0.19,
-          "end": 0.387,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.745
         },
         {
           "sentence": "c129-st09-s01",
           "word": 1,
           "text": "heart",
-          "start": 0.387,
-          "end": 0.879,
-          "prob": 0.5
+          "start": 0.42,
+          "end": 0.86,
+          "prob": 0.565
         },
         {
           "sentence": "c129-st09-s01",
           "word": 2,
           "text": "drops",
-          "start": 0.879,
-          "end": 1.371,
-          "prob": 0.5
+          "start": 0.86,
+          "end": 1.52,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st09-s01",
           "word": 3,
           "text": "into",
-          "start": 1.371,
-          "end": 1.764,
-          "prob": 0.5
+          "start": 1.52,
+          "end": 1.8,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st09-s01",
           "word": 4,
           "text": "my",
-          "start": 1.764,
-          "end": 1.961,
-          "prob": 0.5
+          "start": 1.8,
+          "end": 2.02,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st09-s01",
           "word": 5,
           "text": "stomach",
-          "start": 1.961,
-          "end": 2.65,
-          "prob": 0.5
+          "start": 2.02,
+          "end": 2.46,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st09-s01",
           "word": 6,
           "text": "where",
-          "start": 2.65,
-          "end": 3.142,
-          "prob": 0.5
+          "start": 2.82,
+          "end": 3.22,
+          "prob": 0.966
         },
         {
           "sentence": "c129-st09-s01",
           "word": 7,
           "text": "it",
-          "start": 3.142,
-          "end": 3.339,
-          "prob": 0.5
+          "start": 3.22,
+          "end": 3.42,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st09-s01",
           "word": 8,
           "text": "tries",
-          "start": 3.339,
-          "end": 3.831,
-          "prob": 0.5
+          "start": 3.42,
+          "end": 3.88,
+          "prob": 0.262
         },
         {
           "sentence": "c129-st09-s01",
           "word": 9,
           "text": "to",
-          "start": 3.831,
-          "end": 4.028,
-          "prob": 0.5
+          "start": 3.88,
+          "end": 4.16,
+          "prob": 0.98
         },
         {
           "sentence": "c129-st09-s01",
           "word": 10,
           "text": "keep",
-          "start": 4.028,
-          "end": 4.421,
-          "prob": 0.5
+          "start": 4.16,
+          "end": 4.4,
+          "prob": 0.991
         },
         {
           "sentence": "c129-st09-s01",
           "word": 11,
           "text": "beating",
-          "start": 4.421,
-          "end": 5.11,
-          "prob": 0.5
+          "start": 4.4,
+          "end": 4.78,
+          "prob": 0.987
         }
       ]
     },
@@ -1515,66 +1516,66 @@
       "text": "It’s keeping me alive, but just barely.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST09-S02_ROBERTO_d04b9f261146.mp3",
       "original_duration": 3.811,
-      "trim_start": 0.26,
-      "trim_end": 3.811,
-      "duration": 3.551,
-      "offset": 128.438,
+      "trim_start": 0.0,
+      "trim_end": 3.6,
+      "duration": 3.6,
+      "offset": 68.54,
       "words": [
         {
           "sentence": "c129-st09-s02",
           "word": 0,
           "text": "It’s",
-          "start": 0.26,
-          "end": 0.717,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.375
         },
         {
           "sentence": "c129-st09-s02",
           "word": 1,
           "text": "keeping",
-          "start": 0.717,
-          "end": 1.516,
-          "prob": 0.5
+          "start": 0.54,
+          "end": 0.98,
+          "prob": 0.985
         },
         {
           "sentence": "c129-st09-s02",
           "word": 2,
           "text": "me",
-          "start": 1.516,
-          "end": 1.745,
-          "prob": 0.5
+          "start": 0.98,
+          "end": 1.24,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st09-s02",
           "word": 3,
           "text": "alive",
-          "start": 1.745,
-          "end": 2.315,
-          "prob": 0.5
+          "start": 1.24,
+          "end": 1.72,
+          "prob": 0.999
         },
         {
           "sentence": "c129-st09-s02",
           "word": 4,
           "text": "but",
-          "start": 2.315,
-          "end": 2.658,
-          "prob": 0.5
+          "start": 2.18,
+          "end": 2.4,
+          "prob": 0.985
         },
         {
           "sentence": "c129-st09-s02",
           "word": 5,
           "text": "just",
-          "start": 2.658,
-          "end": 3.115,
-          "prob": 0.5
+          "start": 2.4,
+          "end": 2.82,
+          "prob": 0.986
         },
         {
           "sentence": "c129-st09-s02",
           "word": 6,
           "text": "barely",
-          "start": 3.115,
-          "end": 3.8,
-          "prob": 0.5
+          "start": 2.82,
+          "end": 3.44,
+          "prob": 0.997
         }
       ]
     },
@@ -1597,41 +1598,41 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST10-S01_ROBERTO_12247508dac1.mp3",
       "original_duration": 13.811,
       "trim_start": 0.0,
-      "trim_end": 13.61,
-      "duration": 13.61,
-      "offset": 131.989,
+      "trim_end": 1.72,
+      "duration": 1.72,
+      "offset": 72.14,
       "words": [
         {
           "sentence": "c129-st10-s01",
           "word": 0,
           "text": "What",
-          "start": 0.2,
-          "end": 4.031,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.804
         },
         {
           "sentence": "c129-st10-s01",
           "word": 1,
           "text": "have",
-          "start": 4.031,
-          "end": 7.863,
-          "prob": 0.5
+          "start": 0.6,
+          "end": 0.9,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st10-s01",
           "word": 2,
           "text": "we",
-          "start": 7.863,
-          "end": 9.779,
-          "prob": 0.5
+          "start": 0.9,
+          "end": 1.14,
+          "prob": 0.998
         },
         {
           "sentence": "c129-st10-s01",
           "word": 3,
           "text": "done",
-          "start": 9.779,
-          "end": 13.61,
-          "prob": 0.5
+          "start": 1.14,
+          "end": 1.56,
+          "prob": 0.996
         }
       ]
     },
@@ -1653,34 +1654,33 @@
       "text": "Eres el futuro.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST10-S02_ROBERTO_b639fe38aae4.mp3",
       "original_duration": 7.291,
-      "trim_start": 0.19,
-      "trim_end": 7.26,
-      "duration": 7.07,
-      "offset": 145.599,
+      "trim_start": 0.89,
+      "trim_end": 2.3,
+      "duration": 1.41,
+      "offset": 73.86,
       "words": [
         {
           "sentence": "c129-st10-s02",
           "word": 0,
           "text": "Eres",
-          "start": 0.19,
-          "end": 2.547,
-          "prob": 0.5
+          "start": null,
+          "end": null
         },
         {
           "sentence": "c129-st10-s02",
           "word": 1,
           "text": "el",
-          "start": 2.547,
-          "end": 3.725,
-          "prob": 0.5
+          "start": 1.36,
+          "end": 1.56,
+          "prob": 0.989
         },
         {
           "sentence": "c129-st10-s02",
           "word": 2,
           "text": "futuro",
-          "start": 3.725,
-          "end": 7.26,
-          "prob": 0.5
+          "start": 1.56,
+          "end": 2.14,
+          "prob": 0.988
         }
       ]
     },
@@ -1702,26 +1702,26 @@
       "text": "Olive Street.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST10-S03_ROBERTO_8e3f4bc38c08.mp3",
       "original_duration": 61.731,
-      "trim_start": 0.17,
-      "trim_end": 61.72,
-      "duration": 61.55,
-      "offset": 152.669,
+      "trim_start": 0.0,
+      "trim_end": 1.24,
+      "duration": 1.24,
+      "offset": 75.27,
       "words": [
         {
           "sentence": "c129-st10-s03",
           "word": 0,
           "text": "Olive",
-          "start": 0.17,
-          "end": 28.147,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.385
         },
         {
           "sentence": "c129-st10-s03",
           "word": 1,
           "text": "Street",
-          "start": 28.147,
-          "end": 61.72,
-          "prob": 0.5
+          "start": 0.52,
+          "end": 1.08,
+          "prob": 0.774
         }
       ]
     },
@@ -1743,42 +1743,42 @@
       "text": "I am never alone.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST10-S04_ROBERTO_964d15b75994.mp3",
       "original_duration": 16.571,
-      "trim_start": 0.21,
-      "trim_end": 16.54,
-      "duration": 16.33,
-      "offset": 214.219,
+      "trim_start": 0.0,
+      "trim_end": 1.82,
+      "duration": 1.82,
+      "offset": 76.51,
       "words": [
         {
           "sentence": "c129-st10-s04",
           "word": 0,
           "text": "I",
-          "start": 0.21,
-          "end": 1.466,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.889
         },
         {
           "sentence": "c129-st10-s04",
           "word": 1,
           "text": "am",
-          "start": 1.466,
-          "end": 3.978,
-          "prob": 0.5
+          "start": 0.44,
+          "end": 0.58,
+          "prob": 0.962
         },
         {
           "sentence": "c129-st10-s04",
           "word": 2,
           "text": "never",
-          "start": 3.978,
-          "end": 10.259,
-          "prob": 0.5
+          "start": 0.58,
+          "end": 1.04,
+          "prob": 0.976
         },
         {
           "sentence": "c129-st10-s04",
           "word": 3,
           "text": "alone",
-          "start": 10.259,
-          "end": 16.54,
-          "prob": 0.5
+          "start": 1.04,
+          "end": 1.66,
+          "prob": 0.991
         }
       ]
     },
@@ -1800,50 +1800,50 @@
       "text": "But here I am, alone.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST10-S05_ROBERTO_748f3d9a321f.mp3",
       "original_duration": 6.851,
-      "trim_start": 0.18,
-      "trim_end": 6.57,
-      "duration": 6.39,
-      "offset": 230.549,
+      "trim_start": 3.5,
+      "trim_end": 6.28,
+      "duration": 2.78,
+      "offset": 78.33,
       "words": [
         {
           "sentence": "c129-st10-s05",
           "word": 0,
           "text": "But",
-          "start": 0.18,
-          "end": 1.458,
-          "prob": 0.5
+          "start": 3.58,
+          "end": 4.08,
+          "prob": 0.985
         },
         {
           "sentence": "c129-st10-s05",
           "word": 1,
           "text": "here",
-          "start": 1.458,
-          "end": 3.162,
-          "prob": 0.5
+          "start": 4.08,
+          "end": 4.48,
+          "prob": 0.981
         },
         {
           "sentence": "c129-st10-s05",
           "word": 2,
           "text": "I",
-          "start": 3.162,
-          "end": 3.588,
-          "prob": 0.5
+          "start": 4.48,
+          "end": 4.84,
+          "prob": 0.905
         },
         {
           "sentence": "c129-st10-s05",
           "word": 3,
           "text": "am",
-          "start": 3.588,
-          "end": 4.44,
-          "prob": 0.5
+          "start": 4.84,
+          "end": 5.4,
+          "prob": 0.99
         },
         {
           "sentence": "c129-st10-s05",
           "word": 4,
           "text": "alone",
-          "start": 4.44,
-          "end": 6.57,
-          "prob": 0.5
+          "start": 5.78,
+          "end": 6.12,
+          "prob": 0.996
         }
       ]
     },
@@ -1865,58 +1865,58 @@
       "text": "I am no one’s wildest dream.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST10-S06_ROBERTO_652d0693ef9d.mp3",
       "original_duration": 3.011,
-      "trim_start": 0.19,
-      "trim_end": 3.011,
-      "duration": 2.821,
-      "offset": 236.939,
+      "trim_start": 0.0,
+      "trim_end": 2.68,
+      "duration": 2.68,
+      "offset": 81.11,
       "words": [
         {
           "sentence": "c129-st10-s06",
           "word": 0,
           "text": "I",
-          "start": 0.19,
-          "end": 0.315,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.729
         },
         {
           "sentence": "c129-st10-s06",
           "word": 1,
           "text": "am",
-          "start": 0.315,
-          "end": 0.564,
-          "prob": 0.5
+          "start": 0.4,
+          "end": 0.52,
+          "prob": 0.942
         },
         {
           "sentence": "c129-st10-s06",
           "word": 2,
           "text": "no",
-          "start": 0.564,
-          "end": 0.813,
-          "prob": 0.5
+          "start": 0.52,
+          "end": 0.88,
+          "prob": 0.956
         },
         {
           "sentence": "c129-st10-s06",
           "word": 3,
           "text": "one’s",
-          "start": 0.813,
-          "end": 1.435,
-          "prob": 0.5
+          "start": 0.88,
+          "end": 1.36,
+          "prob": 0.382
         },
         {
           "sentence": "c129-st10-s06",
           "word": 4,
           "text": "wildest",
-          "start": 1.435,
-          "end": 2.307,
-          "prob": 0.5
+          "start": 1.36,
+          "end": 2.16,
+          "prob": 0.56
         },
         {
           "sentence": "c129-st10-s06",
           "word": 5,
           "text": "dream",
-          "start": 2.307,
-          "end": 2.93,
-          "prob": 0.5
+          "start": 2.16,
+          "end": 2.52,
+          "prob": 0.895
         }
       ]
     },
@@ -1939,41 +1939,41 @@
       "src": "audio/clips/SOLT_C129_V02_C129-ST11-S01_ROBERTO_ed837952241b.mp3",
       "original_duration": 24.891,
       "trim_start": 0.0,
-      "trim_end": 24.7,
-      "duration": 24.7,
-      "offset": 239.76,
+      "trim_end": 1.92,
+      "duration": 1.92,
+      "offset": 83.79,
       "words": [
         {
           "sentence": "c129-st11-s01",
           "word": 0,
           "text": "No",
-          "start": 0.19,
-          "end": 3.961,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.288
         },
         {
           "sentence": "c129-st11-s01",
           "word": 1,
           "text": "soy",
-          "start": 3.961,
-          "end": 9.617,
-          "prob": 0.5
+          "start": 0.48,
+          "end": 0.88,
+          "prob": 0.855
         },
         {
           "sentence": "c129-st11-s01",
           "word": 2,
           "text": "el",
-          "start": 9.617,
-          "end": 13.388,
-          "prob": 0.5
+          "start": 0.88,
+          "end": 1.32,
+          "prob": 0.974
         },
         {
           "sentence": "c129-st11-s01",
           "word": 3,
           "text": "futuro",
-          "start": 13.388,
-          "end": 24.7,
-          "prob": 0.5
+          "start": 1.32,
+          "end": 1.76,
+          "prob": 0.991
         }
       ]
     },
@@ -1995,74 +1995,74 @@
       "text": "I do not know who I am anymore.",
       "src": "audio/clips/SOLT_C129_V02_C129-ST11-S02_ROBERTO_76383def33f2.mp3",
       "original_duration": 26.371,
-      "trim_start": 0.21,
-      "trim_end": 26.371,
-      "duration": 26.161,
-      "offset": 264.46,
+      "trim_start": 0.0,
+      "trim_end": 2.7,
+      "duration": 2.7,
+      "offset": 85.71,
       "words": [
         {
           "sentence": "c129-st11-s02",
           "word": 0,
           "text": "I",
-          "start": 0.21,
-          "end": 1.338,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.92
         },
         {
           "sentence": "c129-st11-s02",
           "word": 1,
           "text": "do",
-          "start": 1.338,
-          "end": 3.593,
-          "prob": 0.5
+          "start": 0.4,
+          "end": 0.6,
+          "prob": 0.956
         },
         {
           "sentence": "c129-st11-s02",
           "word": 2,
           "text": "not",
-          "start": 3.593,
-          "end": 6.977,
-          "prob": 0.5
+          "start": 0.6,
+          "end": 0.84,
+          "prob": 0.978
         },
         {
           "sentence": "c129-st11-s02",
           "word": 3,
           "text": "know",
-          "start": 6.977,
-          "end": 11.488,
-          "prob": 0.5
+          "start": 0.84,
+          "end": 1.26,
+          "prob": 0.989
         },
         {
           "sentence": "c129-st11-s02",
           "word": 4,
           "text": "who",
-          "start": 11.488,
-          "end": 14.872,
-          "prob": 0.5
+          "start": 1.26,
+          "end": 1.64,
+          "prob": 0.994
         },
         {
           "sentence": "c129-st11-s02",
           "word": 5,
           "text": "I",
-          "start": 14.872,
-          "end": 16.0,
-          "prob": 0.5
+          "start": 1.64,
+          "end": 1.8,
+          "prob": 0.988
         },
         {
           "sentence": "c129-st11-s02",
           "word": 6,
           "text": "am",
-          "start": 16.0,
-          "end": 18.255,
-          "prob": 0.5
+          "start": 1.8,
+          "end": 2.06,
+          "prob": 0.997
         },
         {
           "sentence": "c129-st11-s02",
           "word": 7,
           "text": "anymore",
-          "start": 18.255,
-          "end": 26.15,
-          "prob": 0.5
+          "start": 2.06,
+          "end": 2.54,
+          "prob": 0.991
         }
       ]
     }

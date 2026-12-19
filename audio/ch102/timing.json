@@ -1,9 +1,10 @@
 {
   "chapter": 102,
   "title": "EL COMITÉ DECIDES",
-  "duration": 132.89,
+  "duration": 79.5,
   "timing_coverage": 0.9314,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 852,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST01-S01_ROBERTO_28f04df708e0.mp3",
       "original_duration": 5.451,
       "trim_start": 0.0,
-      "trim_end": 5.36,
-      "duration": 5.36,
+      "trim_end": 5.24,
+      "duration": 5.24,
       "offset": 0.0,
       "words": [
         {
@@ -120,10 +121,10 @@
       "text": "What is the Mexican Consulate?",
       "src": "audio/clips/SOLT_C102_V02_C102-ST01-S02_ROBERTO_e29222eeb4fe.mp3",
       "original_duration": 3.331,
-      "trim_start": 0.24,
-      "trim_end": 3.29,
-      "duration": 3.05,
-      "offset": 5.36,
+      "trim_start": 0.0,
+      "trim_end": 3.16,
+      "duration": 3.16,
+      "offset": 5.24,
       "words": [
         {
           "sentence": "c102-st01-s02",
@@ -185,10 +186,10 @@
       "text": "I ask Mamá.",
       "src": "audio/clips/SOLT_C102_V02_C102-ST01-S03_ROBERTO_68bcdbf1446d.mp3",
       "original_duration": 17.851,
-      "trim_start": 0.22,
-      "trim_end": 17.851,
-      "duration": 17.631,
-      "offset": 8.41,
+      "trim_start": 0.0,
+      "trim_end": 1.74,
+      "duration": 1.74,
+      "offset": 8.4,
       "words": [
         {
           "sentence": "c102-st01-s03",
@@ -234,10 +235,10 @@
       "text": "Mamá’s eyes get that faraway look when she talks about her little ranchito in Baja California.",
       "src": "audio/clips/SOLT_C102_V02_C102-ST02-S01_ROBERTO_69d3dd2644da.mp3",
       "original_duration": 11.971,
-      "trim_start": 0.0,
-      "trim_end": 11.97,
-      "duration": 11.97,
-      "offset": 26.041,
+      "trim_start": 7.58,
+      "trim_end": 11.74,
+      "duration": 4.16,
+      "offset": 10.14,
       "words": [
         {
           "sentence": "c102-st02-s01",
@@ -375,10 +376,10 @@
       "text": "The Mexican Consulate is a place that helps Mexican people living in the United States,",
       "src": "audio/clips/SOLT_C102_V02_C102-ST02-S02_MAMA_e2fa5567989b.mp3",
       "original_duration": 7.411,
-      "trim_start": 0.17,
-      "trim_end": 7.39,
-      "duration": 7.22,
-      "offset": 38.011,
+      "trim_start": 0.0,
+      "trim_end": 7.02,
+      "duration": 7.02,
+      "offset": 14.3,
       "words": [
         {
           "sentence": "c102-st02-s02",
@@ -520,10 +521,10 @@
       "text": "she says.",
       "src": "audio/clips/SOLT_C102_V02_C102-ST02-S03_ROBERTO_7c440f485fc5.mp3",
       "original_duration": 2.771,
-      "trim_start": 0.16,
-      "trim_end": 2.771,
-      "duration": 2.611,
-      "offset": 45.231,
+      "trim_start": 0.0,
+      "trim_end": 1.06,
+      "duration": 1.06,
+      "offset": 21.32,
       "words": [
         {
           "sentence": "c102-st02-s03",
@@ -562,9 +563,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST03-S01_ROBERTO_e40e81613111.mp3",
       "original_duration": 9.051,
       "trim_start": 0.0,
-      "trim_end": 9.051,
-      "duration": 9.051,
-      "offset": 47.842,
+      "trim_end": 8.72,
+      "duration": 8.72,
+      "offset": 22.38,
       "words": [
         {
           "sentence": "c102-st03-s01",
@@ -755,9 +756,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST04-S01_ROBERTO_71b9194522ba.mp3",
       "original_duration": 5.651,
       "trim_start": 0.0,
-      "trim_end": 5.47,
-      "duration": 5.47,
-      "offset": 56.893,
+      "trim_end": 5.3,
+      "duration": 5.3,
+      "offset": 31.1,
       "words": [
         {
           "sentence": "c102-st04-s01",
@@ -867,10 +868,10 @@
       "text": "Do you think they will help?",
       "src": "audio/clips/SOLT_C102_V02_C102-ST04-S02_ROBERTO_77e0bef31690.mp3",
       "original_duration": 2.291,
-      "trim_start": 0.15,
-      "trim_end": 2.15,
-      "duration": 2.0,
-      "offset": 62.363,
+      "trim_start": 0.0,
+      "trim_end": 2.02,
+      "duration": 2.02,
+      "offset": 36.4,
       "words": [
         {
           "sentence": "c102-st04-s02",
@@ -940,10 +941,10 @@
       "text": "I ask.",
       "src": "audio/clips/SOLT_C102_V02_C102-ST04-S03_ROBERTO_514888041b79.mp3",
       "original_duration": 15.931,
-      "trim_start": 0.21,
-      "trim_end": 15.931,
-      "duration": 15.721,
-      "offset": 64.363,
+      "trim_start": 0.0,
+      "trim_end": 1.06,
+      "duration": 1.06,
+      "offset": 38.42,
       "words": [
         {
           "sentence": "c102-st04-s03",
@@ -982,9 +983,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST05-S01_ROBERTO_9618cde7139e.mp3",
       "original_duration": 9.251,
       "trim_start": 0.0,
-      "trim_end": 8.97,
-      "duration": 8.97,
-      "offset": 80.084,
+      "trim_end": 8.86,
+      "duration": 8.86,
+      "offset": 39.48,
       "words": [
         {
           "sentence": "c102-st05-s01",
@@ -1190,10 +1191,10 @@
       "text": "I hope so,",
       "src": "audio/clips/SOLT_C102_V02_C102-ST05-S02_MAMA_50ff1db11008.mp3",
       "original_duration": 8.491,
-      "trim_start": 0.2,
-      "trim_end": 8.491,
-      "duration": 8.291,
-      "offset": 89.054,
+      "trim_start": 0.0,
+      "trim_end": 1.34,
+      "duration": 1.34,
+      "offset": 48.34,
       "words": [
         {
           "sentence": "c102-st05-s02",
@@ -1239,10 +1240,10 @@
       "text": "she says.",
       "src": "audio/clips/SOLT_C102_V02_C102-ST05-S03_ROBERTO_c55db3dcdd15.mp3",
       "original_duration": 5.171,
-      "trim_start": 0.17,
-      "trim_end": 5.13,
-      "duration": 4.96,
-      "offset": 97.345,
+      "trim_start": 0.0,
+      "trim_end": 1.08,
+      "duration": 1.08,
+      "offset": 49.68,
       "words": [
         {
           "sentence": "c102-st05-s03",
@@ -1280,10 +1281,10 @@
       "text": "But unless we ask, we will never know.",
       "src": "audio/clips/SOLT_C102_V02_C102-ST05-S04_MAMA_1f78cd2f9cd6.mp3",
       "original_duration": 4.291,
-      "trim_start": 0.23,
-      "trim_end": 4.291,
-      "duration": 4.061,
-      "offset": 102.305,
+      "trim_start": 0.0,
+      "trim_end": 4.0,
+      "duration": 4.0,
+      "offset": 50.76,
       "words": [
         {
           "sentence": "c102-st05-s04",
@@ -1370,9 +1371,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST06-S01_ROBERTO_f9083e7f0f9c.mp3",
       "original_duration": 4.971,
       "trim_start": 0.0,
-      "trim_end": 4.971,
-      "duration": 4.971,
-      "offset": 106.366,
+      "trim_end": 4.7,
+      "duration": 4.7,
+      "offset": 54.76,
       "words": [
         {
           "sentence": "c102-st06-s01",
@@ -1483,9 +1484,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST07-S01_ROBERTO_d60e97a30740.mp3",
       "original_duration": 5.531,
       "trim_start": 0.0,
-      "trim_end": 5.531,
-      "duration": 5.531,
-      "offset": 111.337,
+      "trim_end": 5.32,
+      "duration": 5.32,
+      "offset": 59.46,
       "words": [
         {
           "sentence": "c102-st07-s01",
@@ -1596,9 +1597,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST08-S01_ROBERTO_53b934428012.mp3",
       "original_duration": 8.211,
       "trim_start": 0.0,
-      "trim_end": 8.211,
-      "duration": 8.211,
-      "offset": 116.868,
+      "trim_end": 7.6,
+      "duration": 7.6,
+      "offset": 64.78,
       "words": [
         {
           "sentence": "c102-st08-s01",
@@ -1733,9 +1734,9 @@
       "src": "audio/clips/SOLT_C102_V02_C102-ST09-S01_ROBERTO_119f92849262.mp3",
       "original_duration": 7.811,
       "trim_start": 0.0,
-      "trim_end": 7.811,
-      "duration": 7.811,
-      "offset": 125.079,
+      "trim_end": 7.12,
+      "duration": 7.12,
+      "offset": 72.38,
       "words": [
         {
           "sentence": "c102-st09-s01",

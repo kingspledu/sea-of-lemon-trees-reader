@@ -1,9 +1,10 @@
 {
   "chapter": 103,
   "title": "NADIE EN LA COLONIA",
-  "duration": 176.121,
+  "duration": 62.36,
   "timing_coverage": 0.9506,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 870,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST01-S01_ROBERTO_cb9a1a94b7d5.mp3",
       "original_duration": 11.571,
       "trim_start": 0.0,
-      "trim_end": 11.571,
-      "duration": 11.571,
+      "trim_end": 3.7,
+      "duration": 3.7,
       "offset": 0.0,
       "words": [
         {
@@ -137,9 +138,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST02-S01_ROBERTO_0578298ad0cd.mp3",
       "original_duration": 8.171,
       "trim_start": 0.0,
-      "trim_end": 8.171,
-      "duration": 8.171,
-      "offset": 11.571,
+      "trim_end": 8.0,
+      "duration": 8.0,
+      "offset": 3.7,
       "words": [
         {
           "sentence": "c103-st02-s01",
@@ -298,9 +299,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST03-S01_ROBERTO_864e4fffb889.mp3",
       "original_duration": 7.971,
       "trim_start": 0.0,
-      "trim_end": 7.971,
-      "duration": 7.971,
-      "offset": 19.742,
+      "trim_end": 7.94,
+      "duration": 7.94,
+      "offset": 11.7,
       "words": [
         {
           "sentence": "c103-st03-s01",
@@ -475,9 +476,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST04-S01_ROBERTO_1020ee42291c.mp3",
       "original_duration": 6.651,
       "trim_start": 0.0,
-      "trim_end": 6.651,
-      "duration": 6.651,
-      "offset": 27.713,
+      "trim_end": 6.58,
+      "duration": 6.58,
+      "offset": 19.64,
       "words": [
         {
           "sentence": "c103-st04-s01",
@@ -628,9 +629,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST05-S01_ROBERTO_0e3684cce40f.mp3",
       "original_duration": 11.531,
       "trim_start": 0.0,
-      "trim_end": 11.531,
-      "duration": 11.531,
-      "offset": 34.364,
+      "trim_end": 11.46,
+      "duration": 11.46,
+      "offset": 26.22,
       "words": [
         {
           "sentence": "c103-st05-s01",
@@ -917,9 +918,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST06-S01_ROBERTO_75ef758ed561.mp3",
       "original_duration": 3.171,
       "trim_start": 0.0,
-      "trim_end": 3.171,
-      "duration": 3.171,
-      "offset": 45.895,
+      "trim_end": 2.9,
+      "duration": 2.9,
+      "offset": 37.68,
       "words": [
         {
           "sentence": "c103-st06-s01",
@@ -998,9 +999,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST07-S01_ROBERTO_11837b605a16.mp3",
       "original_duration": 16.131,
       "trim_start": 0.0,
-      "trim_end": 16.131,
-      "duration": 16.131,
-      "offset": 49.066,
+      "trim_end": 5.72,
+      "duration": 5.72,
+      "offset": 40.58,
       "words": [
         {
           "sentence": "c103-st07-s01",
@@ -1151,9 +1152,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST08-S01_ROBERTO_32f3a5e70101.mp3",
       "original_duration": 20.331,
       "trim_start": 0.0,
-      "trim_end": 20.331,
-      "duration": 20.331,
-      "offset": 65.197,
+      "trim_end": 5.72,
+      "duration": 5.72,
+      "offset": 46.3,
       "words": [
         {
           "sentence": "c103-st08-s01",
@@ -1288,9 +1289,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST09-S01_ROBERTO_64167802c4a2.mp3",
       "original_duration": 5.691,
       "trim_start": 0.0,
-      "trim_end": 5.691,
-      "duration": 5.691,
-      "offset": 85.528,
+      "trim_end": 5.44,
+      "duration": 5.44,
+      "offset": 52.02,
       "words": [
         {
           "sentence": "c103-st09-s01",
@@ -1441,9 +1442,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST10-S01_ROBERTO_3f13d41809d9.mp3",
       "original_duration": 73.211,
       "trim_start": 0.0,
-      "trim_end": 73.211,
-      "duration": 73.211,
-      "offset": 91.219,
+      "trim_end": 1.52,
+      "duration": 1.52,
+      "offset": 57.46,
       "words": [
         {
           "sentence": "c103-st10-s01",
@@ -1490,9 +1491,9 @@
       "src": "audio/clips/SOLT_C103_V02_C103-ST11-S01_ROBERTO_26490735ed8b.mp3",
       "original_duration": 11.691,
       "trim_start": 0.0,
-      "trim_end": 11.691,
-      "duration": 11.691,
-      "offset": 164.43,
+      "trim_end": 3.38,
+      "duration": 3.38,
+      "offset": 58.98,
       "words": [
         {
           "sentence": "c103-st11-s01",

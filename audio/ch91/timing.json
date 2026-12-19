@@ -1,9 +1,10 @@
 {
   "chapter": 91,
   "title": "THE ROSCA DE REYES",
-  "duration": 97.106,
+  "duration": 56.52,
   "timing_coverage": 0.9835,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 742,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C091_V02_C91-ST01-S01_ROBERTO_ab22808e13b7.mp3",
       "original_duration": 17.491,
       "trim_start": 0.0,
-      "trim_end": 17.491,
-      "duration": 17.491,
+      "trim_end": 17.32,
+      "duration": 17.32,
       "offset": 0.0,
       "words": [
         {
@@ -240,9 +241,9 @@
       "src": "audio/clips/SOLT_C091_V02_C91-ST02-S01_ROBERTO_6a563f708a63.mp3",
       "original_duration": 6.011,
       "trim_start": 0.0,
-      "trim_end": 6.011,
-      "duration": 6.011,
-      "offset": 17.491,
+      "trim_end": 5.7,
+      "duration": 5.7,
+      "offset": 17.32,
       "words": [
         {
           "sentence": "c91-st02-s01",
@@ -369,9 +370,9 @@
       "src": "audio/clips/SOLT_C091_V02_C91-ST03-S01_ROBERTO_375610f5af80.mp3",
       "original_duration": 7.411,
       "trim_start": 0.0,
-      "trim_end": 7.29,
-      "duration": 7.29,
-      "offset": 23.502,
+      "trim_end": 7.14,
+      "duration": 7.14,
+      "offset": 23.02,
       "words": [
         {
           "sentence": "c91-st03-s01",
@@ -505,10 +506,10 @@
       "text": "Even though the moonlight glistens on glassy puddles, begging us to jump in.",
       "src": "audio/clips/SOLT_C091_V02_C91-ST03-S02_ROBERTO_d3c2b8cd7c1a.mp3",
       "original_duration": 6.011,
-      "trim_start": 0.21,
-      "trim_end": 6.011,
-      "duration": 5.801,
-      "offset": 30.792,
+      "trim_start": 0.0,
+      "trim_end": 5.88,
+      "duration": 5.88,
+      "offset": 30.16,
       "words": [
         {
           "sentence": "c91-st03-s02",
@@ -635,9 +636,9 @@
       "src": "audio/clips/SOLT_C091_V02_C91-ST04-S01_ROBERTO_4e9a9719e20a.mp3",
       "original_duration": 35.411,
       "trim_start": 0.0,
-      "trim_end": 35.411,
-      "duration": 35.411,
-      "offset": 36.593,
+      "trim_end": 5.46,
+      "duration": 5.46,
+      "offset": 36.04,
       "words": [
         {
           "sentence": "c91-st04-s01",
@@ -782,9 +783,9 @@
       "src": "audio/clips/SOLT_C091_V02_C91-ST05-S01_ROBERTO_7dcd98b7aeac.mp3",
       "original_duration": 7.691,
       "trim_start": 0.0,
-      "trim_end": 7.691,
-      "duration": 7.691,
-      "offset": 72.004,
+      "trim_end": 7.48,
+      "duration": 7.48,
+      "offset": 41.5,
       "words": [
         {
           "sentence": "c91-st05-s01",
@@ -959,9 +960,9 @@
       "src": "audio/clips/SOLT_C091_V02_C91-ST06-S01_ROBERTO_328611c26721.mp3",
       "original_duration": 17.411,
       "trim_start": 0.0,
-      "trim_end": 17.411,
-      "duration": 17.411,
-      "offset": 79.695,
+      "trim_end": 7.54,
+      "duration": 7.54,
+      "offset": 48.98,
       "words": [
         {
           "sentence": "c91-st06-s01",

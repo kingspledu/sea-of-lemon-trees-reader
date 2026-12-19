@@ -1,9 +1,10 @@
 {
   "chapter": 84,
   "title": "MIS ZAPATOS",
-  "duration": 41.475,
+  "duration": 39.76,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 668,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C084_V02_C84-ST01-S01_ROBERTO_ab30ce01f4e2.mp3",
       "original_duration": 5.411,
       "trim_start": 0.0,
-      "trim_end": 5.411,
-      "duration": 5.411,
+      "trim_end": 4.72,
+      "duration": 4.72,
       "offset": 0.0,
       "words": [
         {
@@ -121,9 +122,9 @@
       "src": "audio/clips/SOLT_C084_V02_C84-ST02-S01_ROBERTO_cce395ab58e4.mp3",
       "original_duration": 9.411,
       "trim_start": 0.0,
-      "trim_end": 9.411,
-      "duration": 9.411,
-      "offset": 5.411,
+      "trim_end": 9.16,
+      "duration": 9.16,
+      "offset": 4.72,
       "words": [
         {
           "sentence": "c84-st02-s01",
@@ -314,9 +315,9 @@
       "src": "audio/clips/SOLT_C084_V02_C84-ST03-S01_ROBERTO_624b100b1e42.mp3",
       "original_duration": 4.931,
       "trim_start": 0.0,
-      "trim_end": 4.74,
-      "duration": 4.74,
-      "offset": 14.822,
+      "trim_end": 4.62,
+      "duration": 4.62,
+      "offset": 13.88,
       "words": [
         {
           "sentence": "c84-st03-s01",
@@ -426,10 +427,10 @@
       "text": "I am in between, straddling, bordering two possibilities.",
       "src": "audio/clips/SOLT_C084_V02_C84-ST03-S02_ROBERTO_32bbc9ca647a.mp3",
       "original_duration": 6.171,
-      "trim_start": 0.24,
-      "trim_end": 6.171,
-      "duration": 5.931,
-      "offset": 19.562,
+      "trim_start": 0.0,
+      "trim_end": 5.86,
+      "duration": 5.86,
+      "offset": 18.5,
       "words": [
         {
           "sentence": "c84-st03-s02",
@@ -516,9 +517,9 @@
       "src": "audio/clips/SOLT_C084_V02_C84-ST04-S01_ROBERTO_05c3b55041db.mp3",
       "original_duration": 7.131,
       "trim_start": 0.0,
-      "trim_end": 7.131,
-      "duration": 7.131,
-      "offset": 25.493,
+      "trim_end": 6.74,
+      "duration": 6.74,
+      "offset": 24.36,
       "words": [
         {
           "sentence": "c84-st04-s01",
@@ -637,9 +638,9 @@
       "src": "audio/clips/SOLT_C084_V02_C84-ST05-S01_ROBERTO_3e85d67d2e9f.mp3",
       "original_duration": 8.851,
       "trim_start": 0.0,
-      "trim_end": 8.851,
-      "duration": 8.851,
-      "offset": 32.624,
+      "trim_end": 8.66,
+      "duration": 8.66,
+      "offset": 31.1,
       "words": [
         {
           "sentence": "c84-st05-s01",

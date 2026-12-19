@@ -1,9 +1,10 @@
 {
   "chapter": 135,
   "title": "I DO NOT REMEMBER",
-  "duration": 17.982,
+  "duration": 12.32,
   "timing_coverage": 1.0,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 1131,
@@ -24,121 +25,121 @@
       "src": "audio/clips/SOLT_C135_V02_C135-ST01-S01_ROBERTO_5960bb677374.mp3",
       "original_duration": 12.811,
       "trim_start": 0.0,
-      "trim_end": 12.811,
-      "duration": 12.811,
+      "trim_end": 7.3,
+      "duration": 7.3,
       "offset": 0.0,
       "words": [
         {
           "sentence": "c135-st01-s01",
           "word": 0,
           "text": "I",
-          "start": 0.24,
-          "end": 0.439,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.766
         },
         {
           "sentence": "c135-st01-s01",
           "word": 1,
           "text": "DO",
-          "start": 0.439,
-          "end": 0.837,
-          "prob": 0.5
+          "start": 0.56,
+          "end": 1.14,
+          "prob": 0.002
         },
         {
           "sentence": "c135-st01-s01",
           "word": 2,
           "text": "NOT",
-          "start": 0.837,
-          "end": 1.434,
-          "prob": 0.5
+          "start": 1.14,
+          "end": 1.52,
+          "prob": 0.952
         },
         {
           "sentence": "c135-st01-s01",
           "word": 3,
           "text": "REMEMBER",
-          "start": 1.434,
-          "end": 3.027,
-          "prob": 0.5
+          "start": 1.52,
+          "end": 2.42,
+          "prob": 0.81
         },
         {
           "sentence": "c135-st01-s01",
           "word": 4,
           "text": "anything",
-          "start": 3.027,
-          "end": 4.619,
-          "prob": 0.5
+          "start": 2.42,
+          "end": 3.46,
+          "prob": 0.105
         },
         {
           "sentence": "c135-st01-s01",
           "word": 5,
           "text": "after",
-          "start": 4.619,
-          "end": 5.614,
-          "prob": 0.5
+          "start": 3.46,
+          "end": 4.04,
+          "prob": 0.929
         },
         {
           "sentence": "c135-st01-s01",
           "word": 6,
           "text": "David",
-          "start": 5.614,
-          "end": 6.61,
-          "prob": 0.5
+          "start": 4.04,
+          "end": 4.44,
+          "prob": 0.991
         },
         {
           "sentence": "c135-st01-s01",
           "word": 7,
           "text": "tells",
-          "start": 6.61,
-          "end": 7.605,
-          "prob": 0.5
+          "start": 4.44,
+          "end": 4.9,
+          "prob": 0.248
         },
         {
           "sentence": "c135-st01-s01",
           "word": 8,
           "text": "me",
-          "start": 7.605,
-          "end": 8.003,
-          "prob": 0.5
+          "start": 4.9,
+          "end": 5.1,
+          "prob": 0.951
         },
         {
           "sentence": "c135-st01-s01",
           "word": 9,
           "text": "his",
-          "start": 8.003,
-          "end": 8.6,
-          "prob": 0.5
+          "start": 5.1,
+          "end": 5.36,
+          "prob": 0.989
         },
         {
           "sentence": "c135-st01-s01",
           "word": 10,
           "text": "family",
-          "start": 8.6,
-          "end": 9.794,
-          "prob": 0.5
+          "start": 5.36,
+          "end": 5.84,
+          "prob": 0.983
         },
         {
           "sentence": "c135-st01-s01",
           "word": 11,
           "text": "is",
-          "start": 9.794,
-          "end": 10.192,
-          "prob": 0.5
+          "start": 5.84,
+          "end": 6.2,
+          "prob": 0.978
         },
         {
           "sentence": "c135-st01-s01",
           "word": 12,
           "text": "being",
-          "start": 10.192,
-          "end": 11.188,
-          "prob": 0.5
+          "start": 6.2,
+          "end": 6.5,
+          "prob": 0.997
         },
         {
           "sentence": "c135-st01-s01",
           "word": 13,
           "text": "deported",
-          "start": 11.188,
-          "end": 12.78,
-          "prob": 0.5
+          "start": 6.5,
+          "end": 7.14,
+          "prob": 0.986
         }
       ]
     },
@@ -161,105 +162,105 @@
       "src": "audio/clips/SOLT_C135_V02_C135-ST02-S01_ROBERTO_88612f0a148b.mp3",
       "original_duration": 5.171,
       "trim_start": 0.0,
-      "trim_end": 5.171,
-      "duration": 5.171,
-      "offset": 12.811,
+      "trim_end": 5.02,
+      "duration": 5.02,
+      "offset": 7.3,
       "words": [
         {
           "sentence": "c135-st02-s01",
           "word": 0,
           "text": "I",
-          "start": 0.24,
-          "end": 0.347,
-          "prob": 0.5
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.913
         },
         {
           "sentence": "c135-st02-s01",
           "word": 1,
           "text": "only",
-          "start": 0.347,
-          "end": 0.775,
-          "prob": 0.5
+          "start": 0.46,
+          "end": 1.04,
+          "prob": 0.97
         },
         {
           "sentence": "c135-st02-s01",
           "word": 2,
           "text": "remember",
-          "start": 0.775,
-          "end": 1.63,
-          "prob": 0.5
+          "start": 1.04,
+          "end": 1.8,
+          "prob": 0.985
         },
         {
           "sentence": "c135-st02-s01",
           "word": 3,
           "text": "the",
-          "start": 1.63,
-          "end": 1.951,
-          "prob": 0.5
+          "start": 2.18,
+          "end": 2.26,
+          "prob": 0.067
         },
         {
           "sentence": "c135-st02-s01",
           "word": 4,
           "text": "sick",
-          "start": 1.951,
-          "end": 2.379,
-          "prob": 0.5
+          "start": 2.26,
+          "end": 2.66,
+          "prob": 0.958
         },
         {
           "sentence": "c135-st02-s01",
           "word": 5,
           "text": "feeling",
-          "start": 2.379,
-          "end": 3.128,
-          "prob": 0.5
+          "start": 2.66,
+          "end": 3.22,
+          "prob": 0.993
         },
         {
           "sentence": "c135-st02-s01",
           "word": 6,
           "text": "in",
-          "start": 3.128,
-          "end": 3.342,
-          "prob": 0.5
+          "start": 3.22,
+          "end": 3.58,
+          "prob": 0.982
         },
         {
           "sentence": "c135-st02-s01",
           "word": 7,
           "text": "the",
-          "start": 3.342,
-          "end": 3.663,
-          "prob": 0.5
+          "start": 3.58,
+          "end": 3.74,
+          "prob": 0.986
         },
         {
           "sentence": "c135-st02-s01",
           "word": 8,
           "text": "pit",
-          "start": 3.663,
-          "end": 3.983,
-          "prob": 0.5
+          "start": 3.74,
+          "end": 4.04,
+          "prob": 0.97
         },
         {
           "sentence": "c135-st02-s01",
           "word": 9,
           "text": "of",
-          "start": 3.983,
-          "end": 4.197,
-          "prob": 0.5
+          "start": 4.04,
+          "end": 4.24,
+          "prob": 0.996
         },
         {
           "sentence": "c135-st02-s01",
           "word": 10,
           "text": "my",
-          "start": 4.197,
-          "end": 4.411,
-          "prob": 0.5
+          "start": 4.24,
+          "end": 4.38,
+          "prob": 0.992
         },
         {
           "sentence": "c135-st02-s01",
           "word": 11,
           "text": "stomach",
-          "start": 4.411,
-          "end": 5.16,
-          "prob": 0.5
+          "start": 4.38,
+          "end": 4.86,
+          "prob": 0.997
         }
       ]
     }

@@ -1,9 +1,10 @@
 {
   "chapter": 108,
   "title": "SEÑOR GONZÁLEZ",
-  "duration": 9.811,
+  "duration": 8.4,
   "timing_coverage": 0.9,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 902,
@@ -23,9 +24,9 @@
       "text": "SEÑOR GONZÁLEZ tells Mr. Ferreira he knows a good lawyer he met in Arizona that we could ask for advice.",
       "src": "audio/clips/SOLT_C108_V02_C108-ST01-S01_ROBERTO_eebf4111fb06.mp3",
       "original_duration": 9.811,
-      "trim_start": 0.0,
-      "trim_end": 9.811,
-      "duration": 9.811,
+      "trim_start": 1.26,
+      "trim_end": 9.66,
+      "duration": 8.4,
       "offset": 0.0,
       "words": [
         {

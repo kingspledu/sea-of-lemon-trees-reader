@@ -1,9 +1,10 @@
 {
   "chapter": 86,
   "title": "OUR CRAMPED KITCHEN",
-  "duration": 57.495,
+  "duration": 46.2,
   "timing_coverage": 0.9902,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 678,
@@ -23,9 +24,9 @@
       "text": "OUR CRAMPED KITCHEN smells like rising dough.",
       "src": "audio/clips/SOLT_C086_V02_C86-ST01-S01_ROBERTO_6bd540056994.mp3",
       "original_duration": 6.291,
-      "trim_start": 0.0,
-      "trim_end": 6.14,
-      "duration": 6.14,
+      "trim_start": 1.28,
+      "trim_end": 5.96,
+      "duration": 4.68,
       "offset": 0.0,
       "words": [
         {
@@ -104,10 +105,10 @@
       "text": "Mamá, Mercedes, and Beatrice prepare la rosca de reyes, rolling out the dough and shaping it into an oval, which represents eternity.",
       "src": "audio/clips/SOLT_C086_V02_C86-ST01-S02_ROBERTO_63a6800d1dad.mp3",
       "original_duration": 12.051,
-      "trim_start": 0.18,
-      "trim_end": 12.051,
-      "duration": 11.871,
-      "offset": 6.14,
+      "trim_start": 0.0,
+      "trim_end": 11.94,
+      "duration": 11.94,
+      "offset": 4.68,
       "words": [
         {
           "sentence": "c86-st01-s02",
@@ -305,9 +306,9 @@
       "src": "audio/clips/SOLT_C086_V02_C86-ST02-S01_ROBERTO_c97159e63749.mp3",
       "original_duration": 6.131,
       "trim_start": 0.0,
-      "trim_end": 6.131,
-      "duration": 6.131,
-      "offset": 18.011,
+      "trim_end": 6.04,
+      "duration": 6.04,
+      "offset": 16.62,
       "words": [
         {
           "sentence": "c86-st02-s01",
@@ -449,10 +450,10 @@
       "text": "Buenos días, Roberto,",
       "src": "audio/clips/SOLT_C086_V02_C86-ST02-S02_MAMA_75c9d347a469.mp3",
       "original_duration": 4.811,
-      "trim_start": 0.17,
-      "trim_end": 4.71,
-      "duration": 4.54,
-      "offset": 24.142,
+      "trim_start": 0.0,
+      "trim_end": 1.84,
+      "duration": 1.84,
+      "offset": 22.66,
       "words": [
         {
           "sentence": "c86-st02-s02",
@@ -498,10 +499,10 @@
       "text": "says Mamá when I come near.",
       "src": "audio/clips/SOLT_C086_V02_C86-ST02-S03_ROBERTO_2565e409a4a6.mp3",
       "original_duration": 2.891,
-      "trim_start": 0.17,
-      "trim_end": 2.55,
+      "trim_start": 0.0,
+      "trim_end": 2.38,
       "duration": 2.38,
-      "offset": 28.682,
+      "offset": 24.5,
       "words": [
         {
           "sentence": "c86-st02-s03",
@@ -571,10 +572,10 @@
       "text": "Buenos días, Mamá.",
       "src": "audio/clips/SOLT_C086_V02_C86-ST02-S04_ROBERTO_2db4893f5159.mp3",
       "original_duration": 1.891,
-      "trim_start": 0.17,
-      "trim_end": 1.891,
-      "duration": 1.721,
-      "offset": 31.062,
+      "trim_start": 0.0,
+      "trim_end": 1.82,
+      "duration": 1.82,
+      "offset": 26.88,
       "words": [
         {
           "sentence": "c86-st02-s04",
@@ -621,9 +622,9 @@
       "src": "audio/clips/SOLT_C086_V02_C86-ST03-S01_ROBERTO_33b6ccf3f0ce.mp3",
       "original_duration": 5.851,
       "trim_start": 0.0,
-      "trim_end": 5.77,
-      "duration": 5.77,
-      "offset": 32.783,
+      "trim_end": 5.54,
+      "duration": 5.54,
+      "offset": 28.7,
       "words": [
         {
           "sentence": "c86-st03-s01",
@@ -733,10 +734,10 @@
       "text": "We are only saying this so we do not talk about that.",
       "src": "audio/clips/SOLT_C086_V02_C86-ST03-S02_ROBERTO_3433306eab9e.mp3",
       "original_duration": 10.931,
-      "trim_start": 0.2,
-      "trim_end": 10.931,
-      "duration": 10.731,
-      "offset": 38.553,
+      "trim_start": 0.0,
+      "trim_end": 3.86,
+      "duration": 3.86,
+      "offset": 34.24,
       "words": [
         {
           "sentence": "c86-st03-s02",
@@ -855,9 +856,9 @@
       "src": "audio/clips/SOLT_C086_V02_C86-ST04-S01_ROBERTO_7063834065a9.mp3",
       "original_duration": 8.211,
       "trim_start": 0.0,
-      "trim_end": 8.211,
-      "duration": 8.211,
-      "offset": 49.284,
+      "trim_end": 8.1,
+      "duration": 8.1,
+      "offset": 38.1,
       "words": [
         {
           "sentence": "c86-st04-s01",

@@ -1,9 +1,10 @@
 {
   "chapter": 105,
   "title": "A FEW DAYS LATER",
-  "duration": 68.866,
+  "duration": 48.0,
   "timing_coverage": 0.9714,
   "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
   "segments": [
     {
       "order": 883,
@@ -24,8 +25,8 @@
       "src": "audio/clips/SOLT_C105_V02_C105-ST01-S01_ROBERTO_fb949ebfd964.mp3",
       "original_duration": 11.251,
       "trim_start": 0.0,
-      "trim_end": 11.251,
-      "duration": 11.251,
+      "trim_end": 11.16,
+      "duration": 11.16,
       "offset": 0.0,
       "words": [
         {
@@ -249,9 +250,9 @@
       "src": "audio/clips/SOLT_C105_V02_C105-ST02-S01_ROBERTO_6e64d5c5c0f7.mp3",
       "original_duration": 5.771,
       "trim_start": 0.0,
-      "trim_end": 5.771,
-      "duration": 5.771,
-      "offset": 11.251,
+      "trim_end": 5.52,
+      "duration": 5.52,
+      "offset": 11.16,
       "words": [
         {
           "sentence": "c105-st02-s01",
@@ -386,9 +387,9 @@
       "src": "audio/clips/SOLT_C105_V02_C105-ST03-S01_ROBERTO_b3321364b2c9.mp3",
       "original_duration": 5.291,
       "trim_start": 0.0,
-      "trim_end": 4.84,
-      "duration": 4.84,
-      "offset": 17.022,
+      "trim_end": 4.74,
+      "duration": 4.74,
+      "offset": 16.68,
       "words": [
         {
           "sentence": "c105-st03-s01",
@@ -506,10 +507,10 @@
       "text": "Mamá!",
       "src": "audio/clips/SOLT_C105_V02_C105-ST03-S02_ROBERTO_9fdf0a49851d.mp3",
       "original_duration": 5.251,
-      "trim_start": 0.19,
-      "trim_end": 5.2,
-      "duration": 5.01,
-      "offset": 21.862,
+      "trim_start": 0.0,
+      "trim_end": 1.16,
+      "duration": 1.16,
+      "offset": 21.42,
       "words": [
         {
           "sentence": "c105-st03-s02",
@@ -542,7 +543,7 @@
       "trim_start": 0.19,
       "trim_end": 1.31,
       "duration": 1.12,
-      "offset": 26.872,
+      "offset": 22.58,
       "words": [
         {
           "sentence": "c105-st03-s03",
@@ -571,10 +572,10 @@
       "text": "The Mexican Consulate has agreed to meet with us!",
       "src": "audio/clips/SOLT_C105_V02_C105-ST03-S04_ROBERTO_fd0afce6dced.mp3",
       "original_duration": 4.291,
-      "trim_start": 0.19,
-      "trim_end": 4.291,
-      "duration": 4.101,
-      "offset": 27.992,
+      "trim_start": 0.0,
+      "trim_end": 4.24,
+      "duration": 4.24,
+      "offset": 23.7,
       "words": [
         {
           "sentence": "c105-st03-s04",
@@ -669,9 +670,9 @@
       "src": "audio/clips/SOLT_C105_V02_C105-ST04-S01_ROBERTO_56f17c1d74d6.mp3",
       "original_duration": 5.291,
       "trim_start": 0.0,
-      "trim_end": 4.74,
-      "duration": 4.74,
-      "offset": 32.093,
+      "trim_end": 4.52,
+      "duration": 4.52,
+      "offset": 27.94,
       "words": [
         {
           "sentence": "c105-st04-s01",
@@ -763,10 +764,10 @@
       "text": "Roberto, you must come with us to tell the whole story.",
       "src": "audio/clips/SOLT_C105_V02_C105-ST04-S02_MAMA_6935a0f7bb63.mp3",
       "original_duration": 6.051,
-      "trim_start": 0.2,
-      "trim_end": 6.051,
-      "duration": 5.851,
-      "offset": 36.833,
+      "trim_start": 0.0,
+      "trim_end": 5.88,
+      "duration": 5.88,
+      "offset": 32.46,
       "words": [
         {
           "sentence": "c105-st04-s02",
@@ -877,9 +878,9 @@
       "src": "audio/clips/SOLT_C105_V02_C105-ST05-S01_ROBERTO_9fa02f62f9c8.mp3",
       "original_duration": 7.531,
       "trim_start": 0.0,
-      "trim_end": 7.531,
-      "duration": 7.531,
-      "offset": 42.684,
+      "trim_end": 3.24,
+      "duration": 3.24,
+      "offset": 38.34,
       "words": [
         {
           "sentence": "c105-st05-s01",
@@ -966,9 +967,9 @@
       "src": "audio/clips/SOLT_C105_V02_C105-ST06-S01_ROBERTO_722c8c35e1f3.mp3",
       "original_duration": 18.651,
       "trim_start": 0.0,
-      "trim_end": 18.651,
-      "duration": 18.651,
-      "offset": 50.215,
+      "trim_end": 6.42,
+      "duration": 6.42,
+      "offset": 41.58,
       "words": [
         {
           "sentence": "c105-st06-s01",
