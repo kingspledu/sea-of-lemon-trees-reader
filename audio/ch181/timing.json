@@ -1,0 +1,927 @@
+{
+  "chapter": 181,
+  "title": "THIS CANNOT BE THE END",
+  "duration": 39.78,
+  "timing_coverage": 0.8936,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1514,
+      "chapter": 181,
+      "sentence_id": "c181-st01-s01",
+      "paragraph_id": "c181-st01",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THIS CANNOT BE THE END of everything.",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST01-S01_ROBERTO_50e6d36bc6e8.mp3",
+      "original_duration": 3.291,
+      "trim_start": 0.0,
+      "trim_end": 3.26,
+      "duration": 3.26,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c181-st01-s01",
+          "word": 0,
+          "text": "THIS",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c181-st01-s01",
+          "word": 1,
+          "text": "CANNOT",
+          "start": 0.6,
+          "end": 1.24,
+          "prob": 0.023
+        },
+        {
+          "sentence": "c181-st01-s01",
+          "word": 2,
+          "text": "BE",
+          "start": 1.24,
+          "end": 1.48,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c181-st01-s01",
+          "word": 3,
+          "text": "THE",
+          "start": 1.48,
+          "end": 1.7,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c181-st01-s01",
+          "word": 4,
+          "text": "END",
+          "start": 1.7,
+          "end": 2.12,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c181-st01-s01",
+          "word": 5,
+          "text": "of",
+          "start": 2.12,
+          "end": 2.32,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c181-st01-s01",
+          "word": 6,
+          "text": "everything",
+          "start": 2.32,
+          "end": 3.1,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 1515,
+      "chapter": 181,
+      "sentence_id": "c181-st02-s01",
+      "paragraph_id": "c181-st02",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My shoulders tremble, and my eyes fill with tears, while I struggle to stay upright in my chair.",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST02-S01_ROBERTO_23b3ae23236e.mp3",
+      "original_duration": 7.491,
+      "trim_start": 0.0,
+      "trim_end": 7.18,
+      "duration": 7.18,
+      "offset": 3.26,
+      "words": [
+        {
+          "sentence": "c181-st02-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 1,
+          "text": "shoulders",
+          "start": 0.42,
+          "end": 0.9,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 2,
+          "text": "tremble",
+          "start": 0.9,
+          "end": 1.76,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 3,
+          "text": "and",
+          "start": 2.02,
+          "end": 2.32,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 4,
+          "text": "my",
+          "start": 2.32,
+          "end": 2.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 5,
+          "text": "eyes",
+          "start": 2.46,
+          "end": 2.9,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 6,
+          "text": "fill",
+          "start": 2.9,
+          "end": 3.22,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 7,
+          "text": "with",
+          "start": 3.22,
+          "end": 3.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 8,
+          "text": "tears",
+          "start": 3.46,
+          "end": 4.14,
+          "prob": 0.33
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 9,
+          "text": "while",
+          "start": 4.4,
+          "end": 4.62,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 10,
+          "text": "I",
+          "start": 4.62,
+          "end": 4.76,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 11,
+          "text": "struggle",
+          "start": 4.76,
+          "end": 5.22,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 12,
+          "text": "to",
+          "start": 5.22,
+          "end": 5.46,
+          "prob": 0.007
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 13,
+          "text": "stay",
+          "start": 5.46,
+          "end": 5.72,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 14,
+          "text": "upright",
+          "start": 5.72,
+          "end": 6.24,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 15,
+          "text": "in",
+          "start": 6.24,
+          "end": 6.42,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 16,
+          "text": "my",
+          "start": 6.42,
+          "end": 6.56,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c181-st02-s01",
+          "word": 17,
+          "text": "chair",
+          "start": 6.56,
+          "end": 7.02,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1516,
+      "chapter": 181,
+      "sentence_id": "c181-st03-s01",
+      "paragraph_id": "c181-st03",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Random bits and pieces of sadness flash through my mind: the golden yellow light silhouetting Mr. Green, la viuda Ramírez and the storm in her bones, Anastácio singing “Crisis y deportación,” running along the train platform when David left, the photographer saying, Maybe.",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST03-S01_ROBERTO_e37df1ea6c56.mp3",
+      "original_duration": 22.331,
+      "trim_start": 2.14,
+      "trim_end": 22.06,
+      "duration": 19.92,
+      "offset": 10.44,
+      "words": [
+        {
+          "sentence": "c181-st03-s01",
+          "word": 0,
+          "text": "Random",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 1,
+          "text": "bits",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 2,
+          "text": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 3,
+          "text": "pieces",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 4,
+          "text": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 5,
+          "text": "sadness",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 6,
+          "text": "flash",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 7,
+          "text": "through",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 8,
+          "text": "my",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 9,
+          "text": "mind",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.64,
+          "end": 4.5,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 11,
+          "text": "golden",
+          "start": 4.5,
+          "end": 5.36,
+          "prob": 0.606
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 12,
+          "text": "yellow",
+          "start": 5.36,
+          "end": 5.78,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 13,
+          "text": "light",
+          "start": 5.78,
+          "end": 6.34,
+          "prob": 0.826
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 14,
+          "text": "silhouetting",
+          "start": 6.34,
+          "end": 7.14,
+          "prob": 0.492
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 15,
+          "text": "Mr",
+          "start": 7.14,
+          "end": 7.48,
+          "prob": 0.854
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 16,
+          "text": "Green",
+          "start": 7.66,
+          "end": 7.92,
+          "prob": 0.622
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 17,
+          "text": "la",
+          "start": 8.58,
+          "end": 8.6,
+          "prob": 0.457
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 18,
+          "text": "viuda",
+          "start": 8.6,
+          "end": 8.98,
+          "prob": 0.429
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 19,
+          "text": "Ramírez",
+          "start": 8.98,
+          "end": 9.72,
+          "prob": 0.527
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 20,
+          "text": "and",
+          "start": 9.72,
+          "end": 10.22,
+          "prob": 0.353
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 21,
+          "text": "the",
+          "start": 10.22,
+          "end": 10.36,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 22,
+          "text": "storm",
+          "start": 10.36,
+          "end": 10.82,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 23,
+          "text": "in",
+          "start": 10.82,
+          "end": 11.0,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 24,
+          "text": "her",
+          "start": 11.0,
+          "end": 11.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 25,
+          "text": "bones",
+          "start": 11.18,
+          "end": 11.78,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 26,
+          "text": "Anastácio",
+          "start": 12.18,
+          "end": 13.24,
+          "prob": 0.62
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 27,
+          "text": "singing",
+          "start": 13.24,
+          "end": 13.72,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 28,
+          "text": "Crisis",
+          "start": 13.72,
+          "end": 14.6,
+          "prob": 0.276
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 29,
+          "text": "y",
+          "start": 14.6,
+          "end": 14.74,
+          "prob": 0.456
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 30,
+          "text": "deportación",
+          "start": 14.74,
+          "end": 15.68,
+          "prob": 0.702
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 31,
+          "text": "running",
+          "start": 16.44,
+          "end": 16.6,
+          "prob": 0.375
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 32,
+          "text": "along",
+          "start": 16.6,
+          "end": 16.94,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 33,
+          "text": "the",
+          "start": 16.94,
+          "end": 17.16,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 34,
+          "text": "train",
+          "start": 17.16,
+          "end": 17.5,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 35,
+          "text": "platform",
+          "start": 17.5,
+          "end": 18.16,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 36,
+          "text": "when",
+          "start": 18.16,
+          "end": 18.4,
+          "prob": 0.635
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 37,
+          "text": "David",
+          "start": 18.4,
+          "end": 18.84,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 38,
+          "text": "left",
+          "start": 18.84,
+          "end": 19.26,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 39,
+          "text": "the",
+          "start": 19.84,
+          "end": 19.92,
+          "prob": 0.126
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 40,
+          "text": "photographer",
+          "start": 19.92,
+          "end": 20.46,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 41,
+          "text": "saying",
+          "start": 20.46,
+          "end": 21.04,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c181-st03-s01",
+          "word": 42,
+          "text": "Maybe",
+          "start": 21.52,
+          "end": 21.9,
+          "prob": 0.106
+        }
+      ]
+    },
+    {
+      "order": 1517,
+      "chapter": 181,
+      "sentence_id": "c181-st03-s02",
+      "paragraph_id": "c181-st03",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Depends.",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST03-S02_ROBERTO_4a0b7691c2b5.mp3",
+      "original_duration": 1.091,
+      "trim_start": 0.0,
+      "trim_end": 0.96,
+      "duration": 0.96,
+      "offset": 30.36,
+      "words": [
+        {
+          "sentence": "c181-st03-s02",
+          "word": 0,
+          "text": "Depends",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.755
+        }
+      ]
+    },
+    {
+      "order": 1518,
+      "chapter": 181,
+      "sentence_id": "c181-st03-s03",
+      "paragraph_id": "c181-st03",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Probably not.",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST03-S03_ROBERTO_4acdff04f889.mp3",
+      "original_duration": 1.371,
+      "trim_start": 0.0,
+      "trim_end": 1.14,
+      "duration": 1.14,
+      "offset": 31.32,
+      "words": [
+        {
+          "sentence": "c181-st03-s03",
+          "word": 0,
+          "text": "Probably",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c181-st03-s03",
+          "word": 1,
+          "text": "not",
+          "start": 0.62,
+          "end": 0.98,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1519,
+      "chapter": 181,
+      "sentence_id": "c181-st04-s01",
+      "paragraph_id": "c181-st04",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I shake my head, bringing myself back to the courtroom where I am sitting on a wooden bench.",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST04-S01_ROBERTO_ad60e7045fb3.mp3",
+      "original_duration": 6.011,
+      "trim_start": 0.0,
+      "trim_end": 5.7,
+      "duration": 5.7,
+      "offset": 32.46,
+      "words": [
+        {
+          "sentence": "c181-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 1,
+          "text": "shake",
+          "start": 0.38,
+          "end": 0.7,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.7,
+          "end": 0.96,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 3,
+          "text": "head",
+          "start": 0.96,
+          "end": 1.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 4,
+          "text": "bringing",
+          "start": 1.66,
+          "end": 1.96,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 5,
+          "text": "myself",
+          "start": 1.96,
+          "end": 2.36,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 6,
+          "text": "back",
+          "start": 2.36,
+          "end": 2.68,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.68,
+          "end": 2.9,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.9,
+          "end": 3.04,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 9,
+          "text": "courtroom",
+          "start": 3.04,
+          "end": 3.52,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 10,
+          "text": "where",
+          "start": 3.52,
+          "end": 3.9,
+          "prob": 0.741
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 11,
+          "text": "I",
+          "start": 3.9,
+          "end": 4.04,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 12,
+          "text": "am",
+          "start": 4.04,
+          "end": 4.16,
+          "prob": 0.924
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 13,
+          "text": "sitting",
+          "start": 4.16,
+          "end": 4.54,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 14,
+          "text": "on",
+          "start": 4.54,
+          "end": 4.76,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 15,
+          "text": "a",
+          "start": 4.76,
+          "end": 4.86,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 16,
+          "text": "wooden",
+          "start": 4.86,
+          "end": 5.12,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c181-st04-s01",
+          "word": 17,
+          "text": "bench",
+          "start": 5.12,
+          "end": 5.54,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1520,
+      "chapter": 181,
+      "sentence_id": "c181-st04-s02",
+      "paragraph_id": "c181-st04",
+      "scene_ids": [
+        "p257"
+      ],
+      "pages": [
+        257
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Was it all for nothing?",
+      "src": "audio/clips/SOLT_C181_V02_C181-ST04-S02_ROBERTO_970d6c50d06c.mp3",
+      "original_duration": 1.811,
+      "trim_start": 0.0,
+      "trim_end": 1.62,
+      "duration": 1.62,
+      "offset": 38.16,
+      "words": [
+        {
+          "sentence": "c181-st04-s02",
+          "word": 0,
+          "text": "Was",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.771
+        },
+        {
+          "sentence": "c181-st04-s02",
+          "word": 1,
+          "text": "it",
+          "start": 0.38,
+          "end": 0.54,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c181-st04-s02",
+          "word": 2,
+          "text": "all",
+          "start": 0.54,
+          "end": 0.84,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c181-st04-s02",
+          "word": 3,
+          "text": "for",
+          "start": 0.84,
+          "end": 1.12,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c181-st04-s02",
+          "word": 4,
+          "text": "nothing",
+          "start": 1.12,
+          "end": 1.46,
+          "prob": 0.953
+        }
+      ]
+    }
+  ]
+}

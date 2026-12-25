@@ -1,0 +1,526 @@
+{
+  "chapter": 194,
+  "title": "THINGS I KNOW NOW:",
+  "duration": 20.24,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1577,
+      "chapter": 194,
+      "sentence_id": "c194-st01-s01",
+      "paragraph_id": "c194-st01",
+      "scene_ids": [
+        "p270"
+      ],
+      "pages": [
+        270
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THINGS I KNOW NOW: Opposite things can be true at the same time.",
+      "src": "audio/clips/SOLT_C194_V02_C194-ST01-S01_ROBERTO_a3ecf4c5ac23.mp3",
+      "original_duration": 4.931,
+      "trim_start": 0.0,
+      "trim_end": 4.88,
+      "duration": 4.88,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c194-st01-s01",
+          "word": 0,
+          "text": "THINGS",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.432
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.6,
+          "end": 0.78,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 2,
+          "text": "KNOW",
+          "start": 0.78,
+          "end": 1.04,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 3,
+          "text": "NOW",
+          "start": 1.04,
+          "end": 1.3,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 4,
+          "text": "Opposite",
+          "start": 1.86,
+          "end": 2.4,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 5,
+          "text": "things",
+          "start": 2.4,
+          "end": 2.84,
+          "prob": 0.334
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 6,
+          "text": "can",
+          "start": 2.84,
+          "end": 3.0,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 7,
+          "text": "be",
+          "start": 3.0,
+          "end": 3.14,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 8,
+          "text": "true",
+          "start": 3.14,
+          "end": 3.6,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 9,
+          "text": "at",
+          "start": 3.6,
+          "end": 3.74,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.74,
+          "end": 3.9,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 11,
+          "text": "same",
+          "start": 3.9,
+          "end": 4.18,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c194-st01-s01",
+          "word": 12,
+          "text": "time",
+          "start": 4.18,
+          "end": 4.72,
+          "prob": 0.003
+        }
+      ]
+    },
+    {
+      "order": 1578,
+      "chapter": 194,
+      "sentence_id": "c194-st02-s01",
+      "paragraph_id": "c194-st02",
+      "scene_ids": [
+        "p270"
+      ],
+      "pages": [
+        270
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "That some people hold a darkness I do not understand, but it’s theirs, not mine.",
+      "src": "audio/clips/SOLT_C194_V02_C194-ST02-S01_ROBERTO_a4eabfe36d24.mp3",
+      "original_duration": 6.291,
+      "trim_start": 0.0,
+      "trim_end": 6.06,
+      "duration": 6.06,
+      "offset": 4.88,
+      "words": [
+        {
+          "sentence": "c194-st02-s01",
+          "word": 0,
+          "text": "That",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.431
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 1,
+          "text": "some",
+          "start": 0.38,
+          "end": 0.7,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 2,
+          "text": "people",
+          "start": 0.7,
+          "end": 1.12,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 3,
+          "text": "hold",
+          "start": 1.12,
+          "end": 1.52,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.52,
+          "end": 1.7,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 5,
+          "text": "darkness",
+          "start": 1.7,
+          "end": 2.2,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 6,
+          "text": "I",
+          "start": 2.2,
+          "end": 2.64,
+          "prob": 0.501
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 7,
+          "text": "do",
+          "start": 2.64,
+          "end": 2.8,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 8,
+          "text": "not",
+          "start": 2.8,
+          "end": 3.06,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 9,
+          "text": "understand",
+          "start": 3.06,
+          "end": 3.7,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 10,
+          "text": "but",
+          "start": 4.12,
+          "end": 4.34,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 11,
+          "text": "it’s",
+          "start": 4.34,
+          "end": 4.6,
+          "prob": 0.451
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 12,
+          "text": "theirs",
+          "start": 4.6,
+          "end": 5.08,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 13,
+          "text": "not",
+          "start": 5.28,
+          "end": 5.52,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c194-st02-s01",
+          "word": 14,
+          "text": "mine",
+          "start": 5.52,
+          "end": 5.9,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 1579,
+      "chapter": 194,
+      "sentence_id": "c194-st03-s01",
+      "paragraph_id": "c194-st03",
+      "scene_ids": [
+        "p270"
+      ],
+      "pages": [
+        270
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can be brave and scared at the same time.",
+      "src": "audio/clips/SOLT_C194_V02_C194-ST03-S01_ROBERTO_7b58aa002525.mp3",
+      "original_duration": 3.611,
+      "trim_start": 0.0,
+      "trim_end": 3.56,
+      "duration": 3.56,
+      "offset": 10.94,
+      "words": [
+        {
+          "sentence": "c194-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.709
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 1,
+          "text": "can",
+          "start": 0.38,
+          "end": 0.54,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 2,
+          "text": "be",
+          "start": 0.54,
+          "end": 0.72,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 3,
+          "text": "brave",
+          "start": 0.72,
+          "end": 1.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.16,
+          "end": 1.74,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 5,
+          "text": "scared",
+          "start": 1.74,
+          "end": 2.28,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 6,
+          "text": "at",
+          "start": 2.28,
+          "end": 2.5,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.5,
+          "end": 2.6,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 8,
+          "text": "same",
+          "start": 2.6,
+          "end": 2.86,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c194-st03-s01",
+          "word": 9,
+          "text": "time",
+          "start": 2.86,
+          "end": 3.4,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "order": 1580,
+      "chapter": 194,
+      "sentence_id": "c194-st04-s01",
+      "paragraph_id": "c194-st04",
+      "scene_ids": [
+        "p270"
+      ],
+      "pages": [
+        270
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And when many people are brave together, we can do things that seem impossible.",
+      "src": "audio/clips/SOLT_C194_V02_C194-ST04-S01_ROBERTO_f9e9a871d7f4.mp3",
+      "original_duration": 6.091,
+      "trim_start": 0.0,
+      "trim_end": 5.74,
+      "duration": 5.74,
+      "offset": 14.5,
+      "words": [
+        {
+          "sentence": "c194-st04-s01",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.597
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 1,
+          "text": "when",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 2,
+          "text": "many",
+          "start": 0.58,
+          "end": 1.02,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 3,
+          "text": "people",
+          "start": 1.02,
+          "end": 1.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 4,
+          "text": "are",
+          "start": 1.4,
+          "end": 1.66,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 5,
+          "text": "brave",
+          "start": 1.66,
+          "end": 2.02,
+          "prob": 0.858
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 6,
+          "text": "together",
+          "start": 2.02,
+          "end": 2.64,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 7,
+          "text": "we",
+          "start": 3.1,
+          "end": 3.3,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 8,
+          "text": "can",
+          "start": 3.3,
+          "end": 3.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 9,
+          "text": "do",
+          "start": 3.52,
+          "end": 3.7,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 10,
+          "text": "things",
+          "start": 3.7,
+          "end": 4.28,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 11,
+          "text": "that",
+          "start": 4.28,
+          "end": 4.38,
+          "prob": 0.016
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 12,
+          "text": "seem",
+          "start": 4.38,
+          "end": 4.74,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c194-st04-s01",
+          "word": 13,
+          "text": "impossible",
+          "start": 4.74,
+          "end": 5.58,
+          "prob": 0.931
+        }
+      ]
+    }
+  ]
+}

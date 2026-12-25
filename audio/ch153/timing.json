@@ -1,0 +1,1305 @@
+{
+  "chapter": 153,
+  "title": "WHAT IF",
+  "duration": 48.18,
+  "timing_coverage": 0.9927,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1259,
+      "chapter": 153,
+      "sentence_id": "c153-st01-s01",
+      "paragraph_id": "c153-st01",
+      "scene_ids": [
+        "p209"
+      ],
+      "pages": [
+        209
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHAT IF we went to the Olive Street School?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST01-S01_ROBERTO_ab32eddf7f9e.mp3",
+      "original_duration": 2.651,
+      "trim_start": 0.0,
+      "trim_end": 2.52,
+      "duration": 2.52,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c153-st01-s01",
+          "word": 0,
+          "text": "WHAT",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.758
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 1,
+          "text": "IF",
+          "start": 0.52,
+          "end": 0.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 2,
+          "text": "we",
+          "start": 0.7,
+          "end": 0.82,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 3,
+          "text": "went",
+          "start": 0.82,
+          "end": 1.0,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.0,
+          "end": 1.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 5,
+          "text": "the",
+          "start": 1.18,
+          "end": 1.32,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 6,
+          "text": "Olive",
+          "start": 1.32,
+          "end": 1.66,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 7,
+          "text": "Street",
+          "start": 1.66,
+          "end": 2.02,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c153-st01-s01",
+          "word": 8,
+          "text": "School",
+          "start": 2.02,
+          "end": 2.36,
+          "prob": 0.708
+        }
+      ]
+    },
+    {
+      "order": 1260,
+      "chapter": 153,
+      "sentence_id": "c153-st02-s01",
+      "paragraph_id": "c153-st02",
+      "scene_ids": [
+        "p209"
+      ],
+      "pages": [
+        209
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Would the pressure fly away on the salty sea breeze?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST02-S01_ROBERTO_f6daf7c37712.mp3",
+      "original_duration": 3.771,
+      "trim_start": 0.0,
+      "trim_end": 3.56,
+      "duration": 3.56,
+      "offset": 2.52,
+      "words": [
+        {
+          "sentence": "c153-st02-s01",
+          "word": 0,
+          "text": "Would",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.43
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.38,
+          "end": 0.56,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 2,
+          "text": "pressure",
+          "start": 0.56,
+          "end": 1.04,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 3,
+          "text": "fly",
+          "start": 1.04,
+          "end": 1.48,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 4,
+          "text": "away",
+          "start": 1.48,
+          "end": 1.88,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 5,
+          "text": "on",
+          "start": 1.88,
+          "end": 2.18,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.18,
+          "end": 2.3,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 7,
+          "text": "salty",
+          "start": 2.3,
+          "end": 2.74,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 8,
+          "text": "sea",
+          "start": 2.74,
+          "end": 3.12,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c153-st02-s01",
+          "word": 9,
+          "text": "breeze",
+          "start": 3.12,
+          "end": 3.4,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 1261,
+      "chapter": 153,
+      "sentence_id": "c153-st03-s01",
+      "paragraph_id": "c153-st03",
+      "scene_ids": [
+        "p209"
+      ],
+      "pages": [
+        209
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Would the corners of Mamá’s mouth turn up into a smile that makes her eyes wrinkle?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST03-S01_ROBERTO_9a948c548223.mp3",
+      "original_duration": 6.011,
+      "trim_start": 0.0,
+      "trim_end": 5.92,
+      "duration": 5.92,
+      "offset": 6.08,
+      "words": [
+        {
+          "sentence": "c153-st03-s01",
+          "word": 0,
+          "text": "Would",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.4,
+          "end": 0.56,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 2,
+          "text": "corners",
+          "start": 0.56,
+          "end": 0.98,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 3,
+          "text": "of",
+          "start": 0.98,
+          "end": 1.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 4,
+          "text": "Mamá’s",
+          "start": 1.36,
+          "end": 1.84,
+          "prob": 0.038
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 5,
+          "text": "mouth",
+          "start": 1.84,
+          "end": 2.16,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 6,
+          "text": "turn",
+          "start": 2.16,
+          "end": 2.62,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 7,
+          "text": "up",
+          "start": 2.62,
+          "end": 3.02,
+          "prob": 0.407
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 8,
+          "text": "into",
+          "start": 3.02,
+          "end": 3.32,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 9,
+          "text": "a",
+          "start": 3.32,
+          "end": 3.56,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 10,
+          "text": "smile",
+          "start": 3.56,
+          "end": 3.82,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 11,
+          "text": "that",
+          "start": 4.34,
+          "end": 4.36,
+          "prob": 0.56
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 12,
+          "text": "makes",
+          "start": 4.36,
+          "end": 4.68,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 13,
+          "text": "her",
+          "start": 4.68,
+          "end": 4.96,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 14,
+          "text": "eyes",
+          "start": 4.96,
+          "end": 5.3,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c153-st03-s01",
+          "word": 15,
+          "text": "wrinkle",
+          "start": 5.3,
+          "end": 5.76,
+          "prob": 0.98
+        }
+      ]
+    },
+    {
+      "order": 1262,
+      "chapter": 153,
+      "sentence_id": "c153-st03-s02",
+      "paragraph_id": "c153-st03",
+      "scene_ids": [
+        "p209"
+      ],
+      "pages": [
+        209
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Would she turn away from the kitchen window and stop scanning the horizon, bracing herself for something worse to happen?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST03-S02_ROBERTO_7f5baeadbbff.mp3",
+      "original_duration": 7.571,
+      "trim_start": 0.0,
+      "trim_end": 7.46,
+      "duration": 7.46,
+      "offset": 12.0,
+      "words": [
+        {
+          "sentence": "c153-st03-s02",
+          "word": 0,
+          "text": "Would",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 1,
+          "text": "she",
+          "start": 0.4,
+          "end": 0.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 2,
+          "text": "turn",
+          "start": 0.6,
+          "end": 0.96,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 3,
+          "text": "away",
+          "start": 0.96,
+          "end": 1.28,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 4,
+          "text": "from",
+          "start": 1.28,
+          "end": 1.54,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 5,
+          "text": "the",
+          "start": 1.54,
+          "end": 1.68,
+          "prob": 0.025
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 6,
+          "text": "kitchen",
+          "start": 1.68,
+          "end": 2.0,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 7,
+          "text": "window",
+          "start": 2.0,
+          "end": 2.46,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 8,
+          "text": "and",
+          "start": 2.46,
+          "end": 2.76,
+          "prob": 0.838
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 9,
+          "text": "stop",
+          "start": 2.76,
+          "end": 3.14,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 10,
+          "text": "scanning",
+          "start": 3.14,
+          "end": 3.62,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 11,
+          "text": "the",
+          "start": 3.62,
+          "end": 3.86,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 12,
+          "text": "horizon",
+          "start": 3.86,
+          "end": 4.36,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 13,
+          "text": "bracing",
+          "start": 4.82,
+          "end": 5.18,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 14,
+          "text": "herself",
+          "start": 5.18,
+          "end": 5.62,
+          "prob": 0.28
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 15,
+          "text": "for",
+          "start": 5.62,
+          "end": 5.88,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 16,
+          "text": "something",
+          "start": 5.88,
+          "end": 6.28,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 17,
+          "text": "worse",
+          "start": 6.28,
+          "end": 6.7,
+          "prob": 0.802
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 18,
+          "text": "to",
+          "start": 6.7,
+          "end": 6.94,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c153-st03-s02",
+          "word": 19,
+          "text": "happen",
+          "start": 6.94,
+          "end": 7.3,
+          "prob": 0.898
+        }
+      ]
+    },
+    {
+      "order": 1263,
+      "chapter": 153,
+      "sentence_id": "c153-st04-s01",
+      "paragraph_id": "c153-st04",
+      "scene_ids": [
+        "p209"
+      ],
+      "pages": [
+        209
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Would Papá come home from work and drink cafecito without glancing at his papers, without searching every word every sentence for a clue?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST04-S01_ROBERTO_d25ba43377d5.mp3",
+      "original_duration": 9.891,
+      "trim_start": 0.0,
+      "trim_end": 9.66,
+      "duration": 9.66,
+      "offset": 19.46,
+      "words": [
+        {
+          "sentence": "c153-st04-s01",
+          "word": 0,
+          "text": "Would",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.74
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 1,
+          "text": "Papá",
+          "start": 0.5,
+          "end": 0.98,
+          "prob": 0.451
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 2,
+          "text": "come",
+          "start": 0.98,
+          "end": 1.28,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 3,
+          "text": "home",
+          "start": 1.28,
+          "end": 1.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 4,
+          "text": "from",
+          "start": 1.52,
+          "end": 1.74,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 5,
+          "text": "work",
+          "start": 1.74,
+          "end": 2.1,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.1,
+          "end": 2.48,
+          "prob": 0.797
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 7,
+          "text": "drink",
+          "start": 2.48,
+          "end": 2.82,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 8,
+          "text": "cafecito",
+          "start": 2.82,
+          "end": 3.56,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 9,
+          "text": "without",
+          "start": 3.56,
+          "end": 3.92,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 10,
+          "text": "glancing",
+          "start": 3.92,
+          "end": 4.56,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 11,
+          "text": "at",
+          "start": 4.56,
+          "end": 4.74,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 12,
+          "text": "his",
+          "start": 4.74,
+          "end": 4.88,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 13,
+          "text": "papers",
+          "start": 4.88,
+          "end": 5.22,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 14,
+          "text": "without",
+          "start": 5.78,
+          "end": 6.04,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 15,
+          "text": "searching",
+          "start": 6.04,
+          "end": 6.56,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 16,
+          "text": "every",
+          "start": 6.56,
+          "end": 7.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 17,
+          "text": "word",
+          "start": 7.06,
+          "end": 7.52,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 18,
+          "text": "every",
+          "start": 7.52,
+          "end": 8.1,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 19,
+          "text": "sentence",
+          "start": 8.1,
+          "end": 8.68,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 20,
+          "text": "for",
+          "start": 8.68,
+          "end": 9.1,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 21,
+          "text": "a",
+          "start": 9.1,
+          "end": 9.26,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c153-st04-s01",
+          "word": 22,
+          "text": "clue",
+          "start": 9.26,
+          "end": 9.5,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 1264,
+      "chapter": 153,
+      "sentence_id": "c153-st05-s01",
+      "paragraph_id": "c153-st05",
+      "scene_ids": [
+        "p209"
+      ],
+      "pages": [
+        209
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Would my brother and sisters laugh without a care in the world, like the teenagers on the other side of the sea of lemon trees?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST05-S01_ROBERTO_d0e86061f085.mp3",
+      "original_duration": 7.611,
+      "trim_start": 0.0,
+      "trim_end": 7.4,
+      "duration": 7.4,
+      "offset": 29.12,
+      "words": [
+        {
+          "sentence": "c153-st05-s01",
+          "word": 0,
+          "text": "Would",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.624
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 2,
+          "text": "brother",
+          "start": 0.58,
+          "end": 0.98,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 3,
+          "text": "and",
+          "start": 0.98,
+          "end": 1.22,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 4,
+          "text": "sisters",
+          "start": 1.22,
+          "end": 1.64,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 5,
+          "text": "laugh",
+          "start": 1.64,
+          "end": 2.16,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 6,
+          "text": "without",
+          "start": 2.16,
+          "end": 2.58,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 7,
+          "text": "a",
+          "start": 2.58,
+          "end": 2.74,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 8,
+          "text": "care",
+          "start": 2.74,
+          "end": 3.04,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 9,
+          "text": "in",
+          "start": 3.04,
+          "end": 3.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 10,
+          "text": "the",
+          "start": 3.22,
+          "end": 3.32,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 11,
+          "text": "world",
+          "start": 3.32,
+          "end": 3.56,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 12,
+          "text": "like",
+          "start": 3.92,
+          "end": 4.12,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 13,
+          "text": "the",
+          "start": 4.12,
+          "end": 4.3,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 14,
+          "text": "teenagers",
+          "start": 4.3,
+          "end": 4.88,
+          "prob": 0.337
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 15,
+          "text": "on",
+          "start": 4.88,
+          "end": 5.12,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 16,
+          "text": "the",
+          "start": 5.12,
+          "end": 5.26,
+          "prob": 0.246
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 17,
+          "text": "other",
+          "start": 5.26,
+          "end": 5.5,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 18,
+          "text": "side",
+          "start": 5.5,
+          "end": 5.82,
+          "prob": 0.77
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 19,
+          "text": "of",
+          "start": 5.82,
+          "end": 5.96,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 20,
+          "text": "the",
+          "start": 5.96,
+          "end": 6.06,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 21,
+          "text": "sea",
+          "start": 6.06,
+          "end": 6.36,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 22,
+          "text": "of",
+          "start": 6.36,
+          "end": 6.6,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 23,
+          "text": "lemon",
+          "start": 6.6,
+          "end": 6.88,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c153-st05-s01",
+          "word": 24,
+          "text": "trees",
+          "start": 6.88,
+          "end": 7.24,
+          "prob": 0.958
+        }
+      ]
+    },
+    {
+      "order": 1265,
+      "chapter": 153,
+      "sentence_id": "c153-st06-s01",
+      "paragraph_id": "c153-st06",
+      "scene_ids": [
+        "p210"
+      ],
+      "pages": [
+        210
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Would David come back?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST06-S01_ROBERTO_48d2d8be4206.mp3",
+      "original_duration": 1.971,
+      "trim_start": 0.0,
+      "trim_end": 1.66,
+      "duration": 1.66,
+      "offset": 36.52,
+      "words": [
+        {
+          "sentence": "c153-st06-s01",
+          "word": 0,
+          "text": "Would",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.508
+        },
+        {
+          "sentence": "c153-st06-s01",
+          "word": 1,
+          "text": "David",
+          "start": 0.4,
+          "end": 0.88,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c153-st06-s01",
+          "word": 2,
+          "text": "come",
+          "start": 0.88,
+          "end": 1.2,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c153-st06-s01",
+          "word": 3,
+          "text": "back",
+          "start": 1.2,
+          "end": 1.5,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1266,
+      "chapter": 153,
+      "sentence_id": "c153-st06-s02",
+      "paragraph_id": "c153-st06",
+      "scene_ids": [
+        "p210"
+      ],
+      "pages": [
+        210
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And could we sit at our desks, next to Carter and Pancho, Socorro and Mary, watching the light play between the slats of the walls of the Olive Street School?",
+      "src": "audio/clips/SOLT_C153_V02_C153-ST06-S02_ROBERTO_9386a6d8e767.mp3",
+      "original_duration": 10.091,
+      "trim_start": 0.0,
+      "trim_end": 10.0,
+      "duration": 10.0,
+      "offset": 38.18,
+      "words": [
+        {
+          "sentence": "c153-st06-s02",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.631
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 1,
+          "text": "could",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 2,
+          "text": "we",
+          "start": 0.58,
+          "end": 0.78,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 3,
+          "text": "sit",
+          "start": 0.78,
+          "end": 1.08,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 4,
+          "text": "at",
+          "start": 1.08,
+          "end": 1.24,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 5,
+          "text": "our",
+          "start": 1.24,
+          "end": 1.38,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 6,
+          "text": "desks",
+          "start": 1.38,
+          "end": 1.94,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 7,
+          "text": "next",
+          "start": 2.28,
+          "end": 2.42,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 8,
+          "text": "to",
+          "start": 2.42,
+          "end": 2.56,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 9,
+          "text": "Carter",
+          "start": 2.56,
+          "end": 2.96,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 10,
+          "text": "and",
+          "start": 2.96,
+          "end": 3.28,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 11,
+          "text": "Pancho",
+          "start": 3.28,
+          "end": 3.9,
+          "prob": 0.606
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 12,
+          "text": "Socorro",
+          "start": 4.26,
+          "end": 4.86,
+          "prob": 0.486
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 13,
+          "text": "and",
+          "start": 4.86,
+          "end": 5.08,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 14,
+          "text": "Mary",
+          "start": 5.08,
+          "end": 5.38,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 15,
+          "text": "watching",
+          "start": 5.86,
+          "end": 6.14,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 16,
+          "text": "the",
+          "start": 6.14,
+          "end": 6.34,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 17,
+          "text": "light",
+          "start": 6.34,
+          "end": 6.62,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 18,
+          "text": "play",
+          "start": 6.62,
+          "end": 6.98,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 19,
+          "text": "between",
+          "start": 6.98,
+          "end": 7.36,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 20,
+          "text": "the",
+          "start": 7.36,
+          "end": 7.54,
+          "prob": 0.052
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 21,
+          "text": "slats",
+          "start": 7.54,
+          "end": 7.94,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 22,
+          "text": "of",
+          "start": 7.94,
+          "end": 8.12,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 23,
+          "text": "the",
+          "start": 8.12,
+          "end": 8.22,
+          "prob": 0.096
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 24,
+          "text": "walls",
+          "start": 8.22,
+          "end": 8.48,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 25,
+          "text": "of",
+          "start": 8.48,
+          "end": 8.74,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 26,
+          "text": "the",
+          "start": 8.74,
+          "end": 8.9,
+          "prob": 0.29
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 27,
+          "text": "Olive",
+          "start": 8.9,
+          "end": 9.18,
+          "prob": 0.505
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 28,
+          "text": "Street",
+          "start": 9.18,
+          "end": 9.48,
+          "prob": 0.885
+        },
+        {
+          "sentence": "c153-st06-s02",
+          "word": 29,
+          "text": "School",
+          "start": 9.48,
+          "end": 9.84,
+          "prob": 0.488
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "chapter": 197,
+  "title": "THE CLOUDY SKY OPENS,",
+  "duration": 21.9,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1585,
+      "chapter": 197,
+      "sentence_id": "c197-st01-s01",
+      "paragraph_id": "c197-st01",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE CLOUDY SKY OPENS, and the morning sun breaks through, illuminating the school entrance.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST01-S01_ROBERTO_ba70fd9eaf77.mp3",
+      "original_duration": 6.611,
+      "trim_start": 0.0,
+      "trim_end": 6.38,
+      "duration": 6.38,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c197-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.67
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 1,
+          "text": "CLOUDY",
+          "start": 0.34,
+          "end": 0.8,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 2,
+          "text": "SKY",
+          "start": 0.8,
+          "end": 1.2,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 3,
+          "text": "OPENS",
+          "start": 1.2,
+          "end": 1.74,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.18,
+          "end": 2.26,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.26,
+          "end": 2.4,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 6,
+          "text": "morning",
+          "start": 2.4,
+          "end": 2.8,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 7,
+          "text": "sun",
+          "start": 2.8,
+          "end": 3.22,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 8,
+          "text": "breaks",
+          "start": 3.22,
+          "end": 3.66,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 9,
+          "text": "through",
+          "start": 3.66,
+          "end": 4.16,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 10,
+          "text": "illuminating",
+          "start": 4.68,
+          "end": 5.26,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 11,
+          "text": "the",
+          "start": 5.26,
+          "end": 5.44,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 12,
+          "text": "school",
+          "start": 5.44,
+          "end": 5.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c197-st01-s01",
+          "word": 13,
+          "text": "entrance",
+          "start": 5.74,
+          "end": 6.22,
+          "prob": 0.946
+        }
+      ]
+    },
+    {
+      "order": 1586,
+      "chapter": 197,
+      "sentence_id": "c197-st02-s01",
+      "paragraph_id": "c197-st02",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mr. Green stands at the top of the stairs, and there is no one waiting behind him.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST02-S01_ROBERTO_02ed8f9bdd48.mp3",
+      "original_duration": 5.691,
+      "trim_start": 0.0,
+      "trim_end": 5.56,
+      "duration": 5.56,
+      "offset": 6.38,
+      "words": [
+        {
+          "sentence": "c197-st02-s01",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.6,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 1,
+          "text": "Green",
+          "start": 0.82,
+          "end": 0.94,
+          "prob": 0.849
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 2,
+          "text": "stands",
+          "start": 0.94,
+          "end": 1.4,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 3,
+          "text": "at",
+          "start": 1.4,
+          "end": 1.64,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.64,
+          "end": 1.78,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 5,
+          "text": "top",
+          "start": 1.78,
+          "end": 2.08,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.08,
+          "end": 2.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.18,
+          "end": 2.3,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 8,
+          "text": "stairs",
+          "start": 2.3,
+          "end": 2.7,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 9,
+          "text": "and",
+          "start": 3.22,
+          "end": 3.36,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 10,
+          "text": "there",
+          "start": 3.36,
+          "end": 3.68,
+          "prob": 0.016
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 11,
+          "text": "is",
+          "start": 3.68,
+          "end": 3.82,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 12,
+          "text": "no",
+          "start": 3.82,
+          "end": 4.18,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 13,
+          "text": "one",
+          "start": 4.18,
+          "end": 4.4,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 14,
+          "text": "waiting",
+          "start": 4.4,
+          "end": 4.64,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 15,
+          "text": "behind",
+          "start": 4.64,
+          "end": 5.06,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c197-st02-s01",
+          "word": 16,
+          "text": "him",
+          "start": 5.06,
+          "end": 5.4,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 1587,
+      "chapter": 197,
+      "sentence_id": "c197-st02-s02",
+      "paragraph_id": "c197-st02",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "mr_green",
+      "speaker": "Mr. Green",
+      "voice": "Orus",
+      "kind": "dialogue",
+      "text": "Welcome back, Roberto.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST02-S02_MR_GREEN_266502892172.mp3",
+      "original_duration": 1.691,
+      "trim_start": 0.0,
+      "trim_end": 1.4,
+      "duration": 1.4,
+      "offset": 11.94,
+      "words": [
+        {
+          "sentence": "c197-st02-s02",
+          "word": 0,
+          "text": "Welcome",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.809
+        },
+        {
+          "sentence": "c197-st02-s02",
+          "word": 1,
+          "text": "back",
+          "start": 0.54,
+          "end": 0.86,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c197-st02-s02",
+          "word": 2,
+          "text": "Roberto",
+          "start": 1.0,
+          "end": 1.24,
+          "prob": 0.981
+        }
+      ]
+    },
+    {
+      "order": 1588,
+      "chapter": 197,
+      "sentence_id": "c197-st02-s03",
+      "paragraph_id": "c197-st02",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He smiles.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST02-S03_ROBERTO_360a56926572.mp3",
+      "original_duration": 1.331,
+      "trim_start": 0.0,
+      "trim_end": 1.04,
+      "duration": 1.04,
+      "offset": 13.34,
+      "words": [
+        {
+          "sentence": "c197-st02-s03",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c197-st02-s03",
+          "word": 1,
+          "text": "smiles",
+          "start": 0.38,
+          "end": 0.88,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 1589,
+      "chapter": 197,
+      "sentence_id": "c197-st02-s04",
+      "paragraph_id": "c197-st02",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Thank you, Mr. Green,",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST02-S04_ROBERTO_7bdfcc94da0a.mp3",
+      "original_duration": 1.611,
+      "trim_start": 0.0,
+      "trim_end": 1.34,
+      "duration": 1.34,
+      "offset": 14.38,
+      "words": [
+        {
+          "sentence": "c197-st02-s04",
+          "word": 0,
+          "text": "Thank",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c197-st02-s04",
+          "word": 1,
+          "text": "you",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.863
+        },
+        {
+          "sentence": "c197-st02-s04",
+          "word": 2,
+          "text": "Mr",
+          "start": 0.78,
+          "end": 0.92,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c197-st02-s04",
+          "word": 3,
+          "text": "Green",
+          "start": 1.06,
+          "end": 1.18,
+          "prob": 0.673
+        }
+      ]
+    },
+    {
+      "order": 1590,
+      "chapter": 197,
+      "sentence_id": "c197-st02-s05",
+      "paragraph_id": "c197-st02",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST02-S05_ROBERTO_6702fddff0c6.mp3",
+      "original_duration": 1.371,
+      "trim_start": 0.0,
+      "trim_end": 0.88,
+      "duration": 0.88,
+      "offset": 15.72,
+      "words": [
+        {
+          "sentence": "c197-st02-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.704
+        },
+        {
+          "sentence": "c197-st02-s05",
+          "word": 1,
+          "text": "say",
+          "start": 0.4,
+          "end": 0.72,
+          "prob": 0.931
+        }
+      ]
+    },
+    {
+      "order": 1591,
+      "chapter": 197,
+      "sentence_id": "c197-st03-s01",
+      "paragraph_id": "c197-st03",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He opens the door, and I go inside.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST03-S01_ROBERTO_486c3f5e2ec5.mp3",
+      "original_duration": 2.931,
+      "trim_start": 0.0,
+      "trim_end": 2.7,
+      "duration": 2.7,
+      "offset": 16.6,
+      "words": [
+        {
+          "sentence": "c197-st03-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.719
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 1,
+          "text": "opens",
+          "start": 0.4,
+          "end": 0.72,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.72,
+          "end": 0.92,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 3,
+          "text": "door",
+          "start": 0.92,
+          "end": 1.2,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.6,
+          "end": 1.72,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 5,
+          "text": "I",
+          "start": 1.72,
+          "end": 1.94,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 6,
+          "text": "go",
+          "start": 1.94,
+          "end": 2.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c197-st03-s01",
+          "word": 7,
+          "text": "inside",
+          "start": 2.12,
+          "end": 2.54,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1592,
+      "chapter": 197,
+      "sentence_id": "c197-st03-s02",
+      "paragraph_id": "c197-st03",
+      "scene_ids": [
+        "p273"
+      ],
+      "pages": [
+        273
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "Yo soy el futuro.",
+      "src": "audio/clips/SOLT_C197_V02_C197-ST03-S02_ROBERTO_c3d77d615319.mp3",
+      "original_duration": 3.133,
+      "trim_start": 0.0,
+      "trim_end": 2.6,
+      "duration": 2.6,
+      "offset": 19.3,
+      "words": [
+        {
+          "sentence": "c197-st03-s02",
+          "word": 0,
+          "text": "Yo",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.086
+        },
+        {
+          "sentence": "c197-st03-s02",
+          "word": 1,
+          "text": "soy",
+          "start": 0.56,
+          "end": 1.16,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c197-st03-s02",
+          "word": 2,
+          "text": "el",
+          "start": 1.16,
+          "end": 1.86,
+          "prob": 0.043
+        },
+        {
+          "sentence": "c197-st03-s02",
+          "word": 3,
+          "text": "futuro",
+          "start": 1.86,
+          "end": 2.44,
+          "prob": 0.98
+        }
+      ]
+    }
+  ]
+}

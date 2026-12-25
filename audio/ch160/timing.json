@@ -1,0 +1,922 @@
+{
+  "chapter": 160,
+  "title": "MAMÁ MAKES EVERYONE",
+  "duration": 31.22,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1326,
+      "chapter": 160,
+      "sentence_id": "c160-st01-s01",
+      "paragraph_id": "c160-st01",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MAMÁ MAKES EVERYONE lay out their clothes for tomorrow.",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST01-S01_ROBERTO_cb2ab92a36c0.mp3",
+      "original_duration": 3.731,
+      "trim_start": 0.0,
+      "trim_end": 3.6,
+      "duration": 3.6,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c160-st01-s01",
+          "word": 0,
+          "text": "MAMÁ",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.021
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 1,
+          "text": "MAKES",
+          "start": 0.7,
+          "end": 1.14,
+          "prob": 0.391
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 2,
+          "text": "EVERYONE",
+          "start": 1.14,
+          "end": 1.8,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 3,
+          "text": "lay",
+          "start": 1.8,
+          "end": 2.06,
+          "prob": 0.029
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 4,
+          "text": "out",
+          "start": 2.06,
+          "end": 2.22,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 5,
+          "text": "their",
+          "start": 2.22,
+          "end": 2.36,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 6,
+          "text": "clothes",
+          "start": 2.36,
+          "end": 2.7,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 7,
+          "text": "for",
+          "start": 2.7,
+          "end": 2.9,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c160-st01-s01",
+          "word": 8,
+          "text": "tomorrow",
+          "start": 2.9,
+          "end": 3.44,
+          "prob": 0.477
+        }
+      ]
+    },
+    {
+      "order": 1327,
+      "chapter": 160,
+      "sentence_id": "c160-st01-s02",
+      "paragraph_id": "c160-st01",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "We must be ready right away,",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST01-S02_MAMA_bc2490640eb1.mp3",
+      "original_duration": 2.931,
+      "trim_start": 0.0,
+      "trim_end": 2.44,
+      "duration": 2.44,
+      "offset": 3.6,
+      "words": [
+        {
+          "sentence": "c160-st01-s02",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.176
+        },
+        {
+          "sentence": "c160-st01-s02",
+          "word": 1,
+          "text": "must",
+          "start": 0.44,
+          "end": 0.66,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c160-st01-s02",
+          "word": 2,
+          "text": "be",
+          "start": 0.66,
+          "end": 0.88,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c160-st01-s02",
+          "word": 3,
+          "text": "ready",
+          "start": 0.88,
+          "end": 1.34,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c160-st01-s02",
+          "word": 4,
+          "text": "right",
+          "start": 1.34,
+          "end": 1.78,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c160-st01-s02",
+          "word": 5,
+          "text": "away",
+          "start": 1.78,
+          "end": 2.28,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 1328,
+      "chapter": 160,
+      "sentence_id": "c160-st01-s03",
+      "paragraph_id": "c160-st01",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she says.",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST01-S03_ROBERTO_bbd978802073.mp3",
+      "original_duration": 1.331,
+      "trim_start": 0.0,
+      "trim_end": 0.94,
+      "duration": 0.94,
+      "offset": 6.04,
+      "words": [
+        {
+          "sentence": "c160-st01-s03",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.654
+        },
+        {
+          "sentence": "c160-st01-s03",
+          "word": 1,
+          "text": "says",
+          "start": 0.42,
+          "end": 0.78,
+          "prob": 0.975
+        }
+      ]
+    },
+    {
+      "order": 1329,
+      "chapter": 160,
+      "sentence_id": "c160-st01-s04",
+      "paragraph_id": "c160-st01",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "We cannot be late.",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST01-S04_MAMA_22fa681e4927.mp3",
+      "original_duration": 2.491,
+      "trim_start": 0.0,
+      "trim_end": 2.08,
+      "duration": 2.08,
+      "offset": 6.98,
+      "words": [
+        {
+          "sentence": "c160-st01-s04",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.619
+        },
+        {
+          "sentence": "c160-st01-s04",
+          "word": 1,
+          "text": "cannot",
+          "start": 0.38,
+          "end": 1.04,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c160-st01-s04",
+          "word": 2,
+          "text": "be",
+          "start": 1.04,
+          "end": 1.52,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c160-st01-s04",
+          "word": 3,
+          "text": "late",
+          "start": 1.52,
+          "end": 1.92,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "order": 1330,
+      "chapter": 160,
+      "sentence_id": "c160-st02-s01",
+      "paragraph_id": "c160-st02",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She makes me té de manzanilla to calm my nerves, even though I did not say anything about how I am feeling.",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST02-S01_ROBERTO_4970978d3b35.mp3",
+      "original_duration": 7.331,
+      "trim_start": 0.0,
+      "trim_end": 7.1,
+      "duration": 7.1,
+      "offset": 9.06,
+      "words": [
+        {
+          "sentence": "c160-st02-s01",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.749
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 1,
+          "text": "makes",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 2,
+          "text": "me",
+          "start": 0.7,
+          "end": 0.9,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 3,
+          "text": "té",
+          "start": 0.9,
+          "end": 1.22,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 4,
+          "text": "de",
+          "start": 1.22,
+          "end": 1.28,
+          "prob": 0.145
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 5,
+          "text": "manzanilla",
+          "start": 1.28,
+          "end": 2.08,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.08,
+          "end": 2.3,
+          "prob": 0.018
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 7,
+          "text": "calm",
+          "start": 2.3,
+          "end": 2.54,
+          "prob": 0.023
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 8,
+          "text": "my",
+          "start": 2.54,
+          "end": 2.76,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 9,
+          "text": "nerves",
+          "start": 2.76,
+          "end": 3.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 10,
+          "text": "even",
+          "start": 3.6,
+          "end": 3.92,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 11,
+          "text": "though",
+          "start": 3.92,
+          "end": 4.16,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 12,
+          "text": "I",
+          "start": 4.16,
+          "end": 4.4,
+          "prob": 0.924
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 13,
+          "text": "did",
+          "start": 4.4,
+          "end": 4.54,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 14,
+          "text": "not",
+          "start": 4.54,
+          "end": 4.68,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 15,
+          "text": "say",
+          "start": 4.68,
+          "end": 4.94,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 16,
+          "text": "anything",
+          "start": 4.94,
+          "end": 5.6,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 17,
+          "text": "about",
+          "start": 5.6,
+          "end": 5.92,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 18,
+          "text": "how",
+          "start": 5.92,
+          "end": 6.18,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 19,
+          "text": "I",
+          "start": 6.18,
+          "end": 6.38,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 20,
+          "text": "am",
+          "start": 6.38,
+          "end": 6.5,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c160-st02-s01",
+          "word": 21,
+          "text": "feeling",
+          "start": 6.5,
+          "end": 6.94,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 1331,
+      "chapter": 160,
+      "sentence_id": "c160-st03-s01",
+      "paragraph_id": "c160-st03",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I stare at the ceiling as I lie in bed counting Antonio’s snores while los grillos sing outside.",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST03-S01_ROBERTO_1dab3b3b40a3.mp3",
+      "original_duration": 7.451,
+      "trim_start": 0.0,
+      "trim_end": 7.18,
+      "duration": 7.18,
+      "offset": 16.16,
+      "words": [
+        {
+          "sentence": "c160-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 1,
+          "text": "stare",
+          "start": 0.38,
+          "end": 0.78,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 2,
+          "text": "at",
+          "start": 0.78,
+          "end": 0.98,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.98,
+          "end": 1.18,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 4,
+          "text": "ceiling",
+          "start": 1.18,
+          "end": 1.5,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 5,
+          "text": "as",
+          "start": 1.5,
+          "end": 1.84,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 6,
+          "text": "I",
+          "start": 1.84,
+          "end": 2.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 7,
+          "text": "lie",
+          "start": 2.0,
+          "end": 2.24,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 8,
+          "text": "in",
+          "start": 2.24,
+          "end": 2.5,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 9,
+          "text": "bed",
+          "start": 2.5,
+          "end": 2.8,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 10,
+          "text": "counting",
+          "start": 2.8,
+          "end": 3.44,
+          "prob": 0.723
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 11,
+          "text": "Antonio’s",
+          "start": 3.44,
+          "end": 4.32,
+          "prob": 0.376
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 12,
+          "text": "snores",
+          "start": 4.32,
+          "end": 4.8,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 13,
+          "text": "while",
+          "start": 4.8,
+          "end": 5.22,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 14,
+          "text": "los",
+          "start": 5.22,
+          "end": 5.46,
+          "prob": 0.072
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 15,
+          "text": "grillos",
+          "start": 5.46,
+          "end": 6.0,
+          "prob": 0.521
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 16,
+          "text": "sing",
+          "start": 6.0,
+          "end": 6.34,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c160-st03-s01",
+          "word": 17,
+          "text": "outside",
+          "start": 6.34,
+          "end": 7.02,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1332,
+      "chapter": 160,
+      "sentence_id": "c160-st04-s01",
+      "paragraph_id": "c160-st04",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Are they the same ones that sang to me all those nights ago?",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST04-S01_ROBERTO_024e57504b1f.mp3",
+      "original_duration": 3.771,
+      "trim_start": 0.0,
+      "trim_end": 3.58,
+      "duration": 3.58,
+      "offset": 23.34,
+      "words": [
+        {
+          "sentence": "c160-st04-s01",
+          "word": 0,
+          "text": "Are",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.796
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 1,
+          "text": "they",
+          "start": 0.34,
+          "end": 0.56,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.56,
+          "end": 0.74,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 3,
+          "text": "same",
+          "start": 0.74,
+          "end": 0.98,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 4,
+          "text": "ones",
+          "start": 0.98,
+          "end": 1.3,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 5,
+          "text": "that",
+          "start": 1.3,
+          "end": 1.56,
+          "prob": 0.215
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 6,
+          "text": "sang",
+          "start": 1.56,
+          "end": 1.9,
+          "prob": 0.046
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 7,
+          "text": "to",
+          "start": 1.9,
+          "end": 2.14,
+          "prob": 0.055
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 8,
+          "text": "me",
+          "start": 2.14,
+          "end": 2.24,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 9,
+          "text": "all",
+          "start": 2.24,
+          "end": 2.54,
+          "prob": 0.601
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 10,
+          "text": "those",
+          "start": 2.54,
+          "end": 2.78,
+          "prob": 0.802
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 11,
+          "text": "nights",
+          "start": 2.78,
+          "end": 3.04,
+          "prob": 0.807
+        },
+        {
+          "sentence": "c160-st04-s01",
+          "word": 12,
+          "text": "ago",
+          "start": 3.04,
+          "end": 3.42,
+          "prob": 0.627
+        }
+      ]
+    },
+    {
+      "order": 1333,
+      "chapter": 160,
+      "sentence_id": "c160-st04-s02",
+      "paragraph_id": "c160-st04",
+      "scene_ids": [
+        "p221"
+      ],
+      "pages": [
+        221
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Did they know that we would have to do all this to be treated equally?",
+      "src": "audio/clips/SOLT_C160_V02_C160-ST04-S02_ROBERTO_4739cd6f9da5.mp3",
+      "original_duration": 4.531,
+      "trim_start": 0.0,
+      "trim_end": 4.3,
+      "duration": 4.3,
+      "offset": 26.92,
+      "words": [
+        {
+          "sentence": "c160-st04-s02",
+          "word": 0,
+          "text": "Did",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 1,
+          "text": "they",
+          "start": 0.36,
+          "end": 0.66,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 2,
+          "text": "know",
+          "start": 0.66,
+          "end": 0.98,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 3,
+          "text": "that",
+          "start": 0.98,
+          "end": 1.26,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 4,
+          "text": "we",
+          "start": 1.26,
+          "end": 1.46,
+          "prob": 0.907
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 5,
+          "text": "would",
+          "start": 1.46,
+          "end": 1.58,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 6,
+          "text": "have",
+          "start": 1.58,
+          "end": 1.72,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 7,
+          "text": "to",
+          "start": 1.72,
+          "end": 1.9,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 8,
+          "text": "do",
+          "start": 1.9,
+          "end": 2.1,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 9,
+          "text": "all",
+          "start": 2.1,
+          "end": 2.44,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 10,
+          "text": "this",
+          "start": 2.44,
+          "end": 2.88,
+          "prob": 0.106
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 11,
+          "text": "to",
+          "start": 2.88,
+          "end": 3.1,
+          "prob": 0.382
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 12,
+          "text": "be",
+          "start": 3.1,
+          "end": 3.2,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 13,
+          "text": "treated",
+          "start": 3.2,
+          "end": 3.62,
+          "prob": 0.349
+        },
+        {
+          "sentence": "c160-st04-s02",
+          "word": 14,
+          "text": "equally",
+          "start": 3.62,
+          "end": 4.14,
+          "prob": 0.612
+        }
+      ]
+    }
+  ]
+}

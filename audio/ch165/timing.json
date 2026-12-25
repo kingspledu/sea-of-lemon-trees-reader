@@ -1,0 +1,1736 @@
+{
+  "chapter": 165,
+  "title": "THE CITY IS",
+  "duration": 73.02,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1367,
+      "chapter": 165,
+      "sentence_id": "c165-st01-s01",
+      "paragraph_id": "c165-st01",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE CITY IS busy, bursting, buzzing with energy.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST01-S01_ROBERTO_931331df10c1.mp3",
+      "original_duration": 4.411,
+      "trim_start": 0.0,
+      "trim_end": 4.16,
+      "duration": 4.16,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c165-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.638
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 1,
+          "text": "CITY",
+          "start": 0.34,
+          "end": 0.82,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 2,
+          "text": "IS",
+          "start": 0.82,
+          "end": 1.06,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 3,
+          "text": "busy",
+          "start": 1.06,
+          "end": 1.6,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 4,
+          "text": "bursting",
+          "start": 2.02,
+          "end": 2.44,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 5,
+          "text": "buzzing",
+          "start": 2.86,
+          "end": 3.24,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 6,
+          "text": "with",
+          "start": 3.24,
+          "end": 3.5,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c165-st01-s01",
+          "word": 7,
+          "text": "energy",
+          "start": 3.5,
+          "end": 4.0,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1368,
+      "chapter": 165,
+      "sentence_id": "c165-st02-s01",
+      "paragraph_id": "c165-st02",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Literally.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST02-S01_ROBERTO_b70c52b89681.mp3",
+      "original_duration": 1.251,
+      "trim_start": 0.0,
+      "trim_end": 0.92,
+      "duration": 0.92,
+      "offset": 4.16,
+      "words": [
+        {
+          "sentence": "c165-st02-s01",
+          "word": 0,
+          "text": "Literally",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.65
+        }
+      ]
+    },
+    {
+      "order": 1369,
+      "chapter": 165,
+      "sentence_id": "c165-st03-s01",
+      "paragraph_id": "c165-st03",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Cables crisscross, crowding the sky, suspended to high poles, thick black rivers of pulsing electricity running down every street.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST03-S01_ROBERTO_dc197373c864.mp3",
+      "original_duration": 11.171,
+      "trim_start": 0.0,
+      "trim_end": 11.0,
+      "duration": 11.0,
+      "offset": 5.08,
+      "words": [
+        {
+          "sentence": "c165-st03-s01",
+          "word": 0,
+          "text": "Cables",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.509
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 1,
+          "text": "crisscross",
+          "start": 0.68,
+          "end": 1.62,
+          "prob": 0.592
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 2,
+          "text": "crowding",
+          "start": 2.06,
+          "end": 2.48,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 3,
+          "text": "the",
+          "start": 2.48,
+          "end": 2.62,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 4,
+          "text": "sky",
+          "start": 2.62,
+          "end": 3.08,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 5,
+          "text": "suspended",
+          "start": 3.54,
+          "end": 4.18,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 6,
+          "text": "to",
+          "start": 4.18,
+          "end": 4.44,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 7,
+          "text": "high",
+          "start": 4.44,
+          "end": 4.76,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 8,
+          "text": "poles",
+          "start": 4.76,
+          "end": 5.32,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 9,
+          "text": "thick",
+          "start": 5.56,
+          "end": 6.14,
+          "prob": 0.362
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 10,
+          "text": "black",
+          "start": 6.14,
+          "end": 6.6,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 11,
+          "text": "rivers",
+          "start": 6.6,
+          "end": 7.2,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 12,
+          "text": "of",
+          "start": 7.2,
+          "end": 7.5,
+          "prob": 0.657
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 13,
+          "text": "pulsing",
+          "start": 7.5,
+          "end": 8.14,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 14,
+          "text": "electricity",
+          "start": 8.14,
+          "end": 8.64,
+          "prob": 0.868
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 15,
+          "text": "running",
+          "start": 8.64,
+          "end": 9.38,
+          "prob": 0.656
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 16,
+          "text": "down",
+          "start": 9.38,
+          "end": 9.66,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 17,
+          "text": "every",
+          "start": 9.66,
+          "end": 10.32,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c165-st03-s01",
+          "word": 18,
+          "text": "street",
+          "start": 10.32,
+          "end": 10.84,
+          "prob": 0.977
+        }
+      ]
+    },
+    {
+      "order": 1370,
+      "chapter": 165,
+      "sentence_id": "c165-st04-s01",
+      "paragraph_id": "c165-st04",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Stone buildings with columns line the city blocks, as our train approaches Sante Fe Depot.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST04-S01_ROBERTO_384b9b1dc889.mp3",
+      "original_duration": 6.291,
+      "trim_start": 0.0,
+      "trim_end": 6.02,
+      "duration": 6.02,
+      "offset": 16.08,
+      "words": [
+        {
+          "sentence": "c165-st04-s01",
+          "word": 0,
+          "text": "Stone",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.764
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 1,
+          "text": "buildings",
+          "start": 0.68,
+          "end": 1.16,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 2,
+          "text": "with",
+          "start": 1.16,
+          "end": 1.5,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 3,
+          "text": "columns",
+          "start": 1.5,
+          "end": 1.92,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 4,
+          "text": "line",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.918
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.36,
+          "end": 2.6,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 6,
+          "text": "city",
+          "start": 2.6,
+          "end": 2.86,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 7,
+          "text": "blocks",
+          "start": 2.86,
+          "end": 3.3,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 8,
+          "text": "as",
+          "start": 3.52,
+          "end": 3.76,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 9,
+          "text": "our",
+          "start": 3.76,
+          "end": 3.9,
+          "prob": 0.593
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 10,
+          "text": "train",
+          "start": 3.9,
+          "end": 4.2,
+          "prob": 0.32
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 11,
+          "text": "approaches",
+          "start": 4.2,
+          "end": 4.78,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 12,
+          "text": "Sante",
+          "start": 4.78,
+          "end": 5.26,
+          "prob": 0.573
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 13,
+          "text": "Fe",
+          "start": 5.26,
+          "end": 5.48,
+          "prob": 0.563
+        },
+        {
+          "sentence": "c165-st04-s01",
+          "word": 14,
+          "text": "Depot",
+          "start": 5.48,
+          "end": 5.86,
+          "prob": 0.669
+        }
+      ]
+    },
+    {
+      "order": 1371,
+      "chapter": 165,
+      "sentence_id": "c165-st05-s01",
+      "paragraph_id": "c165-st05",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My eyes cannot focus when there is so much to look at.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST05-S01_ROBERTO_612a1fe28c65.mp3",
+      "original_duration": 4.651,
+      "trim_start": 0.0,
+      "trim_end": 4.56,
+      "duration": 4.56,
+      "offset": 22.1,
+      "words": [
+        {
+          "sentence": "c165-st05-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.783
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.44,
+          "end": 0.96,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 2,
+          "text": "cannot",
+          "start": 0.96,
+          "end": 1.4,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 3,
+          "text": "focus",
+          "start": 1.4,
+          "end": 2.02,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 4,
+          "text": "when",
+          "start": 2.02,
+          "end": 2.48,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 5,
+          "text": "there",
+          "start": 2.48,
+          "end": 2.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 6,
+          "text": "is",
+          "start": 2.72,
+          "end": 2.92,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 7,
+          "text": "so",
+          "start": 2.92,
+          "end": 3.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 8,
+          "text": "much",
+          "start": 3.18,
+          "end": 3.6,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.6,
+          "end": 3.78,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 10,
+          "text": "look",
+          "start": 3.78,
+          "end": 4.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c165-st05-s01",
+          "word": 11,
+          "text": "at",
+          "start": 4.04,
+          "end": 4.4,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1372,
+      "chapter": 165,
+      "sentence_id": "c165-st06-s01",
+      "paragraph_id": "c165-st06",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My head turns every which way when I climb out of the train car.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST06-S01_ROBERTO_a660d2eec3b0.mp3",
+      "original_duration": 4.491,
+      "trim_start": 0.0,
+      "trim_end": 4.34,
+      "duration": 4.34,
+      "offset": 26.66,
+      "words": [
+        {
+          "sentence": "c165-st06-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 1,
+          "text": "head",
+          "start": 0.44,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 2,
+          "text": "turns",
+          "start": 0.88,
+          "end": 1.36,
+          "prob": 0.314
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 3,
+          "text": "every",
+          "start": 1.36,
+          "end": 1.8,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 4,
+          "text": "which",
+          "start": 1.8,
+          "end": 2.08,
+          "prob": 0.684
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 5,
+          "text": "way",
+          "start": 2.08,
+          "end": 2.4,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 6,
+          "text": "when",
+          "start": 2.4,
+          "end": 2.66,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 7,
+          "text": "I",
+          "start": 2.66,
+          "end": 2.76,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 8,
+          "text": "climb",
+          "start": 2.76,
+          "end": 3.04,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 9,
+          "text": "out",
+          "start": 3.04,
+          "end": 3.4,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 10,
+          "text": "of",
+          "start": 3.4,
+          "end": 3.54,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.54,
+          "end": 3.64,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 12,
+          "text": "train",
+          "start": 3.64,
+          "end": 3.88,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c165-st06-s01",
+          "word": 13,
+          "text": "car",
+          "start": 3.88,
+          "end": 4.18,
+          "prob": 0.966
+        }
+      ]
+    },
+    {
+      "order": 1373,
+      "chapter": 165,
+      "sentence_id": "c165-st06-s02",
+      "paragraph_id": "c165-st06",
+      "scene_ids": [
+        "p230"
+      ],
+      "pages": [
+        230
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I don’t know where to start or stop.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST06-S02_ROBERTO_34f0f25bd781.mp3",
+      "original_duration": 2.771,
+      "trim_start": 0.0,
+      "trim_end": 2.64,
+      "duration": 2.64,
+      "offset": 31.0,
+      "words": [
+        {
+          "sentence": "c165-st06-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.659
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 1,
+          "text": "don’t",
+          "start": 0.34,
+          "end": 0.54,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 2,
+          "text": "know",
+          "start": 0.54,
+          "end": 0.68,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 3,
+          "text": "where",
+          "start": 0.68,
+          "end": 1.06,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 4,
+          "text": "to",
+          "start": 1.06,
+          "end": 1.26,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 5,
+          "text": "start",
+          "start": 1.26,
+          "end": 1.66,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 6,
+          "text": "or",
+          "start": 1.66,
+          "end": 2.06,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c165-st06-s02",
+          "word": 7,
+          "text": "stop",
+          "start": 2.06,
+          "end": 2.48,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1374,
+      "chapter": 165,
+      "sentence_id": "c165-st07-s01",
+      "paragraph_id": "c165-st07",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I forget the way my shoes pinch my big toe, when I finally see the sparkling sea up close.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST07-S01_ROBERTO_9dbb01936fef.mp3",
+      "original_duration": 6.971,
+      "trim_start": 0.0,
+      "trim_end": 6.68,
+      "duration": 6.68,
+      "offset": 33.64,
+      "words": [
+        {
+          "sentence": "c165-st07-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.551
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 1,
+          "text": "forget",
+          "start": 0.38,
+          "end": 0.76,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.76,
+          "end": 1.1,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 3,
+          "text": "way",
+          "start": 1.1,
+          "end": 1.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.24,
+          "end": 1.44,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 5,
+          "text": "shoes",
+          "start": 1.44,
+          "end": 1.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 6,
+          "text": "pinch",
+          "start": 1.8,
+          "end": 2.24,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 7,
+          "text": "my",
+          "start": 2.24,
+          "end": 2.56,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 8,
+          "text": "big",
+          "start": 2.56,
+          "end": 2.82,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 9,
+          "text": "toe",
+          "start": 2.82,
+          "end": 3.36,
+          "prob": 0.311
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 10,
+          "text": "when",
+          "start": 3.44,
+          "end": 3.76,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 11,
+          "text": "I",
+          "start": 3.76,
+          "end": 3.9,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 12,
+          "text": "finally",
+          "start": 3.9,
+          "end": 4.42,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 13,
+          "text": "see",
+          "start": 4.42,
+          "end": 4.76,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 14,
+          "text": "the",
+          "start": 4.76,
+          "end": 4.92,
+          "prob": 0.073
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 15,
+          "text": "sparkling",
+          "start": 4.92,
+          "end": 5.44,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 16,
+          "text": "sea",
+          "start": 5.44,
+          "end": 5.84,
+          "prob": 0.67
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 17,
+          "text": "up",
+          "start": 5.84,
+          "end": 6.16,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c165-st07-s01",
+          "word": 18,
+          "text": "close",
+          "start": 6.16,
+          "end": 6.52,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 1375,
+      "chapter": 165,
+      "sentence_id": "c165-st08-s01",
+      "paragraph_id": "c165-st08",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The Pacific Ocean stretches out to infinity right in front of me.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST08-S01_ROBERTO_30f419a6284d.mp3",
+      "original_duration": 5.171,
+      "trim_start": 0.0,
+      "trim_end": 5.12,
+      "duration": 5.12,
+      "offset": 40.32,
+      "words": [
+        {
+          "sentence": "c165-st08-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.706
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 1,
+          "text": "Pacific",
+          "start": 0.36,
+          "end": 0.88,
+          "prob": 0.847
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 2,
+          "text": "Ocean",
+          "start": 0.88,
+          "end": 1.44,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 3,
+          "text": "stretches",
+          "start": 1.44,
+          "end": 2.22,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 4,
+          "text": "out",
+          "start": 2.22,
+          "end": 2.7,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 5,
+          "text": "to",
+          "start": 2.7,
+          "end": 2.94,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 6,
+          "text": "infinity",
+          "start": 2.94,
+          "end": 3.58,
+          "prob": 0.627
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 7,
+          "text": "right",
+          "start": 3.58,
+          "end": 4.08,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 8,
+          "text": "in",
+          "start": 4.08,
+          "end": 4.28,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 9,
+          "text": "front",
+          "start": 4.28,
+          "end": 4.56,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 10,
+          "text": "of",
+          "start": 4.56,
+          "end": 4.76,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c165-st08-s01",
+          "word": 11,
+          "text": "me",
+          "start": 4.76,
+          "end": 4.96,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1376,
+      "chapter": 165,
+      "sentence_id": "c165-st09-s01",
+      "paragraph_id": "c165-st09",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The salty sea breeze ruffles my hair, and seagulls squabble while men shout from boats and throw ropes to the dockworkers.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST09-S01_ROBERTO_651969c49aee.mp3",
+      "original_duration": 9.211,
+      "trim_start": 0.0,
+      "trim_end": 8.68,
+      "duration": 8.68,
+      "offset": 45.44,
+      "words": [
+        {
+          "sentence": "c165-st09-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.642
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 1,
+          "text": "salty",
+          "start": 0.4,
+          "end": 0.92,
+          "prob": 0.902
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 2,
+          "text": "sea",
+          "start": 0.92,
+          "end": 1.3,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 3,
+          "text": "breeze",
+          "start": 1.3,
+          "end": 1.64,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 4,
+          "text": "ruffles",
+          "start": 1.64,
+          "end": 2.3,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 5,
+          "text": "my",
+          "start": 2.3,
+          "end": 2.5,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 6,
+          "text": "hair",
+          "start": 2.5,
+          "end": 2.9,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.4,
+          "end": 3.5,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 8,
+          "text": "seagulls",
+          "start": 3.5,
+          "end": 4.28,
+          "prob": 0.719
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 9,
+          "text": "squabble",
+          "start": 4.28,
+          "end": 4.84,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 10,
+          "text": "while",
+          "start": 4.84,
+          "end": 5.0,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 11,
+          "text": "men",
+          "start": 5.0,
+          "end": 5.32,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 12,
+          "text": "shout",
+          "start": 5.32,
+          "end": 5.68,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 13,
+          "text": "from",
+          "start": 5.68,
+          "end": 6.0,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 14,
+          "text": "boats",
+          "start": 6.0,
+          "end": 6.38,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 15,
+          "text": "and",
+          "start": 6.38,
+          "end": 6.64,
+          "prob": 0.677
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 16,
+          "text": "throw",
+          "start": 6.64,
+          "end": 6.96,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 17,
+          "text": "ropes",
+          "start": 6.96,
+          "end": 7.34,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 18,
+          "text": "to",
+          "start": 7.34,
+          "end": 7.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 19,
+          "text": "the",
+          "start": 7.62,
+          "end": 7.74,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c165-st09-s01",
+          "word": 20,
+          "text": "dockworkers",
+          "start": 7.74,
+          "end": 8.52,
+          "prob": 0.531
+        }
+      ]
+    },
+    {
+      "order": 1377,
+      "chapter": 165,
+      "sentence_id": "c165-st10-s01",
+      "paragraph_id": "c165-st10",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I could stand here forever, drinking in these new sights and sounds, but Papá’s voice brings me back to the task at hand.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST10-S01_ROBERTO_d1db2965f761.mp3",
+      "original_duration": 9.171,
+      "trim_start": 0.0,
+      "trim_end": 9.12,
+      "duration": 9.12,
+      "offset": 54.12,
+      "words": [
+        {
+          "sentence": "c165-st10-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.814
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 1,
+          "text": "could",
+          "start": 0.44,
+          "end": 0.6,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 2,
+          "text": "stand",
+          "start": 0.6,
+          "end": 0.98,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 3,
+          "text": "here",
+          "start": 0.98,
+          "end": 1.3,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 4,
+          "text": "forever",
+          "start": 1.3,
+          "end": 1.92,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 5,
+          "text": "drinking",
+          "start": 2.54,
+          "end": 2.84,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 6,
+          "text": "in",
+          "start": 2.84,
+          "end": 3.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 7,
+          "text": "these",
+          "start": 3.16,
+          "end": 3.46,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 8,
+          "text": "new",
+          "start": 3.46,
+          "end": 3.74,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 9,
+          "text": "sights",
+          "start": 3.74,
+          "end": 4.26,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.26,
+          "end": 4.5,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 11,
+          "text": "sounds",
+          "start": 4.5,
+          "end": 5.08,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 12,
+          "text": "but",
+          "start": 5.54,
+          "end": 5.78,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 13,
+          "text": "Papá’s",
+          "start": 5.78,
+          "end": 6.5,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 14,
+          "text": "voice",
+          "start": 6.5,
+          "end": 6.78,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 15,
+          "text": "brings",
+          "start": 6.78,
+          "end": 7.18,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 16,
+          "text": "me",
+          "start": 7.18,
+          "end": 7.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 17,
+          "text": "back",
+          "start": 7.4,
+          "end": 7.68,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 18,
+          "text": "to",
+          "start": 7.68,
+          "end": 7.86,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 19,
+          "text": "the",
+          "start": 7.86,
+          "end": 8.02,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 20,
+          "text": "task",
+          "start": 8.02,
+          "end": 8.4,
+          "prob": 0.292
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 21,
+          "text": "at",
+          "start": 8.4,
+          "end": 8.54,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c165-st10-s01",
+          "word": 22,
+          "text": "hand",
+          "start": 8.54,
+          "end": 8.96,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 1378,
+      "chapter": 165,
+      "sentence_id": "c165-st10-s02",
+      "paragraph_id": "c165-st10",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "C’mon, Roberto, ¡vámonos!",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST10-S02_PAPA_47d379af93a1.mp3",
+      "original_duration": 2.611,
+      "trim_start": 0.0,
+      "trim_end": 2.6,
+      "duration": 2.6,
+      "offset": 63.24,
+      "words": [
+        {
+          "sentence": "c165-st10-s02",
+          "word": 0,
+          "text": "C’mon",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.046
+        },
+        {
+          "sentence": "c165-st10-s02",
+          "word": 1,
+          "text": "Roberto",
+          "start": 0.82,
+          "end": 1.16,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c165-st10-s02",
+          "word": 2,
+          "text": "vámonos",
+          "start": 1.64,
+          "end": 2.44,
+          "prob": 0.678
+        }
+      ]
+    },
+    {
+      "order": 1379,
+      "chapter": 165,
+      "sentence_id": "c165-st10-s03",
+      "paragraph_id": "c165-st10",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "We can’t be late.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST10-S03_PAPA_e2aa85a48404.mp3",
+      "original_duration": 1.731,
+      "trim_start": 0.0,
+      "trim_end": 1.38,
+      "duration": 1.38,
+      "offset": 65.84,
+      "words": [
+        {
+          "sentence": "c165-st10-s03",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.573
+        },
+        {
+          "sentence": "c165-st10-s03",
+          "word": 1,
+          "text": "can’t",
+          "start": 0.38,
+          "end": 0.86,
+          "prob": 0.23
+        },
+        {
+          "sentence": "c165-st10-s03",
+          "word": 2,
+          "text": "be",
+          "start": 0.86,
+          "end": 0.9,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c165-st10-s03",
+          "word": 3,
+          "text": "late",
+          "start": 0.9,
+          "end": 1.22,
+          "prob": 0.836
+        }
+      ]
+    },
+    {
+      "order": 1380,
+      "chapter": 165,
+      "sentence_id": "c165-st11-s01",
+      "paragraph_id": "c165-st11",
+      "scene_ids": [
+        "p231"
+      ],
+      "pages": [
+        231
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I spin around, scurrying after Papá and everyone else leaving the train station.",
+      "src": "audio/clips/SOLT_C165_V02_C165-ST11-S01_ROBERTO_e5beb1285d0f.mp3",
+      "original_duration": 5.971,
+      "trim_start": 0.0,
+      "trim_end": 5.8,
+      "duration": 5.8,
+      "offset": 67.22,
+      "words": [
+        {
+          "sentence": "c165-st11-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.872
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 1,
+          "text": "spin",
+          "start": 0.36,
+          "end": 0.7,
+          "prob": 0.716
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 2,
+          "text": "around",
+          "start": 0.7,
+          "end": 1.14,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 3,
+          "text": "scurrying",
+          "start": 1.62,
+          "end": 2.26,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 4,
+          "text": "after",
+          "start": 2.26,
+          "end": 2.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 5,
+          "text": "Papá",
+          "start": 2.62,
+          "end": 3.14,
+          "prob": 0.06
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 6,
+          "text": "and",
+          "start": 3.14,
+          "end": 3.38,
+          "prob": 0.887
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 7,
+          "text": "everyone",
+          "start": 3.38,
+          "end": 3.9,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 8,
+          "text": "else",
+          "start": 3.9,
+          "end": 4.24,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 9,
+          "text": "leaving",
+          "start": 4.24,
+          "end": 4.58,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.58,
+          "end": 4.82,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 11,
+          "text": "train",
+          "start": 4.82,
+          "end": 5.12,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c165-st11-s01",
+          "word": 12,
+          "text": "station",
+          "start": 5.12,
+          "end": 5.64,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3981 @@
+{
+  "chapter": 177,
+  "title": "MRS. MARKLAND TAKES THE STAND,",
+  "duration": 156.831,
+  "timing_coverage": 0.9923,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1472,
+      "chapter": 177,
+      "sentence_id": "c177-st01-s01",
+      "paragraph_id": "c177-st01",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MRS.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST01-S01_ROBERTO_c674df070940.mp3",
+      "original_duration": 0.811,
+      "trim_start": 0.0,
+      "trim_end": 0.811,
+      "duration": 0.811,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c177-st01-s01",
+          "word": 0,
+          "text": "MRS",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.143
+        }
+      ]
+    },
+    {
+      "order": 1473,
+      "chapter": 177,
+      "sentence_id": "c177-st01-s02",
+      "paragraph_id": "c177-st01",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MARKLAND TAKES THE STAND, and the tension in my shoulders starts to melt away.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST01-S02_ROBERTO_b332e3357d1e.mp3",
+      "original_duration": 6.171,
+      "trim_start": 0.0,
+      "trim_end": 5.8,
+      "duration": 5.8,
+      "offset": 0.811,
+      "words": [
+        {
+          "sentence": "c177-st01-s02",
+          "word": 0,
+          "text": "MARKLAND",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.144
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 1,
+          "text": "TAKES",
+          "start": 0.9,
+          "end": 1.38,
+          "prob": 0.647
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 2,
+          "text": "THE",
+          "start": 1.38,
+          "end": 1.54,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 3,
+          "text": "STAND",
+          "start": 1.54,
+          "end": 2.02,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 4,
+          "text": "and",
+          "start": 2.48,
+          "end": 2.58,
+          "prob": 0.072
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 5,
+          "text": "the",
+          "start": 2.58,
+          "end": 2.68,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 6,
+          "text": "tension",
+          "start": 2.68,
+          "end": 3.2,
+          "prob": 0.301
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 7,
+          "text": "in",
+          "start": 3.2,
+          "end": 3.38,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 8,
+          "text": "my",
+          "start": 3.38,
+          "end": 3.54,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 9,
+          "text": "shoulders",
+          "start": 3.54,
+          "end": 4.08,
+          "prob": 0.396
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 10,
+          "text": "starts",
+          "start": 4.08,
+          "end": 4.46,
+          "prob": 0.886
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 11,
+          "text": "to",
+          "start": 4.46,
+          "end": 4.76,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 12,
+          "text": "melt",
+          "start": 4.76,
+          "end": 5.16,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c177-st01-s02",
+          "word": 13,
+          "text": "away",
+          "start": 5.16,
+          "end": 5.64,
+          "prob": 0.98
+        }
+      ]
+    },
+    {
+      "order": 1474,
+      "chapter": 177,
+      "sentence_id": "c177-st02-s01",
+      "paragraph_id": "c177-st02",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland will tell the judge we are all good students.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST02-S01_ROBERTO_ba6de1d63aa1.mp3",
+      "original_duration": 4.171,
+      "trim_start": 0.0,
+      "trim_end": 3.66,
+      "duration": 3.66,
+      "offset": 6.611,
+      "words": [
+        {
+          "sentence": "c177-st02-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.835
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.76,
+          "end": 1.2,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 2,
+          "text": "will",
+          "start": 1.2,
+          "end": 1.4,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 3,
+          "text": "tell",
+          "start": 1.4,
+          "end": 1.68,
+          "prob": 0.317
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.68,
+          "end": 1.82,
+          "prob": 0.059
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 5,
+          "text": "judge",
+          "start": 1.82,
+          "end": 2.16,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 6,
+          "text": "we",
+          "start": 2.16,
+          "end": 2.42,
+          "prob": 0.734
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 7,
+          "text": "are",
+          "start": 2.42,
+          "end": 2.52,
+          "prob": 0.575
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 8,
+          "text": "all",
+          "start": 2.52,
+          "end": 2.82,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 9,
+          "text": "good",
+          "start": 2.82,
+          "end": 3.02,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c177-st02-s01",
+          "word": 10,
+          "text": "students",
+          "start": 3.02,
+          "end": 3.5,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "order": 1475,
+      "chapter": 177,
+      "sentence_id": "c177-st03-s01",
+      "paragraph_id": "c177-st03",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland takes the stand, and promises to tell the truth, the whole truth, and nothing but the truth.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST03-S01_ROBERTO_51bee6125e3c.mp3",
+      "original_duration": 7.531,
+      "trim_start": 0.0,
+      "trim_end": 7.38,
+      "duration": 7.38,
+      "offset": 10.271,
+      "words": [
+        {
+          "sentence": "c177-st03-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.918
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.8,
+          "end": 1.2,
+          "prob": 0.526
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 2,
+          "text": "takes",
+          "start": 1.2,
+          "end": 1.64,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.64,
+          "end": 1.8,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 4,
+          "text": "stand",
+          "start": 1.8,
+          "end": 2.08,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.46,
+          "end": 2.6,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 6,
+          "text": "promises",
+          "start": 2.6,
+          "end": 3.1,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 7,
+          "text": "to",
+          "start": 3.1,
+          "end": 3.5,
+          "prob": 0.144
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 8,
+          "text": "tell",
+          "start": 3.5,
+          "end": 3.7,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.7,
+          "end": 3.82,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 10,
+          "text": "truth",
+          "start": 3.82,
+          "end": 4.32,
+          "prob": 0.59
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.56,
+          "end": 4.7,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 12,
+          "text": "whole",
+          "start": 4.7,
+          "end": 4.96,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 13,
+          "text": "truth",
+          "start": 4.96,
+          "end": 5.42,
+          "prob": 0.837
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.6,
+          "end": 5.82,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 15,
+          "text": "nothing",
+          "start": 5.82,
+          "end": 6.3,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 16,
+          "text": "but",
+          "start": 6.3,
+          "end": 6.7,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 17,
+          "text": "the",
+          "start": 6.7,
+          "end": 6.88,
+          "prob": 0.77
+        },
+        {
+          "sentence": "c177-st03-s01",
+          "word": 18,
+          "text": "truth",
+          "start": 6.88,
+          "end": 7.22,
+          "prob": 0.95
+        }
+      ]
+    },
+    {
+      "order": 1476,
+      "chapter": 177,
+      "sentence_id": "c177-st04-s01",
+      "paragraph_id": "c177-st04",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland does not look at me even though I am looking at her.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST04-S01_ROBERTO_573d2a1fb893.mp3",
+      "original_duration": 5.971,
+      "trim_start": 0.0,
+      "trim_end": 5.48,
+      "duration": 5.48,
+      "offset": 17.651,
+      "words": [
+        {
+          "sentence": "c177-st04-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.897
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.8,
+          "end": 1.38,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 2,
+          "text": "does",
+          "start": 1.38,
+          "end": 1.8,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 3,
+          "text": "not",
+          "start": 1.8,
+          "end": 2.1,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 4,
+          "text": "look",
+          "start": 2.1,
+          "end": 2.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 5,
+          "text": "at",
+          "start": 2.38,
+          "end": 2.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 6,
+          "text": "me",
+          "start": 2.58,
+          "end": 2.78,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 7,
+          "text": "even",
+          "start": 2.78,
+          "end": 3.38,
+          "prob": 0.558
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 8,
+          "text": "though",
+          "start": 3.38,
+          "end": 3.72,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 9,
+          "text": "I",
+          "start": 3.72,
+          "end": 4.28,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 10,
+          "text": "am",
+          "start": 4.28,
+          "end": 4.54,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 11,
+          "text": "looking",
+          "start": 4.54,
+          "end": 4.82,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 12,
+          "text": "at",
+          "start": 4.82,
+          "end": 5.04,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st04-s01",
+          "word": 13,
+          "text": "her",
+          "start": 5.04,
+          "end": 5.32,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 1477,
+      "chapter": 177,
+      "sentence_id": "c177-st05-s01",
+      "paragraph_id": "c177-st05",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She does not turn to my side of the courtroom.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST05-S01_ROBERTO_75fe06d21617.mp3",
+      "original_duration": 3.251,
+      "trim_start": 0.0,
+      "trim_end": 3.04,
+      "duration": 3.04,
+      "offset": 23.131,
+      "words": [
+        {
+          "sentence": "c177-st05-s01",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.651
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 1,
+          "text": "does",
+          "start": 0.4,
+          "end": 0.62,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.62,
+          "end": 0.98,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 3,
+          "text": "turn",
+          "start": 0.98,
+          "end": 1.42,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.42,
+          "end": 1.62,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 5,
+          "text": "my",
+          "start": 1.62,
+          "end": 1.9,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 6,
+          "text": "side",
+          "start": 1.9,
+          "end": 2.26,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 7,
+          "text": "of",
+          "start": 2.26,
+          "end": 2.4,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.4,
+          "end": 2.5,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c177-st05-s01",
+          "word": 9,
+          "text": "courtroom",
+          "start": 2.5,
+          "end": 2.88,
+          "prob": 0.958
+        }
+      ]
+    },
+    {
+      "order": 1478,
+      "chapter": 177,
+      "sentence_id": "c177-st06-s01",
+      "paragraph_id": "c177-st06",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland says that all the Mexican students are behind.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST06-S01_ROBERTO_ad7b140f2aef.mp3",
+      "original_duration": 4.571,
+      "trim_start": 0.0,
+      "trim_end": 4.14,
+      "duration": 4.14,
+      "offset": 26.171,
+      "words": [
+        {
+          "sentence": "c177-st06-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.809
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.7,
+          "end": 1.12,
+          "prob": 0.522
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 2,
+          "text": "says",
+          "start": 1.12,
+          "end": 1.38,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 3,
+          "text": "that",
+          "start": 1.38,
+          "end": 1.74,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 4,
+          "text": "all",
+          "start": 1.74,
+          "end": 2.14,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.14,
+          "end": 2.34,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 6,
+          "text": "Mexican",
+          "start": 2.34,
+          "end": 2.74,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 7,
+          "text": "students",
+          "start": 2.74,
+          "end": 3.28,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 8,
+          "text": "are",
+          "start": 3.28,
+          "end": 3.5,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st06-s01",
+          "word": 9,
+          "text": "behind",
+          "start": 3.5,
+          "end": 3.98,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1479,
+      "chapter": 177,
+      "sentence_id": "c177-st07-s01",
+      "paragraph_id": "c177-st07",
+      "scene_ids": [
+        "p249"
+      ],
+      "pages": [
+        249
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But that’s not true.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST07-S01_ROBERTO_52ce9eba3d84.mp3",
+      "original_duration": 1.491,
+      "trim_start": 0.0,
+      "trim_end": 1.4,
+      "duration": 1.4,
+      "offset": 30.311,
+      "words": [
+        {
+          "sentence": "c177-st07-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.524
+        },
+        {
+          "sentence": "c177-st07-s01",
+          "word": 1,
+          "text": "that’s",
+          "start": 0.32,
+          "end": 0.62,
+          "prob": 0.356
+        },
+        {
+          "sentence": "c177-st07-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.62,
+          "end": 0.76,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c177-st07-s01",
+          "word": 3,
+          "text": "true",
+          "start": 0.76,
+          "end": 1.24,
+          "prob": 0.3
+        }
+      ]
+    },
+    {
+      "order": 1480,
+      "chapter": 177,
+      "sentence_id": "c177-st08-s01",
+      "paragraph_id": "c177-st08",
+      "scene_ids": [
+        "p249",
+        "p250"
+      ],
+      "pages": [
+        249,
+        250
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "At all.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST08-S01_ROBERTO_06150bfc2ba6.mp3",
+      "original_duration": 0.891,
+      "trim_start": 0.0,
+      "trim_end": 0.76,
+      "duration": 0.76,
+      "offset": 31.711,
+      "words": [
+        {
+          "sentence": "c177-st08-s01",
+          "word": 0,
+          "text": "At",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.42
+        },
+        {
+          "sentence": "c177-st08-s01",
+          "word": 1,
+          "text": "all",
+          "start": 0.4,
+          "end": 0.6,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 1481,
+      "chapter": 177,
+      "sentence_id": "c177-st08-s02",
+      "paragraph_id": "c177-st08",
+      "scene_ids": [
+        "p249",
+        "p250"
+      ],
+      "pages": [
+        249,
+        250
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Why would Mrs. Markland say that after she just promised to tell the truth, the whole truth, and nothing but the truth?",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST08-S02_ROBERTO_0dca75b1ed96.mp3",
+      "original_duration": 8.171,
+      "trim_start": 0.0,
+      "trim_end": 8.16,
+      "duration": 8.16,
+      "offset": 32.471,
+      "words": [
+        {
+          "sentence": "c177-st08-s02",
+          "word": 0,
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 1,
+          "text": "would",
+          "start": 0.48,
+          "end": 0.72,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 2,
+          "text": "Mrs",
+          "start": 0.72,
+          "end": 0.98,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 3,
+          "text": "Markland",
+          "start": 1.24,
+          "end": 1.62,
+          "prob": 0.446
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 4,
+          "text": "say",
+          "start": 1.62,
+          "end": 1.98,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 5,
+          "text": "that",
+          "start": 1.98,
+          "end": 2.26,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 6,
+          "text": "after",
+          "start": 2.26,
+          "end": 2.6,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 7,
+          "text": "she",
+          "start": 2.6,
+          "end": 2.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 8,
+          "text": "just",
+          "start": 2.8,
+          "end": 3.22,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 9,
+          "text": "promised",
+          "start": 3.22,
+          "end": 3.8,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 10,
+          "text": "to",
+          "start": 3.8,
+          "end": 4.04,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 11,
+          "text": "tell",
+          "start": 4.04,
+          "end": 4.22,
+          "prob": 0.311
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 12,
+          "text": "the",
+          "start": 4.22,
+          "end": 4.36,
+          "prob": 0.169
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 13,
+          "text": "truth",
+          "start": 4.36,
+          "end": 4.94,
+          "prob": 0.593
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 14,
+          "text": "the",
+          "start": 5.06,
+          "end": 5.3,
+          "prob": 0.36
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 15,
+          "text": "whole",
+          "start": 5.3,
+          "end": 5.64,
+          "prob": 0.671
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 16,
+          "text": "truth",
+          "start": 5.64,
+          "end": 6.26,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 17,
+          "text": "and",
+          "start": 6.38,
+          "end": 6.46,
+          "prob": 0.528
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 18,
+          "text": "nothing",
+          "start": 6.46,
+          "end": 6.98,
+          "prob": 0.614
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 19,
+          "text": "but",
+          "start": 6.98,
+          "end": 7.3,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 20,
+          "text": "the",
+          "start": 7.3,
+          "end": 7.52,
+          "prob": 0.478
+        },
+        {
+          "sentence": "c177-st08-s02",
+          "word": 21,
+          "text": "truth",
+          "start": 7.52,
+          "end": 8.0,
+          "prob": 0.943
+        }
+      ]
+    },
+    {
+      "order": 1482,
+      "chapter": 177,
+      "sentence_id": "c177-st09-s01",
+      "paragraph_id": "c177-st09",
+      "scene_ids": [
+        "p250"
+      ],
+      "pages": [
+        250
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland says she can teach a class with four different grades at la caballeriza just fine.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST09-S01_ROBERTO_3dbfa9e25180.mp3",
+      "original_duration": 6.971,
+      "trim_start": 0.0,
+      "trim_end": 6.82,
+      "duration": 6.82,
+      "offset": 40.631,
+      "words": [
+        {
+          "sentence": "c177-st09-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.72,
+          "end": 1.12,
+          "prob": 0.479
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 2,
+          "text": "says",
+          "start": 1.12,
+          "end": 1.48,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 3,
+          "text": "she",
+          "start": 1.48,
+          "end": 1.94,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 4,
+          "text": "can",
+          "start": 1.94,
+          "end": 2.12,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 5,
+          "text": "teach",
+          "start": 2.12,
+          "end": 2.34,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 6,
+          "text": "a",
+          "start": 2.34,
+          "end": 2.5,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 7,
+          "text": "class",
+          "start": 2.5,
+          "end": 2.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 8,
+          "text": "with",
+          "start": 2.86,
+          "end": 3.22,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 9,
+          "text": "four",
+          "start": 3.22,
+          "end": 3.62,
+          "prob": 0.87
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 10,
+          "text": "different",
+          "start": 3.62,
+          "end": 4.08,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 11,
+          "text": "grades",
+          "start": 4.08,
+          "end": 4.56,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 12,
+          "text": "at",
+          "start": 4.56,
+          "end": 4.84,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 13,
+          "text": "la",
+          "start": 4.84,
+          "end": 5.0,
+          "prob": 0.061
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 14,
+          "text": "caballeriza",
+          "start": 5.0,
+          "end": 5.72,
+          "prob": 0.14
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 15,
+          "text": "just",
+          "start": 5.72,
+          "end": 6.2,
+          "prob": 0.186
+        },
+        {
+          "sentence": "c177-st09-s01",
+          "word": 16,
+          "text": "fine",
+          "start": 6.2,
+          "end": 6.66,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1483,
+      "chapter": 177,
+      "sentence_id": "c177-st10-s01",
+      "paragraph_id": "c177-st10",
+      "scene_ids": [
+        "p250"
+      ],
+      "pages": [
+        250
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "When Mr. Noon begins asking questions, Mrs. Markland still won’t look at me.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST10-S01_ROBERTO_b322ba74a19e.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.68,
+      "duration": 5.68,
+      "offset": 47.451,
+      "words": [
+        {
+          "sentence": "c177-st10-s01",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.798
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 1,
+          "text": "Mr",
+          "start": 0.36,
+          "end": 0.74,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 2,
+          "text": "Noon",
+          "start": 0.96,
+          "end": 1.18,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 3,
+          "text": "begins",
+          "start": 1.18,
+          "end": 1.48,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 4,
+          "text": "asking",
+          "start": 1.48,
+          "end": 1.96,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 5,
+          "text": "questions",
+          "start": 1.96,
+          "end": 2.68,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 6,
+          "text": "Mrs",
+          "start": 3.12,
+          "end": 3.36,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 7,
+          "text": "Markland",
+          "start": 3.82,
+          "end": 4.3,
+          "prob": 0.213
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 8,
+          "text": "still",
+          "start": 4.3,
+          "end": 4.52,
+          "prob": 0.335
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 9,
+          "text": "won’t",
+          "start": 4.52,
+          "end": 4.9,
+          "prob": 0.569
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 10,
+          "text": "look",
+          "start": 4.9,
+          "end": 5.1,
+          "prob": 0.924
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 11,
+          "text": "at",
+          "start": 5.1,
+          "end": 5.3,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st10-s01",
+          "word": 12,
+          "text": "me",
+          "start": 5.3,
+          "end": 5.52,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1484,
+      "chapter": 177,
+      "sentence_id": "c177-st11-s01",
+      "paragraph_id": "c177-st11",
+      "scene_ids": [
+        "p250"
+      ],
+      "pages": [
+        250
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My mind revisits the nightmare last night, when no one could hear me or see me, and it turns my stomach.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST11-S01_ROBERTO_7a19c890b956.mp3",
+      "original_duration": 7.891,
+      "trim_start": 0.0,
+      "trim_end": 7.62,
+      "duration": 7.62,
+      "offset": 53.131,
+      "words": [
+        {
+          "sentence": "c177-st11-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.807
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 1,
+          "text": "mind",
+          "start": 0.44,
+          "end": 0.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 2,
+          "text": "revisits",
+          "start": 0.94,
+          "end": 1.64,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.64,
+          "end": 1.82,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 4,
+          "text": "nightmare",
+          "start": 1.82,
+          "end": 2.22,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 5,
+          "text": "last",
+          "start": 2.22,
+          "end": 2.66,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 6,
+          "text": "night",
+          "start": 2.66,
+          "end": 2.98,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 7,
+          "text": "when",
+          "start": 3.22,
+          "end": 3.42,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 8,
+          "text": "no",
+          "start": 3.42,
+          "end": 3.72,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 9,
+          "text": "one",
+          "start": 3.72,
+          "end": 3.9,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 10,
+          "text": "could",
+          "start": 3.9,
+          "end": 4.06,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 11,
+          "text": "hear",
+          "start": 4.06,
+          "end": 4.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 12,
+          "text": "me",
+          "start": 4.42,
+          "end": 4.7,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 13,
+          "text": "or",
+          "start": 4.7,
+          "end": 4.92,
+          "prob": 0.902
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 14,
+          "text": "see",
+          "start": 4.92,
+          "end": 5.3,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 15,
+          "text": "me",
+          "start": 5.3,
+          "end": 5.64,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 16,
+          "text": "and",
+          "start": 5.84,
+          "end": 6.1,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 17,
+          "text": "it",
+          "start": 6.1,
+          "end": 6.22,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 18,
+          "text": "turns",
+          "start": 6.22,
+          "end": 6.64,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 19,
+          "text": "my",
+          "start": 6.64,
+          "end": 6.92,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st11-s01",
+          "word": 20,
+          "text": "stomach",
+          "start": 6.92,
+          "end": 7.46,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "order": 1485,
+      "chapter": 177,
+      "sentence_id": "c177-st12-s01",
+      "paragraph_id": "c177-st12",
+      "scene_ids": [
+        "p250"
+      ],
+      "pages": [
+        250
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I start wiggling in my seat, and Mr. Brinkley puts his hand on my shoulder, leans in, and whispers,",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST12-S01_ROBERTO_04b3db8b189c.mp3",
+      "original_duration": 6.971,
+      "trim_start": 0.0,
+      "trim_end": 6.68,
+      "duration": 6.68,
+      "offset": 60.751,
+      "words": [
+        {
+          "sentence": "c177-st12-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.804
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 1,
+          "text": "start",
+          "start": 0.36,
+          "end": 0.7,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 2,
+          "text": "wiggling",
+          "start": 0.7,
+          "end": 1.18,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.18,
+          "end": 1.46,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.46,
+          "end": 1.62,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 5,
+          "text": "seat",
+          "start": 1.62,
+          "end": 1.98,
+          "prob": 0.714
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.36,
+          "end": 2.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 7,
+          "text": "Mr",
+          "start": 2.42,
+          "end": 2.74,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 8,
+          "text": "Brinkley",
+          "start": 2.92,
+          "end": 3.3,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 9,
+          "text": "puts",
+          "start": 3.3,
+          "end": 3.54,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 10,
+          "text": "his",
+          "start": 3.54,
+          "end": 3.72,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 11,
+          "text": "hand",
+          "start": 3.72,
+          "end": 4.08,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 12,
+          "text": "on",
+          "start": 4.08,
+          "end": 4.26,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 13,
+          "text": "my",
+          "start": 4.26,
+          "end": 4.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 14,
+          "text": "shoulder",
+          "start": 4.42,
+          "end": 4.9,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 15,
+          "text": "leans",
+          "start": 5.44,
+          "end": 5.74,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 16,
+          "text": "in",
+          "start": 5.74,
+          "end": 5.96,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 17,
+          "text": "and",
+          "start": 6.12,
+          "end": 6.14,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c177-st12-s01",
+          "word": 18,
+          "text": "whispers",
+          "start": 6.14,
+          "end": 6.52,
+          "prob": 0.952
+        }
+      ]
+    },
+    {
+      "order": 1486,
+      "chapter": 177,
+      "sentence_id": "c177-st12-s02",
+      "paragraph_id": "c177-st12",
+      "scene_ids": [
+        "p250"
+      ],
+      "pages": [
+        250
+      ],
+      "cast_id": "mr_brinkley",
+      "speaker": "Mr. A. C. Brinkley",
+      "voice": "Algieba",
+      "kind": "dialogue",
+      "text": "Just wait, Roberto.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST12-S02_MR_BRINKLEY_2873fc62b912.mp3",
+      "original_duration": 1.771,
+      "trim_start": 0.0,
+      "trim_end": 1.46,
+      "duration": 1.46,
+      "offset": 67.431,
+      "words": [
+        {
+          "sentence": "c177-st12-s02",
+          "word": 0,
+          "text": "Just",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.489
+        },
+        {
+          "sentence": "c177-st12-s02",
+          "word": 1,
+          "text": "wait",
+          "start": 0.42,
+          "end": 0.76,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c177-st12-s02",
+          "word": 2,
+          "text": "Roberto",
+          "start": 0.94,
+          "end": 1.3,
+          "prob": 0.365
+        }
+      ]
+    },
+    {
+      "order": 1487,
+      "chapter": 177,
+      "sentence_id": "c177-st13-s01",
+      "paragraph_id": "c177-st13",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The unfairness of it all makes me twitch.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST13-S01_ROBERTO_a4f1e0503ec0.mp3",
+      "original_duration": 3.131,
+      "trim_start": 0.0,
+      "trim_end": 3.08,
+      "duration": 3.08,
+      "offset": 68.891,
+      "words": [
+        {
+          "sentence": "c177-st13-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.492
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 1,
+          "text": "unfairness",
+          "start": 0.36,
+          "end": 1.16,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 2,
+          "text": "of",
+          "start": 1.16,
+          "end": 1.36,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 3,
+          "text": "it",
+          "start": 1.36,
+          "end": 1.5,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 4,
+          "text": "all",
+          "start": 1.5,
+          "end": 1.64,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 5,
+          "text": "makes",
+          "start": 1.64,
+          "end": 1.86,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 6,
+          "text": "me",
+          "start": 1.86,
+          "end": 2.08,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st13-s01",
+          "word": 7,
+          "text": "twitch",
+          "start": 2.08,
+          "end": 2.92,
+          "prob": 0.318
+        }
+      ]
+    },
+    {
+      "order": 1488,
+      "chapter": 177,
+      "sentence_id": "c177-st14-s01",
+      "paragraph_id": "c177-st14",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I want all the people here to know the things Mrs. Markland is saying are not true.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST14-S01_ROBERTO_e847d28a19f7.mp3",
+      "original_duration": 5.811,
+      "trim_start": 0.0,
+      "trim_end": 5.62,
+      "duration": 5.62,
+      "offset": 71.971,
+      "words": [
+        {
+          "sentence": "c177-st14-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 1,
+          "text": "want",
+          "start": 0.4,
+          "end": 0.6,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 2,
+          "text": "all",
+          "start": 0.6,
+          "end": 1.04,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.04,
+          "end": 1.2,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 4,
+          "text": "people",
+          "start": 1.2,
+          "end": 1.5,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 5,
+          "text": "here",
+          "start": 1.5,
+          "end": 1.76,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 6,
+          "text": "to",
+          "start": 1.76,
+          "end": 1.92,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 7,
+          "text": "know",
+          "start": 1.92,
+          "end": 2.2,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.2,
+          "end": 2.6,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 9,
+          "text": "things",
+          "start": 2.6,
+          "end": 2.92,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 10,
+          "text": "Mrs",
+          "start": 2.92,
+          "end": 3.28,
+          "prob": 0.853
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 11,
+          "text": "Markland",
+          "start": 3.5,
+          "end": 3.86,
+          "prob": 0.777
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 12,
+          "text": "is",
+          "start": 3.86,
+          "end": 4.02,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 13,
+          "text": "saying",
+          "start": 4.02,
+          "end": 4.3,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 14,
+          "text": "are",
+          "start": 4.3,
+          "end": 4.58,
+          "prob": 0.76
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 15,
+          "text": "not",
+          "start": 4.58,
+          "end": 4.82,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c177-st14-s01",
+          "word": 16,
+          "text": "true",
+          "start": 4.82,
+          "end": 5.46,
+          "prob": 0.374
+        }
+      ]
+    },
+    {
+      "order": 1489,
+      "chapter": 177,
+      "sentence_id": "c177-st15-s01",
+      "paragraph_id": "c177-st15",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "mr_noon",
+      "speaker": "Mr. Fred Noon",
+      "voice": "Algenib",
+      "kind": "dialogue",
+      "text": "Mrs. Markland, how is it that you are qualified to teach four grades at once, when Mr. Green, an educator with a doctorate degree, teaches only one?",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST15-S01_MR_NOON_d20d2683c77a.mp3",
+      "original_duration": 12.131,
+      "trim_start": 0.0,
+      "trim_end": 11.98,
+      "duration": 11.98,
+      "offset": 77.591,
+      "words": [
+        {
+          "sentence": "c177-st15-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.84,
+          "end": 1.36,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 2,
+          "text": "how",
+          "start": 1.7,
+          "end": 2.04,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 3,
+          "text": "is",
+          "start": 2.04,
+          "end": 2.38,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 4,
+          "text": "it",
+          "start": 2.38,
+          "end": 2.56,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 5,
+          "text": "that",
+          "start": 2.56,
+          "end": 2.72,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 6,
+          "text": "you",
+          "start": 2.72,
+          "end": 2.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 7,
+          "text": "are",
+          "start": 2.94,
+          "end": 3.08,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 8,
+          "text": "qualified",
+          "start": 3.08,
+          "end": 3.74,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.74,
+          "end": 4.02,
+          "prob": 0.044
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 10,
+          "text": "teach",
+          "start": 4.02,
+          "end": 4.38,
+          "prob": 0.339
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 11,
+          "text": "four",
+          "start": 4.38,
+          "end": 4.82,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 12,
+          "text": "grades",
+          "start": 4.82,
+          "end": 5.26,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 13,
+          "text": "at",
+          "start": 5.26,
+          "end": 5.56,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 14,
+          "text": "once",
+          "start": 5.56,
+          "end": 6.04,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 15,
+          "text": "when",
+          "start": 6.44,
+          "end": 6.64,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 16,
+          "text": "Mr",
+          "start": 6.64,
+          "end": 6.98,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 17,
+          "text": "Green",
+          "start": 7.04,
+          "end": 7.38,
+          "prob": 0.53
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 18,
+          "text": "an",
+          "start": 7.7,
+          "end": 8.04,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 19,
+          "text": "educator",
+          "start": 8.04,
+          "end": 8.6,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 20,
+          "text": "with",
+          "start": 8.6,
+          "end": 8.9,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 21,
+          "text": "a",
+          "start": 8.9,
+          "end": 9.04,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 22,
+          "text": "doctorate",
+          "start": 9.04,
+          "end": 9.76,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 23,
+          "text": "degree",
+          "start": 9.76,
+          "end": 10.14,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 24,
+          "text": "teaches",
+          "start": 10.58,
+          "end": 10.88,
+          "prob": 0.343
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 25,
+          "text": "only",
+          "start": 10.88,
+          "end": 11.34,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st15-s01",
+          "word": 26,
+          "text": "one",
+          "start": 11.34,
+          "end": 11.82,
+          "prob": 0.929
+        }
+      ]
+    },
+    {
+      "order": 1490,
+      "chapter": 177,
+      "sentence_id": "c177-st15-s02",
+      "paragraph_id": "c177-st15",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "asks Mr. Noon.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST15-S02_ROBERTO_d772d8fd4e46.mp3",
+      "original_duration": 1.571,
+      "trim_start": 0.0,
+      "trim_end": 1.52,
+      "duration": 1.52,
+      "offset": 89.571,
+      "words": [
+        {
+          "sentence": "c177-st15-s02",
+          "word": 0,
+          "text": "asks",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.511
+        },
+        {
+          "sentence": "c177-st15-s02",
+          "word": 1,
+          "text": "Mr",
+          "start": 0.56,
+          "end": 0.84,
+          "prob": 0.841
+        },
+        {
+          "sentence": "c177-st15-s02",
+          "word": 2,
+          "text": "Noon",
+          "start": 0.98,
+          "end": 1.36,
+          "prob": 0.551
+        }
+      ]
+    },
+    {
+      "order": 1491,
+      "chapter": 177,
+      "sentence_id": "c177-st16-s01",
+      "paragraph_id": "c177-st16",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland doesn’t answer.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST16-S01_ROBERTO_106ad1223ff6.mp3",
+      "original_duration": 2.331,
+      "trim_start": 0.0,
+      "trim_end": 2.18,
+      "duration": 2.18,
+      "offset": 91.091,
+      "words": [
+        {
+          "sentence": "c177-st16-s01",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c177-st16-s01",
+          "word": 1,
+          "text": "Markland",
+          "start": 0.8,
+          "end": 1.26,
+          "prob": 0.469
+        },
+        {
+          "sentence": "c177-st16-s01",
+          "word": 2,
+          "text": "doesn’t",
+          "start": 1.26,
+          "end": 1.6,
+          "prob": 0.446
+        },
+        {
+          "sentence": "c177-st16-s01",
+          "word": 3,
+          "text": "answer",
+          "start": 1.6,
+          "end": 2.02,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "order": 1492,
+      "chapter": 177,
+      "sentence_id": "c177-st16-s02",
+      "paragraph_id": "c177-st16",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "She turns her head, purses her lips, and looks at Mr. Brinkley, then me.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST16-S02_ROBERTO_5aa83f327ca4.mp3",
+      "original_duration": 5.571,
+      "trim_start": 0.0,
+      "trim_end": 5.44,
+      "duration": 5.44,
+      "offset": 93.271,
+      "words": [
+        {
+          "sentence": "c177-st16-s02",
+          "word": 0,
+          "text": "She",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.743
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 1,
+          "text": "turns",
+          "start": 0.38,
+          "end": 0.7,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 2,
+          "text": "her",
+          "start": 0.7,
+          "end": 0.96,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 3,
+          "text": "head",
+          "start": 0.96,
+          "end": 1.36,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 4,
+          "text": "purses",
+          "start": 1.84,
+          "end": 2.14,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 5,
+          "text": "her",
+          "start": 2.14,
+          "end": 2.36,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 6,
+          "text": "lips",
+          "start": 2.36,
+          "end": 2.6,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 7,
+          "text": "and",
+          "start": 3.0,
+          "end": 3.1,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 8,
+          "text": "looks",
+          "start": 3.1,
+          "end": 3.36,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 9,
+          "text": "at",
+          "start": 3.36,
+          "end": 3.58,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 10,
+          "text": "Mr",
+          "start": 3.58,
+          "end": 3.82,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 11,
+          "text": "Brinkley",
+          "start": 4.0,
+          "end": 4.44,
+          "prob": 0.877
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 12,
+          "text": "then",
+          "start": 4.74,
+          "end": 5.02,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c177-st16-s02",
+          "word": 13,
+          "text": "me",
+          "start": 5.02,
+          "end": 5.28,
+          "prob": 0.966
+        }
+      ]
+    },
+    {
+      "order": 1493,
+      "chapter": 177,
+      "sentence_id": "c177-st17-s01",
+      "paragraph_id": "c177-st17",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Our eyes connect for just a second.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST17-S01_ROBERTO_d7ef3dd89ca6.mp3",
+      "original_duration": 3.091,
+      "trim_start": 0.0,
+      "trim_end": 2.9,
+      "duration": 2.9,
+      "offset": 98.711,
+      "words": [
+        {
+          "sentence": "c177-st17-s01",
+          "word": 0,
+          "text": "Our",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.193
+        },
+        {
+          "sentence": "c177-st17-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.52,
+          "end": 0.88,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c177-st17-s01",
+          "word": 2,
+          "text": "connect",
+          "start": 0.88,
+          "end": 1.32,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c177-st17-s01",
+          "word": 3,
+          "text": "for",
+          "start": 1.32,
+          "end": 1.66,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st17-s01",
+          "word": 4,
+          "text": "just",
+          "start": 1.66,
+          "end": 2.04,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c177-st17-s01",
+          "word": 5,
+          "text": "a",
+          "start": 2.04,
+          "end": 2.3,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st17-s01",
+          "word": 6,
+          "text": "second",
+          "start": 2.3,
+          "end": 2.74,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1494,
+      "chapter": 177,
+      "sentence_id": "c177-st18-s01",
+      "paragraph_id": "c177-st18",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Her eyes widen and she turns away, too quick for me to even smile.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST18-S01_ROBERTO_984fb8ce0985.mp3",
+      "original_duration": 5.331,
+      "trim_start": 0.0,
+      "trim_end": 5.0,
+      "duration": 5.0,
+      "offset": 101.611,
+      "words": [
+        {
+          "sentence": "c177-st18-s01",
+          "word": 0,
+          "text": "Her",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.669
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 1,
+          "text": "eyes",
+          "start": 0.4,
+          "end": 0.66,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 2,
+          "text": "widen",
+          "start": 0.66,
+          "end": 1.12,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.12,
+          "end": 1.54,
+          "prob": 0.715
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 4,
+          "text": "she",
+          "start": 1.54,
+          "end": 1.74,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 5,
+          "text": "turns",
+          "start": 1.74,
+          "end": 2.18,
+          "prob": 0.32
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 6,
+          "text": "away",
+          "start": 2.18,
+          "end": 2.5,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 7,
+          "text": "too",
+          "start": 2.84,
+          "end": 3.32,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 8,
+          "text": "quick",
+          "start": 3.32,
+          "end": 3.68,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 9,
+          "text": "for",
+          "start": 3.68,
+          "end": 3.92,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 10,
+          "text": "me",
+          "start": 3.92,
+          "end": 4.08,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 11,
+          "text": "to",
+          "start": 4.08,
+          "end": 4.18,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 12,
+          "text": "even",
+          "start": 4.18,
+          "end": 4.46,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c177-st18-s01",
+          "word": 13,
+          "text": "smile",
+          "start": 4.46,
+          "end": 4.84,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 1495,
+      "chapter": 177,
+      "sentence_id": "c177-st19-s01",
+      "paragraph_id": "c177-st19",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What is she going to say?",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST19-S01_ROBERTO_e9ae3b79c4cc.mp3",
+      "original_duration": 2.251,
+      "trim_start": 0.0,
+      "trim_end": 2.06,
+      "duration": 2.06,
+      "offset": 106.611,
+      "words": [
+        {
+          "sentence": "c177-st19-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.702
+        },
+        {
+          "sentence": "c177-st19-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.52,
+          "end": 0.84,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c177-st19-s01",
+          "word": 2,
+          "text": "she",
+          "start": 0.84,
+          "end": 1.02,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c177-st19-s01",
+          "word": 3,
+          "text": "going",
+          "start": 1.02,
+          "end": 1.32,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st19-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.32,
+          "end": 1.58,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st19-s01",
+          "word": 5,
+          "text": "say",
+          "start": 1.58,
+          "end": 1.9,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1496,
+      "chapter": 177,
+      "sentence_id": "c177-st19-s02",
+      "paragraph_id": "c177-st19",
+      "scene_ids": [
+        "p251"
+      ],
+      "pages": [
+        251
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Why can’t she look at me?",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST19-S02_ROBERTO_c6e4cfd24096.mp3",
+      "original_duration": 1.891,
+      "trim_start": 0.0,
+      "trim_end": 1.78,
+      "duration": 1.78,
+      "offset": 108.671,
+      "words": [
+        {
+          "sentence": "c177-st19-s02",
+          "word": 0,
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.867
+        },
+        {
+          "sentence": "c177-st19-s02",
+          "word": 1,
+          "text": "can’t",
+          "start": 0.44,
+          "end": 0.92,
+          "prob": 0.362
+        },
+        {
+          "sentence": "c177-st19-s02",
+          "word": 2,
+          "text": "she",
+          "start": 0.92,
+          "end": 1.0,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c177-st19-s02",
+          "word": 3,
+          "text": "look",
+          "start": 1.0,
+          "end": 1.24,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c177-st19-s02",
+          "word": 4,
+          "text": "at",
+          "start": 1.24,
+          "end": 1.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st19-s02",
+          "word": 5,
+          "text": "me",
+          "start": 1.42,
+          "end": 1.62,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1497,
+      "chapter": 177,
+      "sentence_id": "c177-st20-s01",
+      "paragraph_id": "c177-st20",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "judge_chambers",
+      "speaker": "Judge Claude Chambers",
+      "voice": "Erinome",
+      "kind": "dialogue",
+      "text": "Answer the question, Mrs. Markland,",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST20-S01_JUDGE_CHAMBERS_db55b1889f73.mp3",
+      "original_duration": 3.931,
+      "trim_start": 0.0,
+      "trim_end": 3.6,
+      "duration": 3.6,
+      "offset": 110.451,
+      "words": [
+        {
+          "sentence": "c177-st20-s01",
+          "word": 0,
+          "text": "Answer",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.033
+        },
+        {
+          "sentence": "c177-st20-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.74,
+          "end": 1.18,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c177-st20-s01",
+          "word": 2,
+          "text": "question",
+          "start": 1.18,
+          "end": 1.84,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c177-st20-s01",
+          "word": 3,
+          "text": "Mrs",
+          "start": 2.44,
+          "end": 2.7,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c177-st20-s01",
+          "word": 4,
+          "text": "Markland",
+          "start": 2.96,
+          "end": 3.44,
+          "prob": 0.614
+        }
+      ]
+    },
+    {
+      "order": 1498,
+      "chapter": 177,
+      "sentence_id": "c177-st20-s02",
+      "paragraph_id": "c177-st20",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says the judge.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST20-S02_ROBERTO_8a69b8083ea8.mp3",
+      "original_duration": 1.451,
+      "trim_start": 0.0,
+      "trim_end": 1.26,
+      "duration": 1.26,
+      "offset": 114.051,
+      "words": [
+        {
+          "sentence": "c177-st20-s02",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.425
+        },
+        {
+          "sentence": "c177-st20-s02",
+          "word": 1,
+          "text": "the",
+          "start": 0.44,
+          "end": 0.66,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c177-st20-s02",
+          "word": 2,
+          "text": "judge",
+          "start": 0.66,
+          "end": 1.1,
+          "prob": 0.858
+        }
+      ]
+    },
+    {
+      "order": 1499,
+      "chapter": 177,
+      "sentence_id": "c177-st20-s03",
+      "paragraph_id": "c177-st20",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "mrs_markland",
+      "speaker": "Mrs. Markland",
+      "voice": "Despina",
+      "kind": "dialogue",
+      "text": "Because I can give them individualized attention,",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST20-S03_MRS_MARKLAND_a277594f9aa8.mp3",
+      "original_duration": 4.811,
+      "trim_start": 0.0,
+      "trim_end": 4.6,
+      "duration": 4.6,
+      "offset": 115.311,
+      "words": [
+        {
+          "sentence": "c177-st20-s03",
+          "word": 0,
+          "text": "Because",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.674
+        },
+        {
+          "sentence": "c177-st20-s03",
+          "word": 1,
+          "text": "I",
+          "start": 0.64,
+          "end": 1.24,
+          "prob": 0.855
+        },
+        {
+          "sentence": "c177-st20-s03",
+          "word": 2,
+          "text": "can",
+          "start": 1.24,
+          "end": 1.66,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st20-s03",
+          "word": 3,
+          "text": "give",
+          "start": 1.66,
+          "end": 1.9,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st20-s03",
+          "word": 4,
+          "text": "them",
+          "start": 1.9,
+          "end": 2.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st20-s03",
+          "word": 5,
+          "text": "individualized",
+          "start": 2.16,
+          "end": 3.82,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c177-st20-s03",
+          "word": 6,
+          "text": "attention",
+          "start": 3.82,
+          "end": 4.44,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 1500,
+      "chapter": 177,
+      "sentence_id": "c177-st20-s04",
+      "paragraph_id": "c177-st20",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "she says.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST20-S04_ROBERTO_b1a994e80c16.mp3",
+      "original_duration": 1.091,
+      "trim_start": 0.0,
+      "trim_end": 0.9,
+      "duration": 0.9,
+      "offset": 119.911,
+      "words": [
+        {
+          "sentence": "c177-st20-s04",
+          "word": 0,
+          "text": "she",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.71
+        },
+        {
+          "sentence": "c177-st20-s04",
+          "word": 1,
+          "text": "says",
+          "start": 0.42,
+          "end": 0.74,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 1501,
+      "chapter": 177,
+      "sentence_id": "c177-st21-s01",
+      "paragraph_id": "c177-st21",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I do the math— seventy-five students and two teachers, which means thirty-seven students, give or take, across four grades, in each class.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST21-S01_ROBERTO_bf3b46b1ae3c.mp3",
+      "original_duration": 10.331,
+      "trim_start": 0.0,
+      "trim_end": 10.1,
+      "duration": 10.1,
+      "offset": 120.811,
+      "words": [
+        {
+          "sentence": "c177-st21-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 1,
+          "text": "do",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.58,
+          "end": 0.72,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 3,
+          "text": "math",
+          "start": 0.72,
+          "end": 1.66,
+          "prob": 0.498
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 4,
+          "text": "seventy-five",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 5,
+          "text": "students",
+          "start": 2.3,
+          "end": 2.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.84,
+          "end": 3.22,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 7,
+          "text": "two",
+          "start": 3.22,
+          "end": 3.58,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 8,
+          "text": "teachers",
+          "start": 3.58,
+          "end": 4.12,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 9,
+          "text": "which",
+          "start": 4.52,
+          "end": 4.74,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 10,
+          "text": "means",
+          "start": 4.74,
+          "end": 4.94,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 11,
+          "text": "thirty-seven",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 12,
+          "text": "students",
+          "start": 5.88,
+          "end": 6.56,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 13,
+          "text": "give",
+          "start": 6.72,
+          "end": 6.92,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 14,
+          "text": "or",
+          "start": 6.92,
+          "end": 7.08,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 15,
+          "text": "take",
+          "start": 7.08,
+          "end": 7.44,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 16,
+          "text": "across",
+          "start": 7.66,
+          "end": 8.02,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 17,
+          "text": "four",
+          "start": 8.02,
+          "end": 8.58,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 18,
+          "text": "grades",
+          "start": 8.58,
+          "end": 8.98,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 19,
+          "text": "in",
+          "start": 9.26,
+          "end": 9.28,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 20,
+          "text": "each",
+          "start": 9.28,
+          "end": 9.58,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st21-s01",
+          "word": 21,
+          "text": "class",
+          "start": 9.58,
+          "end": 9.94,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1502,
+      "chapter": 177,
+      "sentence_id": "c177-st22-s01",
+      "paragraph_id": "c177-st22",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Too many students, needing too many things, for one teacher to mind on her own.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST22-S01_ROBERTO_9e5d69d1ecc7.mp3",
+      "original_duration": 6.131,
+      "trim_start": 0.0,
+      "trim_end": 6.02,
+      "duration": 6.02,
+      "offset": 130.911,
+      "words": [
+        {
+          "sentence": "c177-st22-s01",
+          "word": 0,
+          "text": "Too",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.45
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 1,
+          "text": "many",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 2,
+          "text": "students",
+          "start": 0.7,
+          "end": 1.34,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 3,
+          "text": "needing",
+          "start": 1.72,
+          "end": 1.96,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 4,
+          "text": "too",
+          "start": 1.96,
+          "end": 2.42,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 5,
+          "text": "many",
+          "start": 2.42,
+          "end": 2.7,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 6,
+          "text": "things",
+          "start": 2.7,
+          "end": 3.38,
+          "prob": 0.342
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 7,
+          "text": "for",
+          "start": 3.54,
+          "end": 3.74,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 8,
+          "text": "one",
+          "start": 3.74,
+          "end": 4.08,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 9,
+          "text": "teacher",
+          "start": 4.08,
+          "end": 4.62,
+          "prob": 0.31
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 10,
+          "text": "to",
+          "start": 4.62,
+          "end": 4.74,
+          "prob": 0.037
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 11,
+          "text": "mind",
+          "start": 4.74,
+          "end": 5.04,
+          "prob": 0.583
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 12,
+          "text": "on",
+          "start": 5.04,
+          "end": 5.32,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 13,
+          "text": "her",
+          "start": 5.32,
+          "end": 5.46,
+          "prob": 0.083
+        },
+        {
+          "sentence": "c177-st22-s01",
+          "word": 14,
+          "text": "own",
+          "start": 5.46,
+          "end": 5.86,
+          "prob": 0.967
+        }
+      ]
+    },
+    {
+      "order": 1503,
+      "chapter": 177,
+      "sentence_id": "c177-st22-s02",
+      "paragraph_id": "c177-st22",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mrs. Markland’s response doesn’t make sense, no matter how many times I turn it over in my mind.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST22-S02_ROBERTO_125201c2fd1c.mp3",
+      "original_duration": 6.771,
+      "trim_start": 0.0,
+      "trim_end": 6.6,
+      "duration": 6.6,
+      "offset": 136.931,
+      "words": [
+        {
+          "sentence": "c177-st22-s02",
+          "word": 0,
+          "text": "Mrs",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 1,
+          "text": "Markland’s",
+          "start": 0.9,
+          "end": 1.4,
+          "prob": 0.24
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 2,
+          "text": "response",
+          "start": 1.4,
+          "end": 1.84,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 3,
+          "text": "doesn’t",
+          "start": 1.84,
+          "end": 2.54,
+          "prob": 0.646
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 4,
+          "text": "make",
+          "start": 2.54,
+          "end": 2.7,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 5,
+          "text": "sense",
+          "start": 2.7,
+          "end": 3.1,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 6,
+          "text": "no",
+          "start": 3.56,
+          "end": 3.78,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 7,
+          "text": "matter",
+          "start": 3.78,
+          "end": 4.06,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 8,
+          "text": "how",
+          "start": 4.06,
+          "end": 4.42,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 9,
+          "text": "many",
+          "start": 4.42,
+          "end": 4.66,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 10,
+          "text": "times",
+          "start": 4.66,
+          "end": 5.08,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 11,
+          "text": "I",
+          "start": 5.08,
+          "end": 5.2,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 12,
+          "text": "turn",
+          "start": 5.2,
+          "end": 5.46,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 13,
+          "text": "it",
+          "start": 5.46,
+          "end": 5.6,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 14,
+          "text": "over",
+          "start": 5.6,
+          "end": 5.84,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 15,
+          "text": "in",
+          "start": 5.84,
+          "end": 5.96,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 16,
+          "text": "my",
+          "start": 5.96,
+          "end": 6.1,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st22-s02",
+          "word": 17,
+          "text": "mind",
+          "start": 6.1,
+          "end": 6.44,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 1504,
+      "chapter": 177,
+      "sentence_id": "c177-st23-s01",
+      "paragraph_id": "c177-st23",
+      "scene_ids": [
+        "p252"
+      ],
+      "pages": [
+        252
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It is not adding up, but Mrs. Markland doesn’t change her answer or look at me again.",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST23-S01_ROBERTO_dd7b4d357f98.mp3",
+      "original_duration": 7.011,
+      "trim_start": 0.0,
+      "trim_end": 6.88,
+      "duration": 6.88,
+      "offset": 143.531,
+      "words": [
+        {
+          "sentence": "c177-st23-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.64
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.48,
+          "end": 0.72,
+          "prob": 0.836
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 2,
+          "text": "not",
+          "start": 0.72,
+          "end": 1.06,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 3,
+          "text": "adding",
+          "start": 1.06,
+          "end": 1.48,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 4,
+          "text": "up",
+          "start": 1.48,
+          "end": 1.8,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 5,
+          "text": "but",
+          "start": 2.2,
+          "end": 2.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 6,
+          "text": "Mrs",
+          "start": 2.52,
+          "end": 2.96,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 7,
+          "text": "Markland",
+          "start": 3.18,
+          "end": 3.58,
+          "prob": 0.435
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 8,
+          "text": "doesn’t",
+          "start": 3.58,
+          "end": 4.14,
+          "prob": 0.495
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 9,
+          "text": "change",
+          "start": 4.14,
+          "end": 4.46,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 10,
+          "text": "her",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 11,
+          "text": "answer",
+          "start": 4.72,
+          "end": 5.12,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 12,
+          "text": "or",
+          "start": 5.12,
+          "end": 5.66,
+          "prob": 0.346
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 13,
+          "text": "look",
+          "start": 5.66,
+          "end": 6.06,
+          "prob": 0.877
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 14,
+          "text": "at",
+          "start": 6.06,
+          "end": 6.24,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 15,
+          "text": "me",
+          "start": 6.24,
+          "end": 6.38,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c177-st23-s01",
+          "word": 16,
+          "text": "again",
+          "start": 6.38,
+          "end": 6.72,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1505,
+      "chapter": 177,
+      "sentence_id": "c177-st24-s01",
+      "paragraph_id": "c177-st24",
+      "scene_ids": [
+        "p253"
+      ],
+      "pages": [
+        253
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Was that the truth, the whole truth, and nothing but the truth, or something else?",
+      "src": "audio/clips/SOLT_C177_V02_C177-ST24-S01_ROBERTO_00def0aa706a.mp3",
+      "original_duration": 6.651,
+      "trim_start": 0.0,
+      "trim_end": 6.42,
+      "duration": 6.42,
+      "offset": 150.411,
+      "words": [
+        {
+          "sentence": "c177-st24-s01",
+          "word": 0,
+          "text": "Was",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.74
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 1,
+          "text": "that",
+          "start": 0.42,
+          "end": 0.78,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.78,
+          "end": 0.94,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 3,
+          "text": "truth",
+          "start": 0.94,
+          "end": 1.58,
+          "prob": 0.363
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.92,
+          "end": 2.06,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 5,
+          "text": "whole",
+          "start": 2.06,
+          "end": 2.4,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 6,
+          "text": "truth",
+          "start": 2.4,
+          "end": 3.1,
+          "prob": 0.749
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.24,
+          "end": 3.34,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 8,
+          "text": "nothing",
+          "start": 3.34,
+          "end": 3.82,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 9,
+          "text": "but",
+          "start": 3.82,
+          "end": 4.24,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.24,
+          "end": 4.48,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 11,
+          "text": "truth",
+          "start": 4.48,
+          "end": 4.98,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 12,
+          "text": "or",
+          "start": 5.08,
+          "end": 5.44,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 13,
+          "text": "something",
+          "start": 5.44,
+          "end": 5.94,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c177-st24-s01",
+          "word": 14,
+          "text": "else",
+          "start": 5.94,
+          "end": 6.26,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

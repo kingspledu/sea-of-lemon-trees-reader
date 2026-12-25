@@ -1,0 +1,671 @@
+{
+  "chapter": 193,
+  "title": "LATER THAT NIGHT",
+  "duration": 24.48,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1572,
+      "chapter": 193,
+      "sentence_id": "c193-st01-s01",
+      "paragraph_id": "c193-st01",
+      "scene_ids": [
+        "p269"
+      ],
+      "pages": [
+        269
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "LATER THAT NIGHT when everyone is asleep, I tiptoe to the window, open the flour sack curtains, and stare at the shadows on the face of the moon.",
+      "src": "audio/clips/SOLT_C193_V02_C193-ST01-S01_ROBERTO_808223da5b36.mp3",
+      "original_duration": 10.411,
+      "trim_start": 0.0,
+      "trim_end": 10.2,
+      "duration": 10.2,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c193-st01-s01",
+          "word": 0,
+          "text": "LATER",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.348
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 1,
+          "text": "THAT",
+          "start": 0.64,
+          "end": 0.9,
+          "prob": 0.826
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 2,
+          "text": "NIGHT",
+          "start": 0.9,
+          "end": 1.3,
+          "prob": 0.805
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 3,
+          "text": "when",
+          "start": 1.3,
+          "end": 1.6,
+          "prob": 0.053
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 4,
+          "text": "everyone",
+          "start": 1.6,
+          "end": 2.26,
+          "prob": 0.466
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 5,
+          "text": "is",
+          "start": 2.26,
+          "end": 2.46,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 6,
+          "text": "asleep",
+          "start": 2.46,
+          "end": 2.86,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 7,
+          "text": "I",
+          "start": 3.4,
+          "end": 3.48,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 8,
+          "text": "tiptoe",
+          "start": 3.48,
+          "end": 4.16,
+          "prob": 0.23
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 9,
+          "text": "to",
+          "start": 4.16,
+          "end": 4.22,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.22,
+          "end": 4.34,
+          "prob": 0.029
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 11,
+          "text": "window",
+          "start": 4.34,
+          "end": 4.76,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 12,
+          "text": "open",
+          "start": 5.28,
+          "end": 5.58,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 13,
+          "text": "the",
+          "start": 5.58,
+          "end": 5.76,
+          "prob": 0.251
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 14,
+          "text": "flour",
+          "start": 5.76,
+          "end": 6.14,
+          "prob": 0.136
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 15,
+          "text": "sack",
+          "start": 6.14,
+          "end": 6.46,
+          "prob": 0.348
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 16,
+          "text": "curtains",
+          "start": 6.46,
+          "end": 6.96,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 17,
+          "text": "and",
+          "start": 7.46,
+          "end": 7.56,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 18,
+          "text": "stare",
+          "start": 7.56,
+          "end": 7.98,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 19,
+          "text": "at",
+          "start": 7.98,
+          "end": 8.24,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 20,
+          "text": "the",
+          "start": 8.24,
+          "end": 8.34,
+          "prob": 0.396
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 21,
+          "text": "shadows",
+          "start": 8.34,
+          "end": 8.82,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 22,
+          "text": "on",
+          "start": 8.82,
+          "end": 9.08,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 23,
+          "text": "the",
+          "start": 9.08,
+          "end": 9.2,
+          "prob": 0.485
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 24,
+          "text": "face",
+          "start": 9.2,
+          "end": 9.48,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 25,
+          "text": "of",
+          "start": 9.48,
+          "end": 9.66,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 26,
+          "text": "the",
+          "start": 9.66,
+          "end": 9.78,
+          "prob": 0.31
+        },
+        {
+          "sentence": "c193-st01-s01",
+          "word": 27,
+          "text": "moon",
+          "start": 9.78,
+          "end": 10.04,
+          "prob": 0.956
+        }
+      ]
+    },
+    {
+      "order": 1573,
+      "chapter": 193,
+      "sentence_id": "c193-st02-s01",
+      "paragraph_id": "c193-st02",
+      "scene_ids": [
+        "p269"
+      ],
+      "pages": [
+        269
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I wonder if David is looking at the moon too.",
+      "src": "audio/clips/SOLT_C193_V02_C193-ST02-S01_ROBERTO_7bd8257d1cc9.mp3",
+      "original_duration": 2.971,
+      "trim_start": 0.0,
+      "trim_end": 2.82,
+      "duration": 2.82,
+      "offset": 10.2,
+      "words": [
+        {
+          "sentence": "c193-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.872
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 1,
+          "text": "wonder",
+          "start": 0.4,
+          "end": 0.68,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 2,
+          "text": "if",
+          "start": 0.68,
+          "end": 0.9,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 3,
+          "text": "David",
+          "start": 0.9,
+          "end": 1.24,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 4,
+          "text": "is",
+          "start": 1.24,
+          "end": 1.52,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 5,
+          "text": "looking",
+          "start": 1.52,
+          "end": 1.76,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 6,
+          "text": "at",
+          "start": 1.76,
+          "end": 1.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 7,
+          "text": "the",
+          "start": 1.94,
+          "end": 2.08,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 8,
+          "text": "moon",
+          "start": 2.08,
+          "end": 2.28,
+          "prob": 0.772
+        },
+        {
+          "sentence": "c193-st02-s01",
+          "word": 9,
+          "text": "too",
+          "start": 2.42,
+          "end": 2.66,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 1574,
+      "chapter": 193,
+      "sentence_id": "c193-st03-s01",
+      "paragraph_id": "c193-st03",
+      "scene_ids": [
+        "p269"
+      ],
+      "pages": [
+        269
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And maybe somehow, even though we are so many miles apart, we are connected, for just a second.",
+      "src": "audio/clips/SOLT_C193_V02_C193-ST03-S01_ROBERTO_d8389455f1a0.mp3",
+      "original_duration": 7.851,
+      "trim_start": 0.0,
+      "trim_end": 7.44,
+      "duration": 7.44,
+      "offset": 13.02,
+      "words": [
+        {
+          "sentence": "c193-st03-s01",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.61
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 1,
+          "text": "maybe",
+          "start": 0.48,
+          "end": 0.92,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 2,
+          "text": "somehow",
+          "start": 0.92,
+          "end": 1.52,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 3,
+          "text": "even",
+          "start": 2.08,
+          "end": 2.28,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 4,
+          "text": "though",
+          "start": 2.28,
+          "end": 2.48,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 5,
+          "text": "we",
+          "start": 2.48,
+          "end": 2.72,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 6,
+          "text": "are",
+          "start": 2.72,
+          "end": 2.84,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 7,
+          "text": "so",
+          "start": 2.84,
+          "end": 3.14,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 8,
+          "text": "many",
+          "start": 3.14,
+          "end": 3.44,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 9,
+          "text": "miles",
+          "start": 3.44,
+          "end": 3.74,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 10,
+          "text": "apart",
+          "start": 3.74,
+          "end": 4.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 11,
+          "text": "we",
+          "start": 4.62,
+          "end": 4.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 12,
+          "text": "are",
+          "start": 4.94,
+          "end": 5.24,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 13,
+          "text": "connected",
+          "start": 5.24,
+          "end": 5.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 14,
+          "text": "for",
+          "start": 6.08,
+          "end": 6.36,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 15,
+          "text": "just",
+          "start": 6.36,
+          "end": 6.68,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 16,
+          "text": "a",
+          "start": 6.68,
+          "end": 6.9,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c193-st03-s01",
+          "word": 17,
+          "text": "second",
+          "start": 6.9,
+          "end": 7.28,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1575,
+      "chapter": 193,
+      "sentence_id": "c193-st04-s01",
+      "paragraph_id": "c193-st04",
+      "scene_ids": [
+        "p269"
+      ],
+      "pages": [
+        269
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I whisper a message to the moon.",
+      "src": "audio/clips/SOLT_C193_V02_C193-ST04-S01_ROBERTO_5544f546d91d.mp3",
+      "original_duration": 2.611,
+      "trim_start": 0.0,
+      "trim_end": 2.36,
+      "duration": 2.36,
+      "offset": 20.46,
+      "words": [
+        {
+          "sentence": "c193-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c193-st04-s01",
+          "word": 1,
+          "text": "whisper",
+          "start": 0.38,
+          "end": 0.82,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c193-st04-s01",
+          "word": 2,
+          "text": "a",
+          "start": 0.82,
+          "end": 1.06,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c193-st04-s01",
+          "word": 3,
+          "text": "message",
+          "start": 1.06,
+          "end": 1.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c193-st04-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.46,
+          "end": 1.76,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c193-st04-s01",
+          "word": 5,
+          "text": "the",
+          "start": 1.76,
+          "end": 1.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c193-st04-s01",
+          "word": 6,
+          "text": "moon",
+          "start": 1.86,
+          "end": 2.2,
+          "prob": 0.816
+        }
+      ]
+    },
+    {
+      "order": 1576,
+      "chapter": 193,
+      "sentence_id": "c193-st04-s02",
+      "paragraph_id": "c193-st04",
+      "scene_ids": [
+        "p269"
+      ],
+      "pages": [
+        269
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "May we meet again.",
+      "src": "audio/clips/SOLT_C193_V02_C193-ST04-S02_ROBERTO_1dfc8cce56f8.mp3",
+      "original_duration": 1.933,
+      "trim_start": 0.0,
+      "trim_end": 1.66,
+      "duration": 1.66,
+      "offset": 22.82,
+      "words": [
+        {
+          "sentence": "c193-st04-s02",
+          "word": 0,
+          "text": "May",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.629
+        },
+        {
+          "sentence": "c193-st04-s02",
+          "word": 1,
+          "text": "we",
+          "start": 0.44,
+          "end": 0.66,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c193-st04-s02",
+          "word": 2,
+          "text": "meet",
+          "start": 0.66,
+          "end": 1.04,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c193-st04-s02",
+          "word": 3,
+          "text": "again",
+          "start": 1.04,
+          "end": 1.5,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1539 @@
+{
+  "chapter": 158,
+  "title": "DARK BROWN EYES",
+  "duration": 55.28,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1300,
+      "chapter": 158,
+      "sentence_id": "c158-st01-s01",
+      "paragraph_id": "c158-st01",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "DARK BROWN EYES in the mirror stare back at me.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST01-S01_ROBERTO_f24c100683dd.mp3",
+      "original_duration": 4.131,
+      "trim_start": 0.0,
+      "trim_end": 4.04,
+      "duration": 4.04,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c158-st01-s01",
+          "word": 0,
+          "text": "DARK",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.411
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 1,
+          "text": "BROWN",
+          "start": 0.68,
+          "end": 1.06,
+          "prob": 0.09
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 2,
+          "text": "EYES",
+          "start": 1.06,
+          "end": 1.82,
+          "prob": 0.619
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.82,
+          "end": 2.02,
+          "prob": 0.034
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.02,
+          "end": 2.18,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 5,
+          "text": "mirror",
+          "start": 2.18,
+          "end": 2.52,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 6,
+          "text": "stare",
+          "start": 2.52,
+          "end": 3.1,
+          "prob": 0.571
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 7,
+          "text": "back",
+          "start": 3.1,
+          "end": 3.44,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 8,
+          "text": "at",
+          "start": 3.44,
+          "end": 3.68,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c158-st01-s01",
+          "word": 9,
+          "text": "me",
+          "start": 3.68,
+          "end": 3.88,
+          "prob": 0.979
+        }
+      ]
+    },
+    {
+      "order": 1301,
+      "chapter": 158,
+      "sentence_id": "c158-st02-s01",
+      "paragraph_id": "c158-st02",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Every day I practice answering the questions Mr. Noon and Mr. Brinkley scrawled across a sheet of paper.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST02-S01_ROBERTO_65de6e163328.mp3",
+      "original_duration": 7.251,
+      "trim_start": 0.0,
+      "trim_end": 7.08,
+      "duration": 7.08,
+      "offset": 4.04,
+      "words": [
+        {
+          "sentence": "c158-st02-s01",
+          "word": 0,
+          "text": "Every",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.708
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 1,
+          "text": "day",
+          "start": 0.64,
+          "end": 0.98,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 2,
+          "text": "I",
+          "start": 0.98,
+          "end": 1.38,
+          "prob": 0.155
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 3,
+          "text": "practice",
+          "start": 1.38,
+          "end": 1.92,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 4,
+          "text": "answering",
+          "start": 1.92,
+          "end": 2.4,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.4,
+          "end": 2.6,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 6,
+          "text": "questions",
+          "start": 2.6,
+          "end": 3.08,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 7,
+          "text": "Mr",
+          "start": 3.08,
+          "end": 3.42,
+          "prob": 0.674
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 8,
+          "text": "Noon",
+          "start": 3.82,
+          "end": 4.1,
+          "prob": 0.722
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 9,
+          "text": "and",
+          "start": 4.1,
+          "end": 4.2,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 10,
+          "text": "Mr",
+          "start": 4.2,
+          "end": 4.52,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 11,
+          "text": "Brinkley",
+          "start": 4.74,
+          "end": 5.1,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 12,
+          "text": "scrawled",
+          "start": 5.1,
+          "end": 5.74,
+          "prob": 0.789
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 13,
+          "text": "across",
+          "start": 5.74,
+          "end": 5.98,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 14,
+          "text": "a",
+          "start": 5.98,
+          "end": 6.2,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 15,
+          "text": "sheet",
+          "start": 6.2,
+          "end": 6.42,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 16,
+          "text": "of",
+          "start": 6.42,
+          "end": 6.54,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c158-st02-s01",
+          "word": 17,
+          "text": "paper",
+          "start": 6.54,
+          "end": 6.92,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1302,
+      "chapter": 158,
+      "sentence_id": "c158-st02-s02",
+      "paragraph_id": "c158-st02",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "mr_noon",
+      "speaker": "Mr. Fred Noon",
+      "voice": "Algenib",
+      "kind": "dialogue",
+      "text": "This is your homework now,",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST02-S02_MR_NOON_13d621a8f6d7.mp3",
+      "original_duration": 2.731,
+      "trim_start": 0.0,
+      "trim_end": 2.62,
+      "duration": 2.62,
+      "offset": 11.12,
+      "words": [
+        {
+          "sentence": "c158-st02-s02",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.092
+        },
+        {
+          "sentence": "c158-st02-s02",
+          "word": 1,
+          "text": "is",
+          "start": 0.54,
+          "end": 0.96,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c158-st02-s02",
+          "word": 2,
+          "text": "your",
+          "start": 0.96,
+          "end": 1.44,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c158-st02-s02",
+          "word": 3,
+          "text": "homework",
+          "start": 1.44,
+          "end": 1.98,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c158-st02-s02",
+          "word": 4,
+          "text": "now",
+          "start": 1.98,
+          "end": 2.46,
+          "prob": 0.947
+        }
+      ]
+    },
+    {
+      "order": 1303,
+      "chapter": 158,
+      "sentence_id": "c158-st02-s03",
+      "paragraph_id": "c158-st02",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Mr. Noon.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST02-S03_ROBERTO_4b3622700dc0.mp3",
+      "original_duration": 1.491,
+      "trim_start": 0.0,
+      "trim_end": 1.46,
+      "duration": 1.46,
+      "offset": 13.74,
+      "words": [
+        {
+          "sentence": "c158-st02-s03",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.366
+        },
+        {
+          "sentence": "c158-st02-s03",
+          "word": 1,
+          "text": "Mr",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.85
+        },
+        {
+          "sentence": "c158-st02-s03",
+          "word": 2,
+          "text": "Noon",
+          "start": 1.0,
+          "end": 1.3,
+          "prob": 0.608
+        }
+      ]
+    },
+    {
+      "order": 1304,
+      "chapter": 158,
+      "sentence_id": "c158-st03-s01",
+      "paragraph_id": "c158-st03",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "In my clearest voice, I recite what I know to be true:",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST03-S01_ROBERTO_1ddace3b05fe.mp3",
+      "original_duration": 4.611,
+      "trim_start": 0.0,
+      "trim_end": 4.42,
+      "duration": 4.42,
+      "offset": 15.2,
+      "words": [
+        {
+          "sentence": "c158-st03-s01",
+          "word": 0,
+          "text": "In",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.671
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.36,
+          "end": 0.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 2,
+          "text": "clearest",
+          "start": 0.52,
+          "end": 1.12,
+          "prob": 0.793
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 3,
+          "text": "voice",
+          "start": 1.12,
+          "end": 1.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 4,
+          "text": "I",
+          "start": 2.0,
+          "end": 2.08,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 5,
+          "text": "recite",
+          "start": 2.08,
+          "end": 2.5,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 6,
+          "text": "what",
+          "start": 2.5,
+          "end": 2.84,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 7,
+          "text": "I",
+          "start": 2.84,
+          "end": 3.1,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 8,
+          "text": "know",
+          "start": 3.1,
+          "end": 3.5,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.5,
+          "end": 3.76,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 10,
+          "text": "be",
+          "start": 3.76,
+          "end": 3.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c158-st03-s01",
+          "word": 11,
+          "text": "true",
+          "start": 3.92,
+          "end": 4.26,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "order": 1305,
+      "chapter": 158,
+      "sentence_id": "c158-st03-s02",
+      "paragraph_id": "c158-st03",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "My name is Roberto Alvarez.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST03-S02_ROBERTO_1ed617ddd167.mp3",
+      "original_duration": 2.731,
+      "trim_start": 0.0,
+      "trim_end": 2.7,
+      "duration": 2.7,
+      "offset": 19.62,
+      "words": [
+        {
+          "sentence": "c158-st03-s02",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c158-st03-s02",
+          "word": 1,
+          "text": "name",
+          "start": 0.44,
+          "end": 0.78,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c158-st03-s02",
+          "word": 2,
+          "text": "is",
+          "start": 0.78,
+          "end": 1.04,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c158-st03-s02",
+          "word": 3,
+          "text": "Roberto",
+          "start": 1.04,
+          "end": 1.6,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c158-st03-s02",
+          "word": 4,
+          "text": "Alvarez",
+          "start": 1.6,
+          "end": 2.54,
+          "prob": 0.724
+        }
+      ]
+    },
+    {
+      "order": 1306,
+      "chapter": 158,
+      "sentence_id": "c158-st03-s03",
+      "paragraph_id": "c158-st03",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "I am twelve years old.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST03-S03_ROBERTO_054648d3c056.mp3",
+      "original_duration": 1.851,
+      "trim_start": 0.0,
+      "trim_end": 1.7,
+      "duration": 1.7,
+      "offset": 22.32,
+      "words": [
+        {
+          "sentence": "c158-st03-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.699
+        },
+        {
+          "sentence": "c158-st03-s03",
+          "word": 1,
+          "text": "am",
+          "start": 0.4,
+          "end": 0.52,
+          "prob": 0.051
+        },
+        {
+          "sentence": "c158-st03-s03",
+          "word": 2,
+          "text": "twelve",
+          "start": 0.52,
+          "end": 0.94,
+          "prob": 0.189
+        },
+        {
+          "sentence": "c158-st03-s03",
+          "word": 3,
+          "text": "years",
+          "start": 0.94,
+          "end": 1.1,
+          "prob": 0.907
+        },
+        {
+          "sentence": "c158-st03-s03",
+          "word": 4,
+          "text": "old",
+          "start": 1.1,
+          "end": 1.54,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 1307,
+      "chapter": 158,
+      "sentence_id": "c158-st03-s04",
+      "paragraph_id": "c158-st03",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "I am in the fifth grade.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST03-S04_ROBERTO_08d5984ce1bc.mp3",
+      "original_duration": 1.731,
+      "trim_start": 0.0,
+      "trim_end": 1.48,
+      "duration": 1.48,
+      "offset": 24.02,
+      "words": [
+        {
+          "sentence": "c158-st03-s04",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c158-st03-s04",
+          "word": 1,
+          "text": "am",
+          "start": 0.38,
+          "end": 0.48,
+          "prob": 0.079
+        },
+        {
+          "sentence": "c158-st03-s04",
+          "word": 2,
+          "text": "in",
+          "start": 0.48,
+          "end": 0.58,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c158-st03-s04",
+          "word": 3,
+          "text": "the",
+          "start": 0.58,
+          "end": 0.7,
+          "prob": 0.801
+        },
+        {
+          "sentence": "c158-st03-s04",
+          "word": 4,
+          "text": "fifth",
+          "start": 0.7,
+          "end": 1.04,
+          "prob": 0.454
+        },
+        {
+          "sentence": "c158-st03-s04",
+          "word": 5,
+          "text": "grade",
+          "start": 1.04,
+          "end": 1.32,
+          "prob": 0.894
+        }
+      ]
+    },
+    {
+      "order": 1308,
+      "chapter": 158,
+      "sentence_id": "c158-st03-s05",
+      "paragraph_id": "c158-st03",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "I was born in La Mesa, California.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST03-S05_ROBERTO_97d80cdf8a3c.mp3",
+      "original_duration": 2.651,
+      "trim_start": 0.0,
+      "trim_end": 2.48,
+      "duration": 2.48,
+      "offset": 25.5,
+      "words": [
+        {
+          "sentence": "c158-st03-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c158-st03-s05",
+          "word": 1,
+          "text": "was",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c158-st03-s05",
+          "word": 2,
+          "text": "born",
+          "start": 0.58,
+          "end": 0.9,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c158-st03-s05",
+          "word": 3,
+          "text": "in",
+          "start": 0.9,
+          "end": 1.1,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c158-st03-s05",
+          "word": 4,
+          "text": "La",
+          "start": 1.1,
+          "end": 1.26,
+          "prob": 0.224
+        },
+        {
+          "sentence": "c158-st03-s05",
+          "word": 5,
+          "text": "Mesa",
+          "start": 1.26,
+          "end": 1.6,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c158-st03-s05",
+          "word": 6,
+          "text": "California",
+          "start": 1.76,
+          "end": 2.32,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 1309,
+      "chapter": 158,
+      "sentence_id": "c158-st04-s01",
+      "paragraph_id": "c158-st04",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Inside my head, I add more: I am the youngest in my family.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST04-S01_ROBERTO_ff51128d7e04.mp3",
+      "original_duration": 5.011,
+      "trim_start": 0.0,
+      "trim_end": 4.86,
+      "duration": 4.86,
+      "offset": 27.98,
+      "words": [
+        {
+          "sentence": "c158-st04-s01",
+          "word": 0,
+          "text": "Inside",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.815
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.66,
+          "end": 0.9,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 2,
+          "text": "head",
+          "start": 0.9,
+          "end": 1.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.6,
+          "end": 1.7,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 4,
+          "text": "add",
+          "start": 1.7,
+          "end": 1.88,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 5,
+          "text": "more",
+          "start": 1.88,
+          "end": 2.24,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 6,
+          "text": "I",
+          "start": 2.78,
+          "end": 3.14,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 7,
+          "text": "am",
+          "start": 3.14,
+          "end": 3.28,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.28,
+          "end": 3.42,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 9,
+          "text": "youngest",
+          "start": 3.42,
+          "end": 3.88,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 10,
+          "text": "in",
+          "start": 3.88,
+          "end": 4.12,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 11,
+          "text": "my",
+          "start": 4.12,
+          "end": 4.26,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c158-st04-s01",
+          "word": 12,
+          "text": "family",
+          "start": 4.26,
+          "end": 4.7,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1310,
+      "chapter": 158,
+      "sentence_id": "c158-st04-s02",
+      "paragraph_id": "c158-st04",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Yo soy el futuro.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST04-S02_ROBERTO_22a3aa4bbcb0.mp3",
+      "original_duration": 2.331,
+      "trim_start": 0.0,
+      "trim_end": 2.02,
+      "duration": 2.02,
+      "offset": 32.84,
+      "words": [
+        {
+          "sentence": "c158-st04-s02",
+          "word": 0,
+          "text": "Yo",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.53
+        },
+        {
+          "sentence": "c158-st04-s02",
+          "word": 1,
+          "text": "soy",
+          "start": 0.5,
+          "end": 0.94,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c158-st04-s02",
+          "word": 2,
+          "text": "el",
+          "start": 0.94,
+          "end": 1.36,
+          "prob": 0.788
+        },
+        {
+          "sentence": "c158-st04-s02",
+          "word": 3,
+          "text": "futuro",
+          "start": 1.36,
+          "end": 1.86,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 1311,
+      "chapter": 158,
+      "sentence_id": "c158-st04-s03",
+      "paragraph_id": "c158-st04",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am never alone even when I’m by myself.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST04-S03_ROBERTO_c9695c88d175.mp3",
+      "original_duration": 3.691,
+      "trim_start": 0.0,
+      "trim_end": 3.34,
+      "duration": 3.34,
+      "offset": 34.86,
+      "words": [
+        {
+          "sentence": "c158-st04-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.666
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 1,
+          "text": "am",
+          "start": 0.4,
+          "end": 0.5,
+          "prob": 0.931
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 2,
+          "text": "never",
+          "start": 0.5,
+          "end": 1.0,
+          "prob": 0.853
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 3,
+          "text": "alone",
+          "start": 1.0,
+          "end": 1.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 4,
+          "text": "even",
+          "start": 1.42,
+          "end": 2.16,
+          "prob": 0.378
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 5,
+          "text": "when",
+          "start": 2.16,
+          "end": 2.4,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 6,
+          "text": "I’m",
+          "start": 2.4,
+          "end": 2.56,
+          "prob": 0.414
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 7,
+          "text": "by",
+          "start": 2.56,
+          "end": 2.72,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c158-st04-s03",
+          "word": 8,
+          "text": "myself",
+          "start": 2.72,
+          "end": 3.18,
+          "prob": 0.941
+        }
+      ]
+    },
+    {
+      "order": 1312,
+      "chapter": 158,
+      "sentence_id": "c158-st05-s01",
+      "paragraph_id": "c158-st05",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I close my eyes, trying to imagine what the courtroom will look like.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST05-S01_ROBERTO_d2626c3bac0f.mp3",
+      "original_duration": 4.651,
+      "trim_start": 0.0,
+      "trim_end": 4.58,
+      "duration": 4.58,
+      "offset": 38.2,
+      "words": [
+        {
+          "sentence": "c158-st05-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 1,
+          "text": "close",
+          "start": 0.32,
+          "end": 0.64,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.64,
+          "end": 0.96,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 3,
+          "text": "eyes",
+          "start": 0.96,
+          "end": 1.44,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 4,
+          "text": "trying",
+          "start": 1.68,
+          "end": 1.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 5,
+          "text": "to",
+          "start": 1.96,
+          "end": 2.18,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 6,
+          "text": "imagine",
+          "start": 2.18,
+          "end": 2.7,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 7,
+          "text": "what",
+          "start": 2.7,
+          "end": 2.96,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.96,
+          "end": 3.1,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 9,
+          "text": "courtroom",
+          "start": 3.1,
+          "end": 3.6,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 10,
+          "text": "will",
+          "start": 3.6,
+          "end": 3.88,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 11,
+          "text": "look",
+          "start": 3.88,
+          "end": 4.1,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c158-st05-s01",
+          "word": 12,
+          "text": "like",
+          "start": 4.1,
+          "end": 4.42,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1313,
+      "chapter": 158,
+      "sentence_id": "c158-st06-s01",
+      "paragraph_id": "c158-st06",
+      "scene_ids": [
+        "p217"
+      ],
+      "pages": [
+        217
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can almost hear their whispers.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST06-S01_ROBERTO_57a3e8aca7d6.mp3",
+      "original_duration": 2.691,
+      "trim_start": 0.0,
+      "trim_end": 2.4,
+      "duration": 2.4,
+      "offset": 42.78,
+      "words": [
+        {
+          "sentence": "c158-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.75
+        },
+        {
+          "sentence": "c158-st06-s01",
+          "word": 1,
+          "text": "can",
+          "start": 0.4,
+          "end": 0.54,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c158-st06-s01",
+          "word": 2,
+          "text": "almost",
+          "start": 0.54,
+          "end": 1.12,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c158-st06-s01",
+          "word": 3,
+          "text": "hear",
+          "start": 1.12,
+          "end": 1.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c158-st06-s01",
+          "word": 4,
+          "text": "their",
+          "start": 1.54,
+          "end": 1.78,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c158-st06-s01",
+          "word": 5,
+          "text": "whispers",
+          "start": 1.78,
+          "end": 2.24,
+          "prob": 0.931
+        }
+      ]
+    },
+    {
+      "order": 1314,
+      "chapter": 158,
+      "sentence_id": "c158-st07-s01",
+      "paragraph_id": "c158-st07",
+      "scene_ids": [
+        "p218"
+      ],
+      "pages": [
+        218
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can almost feel their touch, butterfly soft, curling at my nape.",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST07-S01_ROBERTO_587e5aefadf4.mp3",
+      "original_duration": 5.611,
+      "trim_start": 0.0,
+      "trim_end": 5.56,
+      "duration": 5.56,
+      "offset": 45.18,
+      "words": [
+        {
+          "sentence": "c158-st07-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.8
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 1,
+          "text": "can",
+          "start": 0.36,
+          "end": 0.52,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 2,
+          "text": "almost",
+          "start": 0.52,
+          "end": 1.02,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 3,
+          "text": "feel",
+          "start": 1.02,
+          "end": 1.38,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 4,
+          "text": "their",
+          "start": 1.38,
+          "end": 1.64,
+          "prob": 0.29
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 5,
+          "text": "touch",
+          "start": 1.64,
+          "end": 2.16,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 6,
+          "text": "butterfly",
+          "start": 2.68,
+          "end": 2.94,
+          "prob": 0.708
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 7,
+          "text": "soft",
+          "start": 2.94,
+          "end": 3.7,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 8,
+          "text": "curling",
+          "start": 4.16,
+          "end": 4.46,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 9,
+          "text": "at",
+          "start": 4.46,
+          "end": 4.78,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 10,
+          "text": "my",
+          "start": 4.78,
+          "end": 4.96,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c158-st07-s01",
+          "word": 11,
+          "text": "nape",
+          "start": 4.96,
+          "end": 5.4,
+          "prob": 0.949
+        }
+      ]
+    },
+    {
+      "order": 1315,
+      "chapter": 158,
+      "sentence_id": "c158-st08-s01",
+      "paragraph_id": "c158-st08",
+      "scene_ids": [
+        "p218"
+      ],
+      "pages": [
+        218
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Will anyone listen?",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST08-S01_ROBERTO_59966f8b92a2.mp3",
+      "original_duration": 2.051,
+      "trim_start": 0.0,
+      "trim_end": 1.76,
+      "duration": 1.76,
+      "offset": 50.74,
+      "words": [
+        {
+          "sentence": "c158-st08-s01",
+          "word": 0,
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.677
+        },
+        {
+          "sentence": "c158-st08-s01",
+          "word": 1,
+          "text": "anyone",
+          "start": 0.42,
+          "end": 1.08,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c158-st08-s01",
+          "word": 2,
+          "text": "listen",
+          "start": 1.08,
+          "end": 1.6,
+          "prob": 0.958
+        }
+      ]
+    },
+    {
+      "order": 1316,
+      "chapter": 158,
+      "sentence_id": "c158-st08-s02",
+      "paragraph_id": "c158-st08",
+      "scene_ids": [
+        "p218"
+      ],
+      "pages": [
+        218
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Or has the case already been decided?",
+      "src": "audio/clips/SOLT_C158_V02_C158-ST08-S02_ROBERTO_8fcd50119956.mp3",
+      "original_duration": 3.051,
+      "trim_start": 0.0,
+      "trim_end": 2.78,
+      "duration": 2.78,
+      "offset": 52.5,
+      "words": [
+        {
+          "sentence": "c158-st08-s02",
+          "word": 0,
+          "text": "Or",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.438
+        },
+        {
+          "sentence": "c158-st08-s02",
+          "word": 1,
+          "text": "has",
+          "start": 0.44,
+          "end": 0.86,
+          "prob": 0.854
+        },
+        {
+          "sentence": "c158-st08-s02",
+          "word": 2,
+          "text": "the",
+          "start": 0.86,
+          "end": 1.08,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c158-st08-s02",
+          "word": 3,
+          "text": "case",
+          "start": 1.08,
+          "end": 1.3,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c158-st08-s02",
+          "word": 4,
+          "text": "already",
+          "start": 1.3,
+          "end": 1.76,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c158-st08-s02",
+          "word": 5,
+          "text": "been",
+          "start": 1.76,
+          "end": 2.1,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c158-st08-s02",
+          "word": 6,
+          "text": "decided",
+          "start": 2.1,
+          "end": 2.62,
+          "prob": 0.983
+        }
+      ]
+    }
+  ]
+}

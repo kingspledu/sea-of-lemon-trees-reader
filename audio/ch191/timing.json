@@ -1,0 +1,993 @@
+{
+  "chapter": 191,
+  "title": "THE STARS HAVE",
+  "duration": 34.881,
+  "timing_coverage": 0.9898,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1562,
+      "chapter": 191,
+      "sentence_id": "c191-st01-s01",
+      "paragraph_id": "c191-st01",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE STARS HAVE barely begun to sparkle in the lavender sky when we sit down to dinner.",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST01-S01_ROBERTO_e7f79d85990f.mp3",
+      "original_duration": 5.571,
+      "trim_start": 0.0,
+      "trim_end": 5.34,
+      "duration": 5.34,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c191-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.743
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 1,
+          "text": "STARS",
+          "start": 0.36,
+          "end": 0.88,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 2,
+          "text": "HAVE",
+          "start": 0.88,
+          "end": 1.12,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 3,
+          "text": "barely",
+          "start": 1.12,
+          "end": 1.56,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 4,
+          "text": "begun",
+          "start": 1.56,
+          "end": 1.96,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 5,
+          "text": "to",
+          "start": 1.96,
+          "end": 2.16,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 6,
+          "text": "sparkle",
+          "start": 2.16,
+          "end": 2.58,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 7,
+          "text": "in",
+          "start": 2.58,
+          "end": 2.9,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.9,
+          "end": 3.0,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 9,
+          "text": "lavender",
+          "start": 3.0,
+          "end": 3.34,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 10,
+          "text": "sky",
+          "start": 3.34,
+          "end": 3.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 11,
+          "text": "when",
+          "start": 3.84,
+          "end": 4.12,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 12,
+          "text": "we",
+          "start": 4.12,
+          "end": 4.26,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 13,
+          "text": "sit",
+          "start": 4.26,
+          "end": 4.46,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 14,
+          "text": "down",
+          "start": 4.46,
+          "end": 4.7,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 15,
+          "text": "to",
+          "start": 4.7,
+          "end": 4.88,
+          "prob": 0.372
+        },
+        {
+          "sentence": "c191-st01-s01",
+          "word": 16,
+          "text": "dinner",
+          "start": 4.88,
+          "end": 5.18,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "order": 1563,
+      "chapter": 191,
+      "sentence_id": "c191-st02-s01",
+      "paragraph_id": "c191-st02",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá folds warmed tortillas into an embroidered cloth and places them on the table.",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST02-S01_ROBERTO_83467717135a.mp3",
+      "original_duration": 5.851,
+      "trim_start": 0.0,
+      "trim_end": 5.62,
+      "duration": 5.62,
+      "offset": 5.34,
+      "words": [
+        {
+          "sentence": "c191-st02-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 1,
+          "text": "folds",
+          "start": 0.72,
+          "end": 1.1,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 2,
+          "text": "warmed",
+          "start": 1.1,
+          "end": 1.46,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 3,
+          "text": "tortillas",
+          "start": 1.46,
+          "end": 2.18,
+          "prob": 0.309
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 4,
+          "text": "into",
+          "start": 2.18,
+          "end": 2.58,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 5,
+          "text": "an",
+          "start": 2.58,
+          "end": 2.78,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 6,
+          "text": "embroidered",
+          "start": 2.78,
+          "end": 3.46,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 7,
+          "text": "cloth",
+          "start": 3.46,
+          "end": 3.72,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 8,
+          "text": "and",
+          "start": 3.72,
+          "end": 4.14,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 9,
+          "text": "places",
+          "start": 4.14,
+          "end": 4.58,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 10,
+          "text": "them",
+          "start": 4.58,
+          "end": 4.82,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 11,
+          "text": "on",
+          "start": 4.82,
+          "end": 4.94,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.94,
+          "end": 5.06,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c191-st02-s01",
+          "word": 13,
+          "text": "table",
+          "start": 5.06,
+          "end": 5.46,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1564,
+      "chapter": 191,
+      "sentence_id": "c191-st02-s02",
+      "paragraph_id": "c191-st02",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "mama",
+      "speaker": "Mamá (Señora Alvarez)",
+      "voice": "Sulafat",
+      "kind": "dialogue",
+      "text": "¿Listo pa’ la escuela el lunes?",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST02-S02_MAMA_edd39fcdb5dd.mp3",
+      "original_duration": 2.531,
+      "trim_start": 0.0,
+      "trim_end": 2.14,
+      "duration": 2.14,
+      "offset": 10.96,
+      "words": [
+        {
+          "sentence": "c191-st02-s02",
+          "word": 0,
+          "text": "Listo",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.692
+        },
+        {
+          "sentence": "c191-st02-s02",
+          "word": 1,
+          "text": "pa",
+          "start": 0.7,
+          "end": 0.98,
+          "prob": 0.032
+        },
+        {
+          "sentence": "c191-st02-s02",
+          "word": 2,
+          "text": "la",
+          "start": 0.98,
+          "end": 1.02,
+          "prob": 0.123
+        },
+        {
+          "sentence": "c191-st02-s02",
+          "word": 3,
+          "text": "escuela",
+          "start": 1.02,
+          "end": 1.38,
+          "prob": 0.664
+        },
+        {
+          "sentence": "c191-st02-s02",
+          "word": 4,
+          "text": "el",
+          "start": 1.38,
+          "end": 1.7,
+          "prob": 0.027
+        },
+        {
+          "sentence": "c191-st02-s02",
+          "word": 5,
+          "text": "lunes",
+          "start": 1.7,
+          "end": 1.98,
+          "prob": 0.684
+        }
+      ]
+    },
+    {
+      "order": 1565,
+      "chapter": 191,
+      "sentence_id": "c191-st03-s01",
+      "paragraph_id": "c191-st03",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I smile.",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST03-S01_ROBERTO_9a35c829e224.mp3",
+      "original_duration": 1.371,
+      "trim_start": 0.0,
+      "trim_end": 0.92,
+      "duration": 0.92,
+      "offset": 13.1,
+      "words": [
+        {
+          "sentence": "c191-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.659
+        },
+        {
+          "sentence": "c191-st03-s01",
+          "word": 1,
+          "text": "smile",
+          "start": 0.38,
+          "end": 0.76,
+          "prob": 0.781
+        }
+      ]
+    },
+    {
+      "order": 1566,
+      "chapter": 191,
+      "sentence_id": "c191-st03-s02",
+      "paragraph_id": "c191-st03",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Sí, Mamá, I am ready for school on Monday.",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST03-S02_ROBERTO_73428b983e12.mp3",
+      "original_duration": 3.171,
+      "trim_start": 0.23,
+      "trim_end": 3.0,
+      "duration": 2.77,
+      "offset": 14.02,
+      "words": [
+        {
+          "sentence": "c191-st03-s02",
+          "word": 0,
+          "text": "Sí",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 1,
+          "text": "Mamá",
+          "start": 0.7,
+          "end": 0.94,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 2,
+          "text": "I",
+          "start": 1.2,
+          "end": 1.38,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 3,
+          "text": "am",
+          "start": 1.38,
+          "end": 1.5,
+          "prob": 0.025
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 4,
+          "text": "ready",
+          "start": 1.5,
+          "end": 1.8,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 5,
+          "text": "for",
+          "start": 1.8,
+          "end": 2.02,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 6,
+          "text": "school",
+          "start": 2.02,
+          "end": 2.28,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 7,
+          "text": "on",
+          "start": 2.28,
+          "end": 2.54,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c191-st03-s02",
+          "word": 8,
+          "text": "Monday",
+          "start": 2.54,
+          "end": 2.84,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 1567,
+      "chapter": 191,
+      "sentence_id": "c191-st04-s01",
+      "paragraph_id": "c191-st04",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "While my family eats, the smiles and laughter that have been gone from our table for far too long",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST04-S01_ROBERTO_ac15b3712a84.mp3",
+      "original_duration": 6.611,
+      "trim_start": 0.0,
+      "trim_end": 6.44,
+      "duration": 6.44,
+      "offset": 16.79,
+      "words": [
+        {
+          "sentence": "c191-st04-s01",
+          "word": 0,
+          "text": "While",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.659
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.4,
+          "end": 0.58,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 2,
+          "text": "family",
+          "start": 0.58,
+          "end": 1.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 3,
+          "text": "eats",
+          "start": 1.04,
+          "end": 1.48,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.82,
+          "end": 1.88,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 5,
+          "text": "smiles",
+          "start": 1.88,
+          "end": 2.4,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.4,
+          "end": 2.76,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 7,
+          "text": "laughter",
+          "start": 2.76,
+          "end": 3.08,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 8,
+          "text": "that",
+          "start": 3.08,
+          "end": 3.48,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 9,
+          "text": "have",
+          "start": 3.48,
+          "end": 3.64,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 10,
+          "text": "been",
+          "start": 3.64,
+          "end": 3.82,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 11,
+          "text": "gone",
+          "start": 3.82,
+          "end": 4.12,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 12,
+          "text": "from",
+          "start": 4.12,
+          "end": 4.36,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 13,
+          "text": "our",
+          "start": 4.36,
+          "end": 4.52,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 14,
+          "text": "table",
+          "start": 4.52,
+          "end": 4.98,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 15,
+          "text": "for",
+          "start": 4.98,
+          "end": 5.24,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 16,
+          "text": "far",
+          "start": 5.24,
+          "end": 5.66,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 17,
+          "text": "too",
+          "start": 5.66,
+          "end": 5.94,
+          "prob": 0.051
+        },
+        {
+          "sentence": "c191-st04-s01",
+          "word": 18,
+          "text": "long",
+          "start": 5.94,
+          "end": 6.28,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "order": 1568,
+      "chapter": 191,
+      "sentence_id": "c191-st05-s01",
+      "paragraph_id": "c191-st05",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "are back.",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST05-S01_ROBERTO_e8b49a61ae4a.mp3",
+      "original_duration": 1.171,
+      "trim_start": 0.0,
+      "trim_end": 0.96,
+      "duration": 0.96,
+      "offset": 23.23,
+      "words": [
+        {
+          "sentence": "c191-st05-s01",
+          "word": 0,
+          "text": "are",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.194
+        },
+        {
+          "sentence": "c191-st05-s01",
+          "word": 1,
+          "text": "back",
+          "start": 0.38,
+          "end": 0.8,
+          "prob": 0.949
+        }
+      ]
+    },
+    {
+      "order": 1569,
+      "chapter": 191,
+      "sentence_id": "c191-st06-s01",
+      "paragraph_id": "c191-st06",
+      "scene_ids": [
+        "p267"
+      ],
+      "pages": [
+        267
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I smile too, but it fades a bit when I remember Mr. Noon and Mr. Brinkley said there is still segregation across the country and people fighting against it.",
+      "src": "audio/clips/SOLT_C191_V02_C191-ST06-S01_ROBERTO_e1a2706011a6.mp3",
+      "original_duration": 10.691,
+      "trim_start": 0.0,
+      "trim_end": 10.691,
+      "duration": 10.691,
+      "offset": 24.19,
+      "words": [
+        {
+          "sentence": "c191-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.829
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 1,
+          "text": "smile",
+          "start": 0.4,
+          "end": 0.76,
+          "prob": 0.835
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 2,
+          "text": "too",
+          "start": 0.76,
+          "end": 1.2,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 3,
+          "text": "but",
+          "start": 1.68,
+          "end": 1.86,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 4,
+          "text": "it",
+          "start": 1.86,
+          "end": 2.0,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 5,
+          "text": "fades",
+          "start": 2.0,
+          "end": 2.4,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 6,
+          "text": "a",
+          "start": 2.4,
+          "end": 2.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 7,
+          "text": "bit",
+          "start": 2.62,
+          "end": 2.8,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 8,
+          "text": "when",
+          "start": 2.8,
+          "end": 3.02,
+          "prob": 0.894
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 9,
+          "text": "I",
+          "start": 3.02,
+          "end": 3.16,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 10,
+          "text": "remember",
+          "start": 3.16,
+          "end": 3.6,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 11,
+          "text": "Mr",
+          "start": 3.6,
+          "end": 3.94,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 12,
+          "text": "Noon",
+          "start": 4.2,
+          "end": 4.54,
+          "prob": 0.721
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 13,
+          "text": "and",
+          "start": 4.54,
+          "end": 4.64,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 14,
+          "text": "Mr",
+          "start": 4.64,
+          "end": 5.0,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 15,
+          "text": "Brinkley",
+          "start": 5.22,
+          "end": 5.56,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 16,
+          "text": "said",
+          "start": 5.56,
+          "end": 5.86,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 17,
+          "text": "there",
+          "start": 5.86,
+          "end": 6.12,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 18,
+          "text": "is",
+          "start": 6.12,
+          "end": 6.28,
+          "prob": 0.52
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 19,
+          "text": "still",
+          "start": 6.28,
+          "end": 6.6,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 20,
+          "text": "segregation",
+          "start": 6.6,
+          "end": 7.26,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 21,
+          "text": "across",
+          "start": 7.26,
+          "end": 7.84,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 22,
+          "text": "the",
+          "start": 7.84,
+          "end": 8.08,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 23,
+          "text": "country",
+          "start": 8.08,
+          "end": 8.58,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 24,
+          "text": "and",
+          "start": 9.02,
+          "end": 9.1,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 25,
+          "text": "people",
+          "start": 9.1,
+          "end": 9.4,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 26,
+          "text": "fighting",
+          "start": 9.4,
+          "end": 9.82,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 27,
+          "text": "against",
+          "start": 9.82,
+          "end": 10.32,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c191-st06-s01",
+          "word": 28,
+          "text": "it",
+          "start": 10.32,
+          "end": 10.58,
+          "prob": 0.996
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1952 @@
+{
+  "chapter": 149,
+  "title": "THE TAMALADA",
+  "duration": 75.303,
+  "timing_coverage": 0.9745,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1227,
+      "chapter": 149,
+      "sentence_id": "c149-st01-s01",
+      "paragraph_id": "c149-st01",
+      "scene_ids": [
+        "p202"
+      ],
+      "pages": [
+        202
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE TAMALADA on the morning of el Día de la Candelaria is haunted.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST01-S01_ROBERTO_47b9a5193392.mp3",
+      "original_duration": 5.091,
+      "trim_start": 0.0,
+      "trim_end": 4.84,
+      "duration": 4.84,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c149-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 1,
+          "text": "TAMALADA",
+          "start": 0.36,
+          "end": 1.1,
+          "prob": 0.793
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 2,
+          "text": "on",
+          "start": 1.1,
+          "end": 1.4,
+          "prob": 0.039
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.4,
+          "end": 1.52,
+          "prob": 0.91
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 4,
+          "text": "morning",
+          "start": 1.52,
+          "end": 1.9,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.9,
+          "end": 2.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 6,
+          "text": "el",
+          "start": 2.22,
+          "end": 2.48,
+          "prob": 0.025
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 7,
+          "text": "Día",
+          "start": 2.48,
+          "end": 2.8,
+          "prob": 0.458
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 8,
+          "text": "de",
+          "start": 2.8,
+          "end": 2.92,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 9,
+          "text": "la",
+          "start": 2.92,
+          "end": 3.04,
+          "prob": 0.84
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 10,
+          "text": "Candelaria",
+          "start": 3.04,
+          "end": 3.76,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 11,
+          "text": "is",
+          "start": 3.76,
+          "end": 4.16,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c149-st01-s01",
+          "word": 12,
+          "text": "haunted",
+          "start": 4.16,
+          "end": 4.68,
+          "prob": 0.475
+        }
+      ]
+    },
+    {
+      "order": 1228,
+      "chapter": 149,
+      "sentence_id": "c149-st02-s01",
+      "paragraph_id": "c149-st02",
+      "scene_ids": [
+        "p202"
+      ],
+      "pages": [
+        202
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "La cocina is usually full of voices talking, laughing, and singing all at once.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST02-S01_ROBERTO_a6cea088ea83.mp3",
+      "original_duration": 6.651,
+      "trim_start": 0.0,
+      "trim_end": 6.38,
+      "duration": 6.38,
+      "offset": 4.84,
+      "words": [
+        {
+          "sentence": "c149-st02-s01",
+          "word": 0,
+          "text": "La",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.335
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 1,
+          "text": "cocina",
+          "start": 0.44,
+          "end": 1.08,
+          "prob": 0.48
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.08,
+          "end": 1.32,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 3,
+          "text": "usually",
+          "start": 1.32,
+          "end": 1.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 4,
+          "text": "full",
+          "start": 1.84,
+          "end": 2.14,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 5,
+          "text": "of",
+          "start": 2.14,
+          "end": 2.32,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 6,
+          "text": "voices",
+          "start": 2.32,
+          "end": 2.8,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 7,
+          "text": "talking",
+          "start": 2.8,
+          "end": 3.86,
+          "prob": 0.329
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 8,
+          "text": "laughing",
+          "start": 4.12,
+          "end": 4.6,
+          "prob": 0.88
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 9,
+          "text": "and",
+          "start": 4.96,
+          "end": 5.04,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 10,
+          "text": "singing",
+          "start": 5.04,
+          "end": 5.46,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 11,
+          "text": "all",
+          "start": 5.46,
+          "end": 5.74,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 12,
+          "text": "at",
+          "start": 5.74,
+          "end": 5.88,
+          "prob": 0.877
+        },
+        {
+          "sentence": "c149-st02-s01",
+          "word": 13,
+          "text": "once",
+          "start": 5.88,
+          "end": 6.22,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1229,
+      "chapter": 149,
+      "sentence_id": "c149-st03-s01",
+      "paragraph_id": "c149-st03",
+      "scene_ids": [
+        "p202"
+      ],
+      "pages": [
+        202
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Today, it is a handful of people avoiding each other’s eyes.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST03-S01_ROBERTO_3b9f1cd42fbe.mp3",
+      "original_duration": 4.811,
+      "trim_start": 0.0,
+      "trim_end": 4.811,
+      "duration": 4.811,
+      "offset": 11.22,
+      "words": [
+        {
+          "sentence": "c149-st03-s01",
+          "word": 0,
+          "text": "Today",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.887
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 1,
+          "text": "it",
+          "start": 1.04,
+          "end": 1.26,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 2,
+          "text": "is",
+          "start": 1.26,
+          "end": 1.38,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 3,
+          "text": "a",
+          "start": 1.38,
+          "end": 1.52,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 4,
+          "text": "handful",
+          "start": 1.52,
+          "end": 2.08,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 5,
+          "text": "of",
+          "start": 2.08,
+          "end": 2.34,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 6,
+          "text": "people",
+          "start": 2.34,
+          "end": 2.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 7,
+          "text": "avoiding",
+          "start": 2.76,
+          "end": 3.48,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 8,
+          "text": "each",
+          "start": 3.48,
+          "end": 3.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 9,
+          "text": "other’s",
+          "start": 3.84,
+          "end": 4.2,
+          "prob": 0.306
+        },
+        {
+          "sentence": "c149-st03-s01",
+          "word": 10,
+          "text": "eyes",
+          "start": 4.2,
+          "end": 4.78,
+          "prob": 0.473
+        }
+      ]
+    },
+    {
+      "order": 1230,
+      "chapter": 149,
+      "sentence_id": "c149-st04-s01",
+      "paragraph_id": "c149-st04",
+      "scene_ids": [
+        "p202"
+      ],
+      "pages": [
+        202
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá grinds maíz into masa, adds lard, and mixes it until it is airy enough to float in a bowl of water.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST04-S01_ROBERTO_e4ad76f8ba31.mp3",
+      "original_duration": 8.171,
+      "trim_start": 0.0,
+      "trim_end": 8.08,
+      "duration": 8.08,
+      "offset": 16.031,
+      "words": [
+        {
+          "sentence": "c149-st04-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.72,
+          "prob": 0.098
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 1,
+          "text": "grinds",
+          "start": 0.72,
+          "end": 1.28,
+          "prob": 0.575
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 2,
+          "text": "maíz",
+          "start": 1.28,
+          "end": 1.62,
+          "prob": 0.595
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 3,
+          "text": "into",
+          "start": 1.62,
+          "end": 1.98,
+          "prob": 0.086
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 4,
+          "text": "masa",
+          "start": 1.98,
+          "end": 2.48,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 5,
+          "text": "adds",
+          "start": 2.98,
+          "end": 3.26,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 6,
+          "text": "lard",
+          "start": 3.26,
+          "end": 3.76,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 7,
+          "text": "and",
+          "start": 4.12,
+          "end": 4.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 8,
+          "text": "mixes",
+          "start": 4.18,
+          "end": 4.56,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 9,
+          "text": "it",
+          "start": 4.56,
+          "end": 4.8,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 10,
+          "text": "until",
+          "start": 4.8,
+          "end": 5.12,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 11,
+          "text": "it",
+          "start": 5.12,
+          "end": 5.28,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 12,
+          "text": "is",
+          "start": 5.28,
+          "end": 5.34,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 13,
+          "text": "airy",
+          "start": 5.34,
+          "end": 5.88,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 14,
+          "text": "enough",
+          "start": 5.88,
+          "end": 6.06,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 15,
+          "text": "to",
+          "start": 6.06,
+          "end": 6.28,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 16,
+          "text": "float",
+          "start": 6.28,
+          "end": 6.64,
+          "prob": 0.633
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 17,
+          "text": "in",
+          "start": 6.64,
+          "end": 6.92,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 18,
+          "text": "a",
+          "start": 6.92,
+          "end": 7.02,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 19,
+          "text": "bowl",
+          "start": 7.02,
+          "end": 7.28,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 20,
+          "text": "of",
+          "start": 7.28,
+          "end": 7.52,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st04-s01",
+          "word": 21,
+          "text": "water",
+          "start": 7.52,
+          "end": 7.92,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1231,
+      "chapter": 149,
+      "sentence_id": "c149-st05-s01",
+      "paragraph_id": "c149-st05",
+      "scene_ids": [
+        "p202",
+        "p203"
+      ],
+      "pages": [
+        202,
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mercedes and Beatrice soak the hojas, letting them become soft and bendable, pulling out the tufts of corn silk from the ends.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST05-S01_ROBERTO_5e31b94f619c.mp3",
+      "original_duration": 9.051,
+      "trim_start": 0.71,
+      "trim_end": 8.9,
+      "duration": 8.19,
+      "offset": 24.111,
+      "words": [
+        {
+          "sentence": "c149-st05-s01",
+          "word": 0,
+          "text": "Mercedes",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 1,
+          "text": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 2,
+          "text": "Beatrice",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 3,
+          "text": "soak",
+          "start": 1.88,
+          "end": 2.48,
+          "prob": 0.301
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.48,
+          "end": 2.58,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 5,
+          "text": "hojas",
+          "start": 2.58,
+          "end": 3.08,
+          "prob": 0.836
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 6,
+          "text": "letting",
+          "start": 3.48,
+          "end": 3.76,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 7,
+          "text": "them",
+          "start": 3.76,
+          "end": 3.98,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 8,
+          "text": "become",
+          "start": 3.98,
+          "end": 4.24,
+          "prob": 0.826
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 9,
+          "text": "soft",
+          "start": 4.24,
+          "end": 4.76,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.76,
+          "end": 5.08,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 11,
+          "text": "bendable",
+          "start": 5.08,
+          "end": 5.7,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 12,
+          "text": "pulling",
+          "start": 6.06,
+          "end": 6.3,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 13,
+          "text": "out",
+          "start": 6.3,
+          "end": 6.5,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 14,
+          "text": "the",
+          "start": 6.5,
+          "end": 6.66,
+          "prob": 0.02
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 15,
+          "text": "tufts",
+          "start": 6.66,
+          "end": 7.14,
+          "prob": 0.383
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 16,
+          "text": "of",
+          "start": 7.14,
+          "end": 7.22,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 17,
+          "text": "corn",
+          "start": 7.22,
+          "end": 7.56,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 18,
+          "text": "silk",
+          "start": 7.56,
+          "end": 7.88,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 19,
+          "text": "from",
+          "start": 7.88,
+          "end": 8.1,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 20,
+          "text": "the",
+          "start": 8.1,
+          "end": 8.28,
+          "prob": 0.101
+        },
+        {
+          "sentence": "c149-st05-s01",
+          "word": 21,
+          "text": "ends",
+          "start": 8.28,
+          "end": 8.74,
+          "prob": 0.241
+        }
+      ]
+    },
+    {
+      "order": 1232,
+      "chapter": 149,
+      "sentence_id": "c149-st06-s01",
+      "paragraph_id": "c149-st06",
+      "scene_ids": [
+        "p203"
+      ],
+      "pages": [
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "El pollo, simmered in red sauce, with a half dozen spoons sticking out of it, como las espinas de un nopal, is carried to the table by Papá and Antonio.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST06-S01_ROBERTO_7e3ca7ed06f7.mp3",
+      "original_duration": 11.531,
+      "trim_start": 0.0,
+      "trim_end": 11.26,
+      "duration": 11.26,
+      "offset": 32.301,
+      "words": [
+        {
+          "sentence": "c149-st06-s01",
+          "word": 0,
+          "text": "El",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 1,
+          "text": "pollo",
+          "start": 0.44,
+          "end": 0.9,
+          "prob": 0.508
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 2,
+          "text": "simmered",
+          "start": 1.56,
+          "end": 1.96,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 3,
+          "text": "in",
+          "start": 1.96,
+          "end": 2.06,
+          "prob": 0.797
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 4,
+          "text": "red",
+          "start": 2.06,
+          "end": 2.32,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 5,
+          "text": "sauce",
+          "start": 2.32,
+          "end": 2.72,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 6,
+          "text": "with",
+          "start": 3.18,
+          "end": 3.28,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 7,
+          "text": "a",
+          "start": 3.28,
+          "end": 3.46,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 8,
+          "text": "half",
+          "start": 3.46,
+          "end": 3.78,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 9,
+          "text": "dozen",
+          "start": 3.78,
+          "end": 4.26,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 10,
+          "text": "spoons",
+          "start": 4.26,
+          "end": 4.76,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 11,
+          "text": "sticking",
+          "start": 4.76,
+          "end": 5.14,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 12,
+          "text": "out",
+          "start": 5.14,
+          "end": 5.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 13,
+          "text": "of",
+          "start": 5.4,
+          "end": 5.48,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 14,
+          "text": "it",
+          "start": 5.48,
+          "end": 5.74,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 15,
+          "text": "como",
+          "start": 5.92,
+          "end": 6.18,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 16,
+          "text": "las",
+          "start": 6.18,
+          "end": 6.48,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 17,
+          "text": "espinas",
+          "start": 6.48,
+          "end": 7.08,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 18,
+          "text": "de",
+          "start": 7.08,
+          "end": 7.34,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 19,
+          "text": "un",
+          "start": 7.34,
+          "end": 7.52,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 20,
+          "text": "nopal",
+          "start": 7.52,
+          "end": 7.98,
+          "prob": 0.634
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 21,
+          "text": "is",
+          "start": 8.42,
+          "end": 8.58,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 22,
+          "text": "carried",
+          "start": 8.58,
+          "end": 8.92,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 23,
+          "text": "to",
+          "start": 8.92,
+          "end": 9.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 24,
+          "text": "the",
+          "start": 9.18,
+          "end": 9.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 25,
+          "text": "table",
+          "start": 9.34,
+          "end": 9.68,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 26,
+          "text": "by",
+          "start": 9.68,
+          "end": 9.88,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 27,
+          "text": "Papá",
+          "start": 9.88,
+          "end": 10.3,
+          "prob": 0.221
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 28,
+          "text": "and",
+          "start": 10.3,
+          "end": 10.66,
+          "prob": 0.499
+        },
+        {
+          "sentence": "c149-st06-s01",
+          "word": 29,
+          "text": "Antonio",
+          "start": 10.66,
+          "end": 11.1,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 1233,
+      "chapter": 149,
+      "sentence_id": "c149-st07-s01",
+      "paragraph_id": "c149-st07",
+      "scene_ids": [
+        "p203"
+      ],
+      "pages": [
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Everyone helps— young and old alike.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST07-S01_ROBERTO_0ab977a5a49e.mp3",
+      "original_duration": 3.211,
+      "trim_start": 0.0,
+      "trim_end": 2.96,
+      "duration": 2.96,
+      "offset": 43.561,
+      "words": [
+        {
+          "sentence": "c149-st07-s01",
+          "word": 0,
+          "text": "Everyone",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.614
+        },
+        {
+          "sentence": "c149-st07-s01",
+          "word": 1,
+          "text": "helps",
+          "start": 0.74,
+          "end": 1.7,
+          "prob": 0.475
+        },
+        {
+          "sentence": "c149-st07-s01",
+          "word": 2,
+          "text": "young",
+          "start": 1.7,
+          "end": 1.86,
+          "prob": 0.065
+        },
+        {
+          "sentence": "c149-st07-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.86,
+          "end": 2.1,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c149-st07-s01",
+          "word": 4,
+          "text": "old",
+          "start": 2.1,
+          "end": 2.38,
+          "prob": 0.219
+        },
+        {
+          "sentence": "c149-st07-s01",
+          "word": 5,
+          "text": "alike",
+          "start": 2.38,
+          "end": 2.8,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1234,
+      "chapter": 149,
+      "sentence_id": "c149-st08-s01",
+      "paragraph_id": "c149-st08",
+      "scene_ids": [
+        "p203"
+      ],
+      "pages": [
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But still, hardly anyone speaks as we play our parts in this well-practiced symphony.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST08-S01_ROBERTO_dd17dd4e7cb9.mp3",
+      "original_duration": 5.811,
+      "trim_start": 0.0,
+      "trim_end": 5.72,
+      "duration": 5.72,
+      "offset": 46.521,
+      "words": [
+        {
+          "sentence": "c149-st08-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.695
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 1,
+          "text": "still",
+          "start": 0.34,
+          "end": 0.74,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 2,
+          "text": "hardly",
+          "start": 1.1,
+          "end": 1.52,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 3,
+          "text": "anyone",
+          "start": 1.52,
+          "end": 2.16,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 4,
+          "text": "speaks",
+          "start": 2.16,
+          "end": 2.62,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 5,
+          "text": "as",
+          "start": 2.62,
+          "end": 2.82,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 6,
+          "text": "we",
+          "start": 2.82,
+          "end": 2.96,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 7,
+          "text": "play",
+          "start": 2.96,
+          "end": 3.26,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 8,
+          "text": "our",
+          "start": 3.26,
+          "end": 3.42,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 9,
+          "text": "parts",
+          "start": 3.42,
+          "end": 3.84,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 10,
+          "text": "in",
+          "start": 3.84,
+          "end": 4.0,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 11,
+          "text": "this",
+          "start": 4.0,
+          "end": 4.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 12,
+          "text": "well-practiced",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c149-st08-s01",
+          "word": 13,
+          "text": "symphony",
+          "start": 5.04,
+          "end": 5.56,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "order": 1235,
+      "chapter": 149,
+      "sentence_id": "c149-st09-s01",
+      "paragraph_id": "c149-st09",
+      "scene_ids": [
+        "p203"
+      ],
+      "pages": [
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "First, spread soft masa across the ridges of an open corn husk.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST09-S01_ROBERTO_553fc6df1b49.mp3",
+      "original_duration": 5.051,
+      "trim_start": 0.0,
+      "trim_end": 5.051,
+      "duration": 5.051,
+      "offset": 52.241,
+      "words": [
+        {
+          "sentence": "c149-st09-s01",
+          "word": 0,
+          "text": "First",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.791
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 1,
+          "text": "spread",
+          "start": 0.84,
+          "end": 1.22,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 2,
+          "text": "soft",
+          "start": 1.22,
+          "end": 1.7,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 3,
+          "text": "masa",
+          "start": 1.7,
+          "end": 2.16,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 4,
+          "text": "across",
+          "start": 2.16,
+          "end": 2.6,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.6,
+          "end": 2.9,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 6,
+          "text": "ridges",
+          "start": 2.9,
+          "end": 3.36,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 7,
+          "text": "of",
+          "start": 3.36,
+          "end": 3.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 8,
+          "text": "an",
+          "start": 3.58,
+          "end": 3.72,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 9,
+          "text": "open",
+          "start": 3.72,
+          "end": 4.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 10,
+          "text": "corn",
+          "start": 4.06,
+          "end": 4.44,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c149-st09-s01",
+          "word": 11,
+          "text": "husk",
+          "start": 4.44,
+          "end": 4.92,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 1236,
+      "chapter": 149,
+      "sentence_id": "c149-st09-s02",
+      "paragraph_id": "c149-st09",
+      "scene_ids": [
+        "p203"
+      ],
+      "pages": [
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Add the pollo and fold it up.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST09-S02_ROBERTO_2e85016a3ff0.mp3",
+      "original_duration": 2.331,
+      "trim_start": 0.0,
+      "trim_end": 2.331,
+      "duration": 2.331,
+      "offset": 57.292,
+      "words": [
+        {
+          "sentence": "c149-st09-s02",
+          "word": 0,
+          "text": "Add",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.588
+        },
+        {
+          "sentence": "c149-st09-s02",
+          "word": 1,
+          "text": "the",
+          "start": 0.44,
+          "end": 0.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st09-s02",
+          "word": 2,
+          "text": "pollo",
+          "start": 0.6,
+          "end": 1.12,
+          "prob": 0.816
+        },
+        {
+          "sentence": "c149-st09-s02",
+          "word": 3,
+          "text": "and",
+          "start": 1.12,
+          "end": 1.38,
+          "prob": 0.906
+        },
+        {
+          "sentence": "c149-st09-s02",
+          "word": 4,
+          "text": "fold",
+          "start": 1.38,
+          "end": 1.68,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c149-st09-s02",
+          "word": 5,
+          "text": "it",
+          "start": 1.68,
+          "end": 1.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st09-s02",
+          "word": 6,
+          "text": "up",
+          "start": 1.84,
+          "end": 2.18,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1237,
+      "chapter": 149,
+      "sentence_id": "c149-st10-s01",
+      "paragraph_id": "c149-st10",
+      "scene_ids": [
+        "p203"
+      ],
+      "pages": [
+        203
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Then we line up the tamalitos until there are enough to fill an olla.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST10-S01_ROBERTO_c7c1263fe99b.mp3",
+      "original_duration": 4.331,
+      "trim_start": 0.0,
+      "trim_end": 4.26,
+      "duration": 4.26,
+      "offset": 59.623,
+      "words": [
+        {
+          "sentence": "c149-st10-s01",
+          "word": 0,
+          "text": "Then",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 1,
+          "text": "we",
+          "start": 0.46,
+          "end": 0.72,
+          "prob": 0.57
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 2,
+          "text": "line",
+          "start": 0.72,
+          "end": 0.98,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 3,
+          "text": "up",
+          "start": 0.98,
+          "end": 1.16,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.16,
+          "end": 1.34,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 5,
+          "text": "tamalitos",
+          "start": 1.34,
+          "end": 1.98,
+          "prob": 0.443
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 6,
+          "text": "until",
+          "start": 1.98,
+          "end": 2.42,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 7,
+          "text": "there",
+          "start": 2.42,
+          "end": 2.66,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 8,
+          "text": "are",
+          "start": 2.66,
+          "end": 2.78,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 9,
+          "text": "enough",
+          "start": 2.78,
+          "end": 3.16,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 10,
+          "text": "to",
+          "start": 3.16,
+          "end": 3.44,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 11,
+          "text": "fill",
+          "start": 3.44,
+          "end": 3.62,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 12,
+          "text": "an",
+          "start": 3.62,
+          "end": 3.84,
+          "prob": 0.037
+        },
+        {
+          "sentence": "c149-st10-s01",
+          "word": 13,
+          "text": "olla",
+          "start": 3.84,
+          "end": 4.1,
+          "prob": 0.063
+        }
+      ]
+    },
+    {
+      "order": 1238,
+      "chapter": 149,
+      "sentence_id": "c149-st11-s01",
+      "paragraph_id": "c149-st11",
+      "scene_ids": [
+        "p203",
+        "p204"
+      ],
+      "pages": [
+        203,
+        204
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The filled ollas are carried out and placed on the fire to cook.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST11-S01_ROBERTO_ed0dbf158ee3.mp3",
+      "original_duration": 4.611,
+      "trim_start": 0.0,
+      "trim_end": 4.38,
+      "duration": 4.38,
+      "offset": 63.883,
+      "words": [
+        {
+          "sentence": "c149-st11-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.737
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 1,
+          "text": "filled",
+          "start": 0.4,
+          "end": 0.84,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 2,
+          "text": "ollas",
+          "start": 0.84,
+          "end": 1.34,
+          "prob": 0.499
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 3,
+          "text": "are",
+          "start": 1.34,
+          "end": 1.52,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 4,
+          "text": "carried",
+          "start": 1.52,
+          "end": 1.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 5,
+          "text": "out",
+          "start": 1.96,
+          "end": 2.3,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.3,
+          "end": 2.64,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 7,
+          "text": "placed",
+          "start": 2.64,
+          "end": 3.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 8,
+          "text": "on",
+          "start": 3.0,
+          "end": 3.26,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.26,
+          "end": 3.36,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 10,
+          "text": "fire",
+          "start": 3.36,
+          "end": 3.74,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 11,
+          "text": "to",
+          "start": 3.74,
+          "end": 3.9,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c149-st11-s01",
+          "word": 12,
+          "text": "cook",
+          "start": 3.9,
+          "end": 4.22,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1239,
+      "chapter": 149,
+      "sentence_id": "c149-st12-s01",
+      "paragraph_id": "c149-st12",
+      "scene_ids": [
+        "p204"
+      ],
+      "pages": [
+        204
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Now it’s time to wait and wait and wait",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST12-S01_ROBERTO_7a7da536c3cc.mp3",
+      "original_duration": 3.891,
+      "trim_start": 0.0,
+      "trim_end": 3.58,
+      "duration": 3.58,
+      "offset": 68.263,
+      "words": [
+        {
+          "sentence": "c149-st12-s01",
+          "word": 0,
+          "text": "Now",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.714
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 1,
+          "text": "it’s",
+          "start": 0.46,
+          "end": 0.76,
+          "prob": 0.432
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 2,
+          "text": "time",
+          "start": 0.76,
+          "end": 0.98,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 3,
+          "text": "to",
+          "start": 0.98,
+          "end": 1.24,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 4,
+          "text": "wait",
+          "start": 1.24,
+          "end": 1.54,
+          "prob": 0.511
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 5,
+          "text": "and",
+          "start": 1.54,
+          "end": 2.12,
+          "prob": 0.444
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 6,
+          "text": "wait",
+          "start": 2.12,
+          "end": 2.56,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 7,
+          "text": "and",
+          "start": 2.56,
+          "end": 3.08,
+          "prob": 0.401
+        },
+        {
+          "sentence": "c149-st12-s01",
+          "word": 8,
+          "text": "wait",
+          "start": 3.08,
+          "end": 3.42,
+          "prob": 0.798
+        }
+      ]
+    },
+    {
+      "order": 1240,
+      "chapter": 149,
+      "sentence_id": "c149-st13-s01",
+      "paragraph_id": "c149-st13",
+      "scene_ids": [
+        "p204"
+      ],
+      "pages": [
+        204
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "with our sadness",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST13-S01_ROBERTO_9fcfea18ba4e.mp3",
+      "original_duration": 1.611,
+      "trim_start": 0.0,
+      "trim_end": 1.3,
+      "duration": 1.3,
+      "offset": 71.843,
+      "words": [
+        {
+          "sentence": "c149-st13-s01",
+          "word": 0,
+          "text": "with",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.56
+        },
+        {
+          "sentence": "c149-st13-s01",
+          "word": 1,
+          "text": "our",
+          "start": 0.42,
+          "end": 0.6,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c149-st13-s01",
+          "word": 2,
+          "text": "sadness",
+          "start": 0.6,
+          "end": 1.14,
+          "prob": 0.979
+        }
+      ]
+    },
+    {
+      "order": 1241,
+      "chapter": 149,
+      "sentence_id": "c149-st14-s01",
+      "paragraph_id": "c149-st14",
+      "scene_ids": [
+        "p204"
+      ],
+      "pages": [
+        204
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "and the ghosts keeping us company.",
+      "src": "audio/clips/SOLT_C149_V02_C149-ST14-S01_ROBERTO_330d7f7769ec.mp3",
+      "original_duration": 2.371,
+      "trim_start": 0.0,
+      "trim_end": 2.16,
+      "duration": 2.16,
+      "offset": 73.143,
+      "words": [
+        {
+          "sentence": "c149-st14-s01",
+          "word": 0,
+          "text": "and",
+          "start": 0.0,
+          "end": 0.3,
+          "prob": 0.131
+        },
+        {
+          "sentence": "c149-st14-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.3,
+          "end": 0.44,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c149-st14-s01",
+          "word": 2,
+          "text": "ghosts",
+          "start": 0.44,
+          "end": 0.86,
+          "prob": 0.718
+        },
+        {
+          "sentence": "c149-st14-s01",
+          "word": 3,
+          "text": "keeping",
+          "start": 0.86,
+          "end": 1.44,
+          "prob": 0.838
+        },
+        {
+          "sentence": "c149-st14-s01",
+          "word": 4,
+          "text": "us",
+          "start": 1.44,
+          "end": 1.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c149-st14-s01",
+          "word": 5,
+          "text": "company",
+          "start": 1.7,
+          "end": 2.0,
+          "prob": 0.99
+        }
+      ]
+    }
+  ]
+}

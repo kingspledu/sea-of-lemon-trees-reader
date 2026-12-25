@@ -1,0 +1,203 @@
+{
+  "chapter": 186,
+  "title": "MAMÁ AND PAPÁ SMILE",
+  "duration": 9.38,
+  "timing_coverage": 0.9444,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1536,
+      "chapter": 186,
+      "sentence_id": "c186-st01-s01",
+      "paragraph_id": "c186-st01",
+      "scene_ids": [
+        "p262"
+      ],
+      "pages": [
+        262
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MAMÁ AND PAPÁ SMILE like I’ve never seen.",
+      "src": "audio/clips/SOLT_C186_V02_C186-ST01-S01_ROBERTO_573e185d4433.mp3",
+      "original_duration": 3.971,
+      "trim_start": 0.0,
+      "trim_end": 3.74,
+      "duration": 3.74,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c186-st01-s01",
+          "word": 0,
+          "text": "MAMÁ",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.042
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 1,
+          "text": "AND",
+          "start": 0.74,
+          "end": 0.94,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 2,
+          "text": "PAPÁ",
+          "start": 0.94,
+          "end": 1.32,
+          "prob": 0.29
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 3,
+          "text": "SMILE",
+          "start": 1.32,
+          "end": 1.96,
+          "prob": 0.46
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 4,
+          "text": "like",
+          "start": 1.96,
+          "end": 2.32,
+          "prob": 0.054
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 5,
+          "text": "I’ve",
+          "start": 2.32,
+          "end": 2.7,
+          "prob": 0.341
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 6,
+          "text": "never",
+          "start": 2.7,
+          "end": 3.0,
+          "prob": 0.317
+        },
+        {
+          "sentence": "c186-st01-s01",
+          "word": 7,
+          "text": "seen",
+          "start": 3.0,
+          "end": 3.58,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 1537,
+      "chapter": 186,
+      "sentence_id": "c186-st01-s02",
+      "paragraph_id": "c186-st01",
+      "scene_ids": [
+        "p262"
+      ],
+      "pages": [
+        262
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mercedes, Beatrice, and Antonio squeeze me in a fierce embrace.",
+      "src": "audio/clips/SOLT_C186_V02_C186-ST01-S02_ROBERTO_2f25485cf814.mp3",
+      "original_duration": 5.931,
+      "trim_start": 0.0,
+      "trim_end": 5.64,
+      "duration": 5.64,
+      "offset": 3.74,
+      "words": [
+        {
+          "sentence": "c186-st01-s02",
+          "word": 0,
+          "text": "Mercedes",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 1,
+          "text": "Beatrice",
+          "start": 1.58,
+          "end": 2.0,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 2,
+          "text": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 3,
+          "text": "Antonio",
+          "start": 2.36,
+          "end": 2.98,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 4,
+          "text": "squeeze",
+          "start": 2.98,
+          "end": 3.72,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 5,
+          "text": "me",
+          "start": 3.72,
+          "end": 4.06,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 6,
+          "text": "in",
+          "start": 4.06,
+          "end": 4.28,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 7,
+          "text": "a",
+          "start": 4.28,
+          "end": 4.44,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 8,
+          "text": "fierce",
+          "start": 4.44,
+          "end": 4.94,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c186-st01-s02",
+          "word": 9,
+          "text": "embrace",
+          "start": 4.94,
+          "end": 5.48,
+          "prob": 0.991
+        }
+      ]
+    }
+  ]
+}

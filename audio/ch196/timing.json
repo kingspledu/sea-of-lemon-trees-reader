@@ -1,0 +1,490 @@
+{
+  "chapter": 196,
+  "title": "I WEAVE",
+  "duration": 21.86,
+  "timing_coverage": 0.9412,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1582,
+      "chapter": 196,
+      "sentence_id": "c196-st01-s01",
+      "paragraph_id": "c196-st01",
+      "scene_ids": [
+        "p272"
+      ],
+      "pages": [
+        272
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I WEAVE through the sea of lemon trees, past the small patches of wild where narrow-leafed romerillo, velvety salvia blanca, and golden yarrow still grow.",
+      "src": "audio/clips/SOLT_C196_V02_C196-ST01-S01_ROBERTO_455e9b0a0969.mp3",
+      "original_duration": 11.371,
+      "trim_start": 0.0,
+      "trim_end": 10.98,
+      "duration": 10.98,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c196-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.8
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 1,
+          "text": "WEAVE",
+          "start": 0.4,
+          "end": 0.88,
+          "prob": 0.287
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 2,
+          "text": "through",
+          "start": 0.88,
+          "end": 1.08,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.08,
+          "end": 1.26,
+          "prob": 0.022
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 4,
+          "text": "sea",
+          "start": 1.26,
+          "end": 1.56,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.56,
+          "end": 1.82,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 6,
+          "text": "lemon",
+          "start": 1.82,
+          "end": 2.06,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 7,
+          "text": "trees",
+          "start": 2.06,
+          "end": 2.58,
+          "prob": 0.392
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 8,
+          "text": "past",
+          "start": 2.92,
+          "end": 3.1,
+          "prob": 0.687
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.1,
+          "end": 3.32,
+          "prob": 0.03
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 10,
+          "text": "small",
+          "start": 3.32,
+          "end": 3.62,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 11,
+          "text": "patches",
+          "start": 3.62,
+          "end": 4.06,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 12,
+          "text": "of",
+          "start": 4.06,
+          "end": 4.3,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 13,
+          "text": "wild",
+          "start": 4.3,
+          "end": 4.66,
+          "prob": 0.896
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 14,
+          "text": "where",
+          "start": 4.66,
+          "end": 5.18,
+          "prob": 0.082
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 15,
+          "text": "narrow-leafed",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 16,
+          "text": "romerillo",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 17,
+          "text": "velvety",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 18,
+          "text": "salvia",
+          "start": 7.84,
+          "end": 8.14,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 19,
+          "text": "blanca",
+          "start": 8.14,
+          "end": 8.62,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 20,
+          "text": "and",
+          "start": 9.06,
+          "end": 9.1,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 21,
+          "text": "golden",
+          "start": 9.1,
+          "end": 9.52,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 22,
+          "text": "yarrow",
+          "start": 9.52,
+          "end": 10.04,
+          "prob": 0.664
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 23,
+          "text": "still",
+          "start": 10.04,
+          "end": 10.44,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c196-st01-s01",
+          "word": 24,
+          "text": "grow",
+          "start": 10.44,
+          "end": 10.82,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 1583,
+      "chapter": 196,
+      "sentence_id": "c196-st02-s01",
+      "paragraph_id": "c196-st02",
+      "scene_ids": [
+        "p272"
+      ],
+      "pages": [
+        272
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Crossing Main Street, where all the ends meet: people, car, horse, train, in the sea of lemon trees.",
+      "src": "audio/clips/SOLT_C196_V02_C196-ST02-S01_ROBERTO_ca66f4b5863a.mp3",
+      "original_duration": 8.651,
+      "trim_start": 0.0,
+      "trim_end": 8.56,
+      "duration": 8.56,
+      "offset": 10.98,
+      "words": [
+        {
+          "sentence": "c196-st02-s01",
+          "word": 0,
+          "text": "Crossing",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 1,
+          "text": "Main",
+          "start": 0.74,
+          "end": 1.04,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 2,
+          "text": "Street",
+          "start": 1.04,
+          "end": 1.42,
+          "prob": 0.887
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 3,
+          "text": "where",
+          "start": 1.56,
+          "end": 1.86,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 4,
+          "text": "all",
+          "start": 1.86,
+          "end": 2.22,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.22,
+          "end": 2.4,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 6,
+          "text": "ends",
+          "start": 2.4,
+          "end": 2.72,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 7,
+          "text": "meet",
+          "start": 2.72,
+          "end": 3.06,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 8,
+          "text": "people",
+          "start": 3.4,
+          "end": 3.94,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 9,
+          "text": "car",
+          "start": 4.36,
+          "end": 4.66,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 10,
+          "text": "horse",
+          "start": 5.08,
+          "end": 5.4,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 11,
+          "text": "train",
+          "start": 5.88,
+          "end": 6.1,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 12,
+          "text": "in",
+          "start": 6.6,
+          "end": 6.72,
+          "prob": 0.866
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 13,
+          "text": "the",
+          "start": 6.72,
+          "end": 6.84,
+          "prob": 0.062
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 14,
+          "text": "sea",
+          "start": 6.84,
+          "end": 7.18,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 15,
+          "text": "of",
+          "start": 7.18,
+          "end": 7.46,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 16,
+          "text": "lemon",
+          "start": 7.46,
+          "end": 7.82,
+          "prob": 0.624
+        },
+        {
+          "sentence": "c196-st02-s01",
+          "word": 17,
+          "text": "trees",
+          "start": 7.82,
+          "end": 8.4,
+          "prob": 0.492
+        }
+      ]
+    },
+    {
+      "order": 1584,
+      "chapter": 196,
+      "sentence_id": "c196-st03-s01",
+      "paragraph_id": "c196-st03",
+      "scene_ids": [
+        "p272"
+      ],
+      "pages": [
+        272
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "All the way to Lincoln and School Lane.",
+      "src": "audio/clips/SOLT_C196_V02_C196-ST03-S01_ROBERTO_1951552b7a55.mp3",
+      "original_duration": 2.411,
+      "trim_start": 0.0,
+      "trim_end": 2.32,
+      "duration": 2.32,
+      "offset": 19.54,
+      "words": [
+        {
+          "sentence": "c196-st03-s01",
+          "word": 0,
+          "text": "All",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.185
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.38,
+          "end": 0.52,
+          "prob": 0.004
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 2,
+          "text": "way",
+          "start": 0.52,
+          "end": 0.68,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 3,
+          "text": "to",
+          "start": 0.68,
+          "end": 0.84,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 4,
+          "text": "Lincoln",
+          "start": 0.84,
+          "end": 1.26,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 5,
+          "text": "and",
+          "start": 1.26,
+          "end": 1.46,
+          "prob": 0.634
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 6,
+          "text": "School",
+          "start": 1.46,
+          "end": 1.78,
+          "prob": 0.094
+        },
+        {
+          "sentence": "c196-st03-s01",
+          "word": 7,
+          "text": "Lane",
+          "start": 1.78,
+          "end": 2.16,
+          "prob": 0.868
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "chapter": 168,
+  "title": "MR. NOON AND MR. BRINKLEY ARE WAITING",
+  "duration": 5.001,
+  "timing_coverage": 0.9167,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1393,
+      "chapter": 168,
+      "sentence_id": "c168-st01-s01",
+      "paragraph_id": "c168-st01",
+      "scene_ids": [
+        "p235"
+      ],
+      "pages": [
+        235
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "MR.",
+      "src": "audio/clips/SOLT_C168_V02_C168-ST01-S01_ROBERTO_c75c16e7b50b.mp3",
+      "original_duration": 1.131,
+      "trim_start": 0.0,
+      "trim_end": 0.72,
+      "duration": 0.72,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c168-st01-s01",
+          "word": 0,
+          "text": "MR",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.518
+        }
+      ]
+    },
+    {
+      "order": 1394,
+      "chapter": 168,
+      "sentence_id": "c168-st01-s02",
+      "paragraph_id": "c168-st01",
+      "scene_ids": [
+        "p235"
+      ],
+      "pages": [
+        235
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "NOON AND MR.",
+      "src": "audio/clips/SOLT_C168_V02_C168-ST01-S02_ROBERTO_7078d2d4395a.mp3",
+      "original_duration": 1.251,
+      "trim_start": 0.41,
+      "trim_end": 1.251,
+      "duration": 0.841,
+      "offset": 0.72,
+      "words": [
+        {
+          "sentence": "c168-st01-s02",
+          "word": 0,
+          "text": "NOON",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c168-st01-s02",
+          "word": 1,
+          "text": "AND",
+          "start": 0.88,
+          "end": 1.02,
+          "prob": 0.271
+        },
+        {
+          "sentence": "c168-st01-s02",
+          "word": 2,
+          "text": "MR",
+          "start": 1.02,
+          "end": 1.22,
+          "prob": 0.001
+        }
+      ]
+    },
+    {
+      "order": 1395,
+      "chapter": 168,
+      "sentence_id": "c168-st01-s03",
+      "paragraph_id": "c168-st01",
+      "scene_ids": [
+        "p235"
+      ],
+      "pages": [
+        235
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "BRINKLEY ARE WAITING for us outside the courthouse.",
+      "src": "audio/clips/SOLT_C168_V02_C168-ST01-S03_ROBERTO_a6847b34a9d1.mp3",
+      "original_duration": 3.611,
+      "trim_start": 0.0,
+      "trim_end": 3.44,
+      "duration": 3.44,
+      "offset": 1.561,
+      "words": [
+        {
+          "sentence": "c168-st01-s03",
+          "word": 0,
+          "text": "BRINKLEY",
+          "start": 0.0,
+          "end": 0.86,
+          "prob": 0.762
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 1,
+          "text": "ARE",
+          "start": 0.86,
+          "end": 1.06,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 2,
+          "text": "WAITING",
+          "start": 1.06,
+          "end": 1.44,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 3,
+          "text": "for",
+          "start": 1.44,
+          "end": 1.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 4,
+          "text": "us",
+          "start": 1.74,
+          "end": 1.94,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 5,
+          "text": "outside",
+          "start": 1.94,
+          "end": 2.36,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 6,
+          "text": "the",
+          "start": 2.36,
+          "end": 2.56,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c168-st01-s03",
+          "word": 7,
+          "text": "courthouse",
+          "start": 2.56,
+          "end": 3.28,
+          "prob": 0.952
+        }
+      ]
+    }
+  ]
+}

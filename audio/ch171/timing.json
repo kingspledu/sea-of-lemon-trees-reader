@@ -1,0 +1,1388 @@
+{
+  "chapter": 171,
+  "title": "WE ARE THE PLAINTIFFS,",
+  "duration": 51.28,
+  "timing_coverage": 0.7676,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1412,
+      "chapter": 171,
+      "sentence_id": "c171-st01-s01",
+      "paragraph_id": "c171-st01",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WE ARE THE PLAINTIFFS, and the school trustees are the defendants.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST01-S01_ROBERTO_430a97455b88.mp3",
+      "original_duration": 4.891,
+      "trim_start": 0.0,
+      "trim_end": 4.7,
+      "duration": 4.7,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c171-st01-s01",
+          "word": 0,
+          "text": "WE",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 1,
+          "text": "ARE",
+          "start": 0.44,
+          "end": 0.84,
+          "prob": 0.197
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 2,
+          "text": "THE",
+          "start": 0.84,
+          "end": 1.0,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 3,
+          "text": "PLAINTIFFS",
+          "start": 1.0,
+          "end": 1.74,
+          "prob": 0.518
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.06,
+          "end": 2.14,
+          "prob": 0.03
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.14,
+          "end": 2.26,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 6,
+          "text": "school",
+          "start": 2.26,
+          "end": 2.5,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 7,
+          "text": "trustees",
+          "start": 2.5,
+          "end": 3.22,
+          "prob": 0.409
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 8,
+          "text": "are",
+          "start": 3.22,
+          "end": 3.54,
+          "prob": 0.611
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.54,
+          "end": 3.7,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c171-st01-s01",
+          "word": 10,
+          "text": "defendants",
+          "start": 3.7,
+          "end": 4.54,
+          "prob": 0.881
+        }
+      ]
+    },
+    {
+      "order": 1413,
+      "chapter": 171,
+      "sentence_id": "c171-st01-s02",
+      "paragraph_id": "c171-st01",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We each sit at our own wood desk in front of the judge.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST01-S02_ROBERTO_92338a963332.mp3",
+      "original_duration": 4.931,
+      "trim_start": 0.0,
+      "trim_end": 4.66,
+      "duration": 4.66,
+      "offset": 4.7,
+      "words": [
+        {
+          "sentence": "c171-st01-s02",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.687
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 1,
+          "text": "each",
+          "start": 0.4,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 2,
+          "text": "sit",
+          "start": 0.88,
+          "end": 1.3,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 3,
+          "text": "at",
+          "start": 1.3,
+          "end": 1.68,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 4,
+          "text": "our",
+          "start": 1.68,
+          "end": 1.88,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 5,
+          "text": "own",
+          "start": 1.88,
+          "end": 2.3,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 6,
+          "text": "wood",
+          "start": 2.3,
+          "end": 2.66,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 7,
+          "text": "desk",
+          "start": 2.66,
+          "end": 3.26,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 8,
+          "text": "in",
+          "start": 3.26,
+          "end": 3.52,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 9,
+          "text": "front",
+          "start": 3.52,
+          "end": 3.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 10,
+          "text": "of",
+          "start": 3.86,
+          "end": 4.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 11,
+          "text": "the",
+          "start": 4.12,
+          "end": 4.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st01-s02",
+          "word": 12,
+          "text": "judge",
+          "start": 4.24,
+          "end": 4.5,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1414,
+      "chapter": 171,
+      "sentence_id": "c171-st02-s01",
+      "paragraph_id": "c171-st02",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Behind us are rows of wooden benches, where my family and people from mi colonia wave support when I glance back, but there are also many people I do not know, people I have never seen before, and I cannot help wondering . . . Whose side are they on?",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST02-S01_ROBERTO_6f2fbaff1a02.mp3",
+      "original_duration": 18.251,
+      "trim_start": 5.76,
+      "trim_end": 18.14,
+      "duration": 12.38,
+      "offset": 9.36,
+      "words": [
+        {
+          "sentence": "c171-st02-s01",
+          "word": 0,
+          "text": "Behind",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 1,
+          "text": "us",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 2,
+          "text": "are",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 3,
+          "text": "rows",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 4,
+          "text": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 5,
+          "text": "wooden",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 6,
+          "text": "benches",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 7,
+          "text": "where",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 8,
+          "text": "my",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 9,
+          "text": "family",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 10,
+          "text": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 11,
+          "text": "people",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 12,
+          "text": "from",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 13,
+          "text": "mi",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 14,
+          "text": "colonia",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 15,
+          "text": "wave",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 16,
+          "text": "support",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 17,
+          "text": "when",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 18,
+          "text": "I",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 19,
+          "text": "glance",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 20,
+          "text": "back",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 21,
+          "text": "but",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 22,
+          "text": "there",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 23,
+          "text": "are",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 24,
+          "text": "also",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 25,
+          "text": "many",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 26,
+          "text": "people",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 27,
+          "text": "I",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 28,
+          "text": "do",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 29,
+          "text": "not",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 30,
+          "text": "know",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 31,
+          "text": "people",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 32,
+          "text": "I",
+          "start": 7.26,
+          "end": 8.1,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 33,
+          "text": "have",
+          "start": 8.1,
+          "end": 8.94,
+          "prob": 0.104
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 34,
+          "text": "never",
+          "start": 8.94,
+          "end": 12.7,
+          "prob": 0.759
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 35,
+          "text": "seen",
+          "start": 12.7,
+          "end": 13.16,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 36,
+          "text": "before",
+          "start": 13.16,
+          "end": 13.66,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 37,
+          "text": "and",
+          "start": 14.1,
+          "end": 14.4,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 38,
+          "text": "I",
+          "start": 14.4,
+          "end": 14.62,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 39,
+          "text": "cannot",
+          "start": 14.62,
+          "end": 15.04,
+          "prob": 0.879
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 40,
+          "text": "help",
+          "start": 15.04,
+          "end": 15.38,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 41,
+          "text": "wondering",
+          "start": 15.38,
+          "end": 15.96,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 42,
+          "text": "Whose",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 43,
+          "text": "side",
+          "start": 17.02,
+          "end": 17.44,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 44,
+          "text": "are",
+          "start": 17.44,
+          "end": 17.62,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 45,
+          "text": "they",
+          "start": 17.62,
+          "end": 17.76,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c171-st02-s01",
+          "word": 46,
+          "text": "on",
+          "start": 17.76,
+          "end": 17.98,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 1415,
+      "chapter": 171,
+      "sentence_id": "c171-st03-s01",
+      "paragraph_id": "c171-st03",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The judge wears black robes, a stern face, and a frown.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST03-S01_ROBERTO_8079f36d2093.mp3",
+      "original_duration": 5.331,
+      "trim_start": 0.0,
+      "trim_end": 5.24,
+      "duration": 5.24,
+      "offset": 21.74,
+      "words": [
+        {
+          "sentence": "c171-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.77
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 1,
+          "text": "judge",
+          "start": 0.38,
+          "end": 0.78,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 2,
+          "text": "wears",
+          "start": 0.78,
+          "end": 1.28,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 3,
+          "text": "black",
+          "start": 1.28,
+          "end": 1.72,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 4,
+          "text": "robes",
+          "start": 1.72,
+          "end": 2.42,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 5,
+          "text": "a",
+          "start": 2.7,
+          "end": 2.82,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 6,
+          "text": "stern",
+          "start": 2.82,
+          "end": 3.26,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 7,
+          "text": "face",
+          "start": 3.26,
+          "end": 3.66,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 8,
+          "text": "and",
+          "start": 4.22,
+          "end": 4.44,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 9,
+          "text": "a",
+          "start": 4.44,
+          "end": 4.66,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st03-s01",
+          "word": 10,
+          "text": "frown",
+          "start": 4.66,
+          "end": 5.08,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "order": 1416,
+      "chapter": 171,
+      "sentence_id": "c171-st03-s02",
+      "paragraph_id": "c171-st03",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Judge Chambers.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST03-S02_ROBERTO_dcf7f2d8cca2.mp3",
+      "original_duration": 1.771,
+      "trim_start": 0.0,
+      "trim_end": 1.6,
+      "duration": 1.6,
+      "offset": 26.98,
+      "words": [
+        {
+          "sentence": "c171-st03-s02",
+          "word": 0,
+          "text": "Judge",
+          "start": 0.0,
+          "end": 0.64,
+          "prob": 0.749
+        },
+        {
+          "sentence": "c171-st03-s02",
+          "word": 1,
+          "text": "Chambers",
+          "start": 0.64,
+          "end": 1.44,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 1417,
+      "chapter": 171,
+      "sentence_id": "c171-st04-s01",
+      "paragraph_id": "c171-st04",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A single bead of sweat rolls down my temple, into the collar of my dress shirt.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST04-S01_ROBERTO_4f5a896a02cd.mp3",
+      "original_duration": 6.051,
+      "trim_start": 0.0,
+      "trim_end": 5.88,
+      "duration": 5.88,
+      "offset": 28.58,
+      "words": [
+        {
+          "sentence": "c171-st04-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.643
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 1,
+          "text": "single",
+          "start": 0.36,
+          "end": 0.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 2,
+          "text": "bead",
+          "start": 0.88,
+          "end": 1.22,
+          "prob": 0.318
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 3,
+          "text": "of",
+          "start": 1.22,
+          "end": 1.4,
+          "prob": 0.835
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 4,
+          "text": "sweat",
+          "start": 1.4,
+          "end": 1.84,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 5,
+          "text": "rolls",
+          "start": 1.84,
+          "end": 2.34,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 6,
+          "text": "down",
+          "start": 2.34,
+          "end": 2.68,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 7,
+          "text": "my",
+          "start": 2.68,
+          "end": 2.92,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 8,
+          "text": "temple",
+          "start": 2.92,
+          "end": 3.44,
+          "prob": 0.29
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 9,
+          "text": "into",
+          "start": 3.9,
+          "end": 4.12,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.12,
+          "end": 4.32,
+          "prob": 0.007
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 11,
+          "text": "collar",
+          "start": 4.32,
+          "end": 4.72,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 12,
+          "text": "of",
+          "start": 4.72,
+          "end": 4.92,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 13,
+          "text": "my",
+          "start": 4.92,
+          "end": 5.04,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 14,
+          "text": "dress",
+          "start": 5.04,
+          "end": 5.4,
+          "prob": 0.777
+        },
+        {
+          "sentence": "c171-st04-s01",
+          "word": 15,
+          "text": "shirt",
+          "start": 5.4,
+          "end": 5.72,
+          "prob": 0.981
+        }
+      ]
+    },
+    {
+      "order": 1418,
+      "chapter": 171,
+      "sentence_id": "c171-st05-s01",
+      "paragraph_id": "c171-st05",
+      "scene_ids": [
+        "p239"
+      ],
+      "pages": [
+        239
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "There are too many bodies pressed together in this room.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST05-S01_ROBERTO_f461ce0b9f39.mp3",
+      "original_duration": 3.811,
+      "trim_start": 0.0,
+      "trim_end": 3.48,
+      "duration": 3.48,
+      "offset": 34.46,
+      "words": [
+        {
+          "sentence": "c171-st05-s01",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 1,
+          "text": "are",
+          "start": 0.4,
+          "end": 0.54,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 2,
+          "text": "too",
+          "start": 0.54,
+          "end": 0.9,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 3,
+          "text": "many",
+          "start": 0.9,
+          "end": 1.18,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 4,
+          "text": "bodies",
+          "start": 1.18,
+          "end": 1.72,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 5,
+          "text": "pressed",
+          "start": 1.72,
+          "end": 2.04,
+          "prob": 0.8
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 6,
+          "text": "together",
+          "start": 2.04,
+          "end": 2.52,
+          "prob": 0.321
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 7,
+          "text": "in",
+          "start": 2.52,
+          "end": 2.82,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 8,
+          "text": "this",
+          "start": 2.82,
+          "end": 3.0,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c171-st05-s01",
+          "word": 9,
+          "text": "room",
+          "start": 3.0,
+          "end": 3.32,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 1419,
+      "chapter": 171,
+      "sentence_id": "c171-st06-s01",
+      "paragraph_id": "c171-st06",
+      "scene_ids": [
+        "p240"
+      ],
+      "pages": [
+        240
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I close my eyes and count backward, slowing the thoughts racing through my head.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST06-S01_ROBERTO_6c96005efd81.mp3",
+      "original_duration": 5.891,
+      "trim_start": 0.0,
+      "trim_end": 5.8,
+      "duration": 5.8,
+      "offset": 37.94,
+      "words": [
+        {
+          "sentence": "c171-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.3,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 1,
+          "text": "close",
+          "start": 0.3,
+          "end": 0.64,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.64,
+          "end": 0.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 3,
+          "text": "eyes",
+          "start": 0.98,
+          "end": 1.34,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.34,
+          "end": 1.58,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 5,
+          "text": "count",
+          "start": 1.58,
+          "end": 1.96,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 6,
+          "text": "backward",
+          "start": 1.96,
+          "end": 2.56,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 7,
+          "text": "slowing",
+          "start": 2.98,
+          "end": 3.52,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.52,
+          "end": 3.8,
+          "prob": 0.019
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 9,
+          "text": "thoughts",
+          "start": 3.8,
+          "end": 4.34,
+          "prob": 0.327
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 10,
+          "text": "racing",
+          "start": 4.34,
+          "end": 4.72,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 11,
+          "text": "through",
+          "start": 4.72,
+          "end": 5.02,
+          "prob": 0.284
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 12,
+          "text": "my",
+          "start": 5.02,
+          "end": 5.2,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c171-st06-s01",
+          "word": 13,
+          "text": "head",
+          "start": 5.2,
+          "end": 5.64,
+          "prob": 0.914
+        }
+      ]
+    },
+    {
+      "order": 1420,
+      "chapter": 171,
+      "sentence_id": "c171-st07-s01",
+      "paragraph_id": "c171-st07",
+      "scene_ids": [
+        "p240"
+      ],
+      "pages": [
+        240
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Five, four, three, two, one.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST07-S01_ROBERTO_da0f34554094.mp3",
+      "original_duration": 3.851,
+      "trim_start": 0.0,
+      "trim_end": 3.7,
+      "duration": 3.7,
+      "offset": 43.74,
+      "words": [
+        {
+          "sentence": "c171-st07-s01",
+          "word": 0,
+          "text": "Five",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.3
+        },
+        {
+          "sentence": "c171-st07-s01",
+          "word": 1,
+          "text": "four",
+          "start": 0.96,
+          "end": 1.4,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c171-st07-s01",
+          "word": 2,
+          "text": "three",
+          "start": 1.74,
+          "end": 2.12,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c171-st07-s01",
+          "word": 3,
+          "text": "two",
+          "start": 2.38,
+          "end": 2.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c171-st07-s01",
+          "word": 4,
+          "text": "one",
+          "start": 3.16,
+          "end": 3.54,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1421,
+      "chapter": 171,
+      "sentence_id": "c171-st08-s01",
+      "paragraph_id": "c171-st08",
+      "scene_ids": [
+        "p240"
+      ],
+      "pages": [
+        240
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I can do this.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST08-S01_ROBERTO_d99ee017ebdd.mp3",
+      "original_duration": 1.371,
+      "trim_start": 0.0,
+      "trim_end": 1.3,
+      "duration": 1.3,
+      "offset": 47.44,
+      "words": [
+        {
+          "sentence": "c171-st08-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.775
+        },
+        {
+          "sentence": "c171-st08-s01",
+          "word": 1,
+          "text": "can",
+          "start": 0.44,
+          "end": 0.58,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c171-st08-s01",
+          "word": 2,
+          "text": "do",
+          "start": 0.58,
+          "end": 0.78,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c171-st08-s01",
+          "word": 3,
+          "text": "this",
+          "start": 0.78,
+          "end": 1.14,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1422,
+      "chapter": 171,
+      "sentence_id": "c171-st08-s02",
+      "paragraph_id": "c171-st08",
+      "scene_ids": [
+        "p240"
+      ],
+      "pages": [
+        240
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am the only one who can do this.",
+      "src": "audio/clips/SOLT_C171_V02_C171-ST08-S02_ROBERTO_0183bce0d0f3.mp3",
+      "original_duration": 2.651,
+      "trim_start": 0.0,
+      "trim_end": 2.54,
+      "duration": 2.54,
+      "offset": 48.74,
+      "words": [
+        {
+          "sentence": "c171-st08-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 1,
+          "text": "am",
+          "start": 0.38,
+          "end": 0.5,
+          "prob": 0.052
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 2,
+          "text": "the",
+          "start": 0.5,
+          "end": 0.6,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 3,
+          "text": "only",
+          "start": 0.6,
+          "end": 1.06,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 4,
+          "text": "one",
+          "start": 1.06,
+          "end": 1.42,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 5,
+          "text": "who",
+          "start": 1.42,
+          "end": 1.58,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 6,
+          "text": "can",
+          "start": 1.58,
+          "end": 1.76,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 7,
+          "text": "do",
+          "start": 1.76,
+          "end": 1.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c171-st08-s02",
+          "word": 8,
+          "text": "this",
+          "start": 1.96,
+          "end": 2.38,
+          "prob": 0.003
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "chapter": 163,
+  "title": "PAPÁ DIPS A COMB",
+  "duration": 41.3,
+  "timing_coverage": 0.9911,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1345,
+      "chapter": 163,
+      "sentence_id": "c163-st01-s01",
+      "paragraph_id": "c163-st01",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "PAPÁ DIPS A COMB into a glass of water and smooths my hair, even though I have done this a thousand times before.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST01-S01_ROBERTO_686323b50b6c.mp3",
+      "original_duration": 8.331,
+      "trim_start": 0.0,
+      "trim_end": 8.18,
+      "duration": 8.18,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c163-st01-s01",
+          "word": 0,
+          "text": "PAPÁ",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 1,
+          "text": "DIPS",
+          "start": 0.58,
+          "end": 0.94,
+          "prob": 0.472
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 2,
+          "text": "A",
+          "start": 0.94,
+          "end": 1.1,
+          "prob": 0.303
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 3,
+          "text": "COMB",
+          "start": 1.1,
+          "end": 1.6,
+          "prob": 0.118
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 4,
+          "text": "into",
+          "start": 1.6,
+          "end": 1.88,
+          "prob": 0.06
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 5,
+          "text": "a",
+          "start": 1.88,
+          "end": 2.06,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 6,
+          "text": "glass",
+          "start": 2.06,
+          "end": 2.34,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 7,
+          "text": "of",
+          "start": 2.34,
+          "end": 2.58,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 8,
+          "text": "water",
+          "start": 2.58,
+          "end": 2.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 9,
+          "text": "and",
+          "start": 2.94,
+          "end": 3.38,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 10,
+          "text": "smooths",
+          "start": 3.38,
+          "end": 3.94,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 11,
+          "text": "my",
+          "start": 3.94,
+          "end": 4.1,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 12,
+          "text": "hair",
+          "start": 4.1,
+          "end": 4.5,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 13,
+          "text": "even",
+          "start": 4.78,
+          "end": 5.18,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 14,
+          "text": "though",
+          "start": 5.18,
+          "end": 5.66,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 15,
+          "text": "I",
+          "start": 5.66,
+          "end": 5.88,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 16,
+          "text": "have",
+          "start": 5.88,
+          "end": 6.1,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 17,
+          "text": "done",
+          "start": 6.1,
+          "end": 6.3,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 18,
+          "text": "this",
+          "start": 6.3,
+          "end": 6.62,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 19,
+          "text": "a",
+          "start": 6.62,
+          "end": 6.82,
+          "prob": 0.742
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 20,
+          "text": "thousand",
+          "start": 6.82,
+          "end": 7.3,
+          "prob": 0.768
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 21,
+          "text": "times",
+          "start": 7.4,
+          "end": 7.7,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c163-st01-s01",
+          "word": 22,
+          "text": "before",
+          "start": 7.7,
+          "end": 8.02,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1346,
+      "chapter": 163,
+      "sentence_id": "c163-st01-s02",
+      "paragraph_id": "c163-st01",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He parts it on one side just like his.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST01-S02_ROBERTO_ead24f2cadcb.mp3",
+      "original_duration": 2.891,
+      "trim_start": 0.0,
+      "trim_end": 2.7,
+      "duration": 2.7,
+      "offset": 8.18,
+      "words": [
+        {
+          "sentence": "c163-st01-s02",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.609
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 1,
+          "text": "parts",
+          "start": 0.34,
+          "end": 0.72,
+          "prob": 0.73
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 2,
+          "text": "it",
+          "start": 0.72,
+          "end": 0.92,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 3,
+          "text": "on",
+          "start": 0.92,
+          "end": 1.04,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 4,
+          "text": "one",
+          "start": 1.04,
+          "end": 1.24,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 5,
+          "text": "side",
+          "start": 1.24,
+          "end": 1.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 6,
+          "text": "just",
+          "start": 1.66,
+          "end": 1.98,
+          "prob": 0.54
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 7,
+          "text": "like",
+          "start": 1.98,
+          "end": 2.24,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c163-st01-s02",
+          "word": 8,
+          "text": "his",
+          "start": 2.24,
+          "end": 2.54,
+          "prob": 0.905
+        }
+      ]
+    },
+    {
+      "order": 1347,
+      "chapter": 163,
+      "sentence_id": "c163-st02-s01",
+      "paragraph_id": "c163-st02",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Through the bathroom window, the sun rises behind Mother Miguel, and a gallo sings, ki ki ri ki.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST02-S01_ROBERTO_f8583e8c3d1c.mp3",
+      "original_duration": 8.091,
+      "trim_start": 0.0,
+      "trim_end": 7.52,
+      "duration": 7.52,
+      "offset": 10.88,
+      "words": [
+        {
+          "sentence": "c163-st02-s01",
+          "word": 0,
+          "text": "Through",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.853
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.54,
+          "end": 0.74,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 2,
+          "text": "bathroom",
+          "start": 0.74,
+          "end": 1.14,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 3,
+          "text": "window",
+          "start": 1.14,
+          "end": 1.56,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.98,
+          "end": 2.06,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 5,
+          "text": "sun",
+          "start": 2.06,
+          "end": 2.46,
+          "prob": 0.879
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 6,
+          "text": "rises",
+          "start": 2.46,
+          "end": 3.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 7,
+          "text": "behind",
+          "start": 3.0,
+          "end": 3.44,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 8,
+          "text": "Mother",
+          "start": 3.44,
+          "end": 3.94,
+          "prob": 0.836
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 9,
+          "text": "Miguel",
+          "start": 3.94,
+          "end": 4.3,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.94,
+          "end": 5.06,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 11,
+          "text": "a",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 12,
+          "text": "gallo",
+          "start": 5.22,
+          "end": 5.78,
+          "prob": 0.231
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 13,
+          "text": "sings",
+          "start": 5.78,
+          "end": 6.26,
+          "prob": 0.9
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 14,
+          "text": "ki",
+          "start": 6.58,
+          "end": 6.76,
+          "prob": 0.047
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 15,
+          "text": "ki",
+          "start": 6.76,
+          "end": 7.06,
+          "prob": 0.08
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 16,
+          "text": "ri",
+          "start": 7.06,
+          "end": 7.16,
+          "prob": 0.032
+        },
+        {
+          "sentence": "c163-st02-s01",
+          "word": 17,
+          "text": "ki",
+          "start": 7.16,
+          "end": 7.36,
+          "prob": 0.954
+        }
+      ]
+    },
+    {
+      "order": 1348,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s01",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He pats my shoulder and straightens my collar.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S01_ROBERTO_7bf0d6a0f8a9.mp3",
+      "original_duration": 2.971,
+      "trim_start": 0.0,
+      "trim_end": 2.86,
+      "duration": 2.86,
+      "offset": 18.4,
+      "words": [
+        {
+          "sentence": "c163-st03-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.649
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 1,
+          "text": "pats",
+          "start": 0.32,
+          "end": 0.68,
+          "prob": 0.635
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.68,
+          "end": 0.86,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 3,
+          "text": "shoulder",
+          "start": 0.86,
+          "end": 1.26,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.26,
+          "end": 1.6,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 5,
+          "text": "straightens",
+          "start": 1.6,
+          "end": 2.16,
+          "prob": 0.929
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 6,
+          "text": "my",
+          "start": 2.16,
+          "end": 2.32,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c163-st03-s01",
+          "word": 7,
+          "text": "collar",
+          "start": 2.32,
+          "end": 2.7,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1349,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s02",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Listo?",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S02_PAPA_98509057297b.mp3",
+      "original_duration": 0.971,
+      "trim_start": 0.0,
+      "trim_end": 0.74,
+      "duration": 0.74,
+      "offset": 21.26,
+      "words": [
+        {
+          "sentence": "c163-st03-s02",
+          "word": 0,
+          "text": "Listo",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.735
+        }
+      ]
+    },
+    {
+      "order": 1350,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s03",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he asks.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S03_ROBERTO_7308756df2cb.mp3",
+      "original_duration": 1.531,
+      "trim_start": 0.0,
+      "trim_end": 1.0,
+      "duration": 1.0,
+      "offset": 22.0,
+      "words": [
+        {
+          "sentence": "c163-st03-s03",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.707
+        },
+        {
+          "sentence": "c163-st03-s03",
+          "word": 1,
+          "text": "asks",
+          "start": 0.42,
+          "end": 0.84,
+          "prob": 0.972
+        }
+      ]
+    },
+    {
+      "order": 1351,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s04",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Ready,",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S04_ROBERTO_899833071f7d.mp3",
+      "original_duration": 0.891,
+      "trim_start": 0.0,
+      "trim_end": 0.68,
+      "duration": 0.68,
+      "offset": 23.0,
+      "words": [
+        {
+          "sentence": "c163-st03-s04",
+          "word": 0,
+          "text": "Ready",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.893
+        }
+      ]
+    },
+    {
+      "order": 1352,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s05",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S05_ROBERTO_4a258e7398f5.mp3",
+      "original_duration": 1.331,
+      "trim_start": 0.0,
+      "trim_end": 0.9,
+      "duration": 0.9,
+      "offset": 23.68,
+      "words": [
+        {
+          "sentence": "c163-st03-s05",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.709
+        },
+        {
+          "sentence": "c163-st03-s05",
+          "word": 1,
+          "text": "say",
+          "start": 0.42,
+          "end": 0.74,
+          "prob": 0.87
+        }
+      ]
+    },
+    {
+      "order": 1353,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s06",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "Recuerda, Roberto,",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S06_PAPA_25cea619dd8f.mp3",
+      "original_duration": 1.811,
+      "trim_start": 0.0,
+      "trim_end": 1.46,
+      "duration": 1.46,
+      "offset": 24.58,
+      "words": [
+        {
+          "sentence": "c163-st03-s06",
+          "word": 0,
+          "text": "Recuerda",
+          "start": 0.0,
+          "end": 0.92,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c163-st03-s06",
+          "word": 1,
+          "text": "Roberto",
+          "start": 0.98,
+          "end": 1.3,
+          "prob": 0.941
+        }
+      ]
+    },
+    {
+      "order": 1354,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s07",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "he says,",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S07_ROBERTO_551eaa6ffb65.mp3",
+      "original_duration": 0.891,
+      "trim_start": 0.0,
+      "trim_end": 0.68,
+      "duration": 0.68,
+      "offset": 26.04,
+      "words": [
+        {
+          "sentence": "c163-st03-s07",
+          "word": 0,
+          "text": "he",
+          "start": 0.0,
+          "end": 0.3,
+          "prob": 0.289
+        },
+        {
+          "sentence": "c163-st03-s07",
+          "word": 1,
+          "text": "says",
+          "start": 0.3,
+          "end": 0.52,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1355,
+      "chapter": 163,
+      "sentence_id": "c163-st03-s08",
+      "paragraph_id": "c163-st03",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "papa",
+      "speaker": "Papá (Mr. Alvarez)",
+      "voice": "Charon",
+      "kind": "dialogue",
+      "text": "tu eres el futuro.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST03-S08_PAPA_868a5a2af0f4.mp3",
+      "original_duration": 2.491,
+      "trim_start": 0.0,
+      "trim_end": 2.14,
+      "duration": 2.14,
+      "offset": 26.72,
+      "words": [
+        {
+          "sentence": "c163-st03-s08",
+          "word": 0,
+          "text": "tu",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.105
+        },
+        {
+          "sentence": "c163-st03-s08",
+          "word": 1,
+          "text": "eres",
+          "start": 0.52,
+          "end": 0.92,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c163-st03-s08",
+          "word": 2,
+          "text": "el",
+          "start": 0.92,
+          "end": 1.44,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c163-st03-s08",
+          "word": 3,
+          "text": "futuro",
+          "start": 1.44,
+          "end": 1.98,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1356,
+      "chapter": 163,
+      "sentence_id": "c163-st04-s01",
+      "paragraph_id": "c163-st04",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I want to believe him, and part of me does.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST04-S01_ROBERTO_9221c22193ac.mp3",
+      "original_duration": 3.331,
+      "trim_start": 0.0,
+      "trim_end": 3.08,
+      "duration": 3.08,
+      "offset": 28.86,
+      "words": [
+        {
+          "sentence": "c163-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.816
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 1,
+          "text": "want",
+          "start": 0.36,
+          "end": 0.62,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 2,
+          "text": "to",
+          "start": 0.62,
+          "end": 0.84,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 3,
+          "text": "believe",
+          "start": 0.84,
+          "end": 1.16,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 4,
+          "text": "him",
+          "start": 1.16,
+          "end": 1.56,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 5,
+          "text": "and",
+          "start": 1.84,
+          "end": 2.04,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 6,
+          "text": "part",
+          "start": 2.04,
+          "end": 2.32,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 7,
+          "text": "of",
+          "start": 2.32,
+          "end": 2.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 8,
+          "text": "me",
+          "start": 2.52,
+          "end": 2.68,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c163-st04-s01",
+          "word": 9,
+          "text": "does",
+          "start": 2.68,
+          "end": 2.92,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "order": 1357,
+      "chapter": 163,
+      "sentence_id": "c163-st05-s01",
+      "paragraph_id": "c163-st05",
+      "scene_ids": [
+        "p227"
+      ],
+      "pages": [
+        227
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But there is also the part of me with a tight chest and a sour stomach, worrying if I am enough to change the things that need to be fixed.",
+      "src": "audio/clips/SOLT_C163_V02_C163-ST05-S01_ROBERTO_44fe71f04be4.mp3",
+      "original_duration": 9.411,
+      "trim_start": 0.0,
+      "trim_end": 9.36,
+      "duration": 9.36,
+      "offset": 31.94,
+      "words": [
+        {
+          "sentence": "c163-st05-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.7
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 1,
+          "text": "there",
+          "start": 0.36,
+          "end": 0.52,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 2,
+          "text": "is",
+          "start": 0.52,
+          "end": 0.68,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 3,
+          "text": "also",
+          "start": 0.68,
+          "end": 1.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.06,
+          "end": 1.22,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 5,
+          "text": "part",
+          "start": 1.22,
+          "end": 1.44,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 6,
+          "text": "of",
+          "start": 1.44,
+          "end": 1.62,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 7,
+          "text": "me",
+          "start": 1.62,
+          "end": 1.8,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 8,
+          "text": "with",
+          "start": 1.8,
+          "end": 2.1,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 9,
+          "text": "a",
+          "start": 2.1,
+          "end": 2.26,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 10,
+          "text": "tight",
+          "start": 2.26,
+          "end": 2.66,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 11,
+          "text": "chest",
+          "start": 2.66,
+          "end": 3.1,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 12,
+          "text": "and",
+          "start": 3.1,
+          "end": 3.48,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 13,
+          "text": "a",
+          "start": 3.48,
+          "end": 3.6,
+          "prob": 0.937
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 14,
+          "text": "sour",
+          "start": 3.6,
+          "end": 3.92,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 15,
+          "text": "stomach",
+          "start": 3.92,
+          "end": 4.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 16,
+          "text": "worrying",
+          "start": 4.98,
+          "end": 5.4,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 17,
+          "text": "if",
+          "start": 5.4,
+          "end": 5.82,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 18,
+          "text": "I",
+          "start": 5.82,
+          "end": 6.0,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 19,
+          "text": "am",
+          "start": 6.0,
+          "end": 6.16,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 20,
+          "text": "enough",
+          "start": 6.16,
+          "end": 6.54,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 21,
+          "text": "to",
+          "start": 6.54,
+          "end": 6.94,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 22,
+          "text": "change",
+          "start": 6.94,
+          "end": 7.3,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 23,
+          "text": "the",
+          "start": 7.3,
+          "end": 7.52,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 24,
+          "text": "things",
+          "start": 7.52,
+          "end": 7.94,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 25,
+          "text": "that",
+          "start": 7.94,
+          "end": 8.14,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 26,
+          "text": "need",
+          "start": 8.14,
+          "end": 8.48,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 27,
+          "text": "to",
+          "start": 8.48,
+          "end": 8.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 28,
+          "text": "be",
+          "start": 8.7,
+          "end": 8.82,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c163-st05-s01",
+          "word": 29,
+          "text": "fixed",
+          "start": 8.82,
+          "end": 9.2,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

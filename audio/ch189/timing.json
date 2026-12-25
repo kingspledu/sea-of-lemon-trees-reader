@@ -1,0 +1,1273 @@
+{
+  "chapter": 189,
+  "title": "THE REPORTERS COME BACK",
+  "duration": 38.3,
+  "timing_coverage": 0.981,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1541,
+      "chapter": 189,
+      "sentence_id": "c189-st01-s01",
+      "paragraph_id": "c189-st01",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE REPORTERS COME BACK with their lights and cameras that go Whir!",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST01-S01_ROBERTO_5751dca53025.mp3",
+      "original_duration": 4.691,
+      "trim_start": 0.0,
+      "trim_end": 4.38,
+      "duration": 4.38,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c189-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 1,
+          "text": "REPORTERS",
+          "start": 0.38,
+          "end": 1.1,
+          "prob": 0.515
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 2,
+          "text": "COME",
+          "start": 1.1,
+          "end": 1.24,
+          "prob": 0.902
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 3,
+          "text": "BACK",
+          "start": 1.24,
+          "end": 1.58,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 4,
+          "text": "with",
+          "start": 1.58,
+          "end": 1.84,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 5,
+          "text": "their",
+          "start": 1.84,
+          "end": 2.02,
+          "prob": 0.317
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 6,
+          "text": "lights",
+          "start": 2.02,
+          "end": 2.32,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 7,
+          "text": "and",
+          "start": 2.32,
+          "end": 2.6,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 8,
+          "text": "cameras",
+          "start": 2.6,
+          "end": 3.12,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 9,
+          "text": "that",
+          "start": 3.12,
+          "end": 3.4,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 10,
+          "text": "go",
+          "start": 3.4,
+          "end": 3.66,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c189-st01-s01",
+          "word": 11,
+          "text": "Whir",
+          "start": 3.66,
+          "end": 4.22,
+          "prob": 0.074
+        }
+      ]
+    },
+    {
+      "order": 1542,
+      "chapter": 189,
+      "sentence_id": "c189-st01-s02",
+      "paragraph_id": "c189-st01",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Flash!",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST01-S02_ROBERTO_b20bb7ba06ae.mp3",
+      "original_duration": 1.091,
+      "trim_start": 0.0,
+      "trim_end": 0.78,
+      "duration": 0.78,
+      "offset": 4.38,
+      "words": [
+        {
+          "sentence": "c189-st01-s02",
+          "word": 0,
+          "text": "Flash",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.761
+        }
+      ]
+    },
+    {
+      "order": 1543,
+      "chapter": 189,
+      "sentence_id": "c189-st01-s03",
+      "paragraph_id": "c189-st01",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Bang!",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST01-S03_ROBERTO_470e7a4034a9.mp3",
+      "original_duration": 1.451,
+      "trim_start": 0.0,
+      "trim_end": 0.82,
+      "duration": 0.82,
+      "offset": 5.16,
+      "words": [
+        {
+          "sentence": "c189-st01-s03",
+          "word": 0,
+          "text": "Bang",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.647
+        }
+      ]
+    },
+    {
+      "order": 1544,
+      "chapter": 189,
+      "sentence_id": "c189-st01-s04",
+      "paragraph_id": "c189-st01",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Pop!",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST01-S04_ROBERTO_acf10e36b0b0.mp3",
+      "original_duration": 0.811,
+      "trim_start": 0.0,
+      "trim_end": 0.58,
+      "duration": 0.58,
+      "offset": 5.98,
+      "words": [
+        {
+          "sentence": "c189-st01-s04",
+          "word": 0,
+          "text": "Pop",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.17
+        }
+      ]
+    },
+    {
+      "order": 1545,
+      "chapter": 189,
+      "sentence_id": "c189-st02-s01",
+      "paragraph_id": "c189-st02",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I recognize the one whose words were a punch to my gut.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST02-S01_ROBERTO_30c4bbb241a8.mp3",
+      "original_duration": 4.091,
+      "trim_start": 0.0,
+      "trim_end": 3.86,
+      "duration": 3.86,
+      "offset": 6.56,
+      "words": [
+        {
+          "sentence": "c189-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.698
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 1,
+          "text": "recognize",
+          "start": 0.38,
+          "end": 0.92,
+          "prob": 0.88
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.92,
+          "end": 1.28,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 3,
+          "text": "one",
+          "start": 1.28,
+          "end": 1.46,
+          "prob": 0.871
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 4,
+          "text": "whose",
+          "start": 1.46,
+          "end": 1.74,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 5,
+          "text": "words",
+          "start": 1.74,
+          "end": 2.08,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 6,
+          "text": "were",
+          "start": 2.08,
+          "end": 2.38,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 7,
+          "text": "a",
+          "start": 2.38,
+          "end": 2.5,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 8,
+          "text": "punch",
+          "start": 2.5,
+          "end": 2.92,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 9,
+          "text": "to",
+          "start": 2.92,
+          "end": 3.18,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 10,
+          "text": "my",
+          "start": 3.18,
+          "end": 3.32,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c189-st02-s01",
+          "word": 11,
+          "text": "gut",
+          "start": 3.32,
+          "end": 3.7,
+          "prob": 0.717
+        }
+      ]
+    },
+    {
+      "order": 1546,
+      "chapter": 189,
+      "sentence_id": "c189-st03-s01",
+      "paragraph_id": "c189-st03",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "When he asks me,",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST03-S01_ROBERTO_308241e1418b.mp3",
+      "original_duration": 1.531,
+      "trim_start": 0.0,
+      "trim_end": 1.48,
+      "duration": 1.48,
+      "offset": 10.42,
+      "words": [
+        {
+          "sentence": "c189-st03-s01",
+          "word": 0,
+          "text": "When",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.368
+        },
+        {
+          "sentence": "c189-st03-s01",
+          "word": 1,
+          "text": "he",
+          "start": 0.42,
+          "end": 0.6,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c189-st03-s01",
+          "word": 2,
+          "text": "asks",
+          "start": 0.6,
+          "end": 1.02,
+          "prob": 0.56
+        },
+        {
+          "sentence": "c189-st03-s01",
+          "word": 3,
+          "text": "me",
+          "start": 1.02,
+          "end": 1.32,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 1547,
+      "chapter": 189,
+      "sentence_id": "c189-st03-s02",
+      "paragraph_id": "c189-st03",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "reporter_1",
+      "speaker": "Newspaper Reporter",
+      "voice": "Sadachbia",
+      "kind": "dialogue",
+      "text": "What does it feel like to win your case?",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST03-S02_REPORTER_1_556eb9841a02.mp3",
+      "original_duration": 2.531,
+      "trim_start": 0.0,
+      "trim_end": 2.28,
+      "duration": 2.28,
+      "offset": 11.9,
+      "words": [
+        {
+          "sentence": "c189-st03-s02",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.736
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 1,
+          "text": "does",
+          "start": 0.4,
+          "end": 0.56,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 2,
+          "text": "it",
+          "start": 0.56,
+          "end": 0.64,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 3,
+          "text": "feel",
+          "start": 0.64,
+          "end": 0.9,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 4,
+          "text": "like",
+          "start": 0.9,
+          "end": 1.22,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 5,
+          "text": "to",
+          "start": 1.22,
+          "end": 1.44,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 6,
+          "text": "win",
+          "start": 1.44,
+          "end": 1.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 7,
+          "text": "your",
+          "start": 1.62,
+          "end": 1.82,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c189-st03-s02",
+          "word": 8,
+          "text": "case",
+          "start": 1.82,
+          "end": 2.12,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1548,
+      "chapter": 189,
+      "sentence_id": "c189-st03-s03",
+      "paragraph_id": "c189-st03",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "reporter_1",
+      "speaker": "Newspaper Reporter",
+      "voice": "Sadachbia",
+      "kind": "dialogue",
+      "text": "Are you happy?",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST03-S03_REPORTER_1_924c69c38fdb.mp3",
+      "original_duration": 1.251,
+      "trim_start": 0.0,
+      "trim_end": 1.1,
+      "duration": 1.1,
+      "offset": 14.18,
+      "words": [
+        {
+          "sentence": "c189-st03-s03",
+          "word": 0,
+          "text": "Are",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.829
+        },
+        {
+          "sentence": "c189-st03-s03",
+          "word": 1,
+          "text": "you",
+          "start": 0.38,
+          "end": 0.52,
+          "prob": 0.63
+        },
+        {
+          "sentence": "c189-st03-s03",
+          "word": 2,
+          "text": "happy",
+          "start": 0.52,
+          "end": 0.94,
+          "prob": 0.965
+        }
+      ]
+    },
+    {
+      "order": 1549,
+      "chapter": 189,
+      "sentence_id": "c189-st04-s01",
+      "paragraph_id": "c189-st04",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I want to say, Maybe.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST04-S01_ROBERTO_a7bcb0d2eca6.mp3",
+      "original_duration": 2.251,
+      "trim_start": 0.0,
+      "trim_end": 2.06,
+      "duration": 2.06,
+      "offset": 15.28,
+      "words": [
+        {
+          "sentence": "c189-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.712
+        },
+        {
+          "sentence": "c189-st04-s01",
+          "word": 1,
+          "text": "want",
+          "start": 0.4,
+          "end": 0.56,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c189-st04-s01",
+          "word": 2,
+          "text": "to",
+          "start": 0.56,
+          "end": 0.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c189-st04-s01",
+          "word": 3,
+          "text": "say",
+          "start": 0.74,
+          "end": 1.04,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c189-st04-s01",
+          "word": 4,
+          "text": "Maybe",
+          "start": 1.44,
+          "end": 1.9,
+          "prob": 0.036
+        }
+      ]
+    },
+    {
+      "order": 1550,
+      "chapter": 189,
+      "sentence_id": "c189-st04-s02",
+      "paragraph_id": "c189-st04",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Depends.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST04-S02_ROBERTO_d522cc0c8af4.mp3",
+      "original_duration": 1.211,
+      "trim_start": 0.0,
+      "trim_end": 0.98,
+      "duration": 0.98,
+      "offset": 17.34,
+      "words": [
+        {
+          "sentence": "c189-st04-s02",
+          "word": 0,
+          "text": "Depends",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.759
+        }
+      ]
+    },
+    {
+      "order": 1551,
+      "chapter": 189,
+      "sentence_id": "c189-st04-s03",
+      "paragraph_id": "c189-st04",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Probably not.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST04-S03_ROBERTO_df7c8c957abb.mp3",
+      "original_duration": 1.491,
+      "trim_start": 0.0,
+      "trim_end": 1.26,
+      "duration": 1.26,
+      "offset": 18.32,
+      "words": [
+        {
+          "sentence": "c189-st04-s03",
+          "word": 0,
+          "text": "Probably",
+          "start": 0.0,
+          "end": 0.74,
+          "prob": 0.617
+        },
+        {
+          "sentence": "c189-st04-s03",
+          "word": 1,
+          "text": "not",
+          "start": 0.74,
+          "end": 1.1,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 1552,
+      "chapter": 189,
+      "sentence_id": "c189-st04-s04",
+      "paragraph_id": "c189-st04",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But instead, I say,",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST04-S04_ROBERTO_21795e646c2e.mp3",
+      "original_duration": 2.691,
+      "trim_start": 0.0,
+      "trim_end": 2.26,
+      "duration": 2.26,
+      "offset": 19.58,
+      "words": [
+        {
+          "sentence": "c189-st04-s04",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.462
+        },
+        {
+          "sentence": "c189-st04-s04",
+          "word": 1,
+          "text": "instead",
+          "start": 0.42,
+          "end": 1.08,
+          "prob": 0.947
+        },
+        {
+          "sentence": "c189-st04-s04",
+          "word": 2,
+          "text": "I",
+          "start": 1.6,
+          "end": 1.74,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c189-st04-s04",
+          "word": 3,
+          "text": "say",
+          "start": 1.74,
+          "end": 2.1,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "order": 1553,
+      "chapter": 189,
+      "sentence_id": "c189-st04-s05",
+      "paragraph_id": "c189-st04",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "Yes, sir, I am very happy that we can go back to school.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST04-S05_ROBERTO_eb8b7afdb206.mp3",
+      "original_duration": 4.651,
+      "trim_start": 0.0,
+      "trim_end": 4.38,
+      "duration": 4.38,
+      "offset": 21.84,
+      "words": [
+        {
+          "sentence": "c189-st04-s05",
+          "word": 0,
+          "text": "Yes",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 1,
+          "text": "sir",
+          "start": 0.74,
+          "end": 0.94,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 2,
+          "text": "I",
+          "start": 1.38,
+          "end": 1.5,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 3,
+          "text": "am",
+          "start": 1.5,
+          "end": 1.66,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 4,
+          "text": "very",
+          "start": 1.66,
+          "end": 2.04,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 5,
+          "text": "happy",
+          "start": 2.04,
+          "end": 2.62,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 6,
+          "text": "that",
+          "start": 2.62,
+          "end": 2.92,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 7,
+          "text": "we",
+          "start": 2.92,
+          "end": 3.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 8,
+          "text": "can",
+          "start": 3.12,
+          "end": 3.28,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 9,
+          "text": "go",
+          "start": 3.28,
+          "end": 3.42,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 10,
+          "text": "back",
+          "start": 3.42,
+          "end": 3.64,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 11,
+          "text": "to",
+          "start": 3.64,
+          "end": 3.84,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c189-st04-s05",
+          "word": 12,
+          "text": "school",
+          "start": 3.84,
+          "end": 4.22,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 1554,
+      "chapter": 189,
+      "sentence_id": "c189-st05-s01",
+      "paragraph_id": "c189-st05",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And it is true.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST05-S01_ROBERTO_ed1a72c90b79.mp3",
+      "original_duration": 1.651,
+      "trim_start": 0.0,
+      "trim_end": 1.36,
+      "duration": 1.36,
+      "offset": 26.22,
+      "words": [
+        {
+          "sentence": "c189-st05-s01",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.366
+        },
+        {
+          "sentence": "c189-st05-s01",
+          "word": 1,
+          "text": "it",
+          "start": 0.52,
+          "end": 0.76,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c189-st05-s01",
+          "word": 2,
+          "text": "is",
+          "start": 0.76,
+          "end": 0.92,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c189-st05-s01",
+          "word": 3,
+          "text": "true",
+          "start": 0.92,
+          "end": 1.2,
+          "prob": 0.973
+        }
+      ]
+    },
+    {
+      "order": 1555,
+      "chapter": 189,
+      "sentence_id": "c189-st06-s01",
+      "paragraph_id": "c189-st06",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I am happy.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST06-S01_ROBERTO_6a4cb427e750.mp3",
+      "original_duration": 1.291,
+      "trim_start": 0.0,
+      "trim_end": 1.02,
+      "duration": 1.02,
+      "offset": 27.58,
+      "words": [
+        {
+          "sentence": "c189-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c189-st06-s01",
+          "word": 1,
+          "text": "am",
+          "start": 0.36,
+          "end": 0.46,
+          "prob": 0.06
+        },
+        {
+          "sentence": "c189-st06-s01",
+          "word": 2,
+          "text": "happy",
+          "start": 0.46,
+          "end": 0.86,
+          "prob": 0.923
+        }
+      ]
+    },
+    {
+      "order": 1556,
+      "chapter": 189,
+      "sentence_id": "c189-st07-s01",
+      "paragraph_id": "c189-st07",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But that happiness does not bring David back.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST07-S01_ROBERTO_1ab158af6443.mp3",
+      "original_duration": 3.371,
+      "trim_start": 0.0,
+      "trim_end": 2.96,
+      "duration": 2.96,
+      "offset": 28.6,
+      "words": [
+        {
+          "sentence": "c189-st07-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.722
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 1,
+          "text": "that",
+          "start": 0.4,
+          "end": 0.76,
+          "prob": 0.698
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 2,
+          "text": "happiness",
+          "start": 0.76,
+          "end": 1.3,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 3,
+          "text": "does",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 4,
+          "text": "not",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 5,
+          "text": "bring",
+          "start": 1.8,
+          "end": 2.02,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 6,
+          "text": "David",
+          "start": 2.02,
+          "end": 2.46,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c189-st07-s01",
+          "word": 7,
+          "text": "back",
+          "start": 2.46,
+          "end": 2.8,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1557,
+      "chapter": 189,
+      "sentence_id": "c189-st08-s01",
+      "paragraph_id": "c189-st08",
+      "scene_ids": [
+        "p265"
+      ],
+      "pages": [
+        265
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "And even though it is hard, I have learned how to hold two opposite things in my heart at the same time.",
+      "src": "audio/clips/SOLT_C189_V02_C189-ST08-S01_ROBERTO_6cbbd5fb60fc.mp3",
+      "original_duration": 6.851,
+      "trim_start": 0.0,
+      "trim_end": 6.74,
+      "duration": 6.74,
+      "offset": 31.56,
+      "words": [
+        {
+          "sentence": "c189-st08-s01",
+          "word": 0,
+          "text": "And",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.584
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 1,
+          "text": "even",
+          "start": 0.46,
+          "end": 0.9,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 2,
+          "text": "though",
+          "start": 0.9,
+          "end": 1.14,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 3,
+          "text": "it",
+          "start": 1.14,
+          "end": 1.32,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 4,
+          "text": "is",
+          "start": 1.32,
+          "end": 1.58,
+          "prob": 0.92
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 5,
+          "text": "hard",
+          "start": 1.58,
+          "end": 2.0,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 6,
+          "text": "I",
+          "start": 2.6,
+          "end": 2.74,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 7,
+          "text": "have",
+          "start": 2.74,
+          "end": 2.88,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 8,
+          "text": "learned",
+          "start": 2.88,
+          "end": 3.08,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 9,
+          "text": "how",
+          "start": 3.08,
+          "end": 3.34,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 10,
+          "text": "to",
+          "start": 3.34,
+          "end": 3.44,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 11,
+          "text": "hold",
+          "start": 3.44,
+          "end": 3.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 12,
+          "text": "two",
+          "start": 3.64,
+          "end": 4.08,
+          "prob": 0.138
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 13,
+          "text": "opposite",
+          "start": 4.08,
+          "end": 4.72,
+          "prob": 0.898
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 14,
+          "text": "things",
+          "start": 4.72,
+          "end": 5.24,
+          "prob": 0.368
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 15,
+          "text": "in",
+          "start": 5.24,
+          "end": 5.28,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 16,
+          "text": "my",
+          "start": 5.28,
+          "end": 5.42,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 17,
+          "text": "heart",
+          "start": 5.42,
+          "end": 5.7,
+          "prob": 0.856
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 18,
+          "text": "at",
+          "start": 5.7,
+          "end": 5.86,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 19,
+          "text": "the",
+          "start": 5.86,
+          "end": 6.0,
+          "prob": 0.195
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 20,
+          "text": "same",
+          "start": 6.0,
+          "end": 6.18,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c189-st08-s01",
+          "word": 21,
+          "text": "time",
+          "start": 6.18,
+          "end": 6.58,
+          "prob": 0.993
+        }
+      ]
+    }
+  ]
+}

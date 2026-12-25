@@ -1,0 +1,1257 @@
+{
+  "chapter": 154,
+  "title": "WHIR!",
+  "duration": 44.08,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1267,
+      "chapter": 154,
+      "sentence_id": "c154-st01-s01",
+      "paragraph_id": "c154-st01",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHIR!",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST01-S01_ROBERTO_05a6680207f0.mp3",
+      "original_duration": 1.171,
+      "trim_start": 0.0,
+      "trim_end": 0.86,
+      "duration": 0.86,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c154-st01-s01",
+          "word": 0,
+          "text": "WHIR",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.062
+        }
+      ]
+    },
+    {
+      "order": 1268,
+      "chapter": 154,
+      "sentence_id": "c154-st01-s02",
+      "paragraph_id": "c154-st01",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Flash!",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST01-S02_ROBERTO_5025274f43d8.mp3",
+      "original_duration": 1.011,
+      "trim_start": 0.0,
+      "trim_end": 0.74,
+      "duration": 0.74,
+      "offset": 0.86,
+      "words": [
+        {
+          "sentence": "c154-st01-s02",
+          "word": 0,
+          "text": "Flash",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.879
+        }
+      ]
+    },
+    {
+      "order": 1269,
+      "chapter": 154,
+      "sentence_id": "c154-st01-s03",
+      "paragraph_id": "c154-st01",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Bang!",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST01-S03_ROBERTO_3a7553cc6f1e.mp3",
+      "original_duration": 1.411,
+      "trim_start": 0.0,
+      "trim_end": 0.92,
+      "duration": 0.92,
+      "offset": 1.6,
+      "words": [
+        {
+          "sentence": "c154-st01-s03",
+          "word": 0,
+          "text": "Bang",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.398
+        }
+      ]
+    },
+    {
+      "order": 1270,
+      "chapter": 154,
+      "sentence_id": "c154-st01-s04",
+      "paragraph_id": "c154-st01",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Pop!",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST01-S04_ROBERTO_897cd56f68eb.mp3",
+      "original_duration": 1.291,
+      "trim_start": 0.0,
+      "trim_end": 0.64,
+      "duration": 0.64,
+      "offset": 2.52,
+      "words": [
+        {
+          "sentence": "c154-st01-s04",
+          "word": 0,
+          "text": "Pop",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.455
+        }
+      ]
+    },
+    {
+      "order": 1271,
+      "chapter": 154,
+      "sentence_id": "c154-st02-s01",
+      "paragraph_id": "c154-st02",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "A man’s polished black dress shoe twists and crunches a spent light bulb into a thousand tiny pieces.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST02-S01_ROBERTO_7155c030650d.mp3",
+      "original_duration": 8.011,
+      "trim_start": 0.0,
+      "trim_end": 7.72,
+      "duration": 7.72,
+      "offset": 3.16,
+      "words": [
+        {
+          "sentence": "c154-st02-s01",
+          "word": 0,
+          "text": "A",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.775
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 1,
+          "text": "man’s",
+          "start": 0.34,
+          "end": 0.92,
+          "prob": 0.451
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 2,
+          "text": "polished",
+          "start": 0.92,
+          "end": 1.42,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 3,
+          "text": "black",
+          "start": 1.42,
+          "end": 1.84,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 4,
+          "text": "dress",
+          "start": 1.84,
+          "end": 2.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 5,
+          "text": "shoe",
+          "start": 2.2,
+          "end": 2.58,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 6,
+          "text": "twists",
+          "start": 2.58,
+          "end": 3.38,
+          "prob": 0.248
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.38,
+          "end": 3.58,
+          "prob": 0.881
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 8,
+          "text": "crunches",
+          "start": 3.58,
+          "end": 4.34,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 9,
+          "text": "a",
+          "start": 4.34,
+          "end": 4.48,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 10,
+          "text": "spent",
+          "start": 4.48,
+          "end": 4.8,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 11,
+          "text": "light",
+          "start": 4.8,
+          "end": 5.16,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 12,
+          "text": "bulb",
+          "start": 5.16,
+          "end": 5.42,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 13,
+          "text": "into",
+          "start": 5.42,
+          "end": 5.82,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 14,
+          "text": "a",
+          "start": 5.82,
+          "end": 6.0,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 15,
+          "text": "thousand",
+          "start": 6.0,
+          "end": 6.64,
+          "prob": 0.458
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 16,
+          "text": "tiny",
+          "start": 6.64,
+          "end": 7.06,
+          "prob": 0.329
+        },
+        {
+          "sentence": "c154-st02-s01",
+          "word": 17,
+          "text": "pieces",
+          "start": 7.06,
+          "end": 7.56,
+          "prob": 0.952
+        }
+      ]
+    },
+    {
+      "order": 1272,
+      "chapter": 154,
+      "sentence_id": "c154-st03-s01",
+      "paragraph_id": "c154-st03",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My smile is stretched, and my cheeks ache from the mask I am wearing.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST03-S01_ROBERTO_fa974105db52.mp3",
+      "original_duration": 5.331,
+      "trim_start": 0.0,
+      "trim_end": 5.12,
+      "duration": 5.12,
+      "offset": 10.88,
+      "words": [
+        {
+          "sentence": "c154-st03-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.685
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 1,
+          "text": "smile",
+          "start": 0.42,
+          "end": 0.96,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 2,
+          "text": "is",
+          "start": 0.96,
+          "end": 1.3,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 3,
+          "text": "stretched",
+          "start": 1.3,
+          "end": 1.92,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 4,
+          "text": "and",
+          "start": 2.16,
+          "end": 2.36,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 5,
+          "text": "my",
+          "start": 2.36,
+          "end": 2.52,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 6,
+          "text": "cheeks",
+          "start": 2.52,
+          "end": 2.98,
+          "prob": 0.325
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 7,
+          "text": "ache",
+          "start": 2.98,
+          "end": 3.36,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 8,
+          "text": "from",
+          "start": 3.36,
+          "end": 3.62,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.62,
+          "end": 3.8,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 10,
+          "text": "mask",
+          "start": 3.8,
+          "end": 4.18,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 11,
+          "text": "I",
+          "start": 4.18,
+          "end": 4.48,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 12,
+          "text": "am",
+          "start": 4.48,
+          "end": 4.64,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c154-st03-s01",
+          "word": 13,
+          "text": "wearing",
+          "start": 4.64,
+          "end": 4.96,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1273,
+      "chapter": 154,
+      "sentence_id": "c154-st03-s02",
+      "paragraph_id": "c154-st03",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I answer questions like",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST03-S02_ROBERTO_b7429f3a04b7.mp3",
+      "original_duration": 2.051,
+      "trim_start": 0.0,
+      "trim_end": 1.9,
+      "duration": 1.9,
+      "offset": 16.0,
+      "words": [
+        {
+          "sentence": "c154-st03-s02",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.706
+        },
+        {
+          "sentence": "c154-st03-s02",
+          "word": 1,
+          "text": "answer",
+          "start": 0.44,
+          "end": 0.72,
+          "prob": 0.889
+        },
+        {
+          "sentence": "c154-st03-s02",
+          "word": 2,
+          "text": "questions",
+          "start": 0.72,
+          "end": 1.28,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c154-st03-s02",
+          "word": 3,
+          "text": "like",
+          "start": 1.28,
+          "end": 1.74,
+          "prob": 0.975
+        }
+      ]
+    },
+    {
+      "order": 1274,
+      "chapter": 154,
+      "sentence_id": "c154-st03-s03",
+      "paragraph_id": "c154-st03",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "reporter_1",
+      "speaker": "Newspaper Reporter",
+      "voice": "Sadachbia",
+      "kind": "dialogue",
+      "text": "Why are you boycotting your school?",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST03-S03_REPORTER_1_b5f411550907.mp3",
+      "original_duration": 2.211,
+      "trim_start": 0.0,
+      "trim_end": 1.96,
+      "duration": 1.96,
+      "offset": 17.9,
+      "words": [
+        {
+          "sentence": "c154-st03-s03",
+          "word": 0,
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.738
+        },
+        {
+          "sentence": "c154-st03-s03",
+          "word": 1,
+          "text": "are",
+          "start": 0.42,
+          "end": 0.52,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c154-st03-s03",
+          "word": 2,
+          "text": "you",
+          "start": 0.52,
+          "end": 0.66,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c154-st03-s03",
+          "word": 3,
+          "text": "boycotting",
+          "start": 0.66,
+          "end": 1.36,
+          "prob": 0.708
+        },
+        {
+          "sentence": "c154-st03-s03",
+          "word": 4,
+          "text": "your",
+          "start": 1.36,
+          "end": 1.46,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c154-st03-s03",
+          "word": 5,
+          "text": "school",
+          "start": 1.46,
+          "end": 1.8,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1275,
+      "chapter": 154,
+      "sentence_id": "c154-st03-s04",
+      "paragraph_id": "c154-st03",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "reporter_1",
+      "speaker": "Newspaper Reporter",
+      "voice": "Sadachbia",
+      "kind": "dialogue",
+      "text": "Do you really think you can win your case?",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST03-S04_REPORTER_1_d6ae8f89bb02.mp3",
+      "original_duration": 2.851,
+      "trim_start": 0.0,
+      "trim_end": 2.62,
+      "duration": 2.62,
+      "offset": 19.86,
+      "words": [
+        {
+          "sentence": "c154-st03-s04",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 1,
+          "text": "you",
+          "start": 0.34,
+          "end": 0.52,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 2,
+          "text": "really",
+          "start": 0.52,
+          "end": 1.0,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 3,
+          "text": "think",
+          "start": 1.0,
+          "end": 1.32,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 4,
+          "text": "you",
+          "start": 1.32,
+          "end": 1.54,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 5,
+          "text": "can",
+          "start": 1.54,
+          "end": 1.7,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 6,
+          "text": "win",
+          "start": 1.7,
+          "end": 1.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 7,
+          "text": "your",
+          "start": 1.92,
+          "end": 2.14,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c154-st03-s04",
+          "word": 8,
+          "text": "case",
+          "start": 2.14,
+          "end": 2.46,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1276,
+      "chapter": 154,
+      "sentence_id": "c154-st04-s01",
+      "paragraph_id": "c154-st04",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Some days, I am a stranger in my own body.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST04-S01_ROBERTO_35468a9db7c6.mp3",
+      "original_duration": 3.891,
+      "trim_start": 0.0,
+      "trim_end": 3.56,
+      "duration": 3.56,
+      "offset": 22.48,
+      "words": [
+        {
+          "sentence": "c154-st04-s01",
+          "word": 0,
+          "text": "Some",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.424
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 1,
+          "text": "days",
+          "start": 0.52,
+          "end": 0.8,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.2,
+          "end": 1.4,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 3,
+          "text": "am",
+          "start": 1.4,
+          "end": 1.54,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 4,
+          "text": "a",
+          "start": 1.54,
+          "end": 1.7,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 5,
+          "text": "stranger",
+          "start": 1.7,
+          "end": 2.3,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 6,
+          "text": "in",
+          "start": 2.3,
+          "end": 2.52,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 7,
+          "text": "my",
+          "start": 2.52,
+          "end": 2.66,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 8,
+          "text": "own",
+          "start": 2.66,
+          "end": 2.86,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c154-st04-s01",
+          "word": 9,
+          "text": "body",
+          "start": 2.86,
+          "end": 3.4,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1277,
+      "chapter": 154,
+      "sentence_id": "c154-st04-s02",
+      "paragraph_id": "c154-st04",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Especially since David is not standing next to me anymore.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST04-S02_ROBERTO_1235b1237b23.mp3",
+      "original_duration": 4.011,
+      "trim_start": 0.0,
+      "trim_end": 3.84,
+      "duration": 3.84,
+      "offset": 26.04,
+      "words": [
+        {
+          "sentence": "c154-st04-s02",
+          "word": 0,
+          "text": "Especially",
+          "start": 0.0,
+          "end": 0.94,
+          "prob": 0.402
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 1,
+          "text": "since",
+          "start": 0.94,
+          "end": 1.3,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 2,
+          "text": "David",
+          "start": 1.3,
+          "end": 1.68,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 3,
+          "text": "is",
+          "start": 1.68,
+          "end": 1.92,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 4,
+          "text": "not",
+          "start": 1.92,
+          "end": 2.08,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 5,
+          "text": "standing",
+          "start": 2.08,
+          "end": 2.56,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 6,
+          "text": "next",
+          "start": 2.56,
+          "end": 2.88,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 7,
+          "text": "to",
+          "start": 2.88,
+          "end": 3.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 8,
+          "text": "me",
+          "start": 3.12,
+          "end": 3.26,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c154-st04-s02",
+          "word": 9,
+          "text": "anymore",
+          "start": 3.26,
+          "end": 3.68,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "order": 1278,
+      "chapter": 154,
+      "sentence_id": "c154-st04-s03",
+      "paragraph_id": "c154-st04",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "dialogue",
+      "text": "I believe we will win,",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST04-S03_ROBERTO_6920f8334c48.mp3",
+      "original_duration": 2.291,
+      "trim_start": 0.0,
+      "trim_end": 2.12,
+      "duration": 2.12,
+      "offset": 29.88,
+      "words": [
+        {
+          "sentence": "c154-st04-s03",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c154-st04-s03",
+          "word": 1,
+          "text": "believe",
+          "start": 0.46,
+          "end": 0.84,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c154-st04-s03",
+          "word": 2,
+          "text": "we",
+          "start": 0.84,
+          "end": 1.32,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c154-st04-s03",
+          "word": 3,
+          "text": "will",
+          "start": 1.32,
+          "end": 1.62,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c154-st04-s03",
+          "word": 4,
+          "text": "win",
+          "start": 1.62,
+          "end": 1.96,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 1279,
+      "chapter": 154,
+      "sentence_id": "c154-st04-s04",
+      "paragraph_id": "c154-st04",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST04-S04_ROBERTO_ea8a3aea6b86.mp3",
+      "original_duration": 1.131,
+      "trim_start": 0.0,
+      "trim_end": 0.9,
+      "duration": 0.9,
+      "offset": 32.0,
+      "words": [
+        {
+          "sentence": "c154-st04-s04",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c154-st04-s04",
+          "word": 1,
+          "text": "say",
+          "start": 0.4,
+          "end": 0.74,
+          "prob": 0.8
+        }
+      ]
+    },
+    {
+      "order": 1280,
+      "chapter": 154,
+      "sentence_id": "c154-st05-s01",
+      "paragraph_id": "c154-st05",
+      "scene_ids": [
+        "p211"
+      ],
+      "pages": [
+        211
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mamá, Papá, and the rest of my family smile when I say the things they want to hear.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST05-S01_ROBERTO_b1b9faf374a3.mp3",
+      "original_duration": 7.011,
+      "trim_start": 0.0,
+      "trim_end": 6.92,
+      "duration": 6.92,
+      "offset": 32.9,
+      "words": [
+        {
+          "sentence": "c154-st05-s01",
+          "word": 0,
+          "text": "Mamá",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.076
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 1,
+          "text": "Papá",
+          "start": 1.04,
+          "end": 1.7,
+          "prob": 0.545
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 2,
+          "text": "and",
+          "start": 1.92,
+          "end": 2.16,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 3,
+          "text": "the",
+          "start": 2.16,
+          "end": 2.32,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 4,
+          "text": "rest",
+          "start": 2.32,
+          "end": 2.58,
+          "prob": 1.0
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 5,
+          "text": "of",
+          "start": 2.58,
+          "end": 2.8,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 6,
+          "text": "my",
+          "start": 2.8,
+          "end": 2.94,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 7,
+          "text": "family",
+          "start": 2.94,
+          "end": 3.42,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 8,
+          "text": "smile",
+          "start": 3.42,
+          "end": 3.96,
+          "prob": 0.918
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 9,
+          "text": "when",
+          "start": 3.96,
+          "end": 4.52,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 10,
+          "text": "I",
+          "start": 4.52,
+          "end": 4.68,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 11,
+          "text": "say",
+          "start": 4.68,
+          "end": 4.96,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.96,
+          "end": 5.14,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 13,
+          "text": "things",
+          "start": 5.14,
+          "end": 5.66,
+          "prob": 0.424
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 14,
+          "text": "they",
+          "start": 5.66,
+          "end": 5.88,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 15,
+          "text": "want",
+          "start": 5.88,
+          "end": 6.18,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 16,
+          "text": "to",
+          "start": 6.18,
+          "end": 6.42,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c154-st05-s01",
+          "word": 17,
+          "text": "hear",
+          "start": 6.42,
+          "end": 6.76,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "order": 1281,
+      "chapter": 154,
+      "sentence_id": "c154-st06-s01",
+      "paragraph_id": "c154-st06",
+      "scene_ids": [
+        "p212"
+      ],
+      "pages": [
+        212
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Things the whole colonia is desperately wishing come true.",
+      "src": "audio/clips/SOLT_C154_V02_C154-ST06-S01_ROBERTO_ede9efd3ed20.mp3",
+      "original_duration": 4.371,
+      "trim_start": 0.0,
+      "trim_end": 4.26,
+      "duration": 4.26,
+      "offset": 39.82,
+      "words": [
+        {
+          "sentence": "c154-st06-s01",
+          "word": 0,
+          "text": "Things",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.754
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.44,
+          "end": 0.74,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 2,
+          "text": "whole",
+          "start": 0.74,
+          "end": 1.0,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 3,
+          "text": "colonia",
+          "start": 1.0,
+          "end": 1.7,
+          "prob": 0.584
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 4,
+          "text": "is",
+          "start": 1.7,
+          "end": 2.0,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 5,
+          "text": "desperately",
+          "start": 2.0,
+          "end": 2.54,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 6,
+          "text": "wishing",
+          "start": 2.54,
+          "end": 3.14,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 7,
+          "text": "come",
+          "start": 3.14,
+          "end": 3.58,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c154-st06-s01",
+          "word": 8,
+          "text": "true",
+          "start": 3.58,
+          "end": 4.1,
+          "prob": 0.334
+        }
+      ]
+    }
+  ]
+}

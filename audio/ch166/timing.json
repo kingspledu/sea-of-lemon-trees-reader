@@ -1,0 +1,962 @@
+{
+  "chapter": 166,
+  "title": "BROADWAY IS THE PLACE",
+  "duration": 41.2,
+  "timing_coverage": 0.9787,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1381,
+      "chapter": 166,
+      "sentence_id": "c166-st01-s01",
+      "paragraph_id": "c166-st01",
+      "scene_ids": [
+        "p232"
+      ],
+      "pages": [
+        232
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "BROADWAY IS THE PLACE where all the ends meet in downtown San Diego: people, car, horse, train.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST01-S01_ROBERTO_30d254910844.mp3",
+      "original_duration": 8.371,
+      "trim_start": 0.0,
+      "trim_end": 8.14,
+      "duration": 8.14,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c166-st01-s01",
+          "word": 0,
+          "text": "BROADWAY",
+          "start": 0.0,
+          "end": 0.84,
+          "prob": 0.247
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 1,
+          "text": "IS",
+          "start": 0.84,
+          "end": 1.16,
+          "prob": 0.559
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 2,
+          "text": "THE",
+          "start": 1.16,
+          "end": 1.32,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 3,
+          "text": "PLACE",
+          "start": 1.32,
+          "end": 1.74,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 4,
+          "text": "where",
+          "start": 1.74,
+          "end": 2.0,
+          "prob": 0.042
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 5,
+          "text": "all",
+          "start": 2.0,
+          "end": 2.38,
+          "prob": 0.46
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.38,
+          "end": 2.62,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 7,
+          "text": "ends",
+          "start": 2.62,
+          "end": 2.86,
+          "prob": 0.801
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 8,
+          "text": "meet",
+          "start": 2.86,
+          "end": 3.12,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 9,
+          "text": "in",
+          "start": 3.12,
+          "end": 3.36,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 10,
+          "text": "downtown",
+          "start": 3.36,
+          "end": 3.86,
+          "prob": 0.835
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 11,
+          "text": "San",
+          "start": 3.86,
+          "end": 4.16,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 12,
+          "text": "Diego",
+          "start": 4.16,
+          "end": 4.64,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 13,
+          "text": "people",
+          "start": 5.12,
+          "end": 5.66,
+          "prob": 0.765
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 14,
+          "text": "car",
+          "start": 6.22,
+          "end": 6.52,
+          "prob": 0.856
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 15,
+          "text": "horse",
+          "start": 7.02,
+          "end": 7.34,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c166-st01-s01",
+          "word": 16,
+          "text": "train",
+          "start": 7.78,
+          "end": 7.98,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "order": 1382,
+      "chapter": 166,
+      "sentence_id": "c166-st02-s01",
+      "paragraph_id": "c166-st02",
+      "scene_ids": [
+        "p232"
+      ],
+      "pages": [
+        232
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Trolley cars clang their bells, and passengers jump off and on like crickets.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST02-S01_ROBERTO_e853c5b5c179.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.46,
+      "duration": 5.46,
+      "offset": 8.14,
+      "words": [
+        {
+          "sentence": "c166-st02-s01",
+          "word": 0,
+          "text": "Trolley",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.704
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 1,
+          "text": "cars",
+          "start": 0.76,
+          "end": 1.0,
+          "prob": 0.861
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 2,
+          "text": "clang",
+          "start": 1.0,
+          "end": 1.48,
+          "prob": 0.555
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 3,
+          "text": "their",
+          "start": 1.48,
+          "end": 1.7,
+          "prob": 0.298
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 4,
+          "text": "bells",
+          "start": 1.7,
+          "end": 2.06,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 5,
+          "text": "and",
+          "start": 2.5,
+          "end": 2.58,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 6,
+          "text": "passengers",
+          "start": 2.58,
+          "end": 3.14,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 7,
+          "text": "jump",
+          "start": 3.14,
+          "end": 3.6,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 8,
+          "text": "off",
+          "start": 3.6,
+          "end": 4.0,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 9,
+          "text": "and",
+          "start": 4.0,
+          "end": 4.2,
+          "prob": 0.927
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 10,
+          "text": "on",
+          "start": 4.2,
+          "end": 4.5,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 11,
+          "text": "like",
+          "start": 4.5,
+          "end": 4.76,
+          "prob": 0.759
+        },
+        {
+          "sentence": "c166-st02-s01",
+          "word": 12,
+          "text": "crickets",
+          "start": 4.76,
+          "end": 5.3,
+          "prob": 0.969
+        }
+      ]
+    },
+    {
+      "order": 1383,
+      "chapter": 166,
+      "sentence_id": "c166-st03-s01",
+      "paragraph_id": "c166-st03",
+      "scene_ids": [
+        "p232"
+      ],
+      "pages": [
+        232
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Horses pulling wagons trot along, clomp clomp clomp.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST03-S01_ROBERTO_75c828f15625.mp3",
+      "original_duration": 4.611,
+      "trim_start": 0.0,
+      "trim_end": 4.54,
+      "duration": 4.54,
+      "offset": 13.6,
+      "words": [
+        {
+          "sentence": "c166-st03-s01",
+          "word": 0,
+          "text": "Horses",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 1,
+          "text": "pulling",
+          "start": 0.78,
+          "end": 1.2,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 2,
+          "text": "wagons",
+          "start": 1.2,
+          "end": 1.98,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 3,
+          "text": "trot",
+          "start": 1.98,
+          "end": 2.38,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 4,
+          "text": "along",
+          "start": 2.38,
+          "end": 2.7,
+          "prob": 0.75
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 5,
+          "text": "clomp",
+          "start": 3.16,
+          "end": 3.56,
+          "prob": 0.475
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 6,
+          "text": "clomp",
+          "start": 3.56,
+          "end": 3.98,
+          "prob": 0.547
+        },
+        {
+          "sentence": "c166-st03-s01",
+          "word": 7,
+          "text": "clomp",
+          "start": 3.98,
+          "end": 4.38,
+          "prob": 0.859
+        }
+      ]
+    },
+    {
+      "order": 1384,
+      "chapter": 166,
+      "sentence_id": "c166-st04-s01",
+      "paragraph_id": "c166-st04",
+      "scene_ids": [
+        "p232"
+      ],
+      "pages": [
+        232
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Car engines purr and beep as they cruise down the street.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST04-S01_ROBERTO_62862b108ad1.mp3",
+      "original_duration": 4.051,
+      "trim_start": 0.0,
+      "trim_end": 3.92,
+      "duration": 3.92,
+      "offset": 18.14,
+      "words": [
+        {
+          "sentence": "c166-st04-s01",
+          "word": 0,
+          "text": "Car",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.457
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 1,
+          "text": "engines",
+          "start": 0.52,
+          "end": 0.94,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 2,
+          "text": "purr",
+          "start": 0.94,
+          "end": 1.6,
+          "prob": 0.511
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.6,
+          "end": 1.78,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 4,
+          "text": "beep",
+          "start": 1.78,
+          "end": 2.12,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 5,
+          "text": "as",
+          "start": 2.12,
+          "end": 2.48,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 6,
+          "text": "they",
+          "start": 2.48,
+          "end": 2.6,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 7,
+          "text": "cruise",
+          "start": 2.6,
+          "end": 2.96,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 8,
+          "text": "down",
+          "start": 2.96,
+          "end": 3.24,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 9,
+          "text": "the",
+          "start": 3.24,
+          "end": 3.42,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c166-st04-s01",
+          "word": 10,
+          "text": "street",
+          "start": 3.42,
+          "end": 3.76,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 1385,
+      "chapter": 166,
+      "sentence_id": "c166-st05-s01",
+      "paragraph_id": "c166-st05",
+      "scene_ids": [
+        "p232"
+      ],
+      "pages": [
+        232
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Men in suits, women in fancy dresses march along the sidewalk on their way to important places.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST05-S01_ROBERTO_a790926c75e4.mp3",
+      "original_duration": 7.331,
+      "trim_start": 0.0,
+      "trim_end": 7.1,
+      "duration": 7.1,
+      "offset": 22.06,
+      "words": [
+        {
+          "sentence": "c166-st05-s01",
+          "word": 0,
+          "text": "Men",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.8
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 1,
+          "text": "in",
+          "start": 0.52,
+          "end": 0.72,
+          "prob": 0.236
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 2,
+          "text": "suits",
+          "start": 0.72,
+          "end": 1.22,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 3,
+          "text": "women",
+          "start": 1.58,
+          "end": 1.96,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 4,
+          "text": "in",
+          "start": 1.96,
+          "end": 2.16,
+          "prob": 0.647
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 5,
+          "text": "fancy",
+          "start": 2.16,
+          "end": 2.64,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 6,
+          "text": "dresses",
+          "start": 2.64,
+          "end": 3.18,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 7,
+          "text": "march",
+          "start": 3.18,
+          "end": 3.9,
+          "prob": 0.428
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 8,
+          "text": "along",
+          "start": 3.9,
+          "end": 4.28,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 9,
+          "text": "the",
+          "start": 4.28,
+          "end": 4.5,
+          "prob": 0.065
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 10,
+          "text": "sidewalk",
+          "start": 4.5,
+          "end": 5.02,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 11,
+          "text": "on",
+          "start": 5.02,
+          "end": 5.32,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 12,
+          "text": "their",
+          "start": 5.32,
+          "end": 5.48,
+          "prob": 0.193
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 13,
+          "text": "way",
+          "start": 5.48,
+          "end": 5.68,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 14,
+          "text": "to",
+          "start": 5.68,
+          "end": 5.82,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 15,
+          "text": "important",
+          "start": 5.82,
+          "end": 6.36,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c166-st05-s01",
+          "word": 16,
+          "text": "places",
+          "start": 6.36,
+          "end": 6.94,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1386,
+      "chapter": 166,
+      "sentence_id": "c166-st06-s01",
+      "paragraph_id": "c166-st06",
+      "scene_ids": [
+        "p232",
+        "p233"
+      ],
+      "pages": [
+        232,
+        233
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "They do not work in an orchard, like Papá, or stand behind a stove, like Mamá.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST06-S01_ROBERTO_f35227d10de0.mp3",
+      "original_duration": 5.851,
+      "trim_start": 0.0,
+      "trim_end": 5.7,
+      "duration": 5.7,
+      "offset": 29.16,
+      "words": [
+        {
+          "sentence": "c166-st06-s01",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 1,
+          "text": "do",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 2,
+          "text": "not",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 3,
+          "text": "work",
+          "start": 0.68,
+          "end": 0.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 4,
+          "text": "in",
+          "start": 0.92,
+          "end": 1.1,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 5,
+          "text": "an",
+          "start": 1.1,
+          "end": 1.3,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 6,
+          "text": "orchard",
+          "start": 1.3,
+          "end": 1.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 7,
+          "text": "like",
+          "start": 2.08,
+          "end": 2.16,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 8,
+          "text": "Papá",
+          "start": 2.16,
+          "end": 2.66,
+          "prob": 0.064
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 9,
+          "text": "or",
+          "start": 3.08,
+          "end": 3.3,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 10,
+          "text": "stand",
+          "start": 3.3,
+          "end": 3.66,
+          "prob": 0.65
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 11,
+          "text": "behind",
+          "start": 3.66,
+          "end": 4.04,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 12,
+          "text": "a",
+          "start": 4.04,
+          "end": 4.26,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 13,
+          "text": "stove",
+          "start": 4.26,
+          "end": 4.62,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 14,
+          "text": "like",
+          "start": 4.98,
+          "end": 5.08,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c166-st06-s01",
+          "word": 15,
+          "text": "Mamá",
+          "start": 5.08,
+          "end": 5.54,
+          "prob": 0.613
+        }
+      ]
+    },
+    {
+      "order": 1387,
+      "chapter": 166,
+      "sentence_id": "c166-st07-s01",
+      "paragraph_id": "c166-st07",
+      "scene_ids": [
+        "p233"
+      ],
+      "pages": [
+        233
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Broadway is just like Main Street.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST07-S01_ROBERTO_31e673af3b09.mp3",
+      "original_duration": 2.691,
+      "trim_start": 0.0,
+      "trim_end": 2.48,
+      "duration": 2.48,
+      "offset": 34.86,
+      "words": [
+        {
+          "sentence": "c166-st07-s01",
+          "word": 0,
+          "text": "Broadway",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.684
+        },
+        {
+          "sentence": "c166-st07-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.76,
+          "end": 1.12,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c166-st07-s01",
+          "word": 2,
+          "text": "just",
+          "start": 1.12,
+          "end": 1.36,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c166-st07-s01",
+          "word": 3,
+          "text": "like",
+          "start": 1.36,
+          "end": 1.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c166-st07-s01",
+          "word": 4,
+          "text": "Main",
+          "start": 1.66,
+          "end": 1.9,
+          "prob": 0.808
+        },
+        {
+          "sentence": "c166-st07-s01",
+          "word": 5,
+          "text": "Street",
+          "start": 1.9,
+          "end": 2.32,
+          "prob": 0.941
+        }
+      ]
+    },
+    {
+      "order": 1388,
+      "chapter": 166,
+      "sentence_id": "c166-st07-s02",
+      "paragraph_id": "c166-st07",
+      "scene_ids": [
+        "p233"
+      ],
+      "pages": [
+        233
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Somehow the same yet completely different.",
+      "src": "audio/clips/SOLT_C166_V02_C166-ST07-S02_ROBERTO_daef6818fe7c.mp3",
+      "original_duration": 4.131,
+      "trim_start": 0.0,
+      "trim_end": 3.86,
+      "duration": 3.86,
+      "offset": 37.34,
+      "words": [
+        {
+          "sentence": "c166-st07-s02",
+          "word": 0,
+          "text": "Somehow",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.505
+        },
+        {
+          "sentence": "c166-st07-s02",
+          "word": 1,
+          "text": "the",
+          "start": 1.08,
+          "end": 1.2,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c166-st07-s02",
+          "word": 2,
+          "text": "same",
+          "start": 1.2,
+          "end": 1.66,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c166-st07-s02",
+          "word": 3,
+          "text": "yet",
+          "start": 1.66,
+          "end": 2.36,
+          "prob": 0.425
+        },
+        {
+          "sentence": "c166-st07-s02",
+          "word": 4,
+          "text": "completely",
+          "start": 2.36,
+          "end": 3.12,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c166-st07-s02",
+          "word": 5,
+          "text": "different",
+          "start": 3.12,
+          "end": 3.7,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "chapter": 167,
+  "title": "I TRY MY BEST NOT TO THINK TOO HARD",
+  "duration": 19.66,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1389,
+      "chapter": 167,
+      "sentence_id": "c167-st01-s01",
+      "paragraph_id": "c167-st01",
+      "scene_ids": [
+        "p234"
+      ],
+      "pages": [
+        234
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I TRY MY BEST NOT TO THINK TOO HARD about why I am here in this crowded place, because doubt is beginning to grip my shoulders with cruel claws.",
+      "src": "audio/clips/SOLT_C167_V02_C167-ST01-S01_ROBERTO_583e7f9578e0.mp3",
+      "original_duration": 11.131,
+      "trim_start": 0.0,
+      "trim_end": 10.78,
+      "duration": 10.78,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c167-st01-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.856
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 1,
+          "text": "TRY",
+          "start": 0.46,
+          "end": 0.94,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 2,
+          "text": "MY",
+          "start": 0.94,
+          "end": 1.14,
+          "prob": 0.17
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 3,
+          "text": "BEST",
+          "start": 1.14,
+          "end": 1.7,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 4,
+          "text": "NOT",
+          "start": 1.7,
+          "end": 1.92,
+          "prob": 0.858
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 5,
+          "text": "TO",
+          "start": 1.92,
+          "end": 2.14,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 6,
+          "text": "THINK",
+          "start": 2.14,
+          "end": 2.48,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 7,
+          "text": "TOO",
+          "start": 2.48,
+          "end": 2.78,
+          "prob": 0.481
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 8,
+          "text": "HARD",
+          "start": 2.78,
+          "end": 3.0,
+          "prob": 0.688
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 9,
+          "text": "about",
+          "start": 3.0,
+          "end": 3.22,
+          "prob": 0.103
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 10,
+          "text": "why",
+          "start": 3.22,
+          "end": 3.68,
+          "prob": 0.554
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 11,
+          "text": "I",
+          "start": 3.68,
+          "end": 3.84,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 12,
+          "text": "am",
+          "start": 3.84,
+          "end": 3.96,
+          "prob": 0.072
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 13,
+          "text": "here",
+          "start": 3.96,
+          "end": 4.22,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 14,
+          "text": "in",
+          "start": 4.22,
+          "end": 4.38,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 15,
+          "text": "this",
+          "start": 4.38,
+          "end": 4.6,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 16,
+          "text": "crowded",
+          "start": 4.6,
+          "end": 5.04,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 17,
+          "text": "place",
+          "start": 5.04,
+          "end": 5.68,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 18,
+          "text": "because",
+          "start": 6.06,
+          "end": 6.42,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 19,
+          "text": "doubt",
+          "start": 6.42,
+          "end": 6.88,
+          "prob": 0.647
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 20,
+          "text": "is",
+          "start": 6.88,
+          "end": 7.24,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 21,
+          "text": "beginning",
+          "start": 7.24,
+          "end": 7.72,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 22,
+          "text": "to",
+          "start": 7.72,
+          "end": 8.04,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 23,
+          "text": "grip",
+          "start": 8.04,
+          "end": 8.36,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 24,
+          "text": "my",
+          "start": 8.36,
+          "end": 8.66,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 25,
+          "text": "shoulders",
+          "start": 8.66,
+          "end": 9.2,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 26,
+          "text": "with",
+          "start": 9.2,
+          "end": 9.6,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 27,
+          "text": "cruel",
+          "start": 9.6,
+          "end": 10.08,
+          "prob": 0.785
+        },
+        {
+          "sentence": "c167-st01-s01",
+          "word": 28,
+          "text": "claws",
+          "start": 10.08,
+          "end": 10.62,
+          "prob": 0.966
+        }
+      ]
+    },
+    {
+      "order": 1390,
+      "chapter": 167,
+      "sentence_id": "c167-st02-s01",
+      "paragraph_id": "c167-st02",
+      "scene_ids": [
+        "p234"
+      ],
+      "pages": [
+        234
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Doubt whispers,",
+      "src": "audio/clips/SOLT_C167_V02_C167-ST02-S01_ROBERTO_2c29d140d9db.mp3",
+      "original_duration": 1.811,
+      "trim_start": 0.0,
+      "trim_end": 1.48,
+      "duration": 1.48,
+      "offset": 10.78,
+      "words": [
+        {
+          "sentence": "c167-st02-s01",
+          "word": 0,
+          "text": "Doubt",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.549
+        },
+        {
+          "sentence": "c167-st02-s01",
+          "word": 1,
+          "text": "whispers",
+          "start": 0.82,
+          "end": 1.32,
+          "prob": 0.796
+        }
+      ]
+    },
+    {
+      "order": 1391,
+      "chapter": 167,
+      "sentence_id": "c167-st02-s02",
+      "paragraph_id": "c167-st02",
+      "scene_ids": [
+        "p234"
+      ],
+      "pages": [
+        234
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "Will this have been worth all the things we have lost?",
+      "src": "audio/clips/SOLT_C167_V02_C167-ST02-S02_ROBERTO_aecbd1f691cd.mp3",
+      "original_duration": 3.893,
+      "trim_start": 0.0,
+      "trim_end": 3.58,
+      "duration": 3.58,
+      "offset": 12.26,
+      "words": [
+        {
+          "sentence": "c167-st02-s02",
+          "word": 0,
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.526
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 1,
+          "text": "this",
+          "start": 0.38,
+          "end": 0.84,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 2,
+          "text": "have",
+          "start": 0.84,
+          "end": 1.0,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 3,
+          "text": "been",
+          "start": 1.0,
+          "end": 1.2,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 4,
+          "text": "worth",
+          "start": 1.2,
+          "end": 1.62,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 5,
+          "text": "all",
+          "start": 1.62,
+          "end": 2.1,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 6,
+          "text": "the",
+          "start": 2.1,
+          "end": 2.3,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 7,
+          "text": "things",
+          "start": 2.3,
+          "end": 2.84,
+          "prob": 0.359
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 8,
+          "text": "we",
+          "start": 2.84,
+          "end": 2.96,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 9,
+          "text": "have",
+          "start": 2.96,
+          "end": 3.14,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c167-st02-s02",
+          "word": 10,
+          "text": "lost",
+          "start": 3.14,
+          "end": 3.42,
+          "prob": 0.946
+        }
+      ]
+    },
+    {
+      "order": 1392,
+      "chapter": 167,
+      "sentence_id": "c167-st03-s01",
+      "paragraph_id": "c167-st03",
+      "scene_ids": [
+        "p234"
+      ],
+      "pages": [
+        234
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I swallow, keeping the answer where only I can hear.",
+      "src": "audio/clips/SOLT_C167_V02_C167-ST03-S01_ROBERTO_aee5ad688909.mp3",
+      "original_duration": 3.891,
+      "trim_start": 0.0,
+      "trim_end": 3.82,
+      "duration": 3.82,
+      "offset": 15.84,
+      "words": [
+        {
+          "sentence": "c167-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.801
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 1,
+          "text": "swallow",
+          "start": 0.36,
+          "end": 0.88,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 2,
+          "text": "keeping",
+          "start": 1.26,
+          "end": 1.6,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.6,
+          "end": 1.9,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 4,
+          "text": "answer",
+          "start": 1.9,
+          "end": 2.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 5,
+          "text": "where",
+          "start": 2.24,
+          "end": 2.52,
+          "prob": 0.596
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 6,
+          "text": "only",
+          "start": 2.52,
+          "end": 2.94,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 7,
+          "text": "I",
+          "start": 2.94,
+          "end": 3.18,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 8,
+          "text": "can",
+          "start": 3.18,
+          "end": 3.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c167-st03-s01",
+          "word": 9,
+          "text": "hear",
+          "start": 3.38,
+          "end": 3.66,
+          "prob": 0.96
+        }
+      ]
+    }
+  ]
+}

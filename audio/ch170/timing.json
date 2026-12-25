@@ -1,0 +1,1502 @@
+{
+  "chapter": 170,
+  "title": "THE COURTHOUSE COLUMNS",
+  "duration": 65.371,
+  "timing_coverage": 0.9934,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1401,
+      "chapter": 170,
+      "sentence_id": "c170-st01-s01",
+      "paragraph_id": "c170-st01",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE COURTHOUSE COLUMNS draw my eyes up.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST01-S01_ROBERTO_20038641f15a.mp3",
+      "original_duration": 2.971,
+      "trim_start": 0.0,
+      "trim_end": 2.971,
+      "duration": 2.971,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c170-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c170-st01-s01",
+          "word": 1,
+          "text": "COURTHOUSE",
+          "start": 0.34,
+          "end": 0.96,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c170-st01-s01",
+          "word": 2,
+          "text": "COLUMNS",
+          "start": 0.96,
+          "end": 1.32,
+          "prob": 0.774
+        },
+        {
+          "sentence": "c170-st01-s01",
+          "word": 3,
+          "text": "draw",
+          "start": 1.32,
+          "end": 1.84,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c170-st01-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.84,
+          "end": 2.1,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c170-st01-s01",
+          "word": 5,
+          "text": "eyes",
+          "start": 2.1,
+          "end": 2.48,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c170-st01-s01",
+          "word": 6,
+          "text": "up",
+          "start": 2.48,
+          "end": 2.86,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 1402,
+      "chapter": 170,
+      "sentence_id": "c170-st02-s01",
+      "paragraph_id": "c170-st02",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The bell tower reaches high into the bright blue sky.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST02-S01_ROBERTO_72ec0322fe37.mp3",
+      "original_duration": 4.251,
+      "trim_start": 0.0,
+      "trim_end": 3.98,
+      "duration": 3.98,
+      "offset": 2.971,
+      "words": [
+        {
+          "sentence": "c170-st02-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 1,
+          "text": "bell",
+          "start": 0.36,
+          "end": 0.72,
+          "prob": 0.686
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 2,
+          "text": "tower",
+          "start": 0.72,
+          "end": 1.16,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 3,
+          "text": "reaches",
+          "start": 1.16,
+          "end": 1.62,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 4,
+          "text": "high",
+          "start": 1.62,
+          "end": 2.18,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 5,
+          "text": "into",
+          "start": 2.18,
+          "end": 2.54,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.54,
+          "end": 2.72,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 7,
+          "text": "bright",
+          "start": 2.72,
+          "end": 3.14,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 8,
+          "text": "blue",
+          "start": 3.14,
+          "end": 3.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c170-st02-s01",
+          "word": 9,
+          "text": "sky",
+          "start": 3.46,
+          "end": 3.82,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1403,
+      "chapter": 170,
+      "sentence_id": "c170-st03-s01",
+      "paragraph_id": "c170-st03",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The big double doors swallow us up into its cavernous inside.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST03-S01_ROBERTO_e5ac90ed3787.mp3",
+      "original_duration": 5.291,
+      "trim_start": 0.0,
+      "trim_end": 4.94,
+      "duration": 4.94,
+      "offset": 6.951,
+      "words": [
+        {
+          "sentence": "c170-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.58
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 1,
+          "text": "big",
+          "start": 0.34,
+          "end": 0.76,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 2,
+          "text": "double",
+          "start": 0.76,
+          "end": 1.18,
+          "prob": 0.513
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 3,
+          "text": "doors",
+          "start": 1.18,
+          "end": 1.68,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 4,
+          "text": "swallow",
+          "start": 1.68,
+          "end": 2.42,
+          "prob": 0.855
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 5,
+          "text": "us",
+          "start": 2.42,
+          "end": 2.76,
+          "prob": 0.855
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 6,
+          "text": "up",
+          "start": 2.76,
+          "end": 3.04,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 7,
+          "text": "into",
+          "start": 3.04,
+          "end": 3.36,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 8,
+          "text": "its",
+          "start": 3.36,
+          "end": 3.6,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 9,
+          "text": "cavernous",
+          "start": 3.6,
+          "end": 4.36,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c170-st03-s01",
+          "word": 10,
+          "text": "inside",
+          "start": 4.36,
+          "end": 4.78,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "order": 1404,
+      "chapter": 170,
+      "sentence_id": "c170-st04-s01",
+      "paragraph_id": "c170-st04",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It is quiet, sacred, like a church.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST04-S01_ROBERTO_6ef964eb9b64.mp3",
+      "original_duration": 3.891,
+      "trim_start": 0.0,
+      "trim_end": 3.58,
+      "duration": 3.58,
+      "offset": 11.891,
+      "words": [
+        {
+          "sentence": "c170-st04-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.735
+        },
+        {
+          "sentence": "c170-st04-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c170-st04-s01",
+          "word": 2,
+          "text": "quiet",
+          "start": 0.58,
+          "end": 1.2,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c170-st04-s01",
+          "word": 3,
+          "text": "sacred",
+          "start": 1.6,
+          "end": 2.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c170-st04-s01",
+          "word": 4,
+          "text": "like",
+          "start": 2.56,
+          "end": 2.82,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c170-st04-s01",
+          "word": 5,
+          "text": "a",
+          "start": 2.82,
+          "end": 2.98,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c170-st04-s01",
+          "word": 6,
+          "text": "church",
+          "start": 2.98,
+          "end": 3.42,
+          "prob": 0.96
+        }
+      ]
+    },
+    {
+      "order": 1405,
+      "chapter": 170,
+      "sentence_id": "c170-st05-s01",
+      "paragraph_id": "c170-st05",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Maybe, if I close my eyes and pretend, I am back, safe, in my sea of lemon trees, inside St. Theresa of the Child Jesus, sitting between Mercedes and Beatrice, before David had to leave.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST05-S01_ROBERTO_1f7bc1772bc0.mp3",
+      "original_duration": 16.091,
+      "trim_start": 0.0,
+      "trim_end": 15.86,
+      "duration": 15.86,
+      "offset": 15.471,
+      "words": [
+        {
+          "sentence": "c170-st05-s01",
+          "word": 0,
+          "text": "Maybe",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.681
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 1,
+          "text": "if",
+          "start": 0.66,
+          "end": 1.24,
+          "prob": 0.616
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.24,
+          "end": 1.4,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 3,
+          "text": "close",
+          "start": 1.4,
+          "end": 1.76,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 4,
+          "text": "my",
+          "start": 1.76,
+          "end": 2.06,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 5,
+          "text": "eyes",
+          "start": 2.06,
+          "end": 2.48,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.48,
+          "end": 2.7,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 7,
+          "text": "pretend",
+          "start": 2.7,
+          "end": 3.08,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 8,
+          "text": "I",
+          "start": 3.48,
+          "end": 3.84,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 9,
+          "text": "am",
+          "start": 3.84,
+          "end": 3.98,
+          "prob": 0.024
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 10,
+          "text": "back",
+          "start": 3.98,
+          "end": 4.38,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 11,
+          "text": "safe",
+          "start": 4.8,
+          "end": 5.24,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 12,
+          "text": "in",
+          "start": 5.72,
+          "end": 5.78,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 13,
+          "text": "my",
+          "start": 5.78,
+          "end": 5.96,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 14,
+          "text": "sea",
+          "start": 5.96,
+          "end": 6.36,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 15,
+          "text": "of",
+          "start": 6.36,
+          "end": 6.64,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 16,
+          "text": "lemon",
+          "start": 6.64,
+          "end": 7.04,
+          "prob": 0.806
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 17,
+          "text": "trees",
+          "start": 7.04,
+          "end": 7.66,
+          "prob": 0.332
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 18,
+          "text": "inside",
+          "start": 8.02,
+          "end": 8.4,
+          "prob": 0.851
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 19,
+          "text": "St",
+          "start": 8.4,
+          "end": 8.8,
+          "prob": 0.614
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 20,
+          "text": "Theresa",
+          "start": 9.02,
+          "end": 9.2,
+          "prob": 0.256
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 21,
+          "text": "of",
+          "start": 9.2,
+          "end": 9.68,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 22,
+          "text": "the",
+          "start": 9.68,
+          "end": 9.8,
+          "prob": 0.018
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 23,
+          "text": "Child",
+          "start": 9.8,
+          "end": 10.14,
+          "prob": 0.781
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 24,
+          "text": "Jesus",
+          "start": 10.14,
+          "end": 10.72,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 25,
+          "text": "sitting",
+          "start": 11.28,
+          "end": 11.5,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 26,
+          "text": "between",
+          "start": 11.5,
+          "end": 11.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 27,
+          "text": "Mercedes",
+          "start": 11.94,
+          "end": 12.42,
+          "prob": 0.814
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 28,
+          "text": "and",
+          "start": 12.42,
+          "end": 13.0,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 29,
+          "text": "Beatrice",
+          "start": 13.0,
+          "end": 13.62,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 30,
+          "text": "before",
+          "start": 14.06,
+          "end": 14.38,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 31,
+          "text": "David",
+          "start": 14.38,
+          "end": 14.94,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 32,
+          "text": "had",
+          "start": 14.94,
+          "end": 15.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 33,
+          "text": "to",
+          "start": 15.18,
+          "end": 15.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c170-st05-s01",
+          "word": 34,
+          "text": "leave",
+          "start": 15.36,
+          "end": 15.7,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "order": 1406,
+      "chapter": 170,
+      "sentence_id": "c170-st06-s01",
+      "paragraph_id": "c170-st06",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Before all of this.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST06-S01_ROBERTO_b36e3bc9b222.mp3",
+      "original_duration": 1.651,
+      "trim_start": 0.0,
+      "trim_end": 1.52,
+      "duration": 1.52,
+      "offset": 31.331,
+      "words": [
+        {
+          "sentence": "c170-st06-s01",
+          "word": 0,
+          "text": "Before",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.344
+        },
+        {
+          "sentence": "c170-st06-s01",
+          "word": 1,
+          "text": "all",
+          "start": 0.62,
+          "end": 0.92,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c170-st06-s01",
+          "word": 2,
+          "text": "of",
+          "start": 0.92,
+          "end": 1.02,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c170-st06-s01",
+          "word": 3,
+          "text": "this",
+          "start": 1.02,
+          "end": 1.36,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1407,
+      "chapter": 170,
+      "sentence_id": "c170-st07-s01",
+      "paragraph_id": "c170-st07",
+      "scene_ids": [
+        "p237"
+      ],
+      "pages": [
+        237
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But I cannot pretend for long.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST07-S01_ROBERTO_a3342e48f7dc.mp3",
+      "original_duration": 2.771,
+      "trim_start": 0.0,
+      "trim_end": 2.56,
+      "duration": 2.56,
+      "offset": 32.851,
+      "words": [
+        {
+          "sentence": "c170-st07-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.441
+        },
+        {
+          "sentence": "c170-st07-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.6,
+          "end": 0.78,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c170-st07-s01",
+          "word": 2,
+          "text": "cannot",
+          "start": 0.78,
+          "end": 1.32,
+          "prob": 0.813
+        },
+        {
+          "sentence": "c170-st07-s01",
+          "word": 3,
+          "text": "pretend",
+          "start": 1.32,
+          "end": 1.76,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c170-st07-s01",
+          "word": 4,
+          "text": "for",
+          "start": 1.76,
+          "end": 2.04,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c170-st07-s01",
+          "word": 5,
+          "text": "long",
+          "start": 2.04,
+          "end": 2.4,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 1408,
+      "chapter": 170,
+      "sentence_id": "c170-st08-s01",
+      "paragraph_id": "c170-st08",
+      "scene_ids": [
+        "p237",
+        "p238"
+      ],
+      "pages": [
+        237,
+        238
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Sunlight filters through stained-glass windows acting as prisms, fracturing light into rainbows.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST08-S01_ROBERTO_1a7fcfa19a99.mp3",
+      "original_duration": 6.851,
+      "trim_start": 0.0,
+      "trim_end": 6.6,
+      "duration": 6.6,
+      "offset": 35.411,
+      "words": [
+        {
+          "sentence": "c170-st08-s01",
+          "word": 0,
+          "text": "Sunlight",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 1,
+          "text": "filters",
+          "start": 0.8,
+          "end": 1.3,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 2,
+          "text": "through",
+          "start": 1.3,
+          "end": 1.64,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 3,
+          "text": "stained-glass",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 4,
+          "text": "windows",
+          "start": 2.26,
+          "end": 2.82,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 5,
+          "text": "acting",
+          "start": 2.82,
+          "end": 3.4,
+          "prob": 0.258
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 6,
+          "text": "as",
+          "start": 3.4,
+          "end": 3.62,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 7,
+          "text": "prisms",
+          "start": 3.62,
+          "end": 4.28,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 8,
+          "text": "fracturing",
+          "start": 4.58,
+          "end": 5.18,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 9,
+          "text": "light",
+          "start": 5.18,
+          "end": 5.52,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 10,
+          "text": "into",
+          "start": 5.52,
+          "end": 5.86,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c170-st08-s01",
+          "word": 11,
+          "text": "rainbows",
+          "start": 5.86,
+          "end": 6.44,
+          "prob": 0.965
+        }
+      ]
+    },
+    {
+      "order": 1409,
+      "chapter": 170,
+      "sentence_id": "c170-st09-s01",
+      "paragraph_id": "c170-st09",
+      "scene_ids": [
+        "p238"
+      ],
+      "pages": [
+        238
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The heels of my shoes click clack as I walk across the marble floor.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST09-S01_ROBERTO_8c07181f2e0b.mp3",
+      "original_duration": 5.651,
+      "trim_start": 0.0,
+      "trim_end": 5.54,
+      "duration": 5.54,
+      "offset": 42.011,
+      "words": [
+        {
+          "sentence": "c170-st09-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.681
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 1,
+          "text": "heels",
+          "start": 0.4,
+          "end": 0.8,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 2,
+          "text": "of",
+          "start": 0.8,
+          "end": 1.06,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 3,
+          "text": "my",
+          "start": 1.06,
+          "end": 1.24,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 4,
+          "text": "shoes",
+          "start": 1.24,
+          "end": 1.66,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 5,
+          "text": "click",
+          "start": 1.66,
+          "end": 2.36,
+          "prob": 0.655
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 6,
+          "text": "clack",
+          "start": 2.36,
+          "end": 3.04,
+          "prob": 0.59
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 7,
+          "text": "as",
+          "start": 3.04,
+          "end": 3.36,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 8,
+          "text": "I",
+          "start": 3.36,
+          "end": 3.52,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 9,
+          "text": "walk",
+          "start": 3.52,
+          "end": 3.8,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 10,
+          "text": "across",
+          "start": 3.8,
+          "end": 4.26,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 11,
+          "text": "the",
+          "start": 4.26,
+          "end": 4.58,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 12,
+          "text": "marble",
+          "start": 4.58,
+          "end": 4.96,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c170-st09-s01",
+          "word": 13,
+          "text": "floor",
+          "start": 4.96,
+          "end": 5.38,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1410,
+      "chapter": 170,
+      "sentence_id": "c170-st09-s02",
+      "paragraph_id": "c170-st09",
+      "scene_ids": [
+        "p238"
+      ],
+      "pages": [
+        238
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Mr. Noon and Mr. Brinkley lead me into the courtroom.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST09-S02_ROBERTO_46dd1ba1e14a.mp3",
+      "original_duration": 4.251,
+      "trim_start": 0.0,
+      "trim_end": 4.0,
+      "duration": 4.0,
+      "offset": 47.551,
+      "words": [
+        {
+          "sentence": "c170-st09-s02",
+          "word": 0,
+          "text": "Mr",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.622
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 1,
+          "text": "Noon",
+          "start": 0.6,
+          "end": 1.12,
+          "prob": 0.765
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 2,
+          "text": "and",
+          "start": 1.12,
+          "end": 1.36,
+          "prob": 0.805
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 3,
+          "text": "Mr",
+          "start": 1.36,
+          "end": 1.66,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 4,
+          "text": "Brinkley",
+          "start": 1.76,
+          "end": 2.36,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 5,
+          "text": "lead",
+          "start": 2.36,
+          "end": 2.74,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 6,
+          "text": "me",
+          "start": 2.74,
+          "end": 2.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 7,
+          "text": "into",
+          "start": 2.98,
+          "end": 3.28,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 8,
+          "text": "the",
+          "start": 3.28,
+          "end": 3.44,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c170-st09-s02",
+          "word": 9,
+          "text": "courtroom",
+          "start": 3.44,
+          "end": 3.84,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 1411,
+      "chapter": 170,
+      "sentence_id": "c170-st10-s01",
+      "paragraph_id": "c170-st10",
+      "scene_ids": [
+        "p238"
+      ],
+      "pages": [
+        238
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I try to calm the wild winged thing inside my chest with little lies, wishes, like Everything is going to be okay and Tomorrow you will be back in school and You will see David again.",
+      "src": "audio/clips/SOLT_C170_V02_C170-ST10-S01_ROBERTO_021cc7966c09.mp3",
+      "original_duration": 14.011,
+      "trim_start": 0.0,
+      "trim_end": 13.82,
+      "duration": 13.82,
+      "offset": 51.551,
+      "words": [
+        {
+          "sentence": "c170-st10-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.853
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 1,
+          "text": "try",
+          "start": 0.38,
+          "end": 0.78,
+          "prob": 0.296
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 2,
+          "text": "to",
+          "start": 0.78,
+          "end": 1.04,
+          "prob": 0.007
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 3,
+          "text": "calm",
+          "start": 1.04,
+          "end": 1.34,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.34,
+          "end": 1.56,
+          "prob": 0.033
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 5,
+          "text": "wild",
+          "start": 1.56,
+          "end": 2.0,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 6,
+          "text": "winged",
+          "start": 2.0,
+          "end": 2.5,
+          "prob": 0.593
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 7,
+          "text": "thing",
+          "start": 2.5,
+          "end": 2.72,
+          "prob": 0.196
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 8,
+          "text": "inside",
+          "start": 2.72,
+          "end": 3.14,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 9,
+          "text": "my",
+          "start": 3.14,
+          "end": 3.4,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 10,
+          "text": "chest",
+          "start": 3.4,
+          "end": 3.78,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 11,
+          "text": "with",
+          "start": 3.78,
+          "end": 4.1,
+          "prob": 0.8
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 12,
+          "text": "little",
+          "start": 4.1,
+          "end": 4.42,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 13,
+          "text": "lies",
+          "start": 4.42,
+          "end": 4.86,
+          "prob": 0.33
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 14,
+          "text": "wishes",
+          "start": 5.32,
+          "end": 5.8,
+          "prob": 0.909
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 15,
+          "text": "like",
+          "start": 6.28,
+          "end": 6.54,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 16,
+          "text": "Everything",
+          "start": 6.54,
+          "end": 7.34,
+          "prob": 0.038
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 17,
+          "text": "is",
+          "start": 7.34,
+          "end": 7.54,
+          "prob": 0.592
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 18,
+          "text": "going",
+          "start": 7.54,
+          "end": 7.72,
+          "prob": 0.745
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 19,
+          "text": "to",
+          "start": 7.72,
+          "end": 7.88,
+          "prob": 0.123
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 20,
+          "text": "be",
+          "start": 7.88,
+          "end": 8.0,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 21,
+          "text": "okay",
+          "start": 8.0,
+          "end": 8.38,
+          "prob": 0.342
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 22,
+          "text": "and",
+          "start": 8.38,
+          "end": 9.18,
+          "prob": 0.073
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 23,
+          "text": "Tomorrow",
+          "start": 9.18,
+          "end": 9.78,
+          "prob": 0.065
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 24,
+          "text": "you",
+          "start": 9.78,
+          "end": 10.2,
+          "prob": 0.655
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 25,
+          "text": "will",
+          "start": 10.2,
+          "end": 10.3,
+          "prob": 0.884
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 26,
+          "text": "be",
+          "start": 10.3,
+          "end": 10.4,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 27,
+          "text": "back",
+          "start": 10.4,
+          "end": 10.68,
+          "prob": 0.965
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 28,
+          "text": "in",
+          "start": 10.68,
+          "end": 10.84,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 29,
+          "text": "school",
+          "start": 10.84,
+          "end": 11.16,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 30,
+          "text": "and",
+          "start": 11.16,
+          "end": 11.96,
+          "prob": 0.757
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 31,
+          "text": "You",
+          "start": 11.96,
+          "end": 12.34,
+          "prob": 0.158
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 32,
+          "text": "will",
+          "start": 12.34,
+          "end": 12.56,
+          "prob": 0.911
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 33,
+          "text": "see",
+          "start": 12.56,
+          "end": 12.86,
+          "prob": 0.903
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 34,
+          "text": "David",
+          "start": 12.86,
+          "end": 13.28,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c170-st10-s01",
+          "word": 35,
+          "text": "again",
+          "start": 13.28,
+          "end": 13.66,
+          "prob": 0.952
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "chapter": 180,
+  "title": "FINALLY",
+  "duration": 15.96,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1511,
+      "chapter": 180,
+      "sentence_id": "c180-st01-s01",
+      "paragraph_id": "c180-st01",
+      "scene_ids": [
+        "p256"
+      ],
+      "pages": [
+        256
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "FINALLY he speaks.",
+      "src": "audio/clips/SOLT_C180_V02_C180-ST01-S01_ROBERTO_44237fc8a6b1.mp3",
+      "original_duration": 2.171,
+      "trim_start": 0.0,
+      "trim_end": 1.8,
+      "duration": 1.8,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c180-st01-s01",
+          "word": 0,
+          "text": "FINALLY",
+          "start": 0.0,
+          "end": 0.98,
+          "prob": 0.5
+        },
+        {
+          "sentence": "c180-st01-s01",
+          "word": 1,
+          "text": "he",
+          "start": 0.98,
+          "end": 1.2,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c180-st01-s01",
+          "word": 2,
+          "text": "speaks",
+          "start": 1.2,
+          "end": 1.64,
+          "prob": 0.787
+        }
+      ]
+    },
+    {
+      "order": 1512,
+      "chapter": 180,
+      "sentence_id": "c180-st02-s01",
+      "paragraph_id": "c180-st02",
+      "scene_ids": [
+        "p256"
+      ],
+      "pages": [
+        256
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I lean forward, clasping my hands together to stop them from trembling.",
+      "src": "audio/clips/SOLT_C180_V02_C180-ST02-S01_ROBERTO_c598409ea0a3.mp3",
+      "original_duration": 4.691,
+      "trim_start": 0.0,
+      "trim_end": 4.62,
+      "duration": 4.62,
+      "offset": 1.8,
+      "words": [
+        {
+          "sentence": "c180-st02-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 1,
+          "text": "lean",
+          "start": 0.34,
+          "end": 0.6,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 2,
+          "text": "forward",
+          "start": 0.6,
+          "end": 1.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 3,
+          "text": "clasping",
+          "start": 1.58,
+          "end": 2.04,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 4,
+          "text": "my",
+          "start": 2.04,
+          "end": 2.22,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 5,
+          "text": "hands",
+          "start": 2.22,
+          "end": 2.46,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 6,
+          "text": "together",
+          "start": 2.46,
+          "end": 2.92,
+          "prob": 0.305
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.92,
+          "end": 3.16,
+          "prob": 0.073
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 8,
+          "text": "stop",
+          "start": 3.16,
+          "end": 3.5,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 9,
+          "text": "them",
+          "start": 3.5,
+          "end": 3.72,
+          "prob": 0.087
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 10,
+          "text": "from",
+          "start": 3.72,
+          "end": 3.92,
+          "prob": 0.878
+        },
+        {
+          "sentence": "c180-st02-s01",
+          "word": 11,
+          "text": "trembling",
+          "start": 3.92,
+          "end": 4.46,
+          "prob": 0.597
+        }
+      ]
+    },
+    {
+      "order": 1513,
+      "chapter": 180,
+      "sentence_id": "c180-st02-s02",
+      "paragraph_id": "c180-st02",
+      "scene_ids": [
+        "p256"
+      ],
+      "pages": [
+        256
+      ],
+      "cast_id": "judge_chambers",
+      "speaker": "Judge Claude Chambers",
+      "voice": "Erinome",
+      "kind": "dialogue",
+      "text": "You can separate a few children, to improve their education if they need special instruction . . .",
+      "src": "audio/clips/SOLT_C180_V02_C180-ST02-S02_JUDGE_CHAMBERS_f0fe74cf9afb.mp3",
+      "original_duration": 9.851,
+      "trim_start": 0.0,
+      "trim_end": 9.54,
+      "duration": 9.54,
+      "offset": 6.42,
+      "words": [
+        {
+          "sentence": "c180-st02-s02",
+          "word": 0,
+          "text": "You",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.639
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 1,
+          "text": "can",
+          "start": 0.5,
+          "end": 0.86,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 2,
+          "text": "separate",
+          "start": 0.86,
+          "end": 1.62,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 3,
+          "text": "a",
+          "start": 1.62,
+          "end": 2.2,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 4,
+          "text": "few",
+          "start": 2.2,
+          "end": 2.54,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 5,
+          "text": "children",
+          "start": 2.54,
+          "end": 3.34,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 6,
+          "text": "to",
+          "start": 3.96,
+          "end": 4.12,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 7,
+          "text": "improve",
+          "start": 4.12,
+          "end": 4.84,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 8,
+          "text": "their",
+          "start": 4.84,
+          "end": 5.38,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 9,
+          "text": "education",
+          "start": 5.38,
+          "end": 6.3,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 10,
+          "text": "if",
+          "start": 6.3,
+          "end": 7.06,
+          "prob": 0.289
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 11,
+          "text": "they",
+          "start": 7.06,
+          "end": 7.26,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 12,
+          "text": "need",
+          "start": 7.26,
+          "end": 7.78,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 13,
+          "text": "special",
+          "start": 7.78,
+          "end": 8.46,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c180-st02-s02",
+          "word": 14,
+          "text": "instruction",
+          "start": 8.46,
+          "end": 9.38,
+          "prob": 0.982
+        }
+      ]
+    }
+  ]
+}

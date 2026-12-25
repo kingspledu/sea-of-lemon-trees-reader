@@ -1,0 +1,226 @@
+{
+  "chapter": 178,
+  "title": "NO ONE TELLS YOU",
+  "duration": 11.14,
+  "timing_coverage": 0.9583,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1506,
+      "chapter": 178,
+      "sentence_id": "c178-st01-s01",
+      "paragraph_id": "c178-st01",
+      "scene_ids": [
+        "p254"
+      ],
+      "pages": [
+        254
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "NO ONE TELLS YOU about the waiting parts, the in-between moments of suspension, where the worst and best things are still both entirely possible.",
+      "src": "audio/clips/SOLT_C178_V02_C178-ST01-S01_ROBERTO_059cc880925f.mp3",
+      "original_duration": 11.171,
+      "trim_start": 0.0,
+      "trim_end": 11.14,
+      "duration": 11.14,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c178-st01-s01",
+          "word": 0,
+          "text": "NO",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 1,
+          "text": "ONE",
+          "start": 0.58,
+          "end": 0.76,
+          "prob": 0.081
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 2,
+          "text": "TELLS",
+          "start": 0.76,
+          "end": 1.2,
+          "prob": 0.746
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 3,
+          "text": "YOU",
+          "start": 1.2,
+          "end": 1.36,
+          "prob": 0.783
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 4,
+          "text": "about",
+          "start": 1.36,
+          "end": 1.68,
+          "prob": 0.378
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 5,
+          "text": "the",
+          "start": 1.68,
+          "end": 1.92,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 6,
+          "text": "waiting",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.613
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 7,
+          "text": "parts",
+          "start": 2.36,
+          "end": 3.0,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.3,
+          "end": 3.46,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 9,
+          "text": "in-between",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 10,
+          "text": "moments",
+          "start": 4.14,
+          "end": 4.62,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 11,
+          "text": "of",
+          "start": 4.62,
+          "end": 4.88,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 12,
+          "text": "suspension",
+          "start": 4.88,
+          "end": 5.54,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 13,
+          "text": "where",
+          "start": 5.98,
+          "end": 6.18,
+          "prob": 0.496
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 14,
+          "text": "the",
+          "start": 6.18,
+          "end": 6.36,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 15,
+          "text": "worst",
+          "start": 6.36,
+          "end": 6.8,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 16,
+          "text": "and",
+          "start": 6.8,
+          "end": 7.36,
+          "prob": 0.662
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 17,
+          "text": "best",
+          "start": 7.36,
+          "end": 7.8,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 18,
+          "text": "things",
+          "start": 7.8,
+          "end": 8.16,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 19,
+          "text": "are",
+          "start": 8.16,
+          "end": 8.46,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 20,
+          "text": "still",
+          "start": 8.46,
+          "end": 8.86,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 21,
+          "text": "both",
+          "start": 8.86,
+          "end": 9.34,
+          "prob": 0.913
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 22,
+          "text": "entirely",
+          "start": 9.34,
+          "end": 10.24,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c178-st01-s01",
+          "word": 23,
+          "text": "possible",
+          "start": 10.24,
+          "end": 10.98,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

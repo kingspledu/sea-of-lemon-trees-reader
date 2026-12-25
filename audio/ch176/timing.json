@@ -1,0 +1,3425 @@
+{
+  "chapter": 176,
+  "title": "THE QUESTIONS",
+  "duration": 129.96,
+  "timing_coverage": 0.9939,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1441,
+      "chapter": 176,
+      "sentence_id": "c176-st01-s01",
+      "paragraph_id": "c176-st01",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE QUESTIONS are easy at first.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST01-S01_ROBERTO_8cec36436e17.mp3",
+      "original_duration": 2.611,
+      "trim_start": 0.0,
+      "trim_end": 2.32,
+      "duration": 2.32,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c176-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c176-st01-s01",
+          "word": 1,
+          "text": "QUESTIONS",
+          "start": 0.4,
+          "end": 0.9,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st01-s01",
+          "word": 2,
+          "text": "are",
+          "start": 0.9,
+          "end": 1.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st01-s01",
+          "word": 3,
+          "text": "easy",
+          "start": 1.16,
+          "end": 1.62,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c176-st01-s01",
+          "word": 4,
+          "text": "at",
+          "start": 1.62,
+          "end": 1.82,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st01-s01",
+          "word": 5,
+          "text": "first",
+          "start": 1.82,
+          "end": 2.16,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1442,
+      "chapter": 176,
+      "sentence_id": "c176-st01-s02",
+      "paragraph_id": "c176-st01",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "What is your name?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST01-S02_OPPOSING_COUNSEL_f57f8b2cdd39.mp3",
+      "original_duration": 2.451,
+      "trim_start": 0.0,
+      "trim_end": 2.14,
+      "duration": 2.14,
+      "offset": 2.32,
+      "words": [
+        {
+          "sentence": "c176-st01-s02",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.62,
+          "prob": 0.843
+        },
+        {
+          "sentence": "c176-st01-s02",
+          "word": 1,
+          "text": "is",
+          "start": 0.62,
+          "end": 1.1,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c176-st01-s02",
+          "word": 2,
+          "text": "your",
+          "start": 1.1,
+          "end": 1.42,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st01-s02",
+          "word": 3,
+          "text": "name",
+          "start": 1.42,
+          "end": 1.98,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1443,
+      "chapter": 176,
+      "sentence_id": "c176-st01-s03",
+      "paragraph_id": "c176-st01",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "How old are you?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST01-S03_OPPOSING_COUNSEL_040eefe28420.mp3",
+      "original_duration": 2.291,
+      "trim_start": 0.0,
+      "trim_end": 2.22,
+      "duration": 2.22,
+      "offset": 4.46,
+      "words": [
+        {
+          "sentence": "c176-st01-s03",
+          "word": 0,
+          "text": "How",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.72
+        },
+        {
+          "sentence": "c176-st01-s03",
+          "word": 1,
+          "text": "old",
+          "start": 0.5,
+          "end": 1.34,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st01-s03",
+          "word": 2,
+          "text": "are",
+          "start": 1.34,
+          "end": 1.68,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st01-s03",
+          "word": 3,
+          "text": "you",
+          "start": 1.68,
+          "end": 2.06,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1444,
+      "chapter": 176,
+      "sentence_id": "c176-st01-s04",
+      "paragraph_id": "c176-st01",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "Where were you born?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST01-S04_OPPOSING_COUNSEL_45d47e096f63.mp3",
+      "original_duration": 2.291,
+      "trim_start": 0.0,
+      "trim_end": 1.96,
+      "duration": 1.96,
+      "offset": 6.68,
+      "words": [
+        {
+          "sentence": "c176-st01-s04",
+          "word": 0,
+          "text": "Where",
+          "start": 0.0,
+          "end": 0.68,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c176-st01-s04",
+          "word": 1,
+          "text": "were",
+          "start": 0.68,
+          "end": 1.12,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st01-s04",
+          "word": 2,
+          "text": "you",
+          "start": 1.12,
+          "end": 1.36,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st01-s04",
+          "word": 3,
+          "text": "born",
+          "start": 1.36,
+          "end": 1.8,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1445,
+      "chapter": 176,
+      "sentence_id": "c176-st01-s05",
+      "paragraph_id": "c176-st01",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Simple questions with quick answers.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST01-S05_ROBERTO_f796dd510e27.mp3",
+      "original_duration": 2.611,
+      "trim_start": 0.0,
+      "trim_end": 2.44,
+      "duration": 2.44,
+      "offset": 8.64,
+      "words": [
+        {
+          "sentence": "c176-st01-s05",
+          "word": 0,
+          "text": "Simple",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.748
+        },
+        {
+          "sentence": "c176-st01-s05",
+          "word": 1,
+          "text": "questions",
+          "start": 0.56,
+          "end": 1.1,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c176-st01-s05",
+          "word": 2,
+          "text": "with",
+          "start": 1.1,
+          "end": 1.54,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c176-st01-s05",
+          "word": 3,
+          "text": "quick",
+          "start": 1.54,
+          "end": 1.82,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st01-s05",
+          "word": 4,
+          "text": "answers",
+          "start": 1.82,
+          "end": 2.28,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 1446,
+      "chapter": 176,
+      "sentence_id": "c176-st02-s01",
+      "paragraph_id": "c176-st02",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But the questions start getting tricky and confusing.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST02-S01_ROBERTO_61828d40a102.mp3",
+      "original_duration": 4.211,
+      "trim_start": 0.0,
+      "trim_end": 3.94,
+      "duration": 3.94,
+      "offset": 11.08,
+      "words": [
+        {
+          "sentence": "c176-st02-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.587
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 1,
+          "text": "the",
+          "start": 0.38,
+          "end": 0.56,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 2,
+          "text": "questions",
+          "start": 0.56,
+          "end": 1.18,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 3,
+          "text": "start",
+          "start": 1.18,
+          "end": 1.7,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 4,
+          "text": "getting",
+          "start": 1.7,
+          "end": 1.94,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 5,
+          "text": "tricky",
+          "start": 1.94,
+          "end": 2.68,
+          "prob": 0.297
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.68,
+          "end": 3.18,
+          "prob": 0.773
+        },
+        {
+          "sentence": "c176-st02-s01",
+          "word": 7,
+          "text": "confusing",
+          "start": 3.18,
+          "end": 3.78,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "order": 1447,
+      "chapter": 176,
+      "sentence_id": "c176-st03-s01",
+      "paragraph_id": "c176-st03",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "Do you like school?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST03-S01_OPPOSING_COUNSEL_58f2d9fe2a36.mp3",
+      "original_duration": 1.771,
+      "trim_start": 0.0,
+      "trim_end": 1.54,
+      "duration": 1.54,
+      "offset": 15.02,
+      "words": [
+        {
+          "sentence": "c176-st03-s01",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.805
+        },
+        {
+          "sentence": "c176-st03-s01",
+          "word": 1,
+          "text": "you",
+          "start": 0.38,
+          "end": 0.62,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c176-st03-s01",
+          "word": 2,
+          "text": "like",
+          "start": 0.62,
+          "end": 0.9,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st03-s01",
+          "word": 3,
+          "text": "school",
+          "start": 0.9,
+          "end": 1.38,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1448,
+      "chapter": 176,
+      "sentence_id": "c176-st03-s02",
+      "paragraph_id": "c176-st03",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "If you like school, why aren’t you going to school?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST03-S02_OPPOSING_COUNSEL_46d251f7c6f1.mp3",
+      "original_duration": 4.691,
+      "trim_start": 0.0,
+      "trim_end": 4.5,
+      "duration": 4.5,
+      "offset": 16.56,
+      "words": [
+        {
+          "sentence": "c176-st03-s02",
+          "word": 0,
+          "text": "If",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.652
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 1,
+          "text": "you",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 2,
+          "text": "like",
+          "start": 0.82,
+          "end": 1.22,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 3,
+          "text": "school",
+          "start": 1.22,
+          "end": 1.74,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 4,
+          "text": "why",
+          "start": 2.24,
+          "end": 2.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 5,
+          "text": "aren’t",
+          "start": 2.62,
+          "end": 3.18,
+          "prob": 0.481
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 6,
+          "text": "you",
+          "start": 3.18,
+          "end": 3.36,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 7,
+          "text": "going",
+          "start": 3.36,
+          "end": 3.68,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 8,
+          "text": "to",
+          "start": 3.68,
+          "end": 3.94,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c176-st03-s02",
+          "word": 9,
+          "text": "school",
+          "start": 3.94,
+          "end": 4.34,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1449,
+      "chapter": 176,
+      "sentence_id": "c176-st04-s01",
+      "paragraph_id": "c176-st04",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Jumbling inside my mind.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST04-S01_ROBERTO_7df242fdcb18.mp3",
+      "original_duration": 2.371,
+      "trim_start": 0.0,
+      "trim_end": 2.24,
+      "duration": 2.24,
+      "offset": 21.06,
+      "words": [
+        {
+          "sentence": "c176-st04-s01",
+          "word": 0,
+          "text": "Jumbling",
+          "start": 0.0,
+          "end": 0.8,
+          "prob": 0.588
+        },
+        {
+          "sentence": "c176-st04-s01",
+          "word": 1,
+          "text": "inside",
+          "start": 0.8,
+          "end": 1.36,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st04-s01",
+          "word": 2,
+          "text": "my",
+          "start": 1.36,
+          "end": 1.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st04-s01",
+          "word": 3,
+          "text": "mind",
+          "start": 1.62,
+          "end": 2.08,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1450,
+      "chapter": 176,
+      "sentence_id": "c176-st05-s01",
+      "paragraph_id": "c176-st05",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "Do you do everything your parents tell you?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST05-S01_OPPOSING_COUNSEL_c26200520fb3.mp3",
+      "original_duration": 4.211,
+      "trim_start": 0.0,
+      "trim_end": 4.2,
+      "duration": 4.2,
+      "offset": 23.3,
+      "words": [
+        {
+          "sentence": "c176-st05-s01",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.825
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 1,
+          "text": "you",
+          "start": 0.5,
+          "end": 0.88,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 2,
+          "text": "do",
+          "start": 0.88,
+          "end": 1.2,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 3,
+          "text": "everything",
+          "start": 1.2,
+          "end": 2.2,
+          "prob": 0.915
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 4,
+          "text": "your",
+          "start": 2.2,
+          "end": 2.62,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 5,
+          "text": "parents",
+          "start": 2.62,
+          "end": 3.1,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 6,
+          "text": "tell",
+          "start": 3.1,
+          "end": 3.64,
+          "prob": 0.325
+        },
+        {
+          "sentence": "c176-st05-s01",
+          "word": 7,
+          "text": "you",
+          "start": 3.64,
+          "end": 4.04,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "order": 1451,
+      "chapter": 176,
+      "sentence_id": "c176-st05-s02",
+      "paragraph_id": "c176-st05",
+      "scene_ids": [
+        "p245"
+      ],
+      "pages": [
+        245
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "How come you are twelve years old and in the fifth grade?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST05-S02_OPPOSING_COUNSEL_f54919b3ab5a.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.3,
+      "duration": 5.3,
+      "offset": 27.5,
+      "words": [
+        {
+          "sentence": "c176-st05-s02",
+          "word": 0,
+          "text": "How",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.584
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 1,
+          "text": "come",
+          "start": 0.48,
+          "end": 1.02,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 2,
+          "text": "you",
+          "start": 1.02,
+          "end": 1.38,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 3,
+          "text": "are",
+          "start": 1.38,
+          "end": 1.62,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 4,
+          "text": "twelve",
+          "start": 1.62,
+          "end": 2.06,
+          "prob": 0.119
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 5,
+          "text": "years",
+          "start": 2.06,
+          "end": 2.58,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 6,
+          "text": "old",
+          "start": 2.58,
+          "end": 3.28,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 7,
+          "text": "and",
+          "start": 3.28,
+          "end": 3.74,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 8,
+          "text": "in",
+          "start": 3.74,
+          "end": 3.96,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 9,
+          "text": "the",
+          "start": 3.96,
+          "end": 4.18,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 10,
+          "text": "fifth",
+          "start": 4.18,
+          "end": 4.74,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c176-st05-s02",
+          "word": 11,
+          "text": "grade",
+          "start": 4.74,
+          "end": 5.14,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1452,
+      "chapter": 176,
+      "sentence_id": "c176-st06-s01",
+      "paragraph_id": "c176-st06",
+      "scene_ids": [
+        "p245",
+        "p246"
+      ],
+      "pages": [
+        245,
+        246
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Making my brain turn into cotton.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST06-S01_ROBERTO_d6afced2e249.mp3",
+      "original_duration": 2.691,
+      "trim_start": 0.0,
+      "trim_end": 2.48,
+      "duration": 2.48,
+      "offset": 32.8,
+      "words": [
+        {
+          "sentence": "c176-st06-s01",
+          "word": 0,
+          "text": "Making",
+          "start": 0.0,
+          "end": 0.56,
+          "prob": 0.349
+        },
+        {
+          "sentence": "c176-st06-s01",
+          "word": 1,
+          "text": "my",
+          "start": 0.56,
+          "end": 0.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st06-s01",
+          "word": 2,
+          "text": "brain",
+          "start": 0.78,
+          "end": 1.18,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st06-s01",
+          "word": 3,
+          "text": "turn",
+          "start": 1.18,
+          "end": 1.52,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st06-s01",
+          "word": 4,
+          "text": "into",
+          "start": 1.52,
+          "end": 1.76,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st06-s01",
+          "word": 5,
+          "text": "cotton",
+          "start": 1.76,
+          "end": 2.32,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 1453,
+      "chapter": 176,
+      "sentence_id": "c176-st07-s01",
+      "paragraph_id": "c176-st07",
+      "scene_ids": [
+        "p246"
+      ],
+      "pages": [
+        246
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "Do you know who Mrs. Markland is?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST07-S01_OPPOSING_COUNSEL_4fff2a60b621.mp3",
+      "original_duration": 3.051,
+      "trim_start": 0.0,
+      "trim_end": 2.84,
+      "duration": 2.84,
+      "offset": 35.28,
+      "words": [
+        {
+          "sentence": "c176-st07-s01",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.895
+        },
+        {
+          "sentence": "c176-st07-s01",
+          "word": 1,
+          "text": "you",
+          "start": 0.38,
+          "end": 0.58,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st07-s01",
+          "word": 2,
+          "text": "know",
+          "start": 0.58,
+          "end": 0.92,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st07-s01",
+          "word": 3,
+          "text": "who",
+          "start": 0.92,
+          "end": 1.2,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c176-st07-s01",
+          "word": 4,
+          "text": "Mrs",
+          "start": 1.2,
+          "end": 1.58,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c176-st07-s01",
+          "word": 5,
+          "text": "Markland",
+          "start": 1.88,
+          "end": 2.32,
+          "prob": 0.842
+        },
+        {
+          "sentence": "c176-st07-s01",
+          "word": 6,
+          "text": "is",
+          "start": 2.32,
+          "end": 2.68,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "order": 1454,
+      "chapter": 176,
+      "sentence_id": "c176-st07-s02",
+      "paragraph_id": "c176-st07",
+      "scene_ids": [
+        "p246"
+      ],
+      "pages": [
+        246
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "Do you think Mrs. Markland can teach you at the Olive Street School?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST07-S02_OPPOSING_COUNSEL_13c75a263a91.mp3",
+      "original_duration": 6.371,
+      "trim_start": 0.0,
+      "trim_end": 6.16,
+      "duration": 6.16,
+      "offset": 38.12,
+      "words": [
+        {
+          "sentence": "c176-st07-s02",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.805
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 1,
+          "text": "you",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 2,
+          "text": "think",
+          "start": 0.8,
+          "end": 1.38,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 3,
+          "text": "Mrs",
+          "start": 1.38,
+          "end": 2.02,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 4,
+          "text": "Markland",
+          "start": 2.36,
+          "end": 2.92,
+          "prob": 0.866
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 5,
+          "text": "can",
+          "start": 2.92,
+          "end": 3.36,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 6,
+          "text": "teach",
+          "start": 3.36,
+          "end": 3.92,
+          "prob": 0.325
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 7,
+          "text": "you",
+          "start": 3.92,
+          "end": 4.24,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 8,
+          "text": "at",
+          "start": 4.24,
+          "end": 4.56,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 9,
+          "text": "the",
+          "start": 4.56,
+          "end": 4.72,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 10,
+          "text": "Olive",
+          "start": 4.72,
+          "end": 5.06,
+          "prob": 0.834
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 11,
+          "text": "Street",
+          "start": 5.06,
+          "end": 5.48,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c176-st07-s02",
+          "word": 12,
+          "text": "School",
+          "start": 5.48,
+          "end": 6.0,
+          "prob": 0.875
+        }
+      ]
+    },
+    {
+      "order": 1455,
+      "chapter": 176,
+      "sentence_id": "c176-st08-s01",
+      "paragraph_id": "c176-st08",
+      "scene_ids": [
+        "p246"
+      ],
+      "pages": [
+        246
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My tongue feels like it was stung by a bee.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST08-S01_ROBERTO_d5a41112c61d.mp3",
+      "original_duration": 3.211,
+      "trim_start": 0.0,
+      "trim_end": 2.94,
+      "duration": 2.94,
+      "offset": 44.28,
+      "words": [
+        {
+          "sentence": "c176-st08-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 1,
+          "text": "tongue",
+          "start": 0.42,
+          "end": 0.78,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 2,
+          "text": "feels",
+          "start": 0.78,
+          "end": 1.08,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 3,
+          "text": "like",
+          "start": 1.08,
+          "end": 1.32,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 4,
+          "text": "it",
+          "start": 1.32,
+          "end": 1.48,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 5,
+          "text": "was",
+          "start": 1.48,
+          "end": 1.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 6,
+          "text": "stung",
+          "start": 1.6,
+          "end": 2.1,
+          "prob": 0.879
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 7,
+          "text": "by",
+          "start": 2.1,
+          "end": 2.28,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 8,
+          "text": "a",
+          "start": 2.28,
+          "end": 2.46,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c176-st08-s01",
+          "word": 9,
+          "text": "bee",
+          "start": 2.46,
+          "end": 2.78,
+          "prob": 0.385
+        }
+      ]
+    },
+    {
+      "order": 1456,
+      "chapter": 176,
+      "sentence_id": "c176-st09-s01",
+      "paragraph_id": "c176-st09",
+      "scene_ids": [
+        "p246"
+      ],
+      "pages": [
+        246
+      ],
+      "cast_id": "opposing_counsel",
+      "speaker": "School Board Attorney",
+      "voice": "Vindemiatrix",
+      "kind": "dialogue",
+      "text": "Do you think you can learn just as well at the Olive Street School?",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST09-S01_OPPOSING_COUNSEL_50c1d76c1915.mp3",
+      "original_duration": 4.291,
+      "trim_start": 0.0,
+      "trim_end": 4.12,
+      "duration": 4.12,
+      "offset": 47.22,
+      "words": [
+        {
+          "sentence": "c176-st09-s01",
+          "word": 0,
+          "text": "Do",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 1,
+          "text": "you",
+          "start": 0.36,
+          "end": 0.6,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 2,
+          "text": "think",
+          "start": 0.6,
+          "end": 0.88,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 3,
+          "text": "you",
+          "start": 0.88,
+          "end": 1.1,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 4,
+          "text": "can",
+          "start": 1.1,
+          "end": 1.3,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 5,
+          "text": "learn",
+          "start": 1.3,
+          "end": 1.58,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 6,
+          "text": "just",
+          "start": 1.58,
+          "end": 1.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 7,
+          "text": "as",
+          "start": 1.92,
+          "end": 2.22,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 8,
+          "text": "well",
+          "start": 2.22,
+          "end": 2.48,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 9,
+          "text": "at",
+          "start": 2.48,
+          "end": 2.76,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 10,
+          "text": "the",
+          "start": 2.76,
+          "end": 2.98,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 11,
+          "text": "Olive",
+          "start": 2.98,
+          "end": 3.22,
+          "prob": 0.888
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 12,
+          "text": "Street",
+          "start": 3.22,
+          "end": 3.58,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c176-st09-s01",
+          "word": 13,
+          "text": "School",
+          "start": 3.58,
+          "end": 3.96,
+          "prob": 0.881
+        }
+      ]
+    },
+    {
+      "order": 1457,
+      "chapter": 176,
+      "sentence_id": "c176-st10-s01",
+      "paragraph_id": "c176-st10",
+      "scene_ids": [
+        "p246"
+      ],
+      "pages": [
+        246
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I must be answering the questions wrong, because they are asking me the same questions over and over but in different ways.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST10-S01_ROBERTO_56e8e3aaf511.mp3",
+      "original_duration": 8.731,
+      "trim_start": 0.0,
+      "trim_end": 8.46,
+      "duration": 8.46,
+      "offset": 51.34,
+      "words": [
+        {
+          "sentence": "c176-st10-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.818
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 1,
+          "text": "must",
+          "start": 0.36,
+          "end": 0.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 2,
+          "text": "be",
+          "start": 0.64,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 3,
+          "text": "answering",
+          "start": 0.88,
+          "end": 1.36,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.36,
+          "end": 1.64,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 5,
+          "text": "questions",
+          "start": 1.64,
+          "end": 2.16,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 6,
+          "text": "wrong",
+          "start": 2.16,
+          "end": 2.58,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 7,
+          "text": "because",
+          "start": 2.9,
+          "end": 3.26,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 8,
+          "text": "they",
+          "start": 3.26,
+          "end": 3.52,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 9,
+          "text": "are",
+          "start": 3.52,
+          "end": 3.62,
+          "prob": 0.697
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 10,
+          "text": "asking",
+          "start": 3.62,
+          "end": 4.12,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 11,
+          "text": "me",
+          "start": 4.12,
+          "end": 4.3,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.3,
+          "end": 4.42,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 13,
+          "text": "same",
+          "start": 4.42,
+          "end": 4.78,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 14,
+          "text": "questions",
+          "start": 4.78,
+          "end": 5.56,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 15,
+          "text": "over",
+          "start": 5.56,
+          "end": 6.12,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 16,
+          "text": "and",
+          "start": 6.12,
+          "end": 6.38,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 17,
+          "text": "over",
+          "start": 6.38,
+          "end": 6.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 18,
+          "text": "but",
+          "start": 6.88,
+          "end": 7.2,
+          "prob": 0.274
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 19,
+          "text": "in",
+          "start": 7.2,
+          "end": 7.46,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 20,
+          "text": "different",
+          "start": 7.46,
+          "end": 7.84,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st10-s01",
+          "word": 21,
+          "text": "ways",
+          "start": 7.84,
+          "end": 8.3,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1458,
+      "chapter": 176,
+      "sentence_id": "c176-st11-s01",
+      "paragraph_id": "c176-st11",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "My scalp prickles, and I try to keep from fidgeting as worry and panic bloom like a flower inside my chest.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST11-S01_ROBERTO_0a2e89008cf0.mp3",
+      "original_duration": 8.251,
+      "trim_start": 0.0,
+      "trim_end": 8.02,
+      "duration": 8.02,
+      "offset": 59.8,
+      "words": [
+        {
+          "sentence": "c176-st11-s01",
+          "word": 0,
+          "text": "My",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.526
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 1,
+          "text": "scalp",
+          "start": 0.44,
+          "end": 0.94,
+          "prob": 0.256
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 2,
+          "text": "prickles",
+          "start": 0.94,
+          "end": 1.66,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 3,
+          "text": "and",
+          "start": 1.9,
+          "end": 2.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 4,
+          "text": "I",
+          "start": 2.06,
+          "end": 2.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 5,
+          "text": "try",
+          "start": 2.18,
+          "end": 2.46,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.46,
+          "end": 2.6,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 7,
+          "text": "keep",
+          "start": 2.6,
+          "end": 2.78,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 8,
+          "text": "from",
+          "start": 2.78,
+          "end": 3.02,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 9,
+          "text": "fidgeting",
+          "start": 3.02,
+          "end": 3.72,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 10,
+          "text": "as",
+          "start": 3.72,
+          "end": 3.96,
+          "prob": 0.668
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 11,
+          "text": "worry",
+          "start": 3.96,
+          "end": 4.38,
+          "prob": 0.433
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.38,
+          "end": 4.78,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 13,
+          "text": "panic",
+          "start": 4.78,
+          "end": 5.28,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 14,
+          "text": "bloom",
+          "start": 5.28,
+          "end": 5.8,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 15,
+          "text": "like",
+          "start": 5.8,
+          "end": 6.14,
+          "prob": 0.859
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 16,
+          "text": "a",
+          "start": 6.14,
+          "end": 6.3,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 17,
+          "text": "flower",
+          "start": 6.3,
+          "end": 6.74,
+          "prob": 0.936
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 18,
+          "text": "inside",
+          "start": 6.74,
+          "end": 7.2,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 19,
+          "text": "my",
+          "start": 7.2,
+          "end": 7.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st11-s01",
+          "word": 20,
+          "text": "chest",
+          "start": 7.46,
+          "end": 7.86,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1459,
+      "chapter": 176,
+      "sentence_id": "c176-st12-s01",
+      "paragraph_id": "c176-st12",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I look at Mr. Noon and Mr. Brinkley, their glasses glinting in the sunlight flooding in from the skylights above us.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST12-S01_ROBERTO_ee809bf928ed.mp3",
+      "original_duration": 8.091,
+      "trim_start": 0.0,
+      "trim_end": 7.98,
+      "duration": 7.98,
+      "offset": 67.82,
+      "words": [
+        {
+          "sentence": "c176-st12-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.757
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 1,
+          "text": "look",
+          "start": 0.32,
+          "end": 0.52,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 2,
+          "text": "at",
+          "start": 0.52,
+          "end": 0.68,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 3,
+          "text": "Mr",
+          "start": 0.68,
+          "end": 0.98,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 4,
+          "text": "Noon",
+          "start": 1.16,
+          "end": 1.56,
+          "prob": 0.731
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 5,
+          "text": "and",
+          "start": 1.56,
+          "end": 1.66,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 6,
+          "text": "Mr",
+          "start": 1.66,
+          "end": 2.0,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 7,
+          "text": "Brinkley",
+          "start": 2.22,
+          "end": 2.6,
+          "prob": 0.914
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 8,
+          "text": "their",
+          "start": 2.98,
+          "end": 3.14,
+          "prob": 0.331
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 9,
+          "text": "glasses",
+          "start": 3.14,
+          "end": 3.68,
+          "prob": 0.706
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 10,
+          "text": "glinting",
+          "start": 3.68,
+          "end": 4.5,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 11,
+          "text": "in",
+          "start": 4.5,
+          "end": 4.56,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 12,
+          "text": "the",
+          "start": 4.56,
+          "end": 4.68,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 13,
+          "text": "sunlight",
+          "start": 4.68,
+          "end": 5.16,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 14,
+          "text": "flooding",
+          "start": 5.16,
+          "end": 5.8,
+          "prob": 0.167
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 15,
+          "text": "in",
+          "start": 5.8,
+          "end": 6.08,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 16,
+          "text": "from",
+          "start": 6.08,
+          "end": 6.28,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 17,
+          "text": "the",
+          "start": 6.28,
+          "end": 6.44,
+          "prob": 0.032
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 18,
+          "text": "skylights",
+          "start": 6.44,
+          "end": 7.0,
+          "prob": 0.844
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 19,
+          "text": "above",
+          "start": 7.0,
+          "end": 7.4,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c176-st12-s01",
+          "word": 20,
+          "text": "us",
+          "start": 7.4,
+          "end": 7.82,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1460,
+      "chapter": 176,
+      "sentence_id": "c176-st12-s02",
+      "paragraph_id": "c176-st12",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "They don’t say stop, don’t say don’t, so I have no idea if I am doing anything right.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST12-S02_ROBERTO_afd8200650c2.mp3",
+      "original_duration": 7.051,
+      "trim_start": 0.0,
+      "trim_end": 6.92,
+      "duration": 6.92,
+      "offset": 75.8,
+      "words": [
+        {
+          "sentence": "c176-st12-s02",
+          "word": 0,
+          "text": "They",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.642
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 1,
+          "text": "don’t",
+          "start": 0.44,
+          "end": 0.64,
+          "prob": 0.484
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 2,
+          "text": "say",
+          "start": 0.64,
+          "end": 0.9,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 3,
+          "text": "stop",
+          "start": 0.9,
+          "end": 1.34,
+          "prob": 0.434
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 4,
+          "text": "don’t",
+          "start": 1.82,
+          "end": 2.3,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 5,
+          "text": "say",
+          "start": 2.3,
+          "end": 2.46,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 6,
+          "text": "don’t",
+          "start": 2.46,
+          "end": 3.08,
+          "prob": 0.877
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 7,
+          "text": "so",
+          "start": 3.2,
+          "end": 3.6,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 8,
+          "text": "I",
+          "start": 3.6,
+          "end": 3.96,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 9,
+          "text": "have",
+          "start": 3.96,
+          "end": 4.16,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 10,
+          "text": "no",
+          "start": 4.16,
+          "end": 4.44,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 11,
+          "text": "idea",
+          "start": 4.44,
+          "end": 4.98,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 12,
+          "text": "if",
+          "start": 4.98,
+          "end": 5.34,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 13,
+          "text": "I",
+          "start": 5.34,
+          "end": 5.48,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 14,
+          "text": "am",
+          "start": 5.48,
+          "end": 5.6,
+          "prob": 0.567
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 15,
+          "text": "doing",
+          "start": 5.6,
+          "end": 5.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 16,
+          "text": "anything",
+          "start": 5.84,
+          "end": 6.3,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c176-st12-s02",
+          "word": 17,
+          "text": "right",
+          "start": 6.3,
+          "end": 6.76,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "order": 1461,
+      "chapter": 176,
+      "sentence_id": "c176-st13-s01",
+      "paragraph_id": "c176-st13",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "judge_chambers",
+      "speaker": "Judge Claude Chambers",
+      "voice": "Erinome",
+      "kind": "dialogue",
+      "text": "Go ahead, son, answer the questions,",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST13-S01_JUDGE_CHAMBERS_99add92dabfd.mp3",
+      "original_duration": 2.691,
+      "trim_start": 0.0,
+      "trim_end": 2.32,
+      "duration": 2.32,
+      "offset": 82.72,
+      "words": [
+        {
+          "sentence": "c176-st13-s01",
+          "word": 0,
+          "text": "Go",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.16
+        },
+        {
+          "sentence": "c176-st13-s01",
+          "word": 1,
+          "text": "ahead",
+          "start": 0.34,
+          "end": 0.64,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st13-s01",
+          "word": 2,
+          "text": "son",
+          "start": 0.84,
+          "end": 1.02,
+          "prob": 0.406
+        },
+        {
+          "sentence": "c176-st13-s01",
+          "word": 3,
+          "text": "answer",
+          "start": 1.32,
+          "end": 1.58,
+          "prob": 0.82
+        },
+        {
+          "sentence": "c176-st13-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.58,
+          "end": 1.74,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st13-s01",
+          "word": 5,
+          "text": "questions",
+          "start": 1.74,
+          "end": 2.16,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1462,
+      "chapter": 176,
+      "sentence_id": "c176-st13-s02",
+      "paragraph_id": "c176-st13",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "says Judge Chambers.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST13-S02_ROBERTO_808a553db947.mp3",
+      "original_duration": 1.771,
+      "trim_start": 0.0,
+      "trim_end": 1.62,
+      "duration": 1.62,
+      "offset": 85.04,
+      "words": [
+        {
+          "sentence": "c176-st13-s02",
+          "word": 0,
+          "text": "says",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.478
+        },
+        {
+          "sentence": "c176-st13-s02",
+          "word": 1,
+          "text": "Judge",
+          "start": 0.48,
+          "end": 0.88,
+          "prob": 0.79
+        },
+        {
+          "sentence": "c176-st13-s02",
+          "word": 2,
+          "text": "Chambers",
+          "start": 0.88,
+          "end": 1.46,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 1463,
+      "chapter": 176,
+      "sentence_id": "c176-st14-s01",
+      "paragraph_id": "c176-st14",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I chew on my bottom lip, looking to the area of the courtroom where my family and people from mi colonia are sitting, catching Papá’s eye.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST14-S01_ROBERTO_426260307e0e.mp3",
+      "original_duration": 8.971,
+      "trim_start": 0.0,
+      "trim_end": 8.88,
+      "duration": 8.88,
+      "offset": 86.66,
+      "words": [
+        {
+          "sentence": "c176-st14-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 1,
+          "text": "chew",
+          "start": 0.36,
+          "end": 0.64,
+          "prob": 0.75
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 2,
+          "text": "on",
+          "start": 0.64,
+          "end": 0.8,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 3,
+          "text": "my",
+          "start": 0.8,
+          "end": 0.96,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 4,
+          "text": "bottom",
+          "start": 0.96,
+          "end": 1.3,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 5,
+          "text": "lip",
+          "start": 1.3,
+          "end": 1.72,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 6,
+          "text": "looking",
+          "start": 1.98,
+          "end": 2.3,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.3,
+          "end": 2.5,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.5,
+          "end": 2.66,
+          "prob": 0.014
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 9,
+          "text": "area",
+          "start": 2.66,
+          "end": 2.98,
+          "prob": 0.945
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 10,
+          "text": "of",
+          "start": 2.98,
+          "end": 3.2,
+          "prob": 0.905
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.2,
+          "end": 3.32,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 12,
+          "text": "courtroom",
+          "start": 3.32,
+          "end": 3.8,
+          "prob": 0.935
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 13,
+          "text": "where",
+          "start": 3.8,
+          "end": 4.12,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 14,
+          "text": "my",
+          "start": 4.12,
+          "end": 4.3,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 15,
+          "text": "family",
+          "start": 4.3,
+          "end": 4.82,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 16,
+          "text": "and",
+          "start": 4.82,
+          "end": 5.14,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 17,
+          "text": "people",
+          "start": 5.14,
+          "end": 5.48,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 18,
+          "text": "from",
+          "start": 5.48,
+          "end": 5.72,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 19,
+          "text": "mi",
+          "start": 5.72,
+          "end": 5.96,
+          "prob": 0.012
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 20,
+          "text": "colonia",
+          "start": 5.96,
+          "end": 6.64,
+          "prob": 0.518
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 21,
+          "text": "are",
+          "start": 6.64,
+          "end": 6.82,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 22,
+          "text": "sitting",
+          "start": 6.82,
+          "end": 7.18,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 23,
+          "text": "catching",
+          "start": 7.62,
+          "end": 7.92,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 24,
+          "text": "Papá’s",
+          "start": 7.92,
+          "end": 8.54,
+          "prob": 0.017
+        },
+        {
+          "sentence": "c176-st14-s01",
+          "word": 25,
+          "text": "eye",
+          "start": 8.54,
+          "end": 8.72,
+          "prob": 0.26
+        }
+      ]
+    },
+    {
+      "order": 1464,
+      "chapter": 176,
+      "sentence_id": "c176-st14-s02",
+      "paragraph_id": "c176-st14",
+      "scene_ids": [
+        "p247"
+      ],
+      "pages": [
+        247
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He does not say it, but I know what he is telling me.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST14-S02_ROBERTO_46469ec63472.mp3",
+      "original_duration": 4.011,
+      "trim_start": 0.0,
+      "trim_end": 3.44,
+      "duration": 3.44,
+      "offset": 95.54,
+      "words": [
+        {
+          "sentence": "c176-st14-s02",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.797
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 1,
+          "text": "does",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 2,
+          "text": "not",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 3,
+          "text": "say",
+          "start": 0.68,
+          "end": 1.0,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 4,
+          "text": "it",
+          "start": 1.0,
+          "end": 1.24,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 5,
+          "text": "but",
+          "start": 1.38,
+          "end": 1.62,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 6,
+          "text": "I",
+          "start": 1.62,
+          "end": 1.94,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 7,
+          "text": "know",
+          "start": 1.94,
+          "end": 2.24,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 8,
+          "text": "what",
+          "start": 2.24,
+          "end": 2.46,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 9,
+          "text": "he",
+          "start": 2.46,
+          "end": 2.6,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 10,
+          "text": "is",
+          "start": 2.6,
+          "end": 2.74,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 11,
+          "text": "telling",
+          "start": 2.74,
+          "end": 3.04,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st14-s02",
+          "word": 12,
+          "text": "me",
+          "start": 3.04,
+          "end": 3.28,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1465,
+      "chapter": 176,
+      "sentence_id": "c176-st15-s01",
+      "paragraph_id": "c176-st15",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "monologue",
+      "text": "Eres el futuro.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST15-S01_ROBERTO_67f835746bc1.mp3",
+      "original_duration": 2.773,
+      "trim_start": 0.0,
+      "trim_end": 2.18,
+      "duration": 2.18,
+      "offset": 98.98,
+      "words": [
+        {
+          "sentence": "c176-st15-s01",
+          "word": 0,
+          "text": "Eres",
+          "start": 0.0,
+          "end": 0.88,
+          "prob": 0.576
+        },
+        {
+          "sentence": "c176-st15-s01",
+          "word": 1,
+          "text": "el",
+          "start": 0.88,
+          "end": 1.3,
+          "prob": 0.916
+        },
+        {
+          "sentence": "c176-st15-s01",
+          "word": 2,
+          "text": "futuro",
+          "start": 1.3,
+          "end": 2.02,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1466,
+      "chapter": 176,
+      "sentence_id": "c176-st16-s01",
+      "paragraph_id": "c176-st16",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I sit up straight, and my brain quiets.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST16-S01_ROBERTO_c763e1b5cd43.mp3",
+      "original_duration": 3.491,
+      "trim_start": 0.0,
+      "trim_end": 3.38,
+      "duration": 3.38,
+      "offset": 101.16,
+      "words": [
+        {
+          "sentence": "c176-st16-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.766
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 1,
+          "text": "sit",
+          "start": 0.38,
+          "end": 0.72,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 2,
+          "text": "up",
+          "start": 0.72,
+          "end": 0.92,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 3,
+          "text": "straight",
+          "start": 0.92,
+          "end": 1.32,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.76,
+          "end": 1.82,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 5,
+          "text": "my",
+          "start": 1.82,
+          "end": 2.0,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 6,
+          "text": "brain",
+          "start": 2.0,
+          "end": 2.42,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st16-s01",
+          "word": 7,
+          "text": "quiets",
+          "start": 2.42,
+          "end": 3.22,
+          "prob": 0.506
+        }
+      ]
+    },
+    {
+      "order": 1467,
+      "chapter": 176,
+      "sentence_id": "c176-st17-s01",
+      "paragraph_id": "c176-st17",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He is right; I am the future, and I will act like it.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST17-S01_ROBERTO_05d964484013.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.52,
+      "duration": 5.52,
+      "offset": 104.54,
+      "words": [
+        {
+          "sentence": "c176-st17-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.747
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.4,
+          "end": 0.92,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 2,
+          "text": "right",
+          "start": 0.92,
+          "end": 1.18,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 3,
+          "text": "I",
+          "start": 1.64,
+          "end": 1.98,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 4,
+          "text": "am",
+          "start": 1.98,
+          "end": 2.44,
+          "prob": 0.791
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 5,
+          "text": "the",
+          "start": 2.44,
+          "end": 2.66,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 6,
+          "text": "future",
+          "start": 2.66,
+          "end": 3.08,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 7,
+          "text": "and",
+          "start": 3.5,
+          "end": 3.66,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 8,
+          "text": "I",
+          "start": 3.66,
+          "end": 4.02,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 9,
+          "text": "will",
+          "start": 4.02,
+          "end": 4.4,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 10,
+          "text": "act",
+          "start": 4.4,
+          "end": 4.82,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 11,
+          "text": "like",
+          "start": 4.82,
+          "end": 5.12,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c176-st17-s01",
+          "word": 12,
+          "text": "it",
+          "start": 5.12,
+          "end": 5.36,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1468,
+      "chapter": 176,
+      "sentence_id": "c176-st18-s01",
+      "paragraph_id": "c176-st18",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I might be the youngest of my family, but I am not a little kid anymore.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST18-S01_ROBERTO_246b142c8ec1.mp3",
+      "original_duration": 4.731,
+      "trim_start": 0.0,
+      "trim_end": 4.56,
+      "duration": 4.56,
+      "offset": 110.06,
+      "words": [
+        {
+          "sentence": "c176-st18-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.674
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 1,
+          "text": "might",
+          "start": 0.4,
+          "end": 0.68,
+          "prob": 0.902
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 2,
+          "text": "be",
+          "start": 0.68,
+          "end": 0.92,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.92,
+          "end": 1.04,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 4,
+          "text": "youngest",
+          "start": 1.04,
+          "end": 1.38,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 5,
+          "text": "of",
+          "start": 1.38,
+          "end": 1.58,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 6,
+          "text": "my",
+          "start": 1.58,
+          "end": 1.72,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 7,
+          "text": "family",
+          "start": 1.72,
+          "end": 2.12,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 8,
+          "text": "but",
+          "start": 2.42,
+          "end": 2.62,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 9,
+          "text": "I",
+          "start": 2.62,
+          "end": 2.9,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 10,
+          "text": "am",
+          "start": 2.9,
+          "end": 3.06,
+          "prob": 0.934
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 11,
+          "text": "not",
+          "start": 3.06,
+          "end": 3.38,
+          "prob": 0.874
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 12,
+          "text": "a",
+          "start": 3.38,
+          "end": 3.6,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 13,
+          "text": "little",
+          "start": 3.6,
+          "end": 3.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 14,
+          "text": "kid",
+          "start": 3.8,
+          "end": 4.02,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c176-st18-s01",
+          "word": 15,
+          "text": "anymore",
+          "start": 4.02,
+          "end": 4.4,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1469,
+      "chapter": 176,
+      "sentence_id": "c176-st19-s01",
+      "paragraph_id": "c176-st19",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I lift my chin, plant my feet to the floor.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST19-S01_ROBERTO_c5fc0e7b8370.mp3",
+      "original_duration": 3.371,
+      "trim_start": 0.0,
+      "trim_end": 3.2,
+      "duration": 3.2,
+      "offset": 114.62,
+      "words": [
+        {
+          "sentence": "c176-st19-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 1,
+          "text": "lift",
+          "start": 0.36,
+          "end": 0.64,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.64,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 3,
+          "text": "chin",
+          "start": 0.88,
+          "end": 1.26,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 4,
+          "text": "plant",
+          "start": 1.64,
+          "end": 1.88,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 5,
+          "text": "my",
+          "start": 1.88,
+          "end": 2.1,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 6,
+          "text": "feet",
+          "start": 2.1,
+          "end": 2.4,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.4,
+          "end": 2.6,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.6,
+          "end": 2.72,
+          "prob": 0.066
+        },
+        {
+          "sentence": "c176-st19-s01",
+          "word": 9,
+          "text": "floor",
+          "start": 2.72,
+          "end": 3.04,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "order": 1470,
+      "chapter": 176,
+      "sentence_id": "c176-st20-s01",
+      "paragraph_id": "c176-st20",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "One day, I will be important, just like these men, and today is the day my journey begins.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST20-S01_ROBERTO_c263e5bb36e4.mp3",
+      "original_duration": 8.211,
+      "trim_start": 0.0,
+      "trim_end": 7.78,
+      "duration": 7.78,
+      "offset": 117.82,
+      "words": [
+        {
+          "sentence": "c176-st20-s01",
+          "word": 0,
+          "text": "One",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.852
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 1,
+          "text": "day",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 2,
+          "text": "I",
+          "start": 1.02,
+          "end": 1.38,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 3,
+          "text": "will",
+          "start": 1.38,
+          "end": 1.84,
+          "prob": 0.731
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 4,
+          "text": "be",
+          "start": 1.84,
+          "end": 2.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 5,
+          "text": "important",
+          "start": 2.2,
+          "end": 2.72,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 6,
+          "text": "just",
+          "start": 3.06,
+          "end": 3.32,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 7,
+          "text": "like",
+          "start": 3.32,
+          "end": 3.58,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 8,
+          "text": "these",
+          "start": 3.58,
+          "end": 3.98,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 9,
+          "text": "men",
+          "start": 3.98,
+          "end": 4.3,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 10,
+          "text": "and",
+          "start": 4.88,
+          "end": 5.0,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 11,
+          "text": "today",
+          "start": 5.0,
+          "end": 5.58,
+          "prob": 0.497
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 12,
+          "text": "is",
+          "start": 5.58,
+          "end": 5.82,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 13,
+          "text": "the",
+          "start": 5.82,
+          "end": 6.02,
+          "prob": 0.041
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 14,
+          "text": "day",
+          "start": 6.02,
+          "end": 6.34,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 15,
+          "text": "my",
+          "start": 6.34,
+          "end": 6.58,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 16,
+          "text": "journey",
+          "start": 6.58,
+          "end": 7.1,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c176-st20-s01",
+          "word": 17,
+          "text": "begins",
+          "start": 7.1,
+          "end": 7.62,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "order": 1471,
+      "chapter": 176,
+      "sentence_id": "c176-st21-s01",
+      "paragraph_id": "c176-st21",
+      "scene_ids": [
+        "p248"
+      ],
+      "pages": [
+        248
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I answer all of the questions, even the ones that make no sense.",
+      "src": "audio/clips/SOLT_C176_V02_C176-ST21-S01_ROBERTO_aa98a6ebe31b.mp3",
+      "original_duration": 4.611,
+      "trim_start": 0.0,
+      "trim_end": 4.36,
+      "duration": 4.36,
+      "offset": 125.6,
+      "words": [
+        {
+          "sentence": "c176-st21-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.827
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 1,
+          "text": "answer",
+          "start": 0.42,
+          "end": 0.74,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 2,
+          "text": "all",
+          "start": 0.74,
+          "end": 1.14,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 3,
+          "text": "of",
+          "start": 1.14,
+          "end": 1.3,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.3,
+          "end": 1.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 5,
+          "text": "questions",
+          "start": 1.42,
+          "end": 1.88,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 6,
+          "text": "even",
+          "start": 2.36,
+          "end": 2.58,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.58,
+          "end": 2.74,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 8,
+          "text": "ones",
+          "start": 2.74,
+          "end": 2.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 9,
+          "text": "that",
+          "start": 3.08,
+          "end": 3.18,
+          "prob": 0.016
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 10,
+          "text": "make",
+          "start": 3.18,
+          "end": 3.4,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 11,
+          "text": "no",
+          "start": 3.4,
+          "end": 3.74,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c176-st21-s01",
+          "word": 12,
+          "text": "sense",
+          "start": 3.74,
+          "end": 4.2,
+          "prob": 0.995
+        }
+      ]
+    }
+  ]
+}

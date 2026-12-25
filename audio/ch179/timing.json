@@ -1,0 +1,486 @@
+{
+  "chapter": 179,
+  "title": "THE JUDGE",
+  "duration": 18.0,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1507,
+      "chapter": 179,
+      "sentence_id": "c179-st01-s01",
+      "paragraph_id": "c179-st01",
+      "scene_ids": [
+        "p255"
+      ],
+      "pages": [
+        255
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE JUDGE looks at his papers for a long time before he speaks.",
+      "src": "audio/clips/SOLT_C179_V02_C179-ST01-S01_ROBERTO_1ceaabf6609e.mp3",
+      "original_duration": 4.891,
+      "trim_start": 0.0,
+      "trim_end": 4.7,
+      "duration": 4.7,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c179-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.699
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 1,
+          "text": "JUDGE",
+          "start": 0.46,
+          "end": 0.94,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 2,
+          "text": "looks",
+          "start": 0.94,
+          "end": 1.38,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 3,
+          "text": "at",
+          "start": 1.38,
+          "end": 1.62,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 4,
+          "text": "his",
+          "start": 1.62,
+          "end": 1.78,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 5,
+          "text": "papers",
+          "start": 1.78,
+          "end": 2.2,
+          "prob": 0.922
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 6,
+          "text": "for",
+          "start": 2.2,
+          "end": 2.54,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 7,
+          "text": "a",
+          "start": 2.54,
+          "end": 2.66,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 8,
+          "text": "long",
+          "start": 2.66,
+          "end": 3.02,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 9,
+          "text": "time",
+          "start": 3.02,
+          "end": 3.56,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 10,
+          "text": "before",
+          "start": 3.56,
+          "end": 4.0,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 11,
+          "text": "he",
+          "start": 4.0,
+          "end": 4.2,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c179-st01-s01",
+          "word": 12,
+          "text": "speaks",
+          "start": 4.2,
+          "end": 4.54,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "order": 1508,
+      "chapter": 179,
+      "sentence_id": "c179-st02-s01",
+      "paragraph_id": "c179-st02",
+      "scene_ids": [
+        "p255"
+      ],
+      "pages": [
+        255
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He coughs, adjusts his robe while he asks questions in a voice soft as the breeze.",
+      "src": "audio/clips/SOLT_C179_V02_C179-ST02-S01_ROBERTO_755695f28dc8.mp3",
+      "original_duration": 7.331,
+      "trim_start": 0.0,
+      "trim_end": 7.04,
+      "duration": 7.04,
+      "offset": 4.7,
+      "words": [
+        {
+          "sentence": "c179-st02-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.644
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 1,
+          "text": "coughs",
+          "start": 0.36,
+          "end": 1.0,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 2,
+          "text": "adjusts",
+          "start": 1.34,
+          "end": 2.02,
+          "prob": 0.946
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 3,
+          "text": "his",
+          "start": 2.02,
+          "end": 2.18,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 4,
+          "text": "robe",
+          "start": 2.18,
+          "end": 2.62,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 5,
+          "text": "while",
+          "start": 2.62,
+          "end": 3.08,
+          "prob": 0.94
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 6,
+          "text": "he",
+          "start": 3.08,
+          "end": 3.32,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 7,
+          "text": "asks",
+          "start": 3.32,
+          "end": 3.68,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 8,
+          "text": "questions",
+          "start": 3.68,
+          "end": 4.38,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 9,
+          "text": "in",
+          "start": 4.38,
+          "end": 4.92,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 10,
+          "text": "a",
+          "start": 4.92,
+          "end": 5.06,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 11,
+          "text": "voice",
+          "start": 5.06,
+          "end": 5.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 12,
+          "text": "soft",
+          "start": 5.4,
+          "end": 6.14,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 13,
+          "text": "as",
+          "start": 6.14,
+          "end": 6.46,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 14,
+          "text": "the",
+          "start": 6.46,
+          "end": 6.62,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c179-st02-s01",
+          "word": 15,
+          "text": "breeze",
+          "start": 6.62,
+          "end": 6.88,
+          "prob": 0.979
+        }
+      ]
+    },
+    {
+      "order": 1509,
+      "chapter": 179,
+      "sentence_id": "c179-st03-s01",
+      "paragraph_id": "c179-st03",
+      "scene_ids": [
+        "p255"
+      ],
+      "pages": [
+        255
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I sit on my hands.",
+      "src": "audio/clips/SOLT_C179_V02_C179-ST03-S01_ROBERTO_1a397018eded.mp3",
+      "original_duration": 1.611,
+      "trim_start": 0.0,
+      "trim_end": 1.52,
+      "duration": 1.52,
+      "offset": 11.74,
+      "words": [
+        {
+          "sentence": "c179-st03-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c179-st03-s01",
+          "word": 1,
+          "text": "sit",
+          "start": 0.38,
+          "end": 0.6,
+          "prob": 0.921
+        },
+        {
+          "sentence": "c179-st03-s01",
+          "word": 2,
+          "text": "on",
+          "start": 0.6,
+          "end": 0.74,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c179-st03-s01",
+          "word": 3,
+          "text": "my",
+          "start": 0.74,
+          "end": 0.9,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c179-st03-s01",
+          "word": 4,
+          "text": "hands",
+          "start": 0.9,
+          "end": 1.36,
+          "prob": 0.969
+        }
+      ]
+    },
+    {
+      "order": 1510,
+      "chapter": 179,
+      "sentence_id": "c179-st04-s01",
+      "paragraph_id": "c179-st04",
+      "scene_ids": [
+        "p255"
+      ],
+      "pages": [
+        255
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I do my best to be patient, but the silence is too loud.",
+      "src": "audio/clips/SOLT_C179_V02_C179-ST04-S01_ROBERTO_1426ace36b24.mp3",
+      "original_duration": 5.051,
+      "trim_start": 0.0,
+      "trim_end": 4.74,
+      "duration": 4.74,
+      "offset": 13.26,
+      "words": [
+        {
+          "sentence": "c179-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 1,
+          "text": "do",
+          "start": 0.4,
+          "end": 0.68,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 2,
+          "text": "my",
+          "start": 0.68,
+          "end": 0.9,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 3,
+          "text": "best",
+          "start": 0.9,
+          "end": 1.32,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 4,
+          "text": "to",
+          "start": 1.32,
+          "end": 1.5,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 5,
+          "text": "be",
+          "start": 1.5,
+          "end": 1.62,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 6,
+          "text": "patient",
+          "start": 1.62,
+          "end": 2.16,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 7,
+          "text": "but",
+          "start": 2.56,
+          "end": 2.78,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.78,
+          "end": 2.94,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 9,
+          "text": "silence",
+          "start": 2.94,
+          "end": 3.48,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 10,
+          "text": "is",
+          "start": 3.48,
+          "end": 3.84,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 11,
+          "text": "too",
+          "start": 3.84,
+          "end": 4.14,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c179-st04-s01",
+          "word": 12,
+          "text": "loud",
+          "start": 4.14,
+          "end": 4.58,
+          "prob": 0.794
+        }
+      ]
+    }
+  ]
+}

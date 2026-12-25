@@ -1,0 +1,245 @@
+{
+  "chapter": 172,
+  "title": "THE GAVEL",
+  "duration": 8.0,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1423,
+      "chapter": 172,
+      "sentence_id": "c172-st01-s01",
+      "paragraph_id": "c172-st01",
+      "scene_ids": [
+        "p241"
+      ],
+      "pages": [
+        241
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE GAVEL comes down with a BANG!",
+      "src": "audio/clips/SOLT_C172_V02_C172-ST01-S01_ROBERTO_2c5e4be071ca.mp3",
+      "original_duration": 3.371,
+      "trim_start": 0.0,
+      "trim_end": 3.18,
+      "duration": 3.18,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c172-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.756
+        },
+        {
+          "sentence": "c172-st01-s01",
+          "word": 1,
+          "text": "GAVEL",
+          "start": 0.46,
+          "end": 1.08,
+          "prob": 0.182
+        },
+        {
+          "sentence": "c172-st01-s01",
+          "word": 2,
+          "text": "comes",
+          "start": 1.08,
+          "end": 1.58,
+          "prob": 0.893
+        },
+        {
+          "sentence": "c172-st01-s01",
+          "word": 3,
+          "text": "down",
+          "start": 1.58,
+          "end": 1.94,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c172-st01-s01",
+          "word": 4,
+          "text": "with",
+          "start": 1.94,
+          "end": 2.34,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c172-st01-s01",
+          "word": 5,
+          "text": "a",
+          "start": 2.34,
+          "end": 2.54,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c172-st01-s01",
+          "word": 6,
+          "text": "BANG",
+          "start": 2.54,
+          "end": 3.02,
+          "prob": 0.763
+        }
+      ]
+    },
+    {
+      "order": 1424,
+      "chapter": 172,
+      "sentence_id": "c172-st02-s01",
+      "paragraph_id": "c172-st02",
+      "scene_ids": [
+        "p241"
+      ],
+      "pages": [
+        241
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "There is no going back.",
+      "src": "audio/clips/SOLT_C172_V02_C172-ST02-S01_ROBERTO_e23c9c38aeea.mp3",
+      "original_duration": 2.251,
+      "trim_start": 0.0,
+      "trim_end": 1.96,
+      "duration": 1.96,
+      "offset": 3.18,
+      "words": [
+        {
+          "sentence": "c172-st02-s01",
+          "word": 0,
+          "text": "There",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.734
+        },
+        {
+          "sentence": "c172-st02-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.54,
+          "end": 0.78,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c172-st02-s01",
+          "word": 2,
+          "text": "no",
+          "start": 0.78,
+          "end": 1.1,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c172-st02-s01",
+          "word": 3,
+          "text": "going",
+          "start": 1.1,
+          "end": 1.48,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c172-st02-s01",
+          "word": 4,
+          "text": "back",
+          "start": 1.48,
+          "end": 1.8,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "order": 1425,
+      "chapter": 172,
+      "sentence_id": "c172-st03-s01",
+      "paragraph_id": "c172-st03",
+      "scene_ids": [
+        "p241"
+      ],
+      "pages": [
+        241
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "This is the moment dividing Then and Now.",
+      "src": "audio/clips/SOLT_C172_V02_C172-ST03-S01_ROBERTO_ae61613a461b.mp3",
+      "original_duration": 3.051,
+      "trim_start": 0.0,
+      "trim_end": 2.86,
+      "duration": 2.86,
+      "offset": 5.14,
+      "words": [
+        {
+          "sentence": "c172-st03-s01",
+          "word": 0,
+          "text": "This",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.5,
+          "end": 0.64,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.64,
+          "end": 0.82,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 3,
+          "text": "moment",
+          "start": 0.82,
+          "end": 1.14,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 4,
+          "text": "dividing",
+          "start": 1.14,
+          "end": 1.74,
+          "prob": 0.696
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 5,
+          "text": "Then",
+          "start": 1.74,
+          "end": 2.2,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 6,
+          "text": "and",
+          "start": 2.2,
+          "end": 2.38,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c172-st03-s01",
+          "word": 7,
+          "text": "Now",
+          "start": 2.38,
+          "end": 2.7,
+          "prob": 0.363
+        }
+      ]
+    }
+  ]
+}

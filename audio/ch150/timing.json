@@ -1,0 +1,1061 @@
+{
+  "chapter": 150,
+  "title": "ON THE EVENING OF EL DÍA DE LA CANDELARIA,",
+  "duration": 45.631,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1242,
+      "chapter": 150,
+      "sentence_id": "c150-st01-s01",
+      "paragraph_id": "c150-st01",
+      "scene_ids": [
+        "p205"
+      ],
+      "pages": [
+        205
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "ON THE EVENING OF EL DÍA DE LA CANDELARIA, Anastácio brings his guitar and sings while we unwrap our tamales.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST01-S01_ROBERTO_5400c524b508.mp3",
+      "original_duration": 7.851,
+      "trim_start": 0.0,
+      "trim_end": 7.66,
+      "duration": 7.66,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c150-st01-s01",
+          "word": 0,
+          "text": "ON",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.006
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 1,
+          "text": "THE",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.786
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 2,
+          "text": "EVENING",
+          "start": 0.58,
+          "end": 1.08,
+          "prob": 0.762
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 3,
+          "text": "OF",
+          "start": 1.08,
+          "end": 1.3,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 4,
+          "text": "EL",
+          "start": 1.3,
+          "end": 1.58,
+          "prob": 0.22
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 5,
+          "text": "DÍA",
+          "start": 1.58,
+          "end": 1.94,
+          "prob": 0.377
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 6,
+          "text": "DE",
+          "start": 1.94,
+          "end": 2.08,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 7,
+          "text": "LA",
+          "start": 2.08,
+          "end": 2.2,
+          "prob": 0.917
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 8,
+          "text": "CANDELARIA",
+          "start": 2.2,
+          "end": 2.96,
+          "prob": 0.64
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 9,
+          "text": "Anastácio",
+          "start": 3.44,
+          "end": 4.14,
+          "prob": 0.65
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 10,
+          "text": "brings",
+          "start": 4.14,
+          "end": 4.4,
+          "prob": 0.335
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 11,
+          "text": "his",
+          "start": 4.4,
+          "end": 4.64,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 12,
+          "text": "guitar",
+          "start": 4.64,
+          "end": 5.08,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 13,
+          "text": "and",
+          "start": 5.08,
+          "end": 5.5,
+          "prob": 0.727
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 14,
+          "text": "sings",
+          "start": 5.5,
+          "end": 5.9,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 15,
+          "text": "while",
+          "start": 5.9,
+          "end": 6.16,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 16,
+          "text": "we",
+          "start": 6.16,
+          "end": 6.32,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 17,
+          "text": "unwrap",
+          "start": 6.32,
+          "end": 6.74,
+          "prob": 0.886
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 18,
+          "text": "our",
+          "start": 6.74,
+          "end": 6.94,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c150-st01-s01",
+          "word": 19,
+          "text": "tamales",
+          "start": 6.94,
+          "end": 7.5,
+          "prob": 0.33
+        }
+      ]
+    },
+    {
+      "order": 1243,
+      "chapter": 150,
+      "sentence_id": "c150-st02-s01",
+      "paragraph_id": "c150-st02",
+      "scene_ids": [
+        "p205"
+      ],
+      "pages": [
+        205
+      ],
+      "cast_id": "anastacio",
+      "speaker": "Anastácio",
+      "voice": "Schedar",
+      "kind": "dialogue",
+      "text": "Hoy traen la gran polvadera, y sin consideración, mujeres, niños, y ancianos los llevan a la frontera, los echan de esta nación.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST02-S01_ANASTACIO_4d72107b521f.mp3",
+      "original_duration": 11.411,
+      "trim_start": 0.0,
+      "trim_end": 11.12,
+      "duration": 11.12,
+      "offset": 7.66,
+      "words": [
+        {
+          "sentence": "c150-st02-s01",
+          "word": 0,
+          "text": "Hoy",
+          "start": 0.0,
+          "end": 0.66,
+          "prob": 0.655
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 1,
+          "text": "traen",
+          "start": 0.66,
+          "end": 1.06,
+          "prob": 0.18
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 2,
+          "text": "la",
+          "start": 1.06,
+          "end": 1.18,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 3,
+          "text": "gran",
+          "start": 1.18,
+          "end": 1.44,
+          "prob": 0.909
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 4,
+          "text": "polvadera",
+          "start": 1.44,
+          "end": 2.5,
+          "prob": 0.662
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 5,
+          "text": "y",
+          "start": 2.94,
+          "end": 3.02,
+          "prob": 0.949
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 6,
+          "text": "sin",
+          "start": 3.02,
+          "end": 3.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 7,
+          "text": "consideración",
+          "start": 3.24,
+          "end": 4.26,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 8,
+          "text": "mujeres",
+          "start": 4.54,
+          "end": 4.96,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 9,
+          "text": "niños",
+          "start": 5.5,
+          "end": 5.88,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 10,
+          "text": "y",
+          "start": 6.44,
+          "end": 6.5,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 11,
+          "text": "ancianos",
+          "start": 6.5,
+          "end": 7.2,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 12,
+          "text": "los",
+          "start": 7.2,
+          "end": 7.48,
+          "prob": 0.876
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 13,
+          "text": "llevan",
+          "start": 7.48,
+          "end": 7.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 14,
+          "text": "a",
+          "start": 7.86,
+          "end": 8.0,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 15,
+          "text": "la",
+          "start": 8.0,
+          "end": 8.1,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 16,
+          "text": "frontera",
+          "start": 8.1,
+          "end": 8.82,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 17,
+          "text": "los",
+          "start": 9.3,
+          "end": 9.42,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 18,
+          "text": "echan",
+          "start": 9.42,
+          "end": 9.96,
+          "prob": 0.673
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 19,
+          "text": "de",
+          "start": 9.96,
+          "end": 10.18,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 20,
+          "text": "esta",
+          "start": 10.18,
+          "end": 10.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c150-st02-s01",
+          "word": 21,
+          "text": "nación",
+          "start": 10.46,
+          "end": 10.96,
+          "prob": 0.979
+        }
+      ]
+    },
+    {
+      "order": 1244,
+      "chapter": 150,
+      "sentence_id": "c150-st03-s01",
+      "paragraph_id": "c150-st03",
+      "scene_ids": [
+        "p205"
+      ],
+      "pages": [
+        205
+      ],
+      "cast_id": "anastacio",
+      "speaker": "Anastácio",
+      "voice": "Schedar",
+      "kind": "dialogue",
+      "text": "Adiós, paisanos queridos, ya nos van a deportar, pero no somos bandidos.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST03-S01_ANASTACIO_308faaab686d.mp3",
+      "original_duration": 6.291,
+      "trim_start": 0.0,
+      "trim_end": 6.04,
+      "duration": 6.04,
+      "offset": 18.78,
+      "words": [
+        {
+          "sentence": "c150-st03-s01",
+          "word": 0,
+          "text": "Adiós",
+          "start": 0.0,
+          "end": 0.9,
+          "prob": 0.783
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 1,
+          "text": "paisanos",
+          "start": 0.9,
+          "end": 1.34,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 2,
+          "text": "queridos",
+          "start": 1.34,
+          "end": 1.96,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 3,
+          "text": "ya",
+          "start": 2.52,
+          "end": 2.62,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 4,
+          "text": "nos",
+          "start": 2.62,
+          "end": 2.88,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 5,
+          "text": "van",
+          "start": 2.88,
+          "end": 3.06,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 6,
+          "text": "a",
+          "start": 3.06,
+          "end": 3.24,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 7,
+          "text": "deportar",
+          "start": 3.24,
+          "end": 4.0,
+          "prob": 0.839
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 8,
+          "text": "pero",
+          "start": 4.26,
+          "end": 4.5,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 9,
+          "text": "no",
+          "start": 4.5,
+          "end": 4.8,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 10,
+          "text": "somos",
+          "start": 4.8,
+          "end": 5.18,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c150-st03-s01",
+          "word": 11,
+          "text": "bandidos",
+          "start": 5.18,
+          "end": 5.88,
+          "prob": 0.945
+        }
+      ]
+    },
+    {
+      "order": 1245,
+      "chapter": 150,
+      "sentence_id": "c150-st03-s02",
+      "paragraph_id": "c150-st03",
+      "scene_ids": [
+        "p205"
+      ],
+      "pages": [
+        205
+      ],
+      "cast_id": "anastacio",
+      "speaker": "Anastácio",
+      "voice": "Schedar",
+      "kind": "dialogue",
+      "text": "Venimos a camellar.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST03-S02_ANASTACIO_09b636478659.mp3",
+      "original_duration": 1.771,
+      "trim_start": 0.0,
+      "trim_end": 1.771,
+      "duration": 1.771,
+      "offset": 24.82,
+      "words": [
+        {
+          "sentence": "c150-st03-s02",
+          "word": 0,
+          "text": "Venimos",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.661
+        },
+        {
+          "sentence": "c150-st03-s02",
+          "word": 1,
+          "text": "a",
+          "start": 0.76,
+          "end": 0.96,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c150-st03-s02",
+          "word": 2,
+          "text": "camellar",
+          "start": 0.96,
+          "end": 1.62,
+          "prob": 0.662
+        }
+      ]
+    },
+    {
+      "order": 1246,
+      "chapter": 150,
+      "sentence_id": "c150-st04-s01",
+      "paragraph_id": "c150-st04",
+      "scene_ids": [
+        "p205"
+      ],
+      "pages": [
+        205
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The words Anastácio sings fill me with a deep, aching sadness.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST04-S01_ROBERTO_f43bb9960b01.mp3",
+      "original_duration": 5.931,
+      "trim_start": 0.0,
+      "trim_end": 5.64,
+      "duration": 5.64,
+      "offset": 26.591,
+      "words": [
+        {
+          "sentence": "c150-st04-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.709
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 1,
+          "text": "words",
+          "start": 0.4,
+          "end": 0.88,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 2,
+          "text": "Anastácio",
+          "start": 0.88,
+          "end": 1.88,
+          "prob": 0.489
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 3,
+          "text": "sings",
+          "start": 1.88,
+          "end": 2.5,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 4,
+          "text": "fill",
+          "start": 2.5,
+          "end": 2.96,
+          "prob": 0.261
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 5,
+          "text": "me",
+          "start": 2.96,
+          "end": 3.28,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 6,
+          "text": "with",
+          "start": 3.28,
+          "end": 3.58,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 7,
+          "text": "a",
+          "start": 3.58,
+          "end": 3.74,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 8,
+          "text": "deep",
+          "start": 3.74,
+          "end": 4.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 9,
+          "text": "aching",
+          "start": 4.6,
+          "end": 5.02,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c150-st04-s01",
+          "word": 10,
+          "text": "sadness",
+          "start": 5.02,
+          "end": 5.48,
+          "prob": 0.94
+        }
+      ]
+    },
+    {
+      "order": 1247,
+      "chapter": 150,
+      "sentence_id": "c150-st05-s01",
+      "paragraph_id": "c150-st05",
+      "scene_ids": [
+        "p205"
+      ],
+      "pages": [
+        205
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The tamal, a tasty treat earlier, settles into a stone in my stomach.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST05-S01_ROBERTO_1d9cbde031c5.mp3",
+      "original_duration": 5.891,
+      "trim_start": 0.0,
+      "trim_end": 5.78,
+      "duration": 5.78,
+      "offset": 32.231,
+      "words": [
+        {
+          "sentence": "c150-st05-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.51
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 1,
+          "text": "tamal",
+          "start": 0.42,
+          "end": 1.02,
+          "prob": 0.279
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 2,
+          "text": "a",
+          "start": 1.28,
+          "end": 1.5,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 3,
+          "text": "tasty",
+          "start": 1.5,
+          "end": 1.96,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 4,
+          "text": "treat",
+          "start": 1.96,
+          "end": 2.36,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 5,
+          "text": "earlier",
+          "start": 2.36,
+          "end": 2.98,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 6,
+          "text": "settles",
+          "start": 3.54,
+          "end": 3.86,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 7,
+          "text": "into",
+          "start": 3.86,
+          "end": 4.22,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 8,
+          "text": "a",
+          "start": 4.22,
+          "end": 4.4,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 9,
+          "text": "stone",
+          "start": 4.4,
+          "end": 4.84,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 10,
+          "text": "in",
+          "start": 4.84,
+          "end": 5.08,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 11,
+          "text": "my",
+          "start": 5.08,
+          "end": 5.24,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c150-st05-s01",
+          "word": 12,
+          "text": "stomach",
+          "start": 5.24,
+          "end": 5.62,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1248,
+      "chapter": 150,
+      "sentence_id": "c150-st06-s01",
+      "paragraph_id": "c150-st06",
+      "scene_ids": [
+        "p205",
+        "p206"
+      ],
+      "pages": [
+        205,
+        206
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I take a sip of champurrado, but it does not help.",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST06-S01_ROBERTO_7ce15e57d942.mp3",
+      "original_duration": 4.371,
+      "trim_start": 0.0,
+      "trim_end": 4.24,
+      "duration": 4.24,
+      "offset": 38.011,
+      "words": [
+        {
+          "sentence": "c150-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.857
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 1,
+          "text": "take",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.963
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 2,
+          "text": "a",
+          "start": 0.7,
+          "end": 0.92,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 3,
+          "text": "sip",
+          "start": 0.92,
+          "end": 1.16,
+          "prob": 0.251
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 4,
+          "text": "of",
+          "start": 1.16,
+          "end": 1.36,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 5,
+          "text": "champurrado",
+          "start": 1.36,
+          "end": 2.06,
+          "prob": 0.733
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 6,
+          "text": "but",
+          "start": 2.5,
+          "end": 2.64,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 7,
+          "text": "it",
+          "start": 2.64,
+          "end": 3.06,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 8,
+          "text": "does",
+          "start": 3.06,
+          "end": 3.3,
+          "prob": 0.944
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 9,
+          "text": "not",
+          "start": 3.3,
+          "end": 3.66,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c150-st06-s01",
+          "word": 10,
+          "text": "help",
+          "start": 3.66,
+          "end": 4.08,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 1249,
+      "chapter": 150,
+      "sentence_id": "c150-st07-s01",
+      "paragraph_id": "c150-st07",
+      "scene_ids": [
+        "p206"
+      ],
+      "pages": [
+        206
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What if we don’t win?",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST07-S01_ROBERTO_d5d044d48d58.mp3",
+      "original_duration": 1.891,
+      "trim_start": 0.0,
+      "trim_end": 1.68,
+      "duration": 1.68,
+      "offset": 42.251,
+      "words": [
+        {
+          "sentence": "c150-st07-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c150-st07-s01",
+          "word": 1,
+          "text": "if",
+          "start": 0.52,
+          "end": 0.72,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c150-st07-s01",
+          "word": 2,
+          "text": "we",
+          "start": 0.72,
+          "end": 0.84,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c150-st07-s01",
+          "word": 3,
+          "text": "don’t",
+          "start": 0.84,
+          "end": 1.34,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c150-st07-s01",
+          "word": 4,
+          "text": "win",
+          "start": 1.34,
+          "end": 1.52,
+          "prob": 0.93
+        }
+      ]
+    },
+    {
+      "order": 1250,
+      "chapter": 150,
+      "sentence_id": "c150-st07-s02",
+      "paragraph_id": "c150-st07",
+      "scene_ids": [
+        "p206"
+      ],
+      "pages": [
+        206
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What if it was for nothing?",
+      "src": "audio/clips/SOLT_C150_V02_C150-ST07-S02_ROBERTO_fa8c7ab8f8ea.mp3",
+      "original_duration": 2.091,
+      "trim_start": 0.0,
+      "trim_end": 1.7,
+      "duration": 1.7,
+      "offset": 43.931,
+      "words": [
+        {
+          "sentence": "c150-st07-s02",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.769
+        },
+        {
+          "sentence": "c150-st07-s02",
+          "word": 1,
+          "text": "if",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c150-st07-s02",
+          "word": 2,
+          "text": "it",
+          "start": 0.66,
+          "end": 0.74,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c150-st07-s02",
+          "word": 3,
+          "text": "was",
+          "start": 0.74,
+          "end": 0.9,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c150-st07-s02",
+          "word": 4,
+          "text": "for",
+          "start": 0.9,
+          "end": 1.08,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c150-st07-s02",
+          "word": 5,
+          "text": "nothing",
+          "start": 1.08,
+          "end": 1.54,
+          "prob": 0.944
+        }
+      ]
+    }
+  ]
+}

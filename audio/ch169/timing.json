@@ -1,0 +1,598 @@
+{
+  "chapter": 169,
+  "title": "EVERYONE",
+  "duration": 23.96,
+  "timing_coverage": 0.9828,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1396,
+      "chapter": 169,
+      "sentence_id": "c169-st01-s01",
+      "paragraph_id": "c169-st01",
+      "scene_ids": [
+        "p236"
+      ],
+      "pages": [
+        236
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "EVERYONE is depending, expecting, relying on me.",
+      "src": "audio/clips/SOLT_C169_V02_C169-ST01-S01_ROBERTO_8fb082acea21.mp3",
+      "original_duration": 4.651,
+      "trim_start": 0.0,
+      "trim_end": 4.58,
+      "duration": 4.58,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c169-st01-s01",
+          "word": 0,
+          "text": "EVERYONE",
+          "start": 0.0,
+          "end": 0.82,
+          "prob": 0.681
+        },
+        {
+          "sentence": "c169-st01-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.82,
+          "end": 1.2,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c169-st01-s01",
+          "word": 2,
+          "text": "depending",
+          "start": 1.2,
+          "end": 1.82,
+          "prob": 0.639
+        },
+        {
+          "sentence": "c169-st01-s01",
+          "word": 3,
+          "text": "expecting",
+          "start": 2.28,
+          "end": 2.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c169-st01-s01",
+          "word": 4,
+          "text": "relying",
+          "start": 3.38,
+          "end": 3.7,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c169-st01-s01",
+          "word": 5,
+          "text": "on",
+          "start": 3.7,
+          "end": 4.18,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c169-st01-s01",
+          "word": 6,
+          "text": "me",
+          "start": 4.18,
+          "end": 4.42,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1397,
+      "chapter": 169,
+      "sentence_id": "c169-st02-s01",
+      "paragraph_id": "c169-st02",
+      "scene_ids": [
+        "p236"
+      ],
+      "pages": [
+        236
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "For a brief, infinitesimal moment, I wish it wasn’t me.",
+      "src": "audio/clips/SOLT_C169_V02_C169-ST02-S01_ROBERTO_48b2a1264754.mp3",
+      "original_duration": 5.051,
+      "trim_start": 0.0,
+      "trim_end": 4.82,
+      "duration": 4.82,
+      "offset": 4.58,
+      "words": [
+        {
+          "sentence": "c169-st02-s01",
+          "word": 0,
+          "text": "For",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.588
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 1,
+          "text": "a",
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 2,
+          "text": "brief",
+          "start": 0.58,
+          "end": 1.06,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 3,
+          "text": "infinitesimal",
+          "start": 1.3,
+          "end": 2.22,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 4,
+          "text": "moment",
+          "start": 2.22,
+          "end": 2.7,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 5,
+          "text": "I",
+          "start": 3.08,
+          "end": 3.36,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 6,
+          "text": "wish",
+          "start": 3.36,
+          "end": 3.7,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 7,
+          "text": "it",
+          "start": 3.7,
+          "end": 3.94,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 8,
+          "text": "wasn’t",
+          "start": 3.94,
+          "end": 4.42,
+          "prob": 0.387
+        },
+        {
+          "sentence": "c169-st02-s01",
+          "word": 9,
+          "text": "me",
+          "start": 4.42,
+          "end": 4.66,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "order": 1398,
+      "chapter": 169,
+      "sentence_id": "c169-st02-s02",
+      "paragraph_id": "c169-st02",
+      "scene_ids": [
+        "p236"
+      ],
+      "pages": [
+        236
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "That I could watch sea-foam lacing on the surface of the sea.",
+      "src": "audio/clips/SOLT_C169_V02_C169-ST02-S02_ROBERTO_a4e9bb7ab481.mp3",
+      "original_duration": 3.851,
+      "trim_start": 0.0,
+      "trim_end": 3.7,
+      "duration": 3.7,
+      "offset": 9.4,
+      "words": [
+        {
+          "sentence": "c169-st02-s02",
+          "word": 0,
+          "text": "That",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.108
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 1,
+          "text": "I",
+          "start": 0.34,
+          "end": 0.52,
+          "prob": 0.955
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 2,
+          "text": "could",
+          "start": 0.52,
+          "end": 0.68,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 3,
+          "text": "watch",
+          "start": 0.68,
+          "end": 1.0,
+          "prob": 0.883
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 4,
+          "text": "sea-foam",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 5,
+          "text": "lacing",
+          "start": 1.74,
+          "end": 2.2,
+          "prob": 0.849
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 6,
+          "text": "on",
+          "start": 2.2,
+          "end": 2.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 7,
+          "text": "the",
+          "start": 2.4,
+          "end": 2.52,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 8,
+          "text": "surface",
+          "start": 2.52,
+          "end": 2.9,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 9,
+          "text": "of",
+          "start": 2.9,
+          "end": 3.12,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 10,
+          "text": "the",
+          "start": 3.12,
+          "end": 3.22,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c169-st02-s02",
+          "word": 11,
+          "text": "sea",
+          "start": 3.22,
+          "end": 3.54,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "order": 1399,
+      "chapter": 169,
+      "sentence_id": "c169-st03-s01",
+      "paragraph_id": "c169-st03",
+      "scene_ids": [
+        "p236"
+      ],
+      "pages": [
+        236
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "But I would never, could never, betray the trust everyone has placed on me.",
+      "src": "audio/clips/SOLT_C169_V02_C169-ST03-S01_ROBERTO_4084c860917a.mp3",
+      "original_duration": 5.771,
+      "trim_start": 0.0,
+      "trim_end": 5.66,
+      "duration": 5.66,
+      "offset": 13.1,
+      "words": [
+        {
+          "sentence": "c169-st03-s01",
+          "word": 0,
+          "text": "But",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.723
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 1,
+          "text": "I",
+          "start": 0.4,
+          "end": 0.88,
+          "prob": 0.521
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 2,
+          "text": "would",
+          "start": 0.88,
+          "end": 1.04,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 3,
+          "text": "never",
+          "start": 1.04,
+          "end": 1.48,
+          "prob": 0.923
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 4,
+          "text": "could",
+          "start": 1.8,
+          "end": 2.1,
+          "prob": 0.807
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 5,
+          "text": "never",
+          "start": 2.1,
+          "end": 2.52,
+          "prob": 0.901
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 6,
+          "text": "betray",
+          "start": 2.52,
+          "end": 3.16,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 7,
+          "text": "the",
+          "start": 3.16,
+          "end": 3.38,
+          "prob": 0.008
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 8,
+          "text": "trust",
+          "start": 3.38,
+          "end": 3.86,
+          "prob": 0.335
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 9,
+          "text": "everyone",
+          "start": 3.86,
+          "end": 4.52,
+          "prob": 0.751
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 10,
+          "text": "has",
+          "start": 4.52,
+          "end": 4.72,
+          "prob": 0.055
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 11,
+          "text": "placed",
+          "start": 4.72,
+          "end": 5.0,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 12,
+          "text": "on",
+          "start": 5.0,
+          "end": 5.3,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c169-st03-s01",
+          "word": 13,
+          "text": "me",
+          "start": 5.3,
+          "end": 5.5,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "order": 1400,
+      "chapter": 169,
+      "sentence_id": "c169-st04-s01",
+      "paragraph_id": "c169-st04",
+      "scene_ids": [
+        "p236"
+      ],
+      "pages": [
+        236
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I say a little prayer, take a breath, then follow Mr. Noon and Mr. Brinkley.",
+      "src": "audio/clips/SOLT_C169_V02_C169-ST04-S01_ROBERTO_56dc9712599e.mp3",
+      "original_duration": 5.251,
+      "trim_start": 0.0,
+      "trim_end": 5.2,
+      "duration": 5.2,
+      "offset": 18.76,
+      "words": [
+        {
+          "sentence": "c169-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.36,
+          "prob": 0.755
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 1,
+          "text": "say",
+          "start": 0.36,
+          "end": 0.62,
+          "prob": 0.899
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 2,
+          "text": "a",
+          "start": 0.62,
+          "end": 0.76,
+          "prob": 0.966
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 3,
+          "text": "little",
+          "start": 0.76,
+          "end": 0.96,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 4,
+          "text": "prayer",
+          "start": 0.96,
+          "end": 1.4,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 5,
+          "text": "take",
+          "start": 1.82,
+          "end": 2.0,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 6,
+          "text": "a",
+          "start": 2.0,
+          "end": 2.12,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 7,
+          "text": "breath",
+          "start": 2.12,
+          "end": 2.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 8,
+          "text": "then",
+          "start": 2.66,
+          "end": 3.02,
+          "prob": 0.021
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 9,
+          "text": "follow",
+          "start": 3.02,
+          "end": 3.4,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 10,
+          "text": "Mr",
+          "start": 3.4,
+          "end": 3.74,
+          "prob": 0.864
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 11,
+          "text": "Noon",
+          "start": 3.92,
+          "end": 4.16,
+          "prob": 0.736
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 12,
+          "text": "and",
+          "start": 4.16,
+          "end": 4.24,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 13,
+          "text": "Mr",
+          "start": 4.24,
+          "end": 4.5,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c169-st04-s01",
+          "word": 14,
+          "text": "Brinkley",
+          "start": 4.66,
+          "end": 5.04,
+          "prob": 0.878
+        }
+      ]
+    }
+  ]
+}

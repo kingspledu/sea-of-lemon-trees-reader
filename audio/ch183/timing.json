@@ -1,0 +1,508 @@
+{
+  "chapter": 183,
+  "title": "THE JUDGE KEEPS SPEAKING",
+  "duration": 28.72,
+  "timing_coverage": 0.9811,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1527,
+      "chapter": 183,
+      "sentence_id": "c183-st01-s01",
+      "paragraph_id": "c183-st01",
+      "scene_ids": [
+        "p259"
+      ],
+      "pages": [
+        259
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE JUDGE KEEPS SPEAKING and I keep listening.",
+      "src": "audio/clips/SOLT_C183_V02_C183-ST01-S01_ROBERTO_c45feadf8933.mp3",
+      "original_duration": 3.171,
+      "trim_start": 0.0,
+      "trim_end": 2.96,
+      "duration": 2.96,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c183-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 1,
+          "text": "JUDGE",
+          "start": 0.34,
+          "end": 0.66,
+          "prob": 0.01
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 2,
+          "text": "KEEPS",
+          "start": 0.66,
+          "end": 1.08,
+          "prob": 0.525
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 3,
+          "text": "SPEAKING",
+          "start": 1.08,
+          "end": 1.64,
+          "prob": 0.699
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 4,
+          "text": "and",
+          "start": 1.64,
+          "end": 1.84,
+          "prob": 0.044
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 5,
+          "text": "I",
+          "start": 1.84,
+          "end": 2.06,
+          "prob": 0.956
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 6,
+          "text": "keep",
+          "start": 2.06,
+          "end": 2.26,
+          "prob": 0.078
+        },
+        {
+          "sentence": "c183-st01-s01",
+          "word": 7,
+          "text": "listening",
+          "start": 2.26,
+          "end": 2.8,
+          "prob": 0.943
+        }
+      ]
+    },
+    {
+      "order": 1528,
+      "chapter": 183,
+      "sentence_id": "c183-st01-s02",
+      "paragraph_id": "c183-st01",
+      "scene_ids": [
+        "p259"
+      ],
+      "pages": [
+        259
+      ],
+      "cast_id": "judge_chambers",
+      "speaker": "Judge Claude Chambers",
+      "voice": "Erinome",
+      "kind": "dialogue",
+      "text": ". . . but to separate all the Mexicans in one group can only be done by infringing the laws of the State of California.",
+      "src": "audio/clips/SOLT_C183_V02_C183-ST01-S02_JUDGE_CHAMBERS_626a3ad11e7d.mp3",
+      "original_duration": 11.931,
+      "trim_start": 0.26,
+      "trim_end": 11.58,
+      "duration": 11.32,
+      "offset": 2.96,
+      "words": [
+        {
+          "sentence": "c183-st01-s02",
+          "word": 0,
+          "text": "but",
+          "start": 0.34,
+          "end": 0.48,
+          "prob": 0.16
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 1,
+          "text": "to",
+          "start": 0.48,
+          "end": 0.9,
+          "prob": 0.016
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 2,
+          "text": "separate",
+          "start": 0.9,
+          "end": 1.52,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 3,
+          "text": "all",
+          "start": 1.52,
+          "end": 2.24,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 4,
+          "text": "the",
+          "start": 2.24,
+          "end": 2.54,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 5,
+          "text": "Mexicans",
+          "start": 2.54,
+          "end": 3.2,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 6,
+          "text": "in",
+          "start": 3.2,
+          "end": 3.7,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 7,
+          "text": "one",
+          "start": 3.7,
+          "end": 4.06,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 8,
+          "text": "group",
+          "start": 4.06,
+          "end": 4.58,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 9,
+          "text": "can",
+          "start": 4.58,
+          "end": 5.3,
+          "prob": 0.845
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 10,
+          "text": "only",
+          "start": 5.3,
+          "end": 5.9,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 11,
+          "text": "be",
+          "start": 5.9,
+          "end": 6.2,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 12,
+          "text": "done",
+          "start": 6.2,
+          "end": 6.7,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 13,
+          "text": "by",
+          "start": 6.7,
+          "end": 7.28,
+          "prob": 0.954
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 14,
+          "text": "infringing",
+          "start": 7.28,
+          "end": 8.32,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 15,
+          "text": "the",
+          "start": 8.32,
+          "end": 8.68,
+          "prob": 0.005
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 16,
+          "text": "laws",
+          "start": 8.68,
+          "end": 9.08,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 17,
+          "text": "of",
+          "start": 9.08,
+          "end": 9.62,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 18,
+          "text": "the",
+          "start": 9.62,
+          "end": 9.8,
+          "prob": 0.264
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 19,
+          "text": "State",
+          "start": 9.8,
+          "end": 10.18,
+          "prob": 0.121
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 20,
+          "text": "of",
+          "start": 10.18,
+          "end": 10.66,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c183-st01-s02",
+          "word": 21,
+          "text": "California",
+          "start": 10.66,
+          "end": 11.42,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "order": 1529,
+      "chapter": 183,
+      "sentence_id": "c183-st01-s03",
+      "paragraph_id": "c183-st01",
+      "scene_ids": [
+        "p259"
+      ],
+      "pages": [
+        259
+      ],
+      "cast_id": "judge_chambers",
+      "speaker": "Judge Claude Chambers",
+      "voice": "Erinome",
+      "kind": "dialogue",
+      "text": "Therefore, I order the school board to immediately reinstate Roberto Alvarez and the other seventy-four students back to the Lemon Grove Grammar School.",
+      "src": "audio/clips/SOLT_C183_V02_C183-ST01-S03_JUDGE_CHAMBERS_303ad9a40dd2.mp3",
+      "original_duration": 14.731,
+      "trim_start": 0.0,
+      "trim_end": 14.44,
+      "duration": 14.44,
+      "offset": 14.28,
+      "words": [
+        {
+          "sentence": "c183-st01-s03",
+          "word": 0,
+          "text": "Therefore",
+          "start": 0.0,
+          "end": 0.88,
+          "prob": 0.774
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 1,
+          "text": "I",
+          "start": 1.54,
+          "end": 1.92,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 2,
+          "text": "order",
+          "start": 1.92,
+          "end": 2.46,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 3,
+          "text": "the",
+          "start": 2.46,
+          "end": 2.78,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 4,
+          "text": "school",
+          "start": 2.78,
+          "end": 3.14,
+          "prob": 0.908
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 5,
+          "text": "board",
+          "start": 3.14,
+          "end": 3.7,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 6,
+          "text": "to",
+          "start": 3.7,
+          "end": 4.18,
+          "prob": 0.011
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 7,
+          "text": "immediately",
+          "start": 4.18,
+          "end": 5.1,
+          "prob": 0.971
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 8,
+          "text": "reinstate",
+          "start": 5.1,
+          "end": 6.4,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 9,
+          "text": "Roberto",
+          "start": 6.4,
+          "end": 7.24,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 10,
+          "text": "Alvarez",
+          "start": 7.24,
+          "end": 8.02,
+          "prob": 0.93
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 11,
+          "text": "and",
+          "start": 8.02,
+          "end": 8.96,
+          "prob": 0.926
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 12,
+          "text": "the",
+          "start": 8.96,
+          "end": 9.18,
+          "prob": 0.296
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 13,
+          "text": "other",
+          "start": 9.18,
+          "end": 9.58,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 14,
+          "text": "seventy-four",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 15,
+          "text": "students",
+          "start": 10.48,
+          "end": 11.16,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 16,
+          "text": "back",
+          "start": 11.16,
+          "end": 11.82,
+          "prob": 0.928
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 17,
+          "text": "to",
+          "start": 11.82,
+          "end": 12.22,
+          "prob": 0.173
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 18,
+          "text": "the",
+          "start": 12.22,
+          "end": 12.44,
+          "prob": 0.186
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 19,
+          "text": "Lemon",
+          "start": 12.44,
+          "end": 12.7,
+          "prob": 0.272
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 20,
+          "text": "Grove",
+          "start": 12.7,
+          "end": 13.22,
+          "prob": 0.97
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 21,
+          "text": "Grammar",
+          "start": 13.22,
+          "end": 13.9,
+          "prob": 0.822
+        },
+        {
+          "sentence": "c183-st01-s03",
+          "word": 22,
+          "text": "School",
+          "start": 13.9,
+          "end": 14.28,
+          "prob": 0.827
+        }
+      ]
+    }
+  ]
+}

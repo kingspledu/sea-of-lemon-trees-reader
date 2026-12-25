@@ -1,0 +1,298 @@
+{
+  "chapter": 195,
+  "title": "WHEN ANASTÁCIO RETURNS",
+  "duration": 14.88,
+  "timing_coverage": 0.9697,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1581,
+      "chapter": 195,
+      "sentence_id": "c195-st01-s01",
+      "paragraph_id": "c195-st01",
+      "scene_ids": [
+        "p271"
+      ],
+      "pages": [
+        271
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "WHEN ANASTÁCIO RETURNS to the sea of lemon trees, I will tell him everything, and he will strum his beat-up guitar, twangy notes becoming chords, becoming melodies, becoming the corrido of Roberto Alvarez.",
+      "src": "audio/clips/SOLT_C195_V02_C195-ST01-S01_ROBERTO_8f0f9333415d.mp3",
+      "original_duration": 15.131,
+      "trim_start": 0.0,
+      "trim_end": 14.88,
+      "duration": 14.88,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c195-st01-s01",
+          "word": 0,
+          "text": "WHEN",
+          "start": 0.0,
+          "end": 0.46,
+          "prob": 0.494
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 1,
+          "text": "ANASTÁCIO",
+          "start": 0.46,
+          "end": 1.34,
+          "prob": 0.441
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 2,
+          "text": "RETURNS",
+          "start": 1.34,
+          "end": 1.92,
+          "prob": 0.819
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 3,
+          "text": "to",
+          "start": 1.92,
+          "end": 2.06,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 4,
+          "text": "the",
+          "start": 2.06,
+          "end": 2.2,
+          "prob": 0.693
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 5,
+          "text": "sea",
+          "start": 2.2,
+          "end": 2.44,
+          "prob": 0.171
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 6,
+          "text": "of",
+          "start": 2.44,
+          "end": 2.66,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 7,
+          "text": "lemon",
+          "start": 2.66,
+          "end": 2.88,
+          "prob": 0.676
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 8,
+          "text": "trees",
+          "start": 2.88,
+          "end": 3.36,
+          "prob": 0.341
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 9,
+          "text": "I",
+          "start": 3.76,
+          "end": 3.84,
+          "prob": 0.953
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 10,
+          "text": "will",
+          "start": 3.84,
+          "end": 3.9,
+          "prob": 0.046
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 11,
+          "text": "tell",
+          "start": 3.9,
+          "end": 4.18,
+          "prob": 0.311
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 12,
+          "text": "him",
+          "start": 4.18,
+          "end": 4.32,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 13,
+          "text": "everything",
+          "start": 4.32,
+          "end": 5.06,
+          "prob": 0.411
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 14,
+          "text": "and",
+          "start": 5.5,
+          "end": 5.58,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 15,
+          "text": "he",
+          "start": 5.58,
+          "end": 5.76,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 16,
+          "text": "will",
+          "start": 5.76,
+          "end": 5.88,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 17,
+          "text": "strum",
+          "start": 5.88,
+          "end": 6.26,
+          "prob": 0.682
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 18,
+          "text": "his",
+          "start": 6.26,
+          "end": 6.54,
+          "prob": 0.925
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 19,
+          "text": "beat-up",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 20,
+          "text": "guitar",
+          "start": 7.04,
+          "end": 7.52,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 21,
+          "text": "twangy",
+          "start": 8.1,
+          "end": 8.6,
+          "prob": 0.326
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 22,
+          "text": "notes",
+          "start": 8.6,
+          "end": 8.92,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 23,
+          "text": "becoming",
+          "start": 8.92,
+          "end": 9.32,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 24,
+          "text": "chords",
+          "start": 9.32,
+          "end": 9.96,
+          "prob": 0.948
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 25,
+          "text": "becoming",
+          "start": 10.44,
+          "end": 10.76,
+          "prob": 0.939
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 26,
+          "text": "melodies",
+          "start": 10.76,
+          "end": 11.32,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 27,
+          "text": "becoming",
+          "start": 11.9,
+          "end": 12.22,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 28,
+          "text": "the",
+          "start": 12.22,
+          "end": 12.48,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 29,
+          "text": "corrido",
+          "start": 12.48,
+          "end": 13.16,
+          "prob": 0.634
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 30,
+          "text": "of",
+          "start": 13.16,
+          "end": 13.46,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 31,
+          "text": "Roberto",
+          "start": 13.46,
+          "end": 13.98,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c195-st01-s01",
+          "word": 32,
+          "text": "Alvarez",
+          "start": 13.98,
+          "end": 14.72,
+          "prob": 0.628
+        }
+      ]
+    }
+  ]
+}

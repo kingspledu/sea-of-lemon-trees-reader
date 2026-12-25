@@ -1,0 +1,631 @@
+{
+  "chapter": 151,
+  "title": "PRESSURE PUSHES DOWN,",
+  "duration": 25.68,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1251,
+      "chapter": 151,
+      "sentence_id": "c151-st01-s01",
+      "paragraph_id": "c151-st01",
+      "scene_ids": [
+        "p207"
+      ],
+      "pages": [
+        207
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "PRESSURE PUSHES DOWN, cracking, rupturing, fissuring, testing the resolve of el comité.",
+      "src": "audio/clips/SOLT_C151_V02_C151-ST01-S01_ROBERTO_6649b3379318.mp3",
+      "original_duration": 7.491,
+      "trim_start": 0.0,
+      "trim_end": 7.34,
+      "duration": 7.34,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c151-st01-s01",
+          "word": 0,
+          "text": "PRESSURE",
+          "start": 0.0,
+          "end": 0.76,
+          "prob": 0.566
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 1,
+          "text": "PUSHES",
+          "start": 0.76,
+          "end": 1.42,
+          "prob": 0.679
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 2,
+          "text": "DOWN",
+          "start": 1.42,
+          "end": 1.7,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 3,
+          "text": "cracking",
+          "start": 2.34,
+          "end": 2.76,
+          "prob": 0.474
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 4,
+          "text": "rupturing",
+          "start": 3.28,
+          "end": 3.76,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 5,
+          "text": "fissuring",
+          "start": 4.18,
+          "end": 4.62,
+          "prob": 0.578
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 6,
+          "text": "testing",
+          "start": 5.16,
+          "end": 5.48,
+          "prob": 0.604
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 7,
+          "text": "the",
+          "start": 5.48,
+          "end": 5.74,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 8,
+          "text": "resolve",
+          "start": 5.74,
+          "end": 6.12,
+          "prob": 0.67
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 9,
+          "text": "of",
+          "start": 6.12,
+          "end": 6.54,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 10,
+          "text": "el",
+          "start": 6.54,
+          "end": 6.72,
+          "prob": 0.116
+        },
+        {
+          "sentence": "c151-st01-s01",
+          "word": 11,
+          "text": "comité",
+          "start": 6.72,
+          "end": 7.18,
+          "prob": 0.455
+        }
+      ]
+    },
+    {
+      "order": 1252,
+      "chapter": 151,
+      "sentence_id": "c151-st02-s01",
+      "paragraph_id": "c151-st02",
+      "scene_ids": [
+        "p207"
+      ],
+      "pages": [
+        207
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "It is our tiny colonia against the world.",
+      "src": "audio/clips/SOLT_C151_V02_C151-ST02-S01_ROBERTO_e7802b3b87fb.mp3",
+      "original_duration": 3.451,
+      "trim_start": 0.0,
+      "trim_end": 3.24,
+      "duration": 3.24,
+      "offset": 7.34,
+      "words": [
+        {
+          "sentence": "c151-st02-s01",
+          "word": 0,
+          "text": "It",
+          "start": 0.0,
+          "end": 0.38,
+          "prob": 0.719
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 1,
+          "text": "is",
+          "start": 0.38,
+          "end": 0.52,
+          "prob": 0.035
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 2,
+          "text": "our",
+          "start": 0.52,
+          "end": 0.6,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 3,
+          "text": "tiny",
+          "start": 0.6,
+          "end": 1.12,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 4,
+          "text": "colonia",
+          "start": 1.12,
+          "end": 1.92,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 5,
+          "text": "against",
+          "start": 1.92,
+          "end": 2.38,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.38,
+          "end": 2.62,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c151-st02-s01",
+          "word": 7,
+          "text": "world",
+          "start": 2.62,
+          "end": 3.08,
+          "prob": 0.97
+        }
+      ]
+    },
+    {
+      "order": 1253,
+      "chapter": 151,
+      "sentence_id": "c151-st03-s01",
+      "paragraph_id": "c151-st03",
+      "scene_ids": [
+        "p207"
+      ],
+      "pages": [
+        207
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Some of the families cannot risk it and decide to send their kids to la caballeriza.",
+      "src": "audio/clips/SOLT_C151_V02_C151-ST03-S01_ROBERTO_5fbc41591bb0.mp3",
+      "original_duration": 5.731,
+      "trim_start": 0.0,
+      "trim_end": 5.54,
+      "duration": 5.54,
+      "offset": 10.58,
+      "words": [
+        {
+          "sentence": "c151-st03-s01",
+          "word": 0,
+          "text": "Some",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 1,
+          "text": "of",
+          "start": 0.48,
+          "end": 0.6,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.6,
+          "end": 0.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 3,
+          "text": "families",
+          "start": 0.74,
+          "end": 1.24,
+          "prob": 0.761
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 4,
+          "text": "cannot",
+          "start": 1.24,
+          "end": 1.9,
+          "prob": 0.977
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 5,
+          "text": "risk",
+          "start": 1.9,
+          "end": 2.2,
+          "prob": 0.941
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 6,
+          "text": "it",
+          "start": 2.2,
+          "end": 2.54,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 7,
+          "text": "and",
+          "start": 2.54,
+          "end": 2.86,
+          "prob": 0.7
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 8,
+          "text": "decide",
+          "start": 2.86,
+          "end": 3.16,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 9,
+          "text": "to",
+          "start": 3.16,
+          "end": 3.4,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 10,
+          "text": "send",
+          "start": 3.4,
+          "end": 3.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 11,
+          "text": "their",
+          "start": 3.62,
+          "end": 3.78,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 12,
+          "text": "kids",
+          "start": 3.78,
+          "end": 4.08,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 13,
+          "text": "to",
+          "start": 4.08,
+          "end": 4.36,
+          "prob": 0.009
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 14,
+          "text": "la",
+          "start": 4.36,
+          "end": 4.52,
+          "prob": 0.476
+        },
+        {
+          "sentence": "c151-st03-s01",
+          "word": 15,
+          "text": "caballeriza",
+          "start": 4.52,
+          "end": 5.38,
+          "prob": 0.23
+        }
+      ]
+    },
+    {
+      "order": 1254,
+      "chapter": 151,
+      "sentence_id": "c151-st04-s01",
+      "paragraph_id": "c151-st04",
+      "scene_ids": [
+        "p207"
+      ],
+      "pages": [
+        207
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "After what happened to David’s family, people are scared, and I cannot blame them.",
+      "src": "audio/clips/SOLT_C151_V02_C151-ST04-S01_ROBERTO_42592c31cb65.mp3",
+      "original_duration": 5.251,
+      "trim_start": 0.0,
+      "trim_end": 5.16,
+      "duration": 5.16,
+      "offset": 16.12,
+      "words": [
+        {
+          "sentence": "c151-st04-s01",
+          "word": 0,
+          "text": "After",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.574
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 1,
+          "text": "what",
+          "start": 0.54,
+          "end": 0.74,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 2,
+          "text": "happened",
+          "start": 0.74,
+          "end": 1.16,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 3,
+          "text": "to",
+          "start": 1.16,
+          "end": 1.36,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 4,
+          "text": "David’s",
+          "start": 1.36,
+          "end": 1.8,
+          "prob": 0.269
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 5,
+          "text": "family",
+          "start": 1.8,
+          "end": 2.16,
+          "prob": 0.952
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 6,
+          "text": "people",
+          "start": 2.5,
+          "end": 2.84,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 7,
+          "text": "are",
+          "start": 2.84,
+          "end": 3.02,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 8,
+          "text": "scared",
+          "start": 3.02,
+          "end": 3.46,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 9,
+          "text": "and",
+          "start": 3.86,
+          "end": 3.98,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 10,
+          "text": "I",
+          "start": 3.98,
+          "end": 4.12,
+          "prob": 0.932
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 11,
+          "text": "cannot",
+          "start": 4.12,
+          "end": 4.46,
+          "prob": 0.776
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 12,
+          "text": "blame",
+          "start": 4.46,
+          "end": 4.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c151-st04-s01",
+          "word": 13,
+          "text": "them",
+          "start": 4.76,
+          "end": 5.0,
+          "prob": 0.007
+        }
+      ]
+    },
+    {
+      "order": 1255,
+      "chapter": 151,
+      "sentence_id": "c151-st05-s01",
+      "paragraph_id": "c151-st05",
+      "scene_ids": [
+        "p207"
+      ],
+      "pages": [
+        207
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Even though I understand, it does not make the pressure any less.",
+      "src": "audio/clips/SOLT_C151_V02_C151-ST05-S01_ROBERTO_2f244f1b6c5e.mp3",
+      "original_duration": 4.611,
+      "trim_start": 0.0,
+      "trim_end": 4.4,
+      "duration": 4.4,
+      "offset": 21.28,
+      "words": [
+        {
+          "sentence": "c151-st05-s01",
+          "word": 0,
+          "text": "Even",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.566
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 1,
+          "text": "though",
+          "start": 0.48,
+          "end": 0.7,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 2,
+          "text": "I",
+          "start": 0.7,
+          "end": 0.86,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 3,
+          "text": "understand",
+          "start": 0.86,
+          "end": 1.42,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 4,
+          "text": "it",
+          "start": 2.02,
+          "end": 2.18,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 5,
+          "text": "does",
+          "start": 2.18,
+          "end": 2.38,
+          "prob": 0.892
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 6,
+          "text": "not",
+          "start": 2.38,
+          "end": 2.78,
+          "prob": 0.879
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 7,
+          "text": "make",
+          "start": 2.78,
+          "end": 3.02,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 8,
+          "text": "the",
+          "start": 3.02,
+          "end": 3.2,
+          "prob": 0.001
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 9,
+          "text": "pressure",
+          "start": 3.2,
+          "end": 3.62,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 10,
+          "text": "any",
+          "start": 3.62,
+          "end": 3.9,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c151-st05-s01",
+          "word": 11,
+          "text": "less",
+          "start": 3.9,
+          "end": 4.24,
+          "prob": 0.991
+        }
+      ]
+    }
+  ]
+}

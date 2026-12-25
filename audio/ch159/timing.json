@@ -1,0 +1,1211 @@
+{
+  "chapter": 159,
+  "title": "TONIGHT WE ALL SAY",
+  "duration": 43.74,
+  "timing_coverage": 0.9836,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1317,
+      "chapter": 159,
+      "sentence_id": "c159-st01-s01",
+      "paragraph_id": "c159-st01",
+      "scene_ids": [
+        "p219"
+      ],
+      "pages": [
+        219
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "TONIGHT WE ALL SAY adiós again to Anastácio at the train station.",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST01-S01_ROBERTO_ab74a50ec4c1.mp3",
+      "original_duration": 5.531,
+      "trim_start": 0.0,
+      "trim_end": 5.36,
+      "duration": 5.36,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c159-st01-s01",
+          "word": 0,
+          "text": "TONIGHT",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.49
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 1,
+          "text": "WE",
+          "start": 0.78,
+          "end": 1.1,
+          "prob": 0.52
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 2,
+          "text": "ALL",
+          "start": 1.1,
+          "end": 1.5,
+          "prob": 0.862
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 3,
+          "text": "SAY",
+          "start": 1.5,
+          "end": 1.82,
+          "prob": 0.904
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 4,
+          "text": "adiós",
+          "start": 1.82,
+          "end": 2.58,
+          "prob": 0.403
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 5,
+          "text": "again",
+          "start": 2.58,
+          "end": 2.88,
+          "prob": 0.459
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 6,
+          "text": "to",
+          "start": 2.88,
+          "end": 3.22,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 7,
+          "text": "Anastácio",
+          "start": 3.22,
+          "end": 4.06,
+          "prob": 0.648
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 8,
+          "text": "at",
+          "start": 4.06,
+          "end": 4.28,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 9,
+          "text": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 10,
+          "text": "train",
+          "start": 4.28,
+          "end": 4.66,
+          "prob": 0.316
+        },
+        {
+          "sentence": "c159-st01-s01",
+          "word": 11,
+          "text": "station",
+          "start": 4.66,
+          "end": 5.2,
+          "prob": 0.898
+        }
+      ]
+    },
+    {
+      "order": 1318,
+      "chapter": 159,
+      "sentence_id": "c159-st02-s01",
+      "paragraph_id": "c159-st02",
+      "scene_ids": [
+        "p219"
+      ],
+      "pages": [
+        219
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He’s leaving the sea of lemon trees to pick lettuce in Imperial Valley.",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST02-S01_ROBERTO_e8d6635385b7.mp3",
+      "original_duration": 4.811,
+      "trim_start": 0.0,
+      "trim_end": 4.74,
+      "duration": 4.74,
+      "offset": 5.36,
+      "words": [
+        {
+          "sentence": "c159-st02-s01",
+          "word": 0,
+          "text": "He’s",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.33
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 1,
+          "text": "leaving",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 2,
+          "text": "the",
+          "start": 0.7,
+          "end": 1.04,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 3,
+          "text": "sea",
+          "start": 1.04,
+          "end": 1.3,
+          "prob": 0.873
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 4,
+          "text": "of",
+          "start": 1.3,
+          "end": 1.52,
+          "prob": 0.987
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 5,
+          "text": "lemon",
+          "start": 1.52,
+          "end": 1.76,
+          "prob": 0.726
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 6,
+          "text": "trees",
+          "start": 1.76,
+          "end": 2.34,
+          "prob": 0.326
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.34,
+          "end": 2.6,
+          "prob": 0.04
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 8,
+          "text": "pick",
+          "start": 2.6,
+          "end": 2.84,
+          "prob": 0.711
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 9,
+          "text": "lettuce",
+          "start": 2.84,
+          "end": 3.28,
+          "prob": 0.979
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 10,
+          "text": "in",
+          "start": 3.28,
+          "end": 3.66,
+          "prob": 0.884
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 11,
+          "text": "Imperial",
+          "start": 3.66,
+          "end": 4.16,
+          "prob": 0.43
+        },
+        {
+          "sentence": "c159-st02-s01",
+          "word": 12,
+          "text": "Valley",
+          "start": 4.16,
+          "end": 4.58,
+          "prob": 0.967
+        }
+      ]
+    },
+    {
+      "order": 1319,
+      "chapter": 159,
+      "sentence_id": "c159-st03-s01",
+      "paragraph_id": "c159-st03",
+      "scene_ids": [
+        "p219"
+      ],
+      "pages": [
+        219
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "He waves back at us, leaning out of the train car, his beat-up guitar slung over his shoulder.",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST03-S01_ROBERTO_d9867de9918e.mp3",
+      "original_duration": 6.131,
+      "trim_start": 0.0,
+      "trim_end": 5.84,
+      "duration": 5.84,
+      "offset": 10.1,
+      "words": [
+        {
+          "sentence": "c159-st03-s01",
+          "word": 0,
+          "text": "He",
+          "start": 0.0,
+          "end": 0.32,
+          "prob": 0.707
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 1,
+          "text": "waves",
+          "start": 0.32,
+          "end": 0.66,
+          "prob": 0.636
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 2,
+          "text": "back",
+          "start": 0.66,
+          "end": 0.96,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 3,
+          "text": "at",
+          "start": 0.96,
+          "end": 1.18,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 4,
+          "text": "us",
+          "start": 1.18,
+          "end": 1.46,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 5,
+          "text": "leaning",
+          "start": 1.66,
+          "end": 1.92,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 6,
+          "text": "out",
+          "start": 1.92,
+          "end": 2.16,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 7,
+          "text": "of",
+          "start": 2.16,
+          "end": 2.24,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 8,
+          "text": "the",
+          "start": 2.24,
+          "end": 2.36,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 9,
+          "text": "train",
+          "start": 2.36,
+          "end": 2.62,
+          "prob": 0.291
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 10,
+          "text": "car",
+          "start": 2.62,
+          "end": 2.92,
+          "prob": 0.943
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 11,
+          "text": "his",
+          "start": 3.34,
+          "end": 3.5,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 12,
+          "text": "beat-up",
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 13,
+          "text": "guitar",
+          "start": 3.94,
+          "end": 4.34,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 14,
+          "text": "slung",
+          "start": 4.34,
+          "end": 4.92,
+          "prob": 0.984
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 15,
+          "text": "over",
+          "start": 4.92,
+          "end": 5.14,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 16,
+          "text": "his",
+          "start": 5.14,
+          "end": 5.32,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c159-st03-s01",
+          "word": 17,
+          "text": "shoulder",
+          "start": 5.32,
+          "end": 5.68,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "order": 1320,
+      "chapter": 159,
+      "sentence_id": "c159-st04-s01",
+      "paragraph_id": "c159-st04",
+      "scene_ids": [
+        "p219"
+      ],
+      "pages": [
+        219
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I wonder when will be the next time I will hear the strumming of his guitar, twangy notes becoming chords becoming melodies, becoming corridos.",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST04-S01_ROBERTO_4ed44ad0f695.mp3",
+      "original_duration": 10.211,
+      "trim_start": 0.0,
+      "trim_end": 9.78,
+      "duration": 9.78,
+      "offset": 15.94,
+      "words": [
+        {
+          "sentence": "c159-st04-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.912
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 1,
+          "text": "wonder",
+          "start": 0.34,
+          "end": 0.8,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 2,
+          "text": "when",
+          "start": 0.8,
+          "end": 1.16,
+          "prob": 0.938
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 3,
+          "text": "will",
+          "start": 1.16,
+          "end": 1.32,
+          "prob": 0.845
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 4,
+          "text": "be",
+          "start": 1.32,
+          "end": 1.48,
+          "prob": 0.961
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 5,
+          "text": "the",
+          "start": 1.48,
+          "end": 1.64,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 6,
+          "text": "next",
+          "start": 1.64,
+          "end": 2.02,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 7,
+          "text": "time",
+          "start": 2.02,
+          "end": 2.36,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 8,
+          "text": "I",
+          "start": 2.36,
+          "end": 2.5,
+          "prob": 0.89
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 9,
+          "text": "will",
+          "start": 2.5,
+          "end": 2.6,
+          "prob": 0.933
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 10,
+          "text": "hear",
+          "start": 2.6,
+          "end": 2.78,
+          "prob": 0.969
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 11,
+          "text": "the",
+          "start": 2.78,
+          "end": 2.98,
+          "prob": 0.015
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 12,
+          "text": "strumming",
+          "start": 2.98,
+          "end": 3.5,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 13,
+          "text": "of",
+          "start": 3.5,
+          "end": 3.64,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 14,
+          "text": "his",
+          "start": 3.64,
+          "end": 3.8,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 15,
+          "text": "guitar",
+          "start": 3.8,
+          "end": 4.32,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 16,
+          "text": "twangy",
+          "start": 4.86,
+          "end": 5.34,
+          "prob": 0.408
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 17,
+          "text": "notes",
+          "start": 5.34,
+          "end": 5.72,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 18,
+          "text": "becoming",
+          "start": 5.72,
+          "end": 6.12,
+          "prob": 0.907
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 19,
+          "text": "chords",
+          "start": 6.12,
+          "end": 6.78,
+          "prob": 0.95
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 20,
+          "text": "becoming",
+          "start": 7.3,
+          "end": 7.5,
+          "prob": 0.885
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 21,
+          "text": "melodies",
+          "start": 7.5,
+          "end": 8.06,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 22,
+          "text": "becoming",
+          "start": 8.62,
+          "end": 8.86,
+          "prob": 0.759
+        },
+        {
+          "sentence": "c159-st04-s01",
+          "word": 23,
+          "text": "corridos",
+          "start": 8.86,
+          "end": 9.62,
+          "prob": 0.716
+        }
+      ]
+    },
+    {
+      "order": 1321,
+      "chapter": 159,
+      "sentence_id": "c159-st05-s01",
+      "paragraph_id": "c159-st05",
+      "scene_ids": [
+        "p219"
+      ],
+      "pages": [
+        219
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "What new songs will Anastácio sing when he comes back?",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST05-S01_ROBERTO_4c2f1d9bcc2d.mp3",
+      "original_duration": 3.771,
+      "trim_start": 0.0,
+      "trim_end": 3.56,
+      "duration": 3.56,
+      "offset": 25.72,
+      "words": [
+        {
+          "sentence": "c159-st05-s01",
+          "word": 0,
+          "text": "What",
+          "start": 0.0,
+          "end": 0.54,
+          "prob": 0.779
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 1,
+          "text": "new",
+          "start": 0.54,
+          "end": 0.82,
+          "prob": 0.919
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 2,
+          "text": "songs",
+          "start": 0.82,
+          "end": 1.3,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 3,
+          "text": "will",
+          "start": 1.3,
+          "end": 1.42,
+          "prob": 0.86
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 4,
+          "text": "Anastácio",
+          "start": 1.42,
+          "end": 2.26,
+          "prob": 0.469
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 5,
+          "text": "sing",
+          "start": 2.26,
+          "end": 2.58,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 6,
+          "text": "when",
+          "start": 2.58,
+          "end": 2.76,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 7,
+          "text": "he",
+          "start": 2.76,
+          "end": 2.86,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 8,
+          "text": "comes",
+          "start": 2.86,
+          "end": 3.1,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c159-st05-s01",
+          "word": 9,
+          "text": "back",
+          "start": 3.1,
+          "end": 3.4,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "order": 1322,
+      "chapter": 159,
+      "sentence_id": "c159-st05-s02",
+      "paragraph_id": "c159-st05",
+      "scene_ids": [
+        "p219"
+      ],
+      "pages": [
+        219
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Will he be the same person?",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST05-S02_ROBERTO_bfd30db28217.mp3",
+      "original_duration": 2.331,
+      "trim_start": 0.0,
+      "trim_end": 2.14,
+      "duration": 2.14,
+      "offset": 29.28,
+      "words": [
+        {
+          "sentence": "c159-st05-s02",
+          "word": 0,
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.821
+        },
+        {
+          "sentence": "c159-st05-s02",
+          "word": 1,
+          "text": "he",
+          "start": 0.48,
+          "end": 0.88,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c159-st05-s02",
+          "word": 2,
+          "text": "be",
+          "start": 0.88,
+          "end": 1.02,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c159-st05-s02",
+          "word": 3,
+          "text": "the",
+          "start": 1.02,
+          "end": 1.2,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st05-s02",
+          "word": 4,
+          "text": "same",
+          "start": 1.2,
+          "end": 1.48,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st05-s02",
+          "word": 5,
+          "text": "person",
+          "start": 1.48,
+          "end": 1.98,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "order": 1323,
+      "chapter": 159,
+      "sentence_id": "c159-st06-s01",
+      "paragraph_id": "c159-st06",
+      "scene_ids": [
+        "p219",
+        "p220"
+      ],
+      "pages": [
+        219,
+        220
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "I stay on the platform until I can only faintly hear the train whistle from far away before going home.",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST06-S01_ROBERTO_c2cd28c39477.mp3",
+      "original_duration": 6.771,
+      "trim_start": 0.0,
+      "trim_end": 6.58,
+      "duration": 6.58,
+      "offset": 31.42,
+      "words": [
+        {
+          "sentence": "c159-st06-s01",
+          "word": 0,
+          "text": "I",
+          "start": 0.0,
+          "end": 0.44,
+          "prob": 0.571
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 1,
+          "text": "stay",
+          "start": 0.44,
+          "end": 0.7,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 2,
+          "text": "on",
+          "start": 0.7,
+          "end": 0.92,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 3,
+          "text": "the",
+          "start": 0.92,
+          "end": 1.04,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 4,
+          "text": "platform",
+          "start": 1.04,
+          "end": 1.62,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 5,
+          "text": "until",
+          "start": 1.62,
+          "end": 2.14,
+          "prob": 0.958
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 6,
+          "text": "I",
+          "start": 2.14,
+          "end": 2.32,
+          "prob": 0.985
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 7,
+          "text": "can",
+          "start": 2.32,
+          "end": 2.48,
+          "prob": 0.993
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 8,
+          "text": "only",
+          "start": 2.48,
+          "end": 2.86,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 9,
+          "text": "faintly",
+          "start": 2.86,
+          "end": 3.5,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 10,
+          "text": "hear",
+          "start": 3.5,
+          "end": 3.74,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 11,
+          "text": "the",
+          "start": 3.74,
+          "end": 3.92,
+          "prob": 0.002
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 12,
+          "text": "train",
+          "start": 3.92,
+          "end": 4.26,
+          "prob": 0.982
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 13,
+          "text": "whistle",
+          "start": 4.26,
+          "end": 4.6,
+          "prob": 0.974
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 14,
+          "text": "from",
+          "start": 4.6,
+          "end": 4.82,
+          "prob": 0.978
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 15,
+          "text": "far",
+          "start": 4.82,
+          "end": 5.14,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 16,
+          "text": "away",
+          "start": 5.14,
+          "end": 5.44,
+          "prob": 0.942
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 17,
+          "text": "before",
+          "start": 5.44,
+          "end": 5.76,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 18,
+          "text": "going",
+          "start": 5.76,
+          "end": 6.08,
+          "prob": 0.981
+        },
+        {
+          "sentence": "c159-st06-s01",
+          "word": 19,
+          "text": "home",
+          "start": 6.08,
+          "end": 6.42,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "order": 1324,
+      "chapter": 159,
+      "sentence_id": "c159-st07-s01",
+      "paragraph_id": "c159-st07",
+      "scene_ids": [
+        "p220"
+      ],
+      "pages": [
+        220
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Tomorrow, I will be the one on the train.",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST07-S01_ROBERTO_e97e4f999120.mp3",
+      "original_duration": 2.931,
+      "trim_start": 0.0,
+      "trim_end": 2.8,
+      "duration": 2.8,
+      "offset": 38.0,
+      "words": [
+        {
+          "sentence": "c159-st07-s01",
+          "word": 0,
+          "text": "Tomorrow",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.832
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 1,
+          "text": "I",
+          "start": 1.18,
+          "end": 1.42,
+          "prob": 0.991
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 2,
+          "text": "will",
+          "start": 1.42,
+          "end": 1.6,
+          "prob": 0.967
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 3,
+          "text": "be",
+          "start": 1.6,
+          "end": 1.76,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 4,
+          "text": "the",
+          "start": 1.76,
+          "end": 1.9,
+          "prob": 0.983
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 5,
+          "text": "one",
+          "start": 1.9,
+          "end": 2.08,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 6,
+          "text": "on",
+          "start": 2.08,
+          "end": 2.2,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 7,
+          "text": "the",
+          "start": 2.2,
+          "end": 2.3,
+          "prob": 0.022
+        },
+        {
+          "sentence": "c159-st07-s01",
+          "word": 8,
+          "text": "train",
+          "start": 2.3,
+          "end": 2.64,
+          "prob": 0.334
+        }
+      ]
+    },
+    {
+      "order": 1325,
+      "chapter": 159,
+      "sentence_id": "c159-st07-s02",
+      "paragraph_id": "c159-st07",
+      "scene_ids": [
+        "p220"
+      ],
+      "pages": [
+        220
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Will I be the same person when I come back?",
+      "src": "audio/clips/SOLT_C159_V02_C159-ST07-S02_ROBERTO_ff971b22b567.mp3",
+      "original_duration": 3.251,
+      "trim_start": 0.0,
+      "trim_end": 2.94,
+      "duration": 2.94,
+      "offset": 40.8,
+      "words": [
+        {
+          "sentence": "c159-st07-s02",
+          "word": 0,
+          "text": "Will",
+          "start": 0.0,
+          "end": 0.48,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 1,
+          "text": "I",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.957
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 2,
+          "text": "be",
+          "start": 0.82,
+          "end": 0.96,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 3,
+          "text": "the",
+          "start": 0.96,
+          "end": 1.12,
+          "prob": 0.999
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 4,
+          "text": "same",
+          "start": 1.12,
+          "end": 1.4,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 5,
+          "text": "person",
+          "start": 1.4,
+          "end": 1.92,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 6,
+          "text": "when",
+          "start": 1.92,
+          "end": 2.18,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 7,
+          "text": "I",
+          "start": 2.18,
+          "end": 2.28,
+          "prob": 0.976
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 8,
+          "text": "come",
+          "start": 2.28,
+          "end": 2.48,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c159-st07-s02",
+          "word": 9,
+          "text": "back",
+          "start": 2.48,
+          "end": 2.78,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

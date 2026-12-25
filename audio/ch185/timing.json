@@ -1,0 +1,502 @@
+{
+  "chapter": 185,
+  "title": "THE PLAINTIFFS AND DEFENDANTS",
+  "duration": 19.98,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1532,
+      "chapter": 185,
+      "sentence_id": "c185-st01-s01",
+      "paragraph_id": "c185-st01",
+      "scene_ids": [
+        "p261"
+      ],
+      "pages": [
+        261
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "THE PLAINTIFFS AND DEFENDANTS must stand at their tables when the judge leaves the courtroom.",
+      "src": "audio/clips/SOLT_C185_V02_C185-ST01-S01_ROBERTO_07db2ad2525a.mp3",
+      "original_duration": 6.051,
+      "trim_start": 0.0,
+      "trim_end": 5.8,
+      "duration": 5.8,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c185-st01-s01",
+          "word": 0,
+          "text": "THE",
+          "start": 0.0,
+          "end": 0.34,
+          "prob": 0.003
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 1,
+          "text": "PLAINTIFFS",
+          "start": 0.34,
+          "end": 1.1,
+          "prob": 0.438
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 2,
+          "text": "AND",
+          "start": 1.1,
+          "end": 1.44,
+          "prob": 0.98
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 3,
+          "text": "DEFENDANTS",
+          "start": 1.44,
+          "end": 2.24,
+          "prob": 0.645
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 4,
+          "text": "must",
+          "start": 2.24,
+          "end": 2.68,
+          "prob": 0.057
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 5,
+          "text": "stand",
+          "start": 2.68,
+          "end": 3.16,
+          "prob": 0.885
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 6,
+          "text": "at",
+          "start": 3.16,
+          "end": 3.34,
+          "prob": 0.964
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 7,
+          "text": "their",
+          "start": 3.34,
+          "end": 3.52,
+          "prob": 0.333
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 8,
+          "text": "tables",
+          "start": 3.52,
+          "end": 3.98,
+          "prob": 0.32
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 9,
+          "text": "when",
+          "start": 3.98,
+          "end": 4.18,
+          "prob": 0.959
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 10,
+          "text": "the",
+          "start": 4.18,
+          "end": 4.32,
+          "prob": 0.215
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 11,
+          "text": "judge",
+          "start": 4.32,
+          "end": 4.6,
+          "prob": 0.812
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 12,
+          "text": "leaves",
+          "start": 4.6,
+          "end": 4.92,
+          "prob": 0.823
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 13,
+          "text": "the",
+          "start": 4.92,
+          "end": 5.16,
+          "prob": 0.975
+        },
+        {
+          "sentence": "c185-st01-s01",
+          "word": 14,
+          "text": "courtroom",
+          "start": 5.16,
+          "end": 5.64,
+          "prob": 0.807
+        }
+      ]
+    },
+    {
+      "order": 1533,
+      "chapter": 185,
+      "sentence_id": "c185-st02-s01",
+      "paragraph_id": "c185-st02",
+      "scene_ids": [
+        "p261"
+      ],
+      "pages": [
+        261
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "We exit into the gallery in two neat rows.",
+      "src": "audio/clips/SOLT_C185_V02_C185-ST02-S01_ROBERTO_3a5a98ba1ab5.mp3",
+      "original_duration": 3.611,
+      "trim_start": 0.0,
+      "trim_end": 3.48,
+      "duration": 3.48,
+      "offset": 5.8,
+      "words": [
+        {
+          "sentence": "c185-st02-s01",
+          "word": 0,
+          "text": "We",
+          "start": 0.0,
+          "end": 0.4,
+          "prob": 0.595
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 1,
+          "text": "exit",
+          "start": 0.4,
+          "end": 0.88,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 2,
+          "text": "into",
+          "start": 0.88,
+          "end": 1.3,
+          "prob": 0.986
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 3,
+          "text": "the",
+          "start": 1.3,
+          "end": 1.44,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 4,
+          "text": "gallery",
+          "start": 1.44,
+          "end": 1.88,
+          "prob": 0.854
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 5,
+          "text": "in",
+          "start": 1.88,
+          "end": 2.2,
+          "prob": 0.828
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 6,
+          "text": "two",
+          "start": 2.2,
+          "end": 2.48,
+          "prob": 0.882
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 7,
+          "text": "neat",
+          "start": 2.48,
+          "end": 2.88,
+          "prob": 0.972
+        },
+        {
+          "sentence": "c185-st02-s01",
+          "word": 8,
+          "text": "rows",
+          "start": 2.88,
+          "end": 3.32,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "order": 1534,
+      "chapter": 185,
+      "sentence_id": "c185-st03-s01",
+      "paragraph_id": "c185-st03",
+      "scene_ids": [
+        "p261"
+      ],
+      "pages": [
+        261
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "The defendants, the school trustees, leave quick, noses up, without speaking or looking at anyone.",
+      "src": "audio/clips/SOLT_C185_V02_C185-ST03-S01_ROBERTO_6ebf29f90b01.mp3",
+      "original_duration": 8.011,
+      "trim_start": 0.0,
+      "trim_end": 7.74,
+      "duration": 7.74,
+      "offset": 9.28,
+      "words": [
+        {
+          "sentence": "c185-st03-s01",
+          "word": 0,
+          "text": "The",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.846
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 1,
+          "text": "defendants",
+          "start": 0.42,
+          "end": 1.22,
+          "prob": 0.822
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 2,
+          "text": "the",
+          "start": 1.54,
+          "end": 1.64,
+          "prob": 0.96
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 3,
+          "text": "school",
+          "start": 1.64,
+          "end": 1.98,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 4,
+          "text": "trustees",
+          "start": 1.98,
+          "end": 2.6,
+          "prob": 0.973
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 5,
+          "text": "leave",
+          "start": 3.14,
+          "end": 3.42,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 6,
+          "text": "quick",
+          "start": 3.42,
+          "end": 3.92,
+          "prob": 0.951
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 7,
+          "text": "noses",
+          "start": 4.3,
+          "end": 4.82,
+          "prob": 0.962
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 8,
+          "text": "up",
+          "start": 4.82,
+          "end": 5.24,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 9,
+          "text": "without",
+          "start": 5.38,
+          "end": 5.62,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 10,
+          "text": "speaking",
+          "start": 5.62,
+          "end": 6.3,
+          "prob": 0.995
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 11,
+          "text": "or",
+          "start": 6.3,
+          "end": 6.54,
+          "prob": 0.825
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 12,
+          "text": "looking",
+          "start": 6.54,
+          "end": 6.94,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 13,
+          "text": "at",
+          "start": 6.94,
+          "end": 7.18,
+          "prob": 0.998
+        },
+        {
+          "sentence": "c185-st03-s01",
+          "word": 14,
+          "text": "anyone",
+          "start": 7.18,
+          "end": 7.58,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "order": 1535,
+      "chapter": 185,
+      "sentence_id": "c185-st04-s01",
+      "paragraph_id": "c185-st04",
+      "scene_ids": [
+        "p261"
+      ],
+      "pages": [
+        261
+      ],
+      "cast_id": "roberto",
+      "speaker": "Roberto Alvarez",
+      "voice": "Achird",
+      "kind": "narration",
+      "text": "Not that I had anything to say to them anyway.",
+      "src": "audio/clips/SOLT_C185_V02_C185-ST04-S01_ROBERTO_efaa0ece14d7.mp3",
+      "original_duration": 3.131,
+      "trim_start": 0.0,
+      "trim_end": 2.96,
+      "duration": 2.96,
+      "offset": 17.02,
+      "words": [
+        {
+          "sentence": "c185-st04-s01",
+          "word": 0,
+          "text": "Not",
+          "start": 0.0,
+          "end": 0.5,
+          "prob": 0.639
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 1,
+          "text": "that",
+          "start": 0.5,
+          "end": 0.72,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 2,
+          "text": "I",
+          "start": 0.72,
+          "end": 0.94,
+          "prob": 0.992
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 3,
+          "text": "had",
+          "start": 0.94,
+          "end": 1.18,
+          "prob": 0.833
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 4,
+          "text": "anything",
+          "start": 1.18,
+          "end": 1.42,
+          "prob": 0.994
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 5,
+          "text": "to",
+          "start": 1.42,
+          "end": 1.74,
+          "prob": 0.0
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 6,
+          "text": "say",
+          "start": 1.74,
+          "end": 2.02,
+          "prob": 0.968
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 7,
+          "text": "to",
+          "start": 2.02,
+          "end": 2.18,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 8,
+          "text": "them",
+          "start": 2.18,
+          "end": 2.36,
+          "prob": 0.99
+        },
+        {
+          "sentence": "c185-st04-s01",
+          "word": 9,
+          "text": "anyway",
+          "start": 2.36,
+          "end": 2.8,
+          "prob": 0.81
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "chapter": 174,
+  "title": "ROBERTO ALVAREZ,",
+  "duration": 3.58,
+  "timing_coverage": 1.0,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper word-boundary playback masking (only matched text span plays)",
+  "segments": [
+    {
+      "order": 1432,
+      "chapter": 174,
+      "sentence_id": "c174-st01-s01",
+      "paragraph_id": "c174-st01",
+      "scene_ids": [
+        "p243"
+      ],
+      "pages": [
+        243
+      ],
+      "cast_id": "bailiff",
+      "speaker": "Courtroom Bailiff",
+      "voice": "Achernar",
+      "kind": "dialogue",
+      "text": "ROBERTO ALVAREZ, will you please approach the bench?",
+      "src": "audio/clips/SOLT_C174_V02_C174-ST01-S01_BAILIFF_7927d6a56c11.mp3",
+      "original_duration": 3.771,
+      "trim_start": 0.0,
+      "trim_end": 3.58,
+      "duration": 3.58,
+      "offset": 0.0,
+      "words": [
+        {
+          "sentence": "c174-st01-s01",
+          "word": 0,
+          "text": "ROBERTO",
+          "start": 0.0,
+          "end": 0.78,
+          "prob": 0.493
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 1,
+          "text": "ALVAREZ",
+          "start": 0.78,
+          "end": 1.62,
+          "prob": 0.56
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 2,
+          "text": "will",
+          "start": 1.9,
+          "end": 1.96,
+          "prob": 0.548
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 3,
+          "text": "you",
+          "start": 1.96,
+          "end": 2.16,
+          "prob": 0.997
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 4,
+          "text": "please",
+          "start": 2.16,
+          "end": 2.48,
+          "prob": 0.996
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 5,
+          "text": "approach",
+          "start": 2.48,
+          "end": 2.96,
+          "prob": 0.988
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 6,
+          "text": "the",
+          "start": 2.96,
+          "end": 3.12,
+          "prob": 0.989
+        },
+        {
+          "sentence": "c174-st01-s01",
+          "word": 7,
+          "text": "bench",
+          "start": 3.12,
+          "end": 3.42,
+          "prob": 0.984
+        }
+      ]
+    }
+  ]
+}
